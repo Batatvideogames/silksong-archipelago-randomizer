@@ -54,6 +54,7 @@ from .alphabet_mode import (
     replace_filler_with_alphabet_items,
 )
 from .requirements import (
+    SIMPLE_KEY_DEEP_DOCKS,
     SIMPLE_KEY_GREEN_PRINCE,
     get_logic_item_references,
 )
@@ -1320,6 +1321,8 @@ def _trim_act_one_pool_entries(
     removed_option_items_by_category: Mapping[str, tuple[str, ...]],
     individual_relic_turn_ins: bool,
     donation_tool_pouch_requirements: Mapping[str, int] | None,
+    restored_locations: frozenset[str],
+    shuffle_wish_offers: bool,
 ) -> list[ItemPoolEntry]:
     from .act1_scope import get_act_one_excluded_location_names
 
@@ -1330,6 +1333,8 @@ def _trim_act_one_pool_entries(
         boss_mode,
         donation_tool_pouch_requirements,
         starting_crest_item,
+        restored_locations,
+        shuffle_wish_offers,
     ) & frozenset(location_data_table)
     for location_name in sorted(excluded_location_names):
         location_data = location_data_table[location_name]
@@ -1467,6 +1472,9 @@ def get_dynamic_trap_capacity(
     silk_soar_begone: bool = False,
     directional_abilities: tuple[str, ...] = (),
     soul_pool_entries: tuple[ItemPoolEntry, ...] = (),
+    act_one_restored_locations: frozenset[str] = frozenset(),
+    shuffle_wish_offers: bool = False,
+    starting_silk_soar: bool = False,
 ) -> int:
     """Count filler entries that can be replaced by traps."""
 
@@ -1496,9 +1504,12 @@ def get_dynamic_trap_capacity(
             include_later_act_items=False,
             minimum_memory_lockets=minimum_memory_lockets,
             required_goal_items=required_goal_items,
+            starting_silk_soar=starting_silk_soar,
             silk_soar_begone=silk_soar_begone,
             directional_abilities=directional_abilities,
             soul_pool_entries=soul_pool_entries,
+            act_one_restored_locations=act_one_restored_locations,
+            shuffle_wish_offers=shuffle_wish_offers,
         )))
 
 
@@ -1586,6 +1597,9 @@ def build_item_pool_entries(
     silk_soar_begone: bool = False,
     directional_abilities: tuple[str, ...] = (),
     soul_pool_entries: tuple[ItemPoolEntry, ...] = (),
+    act_one_restored_locations: frozenset[str] = frozenset(),
+    shuffle_wish_offers: bool = False,
+    starting_silk_soar: bool = False,
 ) -> tuple[ItemPoolEntry, ...]:
     """Build the unfilled-location pool for the selected category modes."""
     from .act1_scope import get_act_one_excluded_location_names
@@ -1599,6 +1613,9 @@ def build_item_pool_entries(
     if act_two_only and category_modes.get('Crest', 'anywhere') == 'anywhere':
         required_goal_items = tuple(dict.fromkeys((*required_goal_items, 'Crest: Shaman')))
 
+    if act_one_only and category_modes.get('Skill', 'anywhere') != 'anywhere':
+        required_goal_items = tuple(dict.fromkeys((*required_goal_items, SIMPLE_KEY_DEEP_DOCKS)))
+
     entries: list[ItemPoolEntry] = []
     act_one_excluded_location_names = (
         get_act_one_excluded_location_names(
@@ -1606,6 +1623,8 @@ def build_item_pool_entries(
             category_modes.get("Boss", "anywhere"),
             act_one_donation_tool_pouch_requirements,
             starting_crest_item,
+            act_one_restored_locations,
+            shuffle_wish_offers,
         )
         if act_one_only
         else frozenset()
@@ -1615,7 +1634,7 @@ def build_item_pool_entries(
         if act_one_only
         else get_act_two_excluded_location_names(
             starting_crest_item, category_modes.get("Skill", "anywhere"), cursed_ending, silk_soar_begone,
-            required_goal_items)
+            required_goal_items, starting_silk_soar)
         if act_two_only
         else frozenset()
     )
@@ -1737,12 +1756,14 @@ def build_item_pool_entries(
             removed_option_items_by_category,
             individual_relic_turn_ins,
             act_one_donation_tool_pouch_requirements,
+            act_one_restored_locations,
+            shuffle_wish_offers,
         )
     elif act_two_only:
         entries = list(
             trim_act_two_pool_entries(
                 entries, starting_crest_item, category_modes.get("Skill", "anywhere"), cursed_ending, silk_soar_begone,
-                required_goal_items)
+                required_goal_items, starting_silk_soar)
         )
 
     from .game_modes import excluded_locations

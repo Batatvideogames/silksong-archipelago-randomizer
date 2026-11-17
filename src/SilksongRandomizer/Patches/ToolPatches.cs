@@ -79,7 +79,6 @@ namespace SilksongRandomizer.Patches
         }
 
         private const string NeedlePhialInternalName = "Extractor";
-        private const string AlchemistAssistantQuest = "Extractor Blue";
 
         public static bool canUnlockedCrestBeEquipped = false;
         public static bool canCrestBeUnlockedByRandomizer = false;
@@ -129,27 +128,6 @@ namespace SilksongRandomizer.Patches
             return state != null &&
                    state.receivedItems != null &&
                    state.receivedItems.Contains("Shell Satchel");
-        }
-
-        private static bool IsConsumedNeedlePhial(ToolItem tool)
-        {
-            PlayerData playerData = PlayerData.instance;
-            if (tool == null ||
-                playerData?.QuestCompletionData == null ||
-                !string.Equals(
-                    tool.name,
-                    NeedlePhialInternalName,
-                    StringComparison.Ordinal))
-            {
-                return false;
-            }
-
-            QuestCompletionData.Completion completion =
-                playerData.QuestCompletionData.GetData(
-                    AlchemistAssistantQuest
-                );
-            return (completion.IsCompleted || completion.WasEverCompleted) &&
-                   tool.SavedData.IsHidden;
         }
 
         internal static ItemType GetRandomizedItemType(ToolItem tool)
@@ -926,14 +904,15 @@ namespace SilksongRandomizer.Patches
             private static bool Prefix(ToolItem __instance)
             {
                 SaveState state = SaveState.Instance;
-                if (state != null && state.IsRandomized(ItemType.Tool) &&
+                if (state?.IsRoomBound == true &&
                     __instance != null && __instance.name == NeedlePhialInternalName &&
-                    HasReceivedToolItem(state, __instance))
+                    (state.IsRandomized(ItemType.Tool) ? HasReceivedToolItem(state, __instance) : __instance.IsUnlockedNotHidden))
                 {
-                    // The hidden flag needs an entry even if the phial's source was skipped.
                     var data = __instance.SavedData;
                     data.IsUnlocked = true;
+                    data.IsHidden = false;
                     __instance.SavedData = data;
+                    return false;
                 }
                 if (state == null ||
                     !state.IsRandomized(ItemType.Tool) ||
@@ -1071,13 +1050,6 @@ namespace SilksongRandomizer.Patches
                     state,
                     __instance
                 );
-
-                if (itemType == ItemType.Tool &&
-                    IsConsumedNeedlePhial(__instance))
-                {
-                    __result = false;
-                    return false;
-                }
 
                 bool hasActiveSource = TryGetActiveToolSource(
                     state,

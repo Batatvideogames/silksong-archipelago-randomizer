@@ -214,7 +214,9 @@ namespace SilksongRandomizer
                         string canonical = ItemSet.GetCanonicalItemName(name);
                         Item(canonical);
                         if (Dependencies.TryGetValue(canonical, out var required))
-                            foreach (string dependency in required) Item(dependency);
+                            foreach (string dependency in required)
+                                if (AbstractRequirements.ContainsKey(dependency)) Add(abstracts, dependency);
+                                else Item(dependency);
                         if (canonical == "Silk Soar" || canonical == "Clawline" || canonical == "Faydown Cloak" ||
                             canonical == "Drifter's Cloak" || canonical == "Needolin" || canonical == "Needle Strike")
                             foreach (string crest in CrestItemNames) Item(crest);
@@ -2172,7 +2174,8 @@ namespace SilksongRandomizer
                     StringComparer.OrdinalIgnoreCase
                 )
                 .All(group =>
-                    CountItem(inventory, group.Key) >= group.Count()
+                    abstractValues.TryGetValue(group.Key, out bool met)
+                        ? met : CountItem(inventory, group.Key) >= group.Count()
                 );
         }
 

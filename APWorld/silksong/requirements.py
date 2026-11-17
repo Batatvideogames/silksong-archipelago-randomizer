@@ -117,6 +117,7 @@ BROODFEAST_SHREDDED_TOOL_ITEMS: tuple[str, ...] = (
 BROODFEAST_SKEWERED_TOOL_ITEMS: tuple[str, ...] = (
     'Tool: Sting Shard',
     'Tool: Longpin',
+    'Tool: Needle Phial',
 )
 SPOOL_FRAGMENT_ITEM_NAMES = ('Spool Fragment',)
 RED_TOOL_SLOT = 'Red'
@@ -291,6 +292,7 @@ SKILL_ITEMS: tuple[str, ...] = tuple(
 CLOAK_REQUIRED_SKILL_ITEMS = frozenset({'Silk Soar', 'Clawline', 'Faydown Cloak', "Drifter's Cloak", 'Needolin', 'Needle Strike'})
 
 SILK_HEART_ITEM = 'Progressive Silkheart'
+SILK_RECOVERY_REQUIREMENT = 'Passive silk regeneration'
 SWIFT_STEP_ITEM = 'Swift Step'
 PROGRESSIVE_SWIFT_STEP_ITEM = 'Progressive Swift Step'
 PROGRESSIVE_NEEDLE_UPGRADE_ITEM = 'Progressive Needle Upgrade'
@@ -547,12 +549,14 @@ SHELLWOOD_LONGPIN_MOVEMENT_ITEMS: tuple[str, ...] = (
 SILK_HEART_TRAVERSAL_ITEMS: frozenset[str] = frozenset(
     (
         'Clawline',
+        'Clawline (Left)',
+        'Clawline (Right)',
         'Silk Soar',
         'Needolin',
     )
 )
 LOGIC_ITEM_DEPENDENCIES: Mapping[str, tuple[str, ...]] = {
-    item_name: (SILK_HEART_ITEM,)
+    item_name: (SILK_RECOVERY_REQUIREMENT,)
     for item_name in SILK_HEART_TRAVERSAL_ITEMS
 }
 
@@ -1711,6 +1715,7 @@ COLORED_TOOL_LOADOUTS: Mapping[
     'Usable Plasmium Phial': (('Tool: Plasmium Phial', RED_TOOL_SLOT),),
     'Usable Silkspeed Anklets': (('Tool: Silkspeed Anklets', YELLOW_TOOL_SLOT),),
     'Usable Longclaw': (('Tool: Longclaw', BLUE_TOOL_SLOT),),
+    'Usable Weavelight': (('Tool: Weavelight', BLUE_TOOL_SLOT),),
     'Usable Drill Crystal Pogo Loadout': (
         ("Tool: Delver's Drill", RED_TOOL_SLOT),
         ('Tool: Memory Crystal', BLUE_TOOL_SLOT),
@@ -3048,6 +3053,10 @@ ABSTRACT_REQUIREMENTS = _VersionedRequirementMap(
         **build_combat_requirements(req, item_count, CREST_ITEMS),
         **EQUIPPED_SILK_SKILL_REQUIREMENTS,
         **EQUIPPED_COLORED_TOOL_REQUIREMENTS,
+        SILK_RECOVERY_REQUIREMENT: (
+            req(crest=False, item_counts=(item_count(1, SILK_HEART_ITEM),)),
+            req('Usable Weavelight', crest=False),
+        ),
         **{
             f'Damage: {kind}': tuple(
                 req(
@@ -5656,15 +5665,6 @@ _ROOM_GRAPH_PRESERVED_LOCAL_GATES: Mapping[
             act='Act 2',
         ),
     ),
-    'Wish: Garb of the Pilgrims': (
-        req(
-            'Act: 1',
-            'Path: The Marrow - Mosshome Gate',
-            'Event: Bell Beast Defeated',
-            crest=False,
-            act='Act 1',
-        ),
-    ),
     'Wish: Volatile Flintbeetles': (
         _volatile_flintbeetle_act_one_requirement(crest=False),
         # The unfinished Wish becomes a ground reward in Bone_10 in Act 3.
@@ -6374,6 +6374,11 @@ def _iter_abstract_references_for_worklist(
         for reference in (*requirement.all_of, *requirement.any_of)
         if reference in known_requirements
     )
+    for reference in (*requirement.all_of, *requirement.any_of):
+        yield from (
+            dependency for dependency in LOGIC_ITEM_DEPENDENCIES.get(clean_item_display_name(reference), ())
+            if dependency in known_requirements
+        )
     for location_name in requirement.required_locations:
         canonical_name = canonicalize_location_name(location_name)
         if canonical_name in active_locations:
@@ -6852,7 +6857,7 @@ def _has_named_requirement_with_values(
         has_item(item_or_requirement_name)
         and (canonical_name not in CLOAK_REQUIRED_SKILL_ITEMS or any(has_item(crest) for crest in CREST_ITEMS))
         and all(
-            has_item(dependency_name)
+            abstract_values[dependency_name] if dependency_name in abstract_values else has_item(dependency_name)
             for dependency_name in logic_item_dependencies.get(
                 canonical_name,
                 (),
@@ -8081,6 +8086,7 @@ def get_logic_item_references() -> frozenset[str]:
         dependency_name
         for item_name in tuple(references)
         for dependency_name in all_logic_item_dependencies.get(item_name, ())
+        if dependency_name not in ABSTRACT_REQUIREMENTS
     )
     if any(requirement.require_any_crest for requirement in all_requirements):
         references.update(CREST_ITEMS)

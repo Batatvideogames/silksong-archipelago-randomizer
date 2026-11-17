@@ -521,10 +521,15 @@ class SilksongWorld(CachedRuleBuilderWorld):
             bool(self.options.silk_soar_begone),
             (*enemy_soul_required_pool_items(self),
              *(('Crest: Shaman',) if self.get_category_mode('Crest') == 'anywhere' else ())),
+            starting_silk_soar=self.starts_with_silk_soar(),
         )
         if self.get_category_mode('Soul') == 'vanilla':
             return excluded | {'Maiden Soul', 'Hermit Soul', 'Seeker Soul'}
         return excluded
+
+    def starts_with_silk_soar(self) -> bool:
+        return any(inventory.value.get('Silk Soar', 0) > 0
+                   for inventory in (self.options.start_inventory, self.options.start_inventory_from_pool))
 
     def get_goal_excluded_location_names(self) -> frozenset[str]:
         from .boss_journal import excluded_locations
@@ -550,6 +555,8 @@ class SilksongWorld(CachedRuleBuilderWorld):
                     self.get_category_mode('MajorKey'),
                     self.get_category_mode('Boss'),
                     self.get_act_one_donation_tool_pouch_requirements(),
+                    restored_locations=self.get_act_one_restored_location_names(),
+                    shuffle_wish_offers=bool(self.options.shuffle_wish_offers),
                     starting_crest_item=(
                         STARTING_CREST_ITEM_BY_KEY[
                             self.resolve_starting_crest()
@@ -565,6 +572,51 @@ class SilksongWorld(CachedRuleBuilderWorld):
 
             | act_three_only_location_names
             | mode_exclusions
+        )
+
+    def get_act_one_restored_location_names(self):
+        if not self.is_act_one_content_scope():
+            return frozenset()
+        if not hasattr(self, '_act_one_restored_locations'):
+            from .act1_reachability import restored_locations
+            self._act_one_restored_locations = restored_locations(
+                self.get_category_modes(), STARTING_CREST_ITEM_BY_KEY[self.resolve_starting_crest()],
+                starting_items={name: count for inventory in (self.options.start_inventory, self.options.start_inventory_from_pool)
+                                for name, count in inventory.value.items() if count > 0},
+                silk_soar_begone=bool(self.options.silk_soar_begone),
+                **self._mapper_scope_options(),
+            )
+        return self._act_one_restored_locations
+
+    def _mapper_scope_options(self):
+        return dict(
+            split_dash_and_sprint=self.is_split_dash_and_sprint(),
+            allow_bellways_before_bell_beast=self.allows_bellways_before_bell_beast(),
+            proficient_combat=self.get_proficient_combat_mode(),
+            platforming_capability=self.get_platforming_capability(),
+            directional_abilities=self.get_directional_abilities(),
+            damage_boost_tier=int(self.options.damage_boost_logic.value),
+            flea_brew_jump_logic=self.is_flea_brew_jump_logic_enabled(),
+            sharpdart_logic=self.is_sharpdart_logic_enabled(),
+            red_tool_stall_tier=int(self.options.red_tool_stall_logic.value),
+            crest_pogo_tier=int(self.options.crest_pogo_logic.value),
+            needle_strike_tier=int(self.options.needle_strike_logic.value),
+            enemy_pogo_tier=int(self.options.enemy_pogo_logic.value),
+            drill_crystal_pogo_tier=int(self.options.drill_crystal_pogo_logic.value),
+            heal_stall_tier=int(self.options.heal_stall_logic.value),
+            hazard_respawn_tier=int(self.options.hazard_respawn_logic.value),
+            scuttlebrace_tier=int(self.options.scuttlebrace_logic.value),
+            bell_shrine_sanity=self.get_category_mode("BellShrine") != "vanilla",
+            steel_soul=self.is_steel_soul(),
+            steel_soul_sites=self._steel_soul_sites,
+            silk_and_soul_points=get_silk_and_soul_points(self.options),
+            randomized_crest_slots_enabled=self.get_category_mode('CrestSlot') != 'vanilla',
+            starting_location=self.get_starting_location_key(),
+            trails_end_requirement=self.get_trails_end_requirement_key(),
+            scuttlebrace_logic_enabled=self.is_scuttlebrace_logic_enabled(),
+            randomize_ledge_grab=self.is_ledgegrab_ability_rando_enabled(),
+            randomize_swim=self.is_swim_ability_rando_enabled(),
+            pollip_heart_count=POLLIP_HEART_COUNT if self.get_category_mode('PollipHeart') != 'vanilla' else 0,
         )
 
     def get_act_one_donation_tool_pouch_requirements(self) -> dict[str, int]:
@@ -621,33 +673,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
             self._mapper_option_quarantines = get_mapper_option_quarantines(
                 unavailable_items=frozenset(unavailable_items),
                 vanilla_stations=vanilla_stations,
-                split_dash_and_sprint=self.is_split_dash_and_sprint(),
-                allow_bellways_before_bell_beast=self.allows_bellways_before_bell_beast(),
-                proficient_combat=self.get_proficient_combat_mode(),
-                platforming_capability=self.get_platforming_capability(),
-                directional_abilities=self.get_directional_abilities(),
-                damage_boost_tier=int(self.options.damage_boost_logic.value),
-                flea_brew_jump_logic=self.is_flea_brew_jump_logic_enabled(),
-                sharpdart_logic=self.is_sharpdart_logic_enabled(),
-                red_tool_stall_tier=int(self.options.red_tool_stall_logic.value),
-                crest_pogo_tier=int(self.options.crest_pogo_logic.value),
-                needle_strike_tier=int(self.options.needle_strike_logic.value),
-                enemy_pogo_tier=int(self.options.enemy_pogo_logic.value),
-                drill_crystal_pogo_tier=int(self.options.drill_crystal_pogo_logic.value),
-                heal_stall_tier=int(self.options.heal_stall_logic.value),
-                hazard_respawn_tier=int(self.options.hazard_respawn_logic.value),
-                scuttlebrace_tier=int(self.options.scuttlebrace_logic.value),
-                bell_shrine_sanity=self.get_category_mode("BellShrine") != "vanilla",
-                steel_soul=self.is_steel_soul(),
-                steel_soul_sites=self._steel_soul_sites,
-                silk_and_soul_points=get_silk_and_soul_points(self.options),
-                randomized_crest_slots_enabled=self.get_category_mode('CrestSlot') != 'vanilla',
-                starting_location=self.get_starting_location_key(),
-                trails_end_requirement=self.get_trails_end_requirement_key(),
-                scuttlebrace_logic_enabled=self.is_scuttlebrace_logic_enabled(),
-                randomize_ledge_grab=self.is_ledgegrab_ability_rando_enabled(),
-                randomize_swim=self.is_swim_ability_rando_enabled(),
-                pollip_heart_count=POLLIP_HEART_COUNT if self.get_category_mode('PollipHeart') != 'vanilla' else 0,
+                **self._mapper_scope_options(),
             )
         unknown = LOGIC_UNKNOWN_LOCATIONS | self._mapper_option_quarantines
         if self.is_act_one_content_scope() or self.is_act_two_content_scope():
@@ -693,11 +719,16 @@ class SilksongWorld(CachedRuleBuilderWorld):
             else choose_resting_sites(self.random) if self.is_steel_soul() else (),
             self.is_steel_soul(),
         )
+        start = self.options.starting_location
+        if start.current_key == 'songclave' and self.is_act_one_content_scope():
+            if not start.was_random:
+                raise OptionError("Songclave start requires an Act 2 or later goal.")
+            start.value = self.random.choice([
+                value for value in start.name_lookup if value != start.option_songclave
+            ])
         if (self.is_ledgegrab_ability_rando_enabled()
                 and self.options.starting_location.current_key == 'vanilla'):
             self.options.starting_location.value = self.options.starting_location.option_bone_bottom
-        if self.get_starting_location_key() == 'songclave' and self.is_act_one_content_scope():
-            raise OptionError("Songclave start requires an Act 2 or later goal.")
         self._vog_hint_plan = None
         if self.is_alphabet_mode_enabled():
             self.options.alphabet_mode.value = 1
@@ -728,6 +759,8 @@ class SilksongWorld(CachedRuleBuilderWorld):
             act_one_donation_tool_pouch_requirements=(
                 self.get_act_one_donation_tool_pouch_requirements()
             ),
+            act_one_restored_locations=self.get_act_one_restored_location_names(),
+            shuffle_wish_offers=bool(self.options.shuffle_wish_offers),
             randomize_ledge_grab=(
                 self.is_ledgegrab_ability_rando_enabled()
             ),
@@ -740,6 +773,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
             required_goal_items=enemy_soul_required_pool_items(self),
             silk_soar_begone=bool(self.options.silk_soar_begone),
             soul_pool_entries=self._soul_pool_entries(),
+            starting_silk_soar=self.starts_with_silk_soar(),
         )
         if self.is_early_sprint_enabled():
             player_early_items = self.multiworld.local_early_items[
@@ -1060,6 +1094,8 @@ class SilksongWorld(CachedRuleBuilderWorld):
             act_one_donation_tool_pouch_requirements=(
                 self.get_act_one_donation_tool_pouch_requirements()
             ),
+            act_one_restored_locations=self.get_act_one_restored_location_names(),
+            shuffle_wish_offers=bool(self.options.shuffle_wish_offers),
             randomize_ledge_grab=(
                 self.is_ledgegrab_ability_rando_enabled()
             ),
@@ -1073,6 +1109,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
             minimum_memory_lockets=self._minimum_pool_lockets(),
             required_goal_items=enemy_soul_required_pool_items(self),
             soul_pool_entries=self._soul_pool_entries(),
+            starting_silk_soar=self.starts_with_silk_soar(),
         )
         total_traps = (trap_capacity * percentage + 50) // 100
         weights = {
@@ -1325,6 +1362,8 @@ class SilksongWorld(CachedRuleBuilderWorld):
             act_one_donation_tool_pouch_requirements=(
                 self.get_act_one_donation_tool_pouch_requirements()
             ),
+            act_one_restored_locations=self.get_act_one_restored_location_names(),
+            shuffle_wish_offers=bool(self.options.shuffle_wish_offers),
             randomize_ledge_grab=(
                 self.is_ledgegrab_ability_rando_enabled()
             ),
@@ -1344,6 +1383,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
             minimum_memory_lockets=self._minimum_pool_lockets(),
             required_goal_items=enemy_soul_required_pool_items(self),
             soul_pool_entries=self._soul_pool_entries(),
+            starting_silk_soar=self.starts_with_silk_soar(),
         ))
 
         from .enemy_souls import add_souls_to_pool as add_enemy_souls
@@ -1427,6 +1467,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
                      or (self.get_category_mode('Skill') == 'anywhere'
                          and self.options.accessibility == 'full'))
                 and not any(entry.name == "Silk Soar" for entry in pool_entries)
+                and not self.starts_with_silk_soar()
                 and not any(item.name == "Silk Soar"
                             for item in self.multiworld.precollected_items[self.player])):
             raise OptionError(

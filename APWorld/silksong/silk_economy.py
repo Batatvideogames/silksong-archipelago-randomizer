@@ -177,7 +177,11 @@ def prepare_world(world, graph):
     graph['Silk capacity: above maximum'] = ()
     for amount in range(1, MAX_SILK + 1):
         graph[f'Silk capacity: {amount}'] = (capacity(amount),)
-        graph[f'Silk regeneration: {amount}'] = (req(crest=False, item_counts=(item_count(amount, 'Progressive Silkheart'),)),) if amount <= 3 else ()
+        regeneration = [req(crest=False, item_counts=(item_count(amount, 'Progressive Silkheart'),))] if amount <= 3 else []
+        if amount <= 4:
+            regeneration.append(req('Usable Weavelight', crest=False,
+                item_counts=(item_count(amount - 1, 'Progressive Silkheart'),) if amount > 1 else ()))
+        graph[f'Silk regeneration: {amount}'] = tuple(regeneration)
     impossible = {name for name, rules in original.items() if not rules and name not in nodes}
     skip = int(getattr(getattr(world.options, 'skips', 0), 'value', 0))
     def possible(rule):

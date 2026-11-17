@@ -49,7 +49,7 @@ namespace SilksongRandomizer.AlphabetMode
             foreach (char character in phrase)
             {
                 if (character == ' ' || character == ',' || character == '.' ||
-                    character == '?' || character == '!')
+                    character == '?' || character == '!' || character == '\'')
                 {
                     continue;
                 }

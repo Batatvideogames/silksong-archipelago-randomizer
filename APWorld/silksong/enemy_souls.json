@@ -12389,6 +12389,12 @@
     "scripted_death": true,
     "name": "Dreg Husk",
     "record": "Song Threaded Husk",
+    "actors": [
+      {
+        "scene": "ward_02b",
+        "path": "Husk Item Ambush/Husk Dummy"
+      }
+    ],
     "item_id": 840153,
     "location_id": 841153,
     "routes": [
@@ -12444,6 +12450,15 @@
           "Idle",
           "Arena Start",
           "Encountered Start"
+        ]
+      },
+      {
+        "scene": "ward_02b",
+        "path": "Husk Item Ambush",
+        "fsm": "Control",
+        "states": [
+          "Ambush Ready",
+          "Ambush"
         ]
       }
     ],
@@ -21036,7 +21051,8 @@
           "Combat: Skull Cavern Gauntlet"
         ],
         "souls": [
-          "Vicious Caranid"
+          "Vicious Caranid",
+          "Beastfly"
         ]
       },
       {
@@ -21045,7 +21061,8 @@
           "Combat: Skull Cavern Gauntlet"
         ],
         "souls": [
-          "Vicious Caranid"
+          "Vicious Caranid",
+          "Beastfly"
         ],
         "nodes": [
           "far-fields/far-fields-skull-room-east#clawline-acrobatics"

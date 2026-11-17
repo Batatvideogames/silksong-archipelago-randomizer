@@ -173,6 +173,26 @@ namespace SilksongRandomizer.Patches
     {
         [ThreadStatic] private static int nativeAwardDepth;
 
+        [HarmonyPatch(typeof(EnemyDeathEffects), nameof(EnemyDeathEffects.RecordKillForJournal))]
+        private static class LaceJournalAwardPatch
+        {
+            [HarmonyPrefix]
+            private static void Prefix(EnemyJournalRecord ___journalRecord, ref bool ___awardFullJournalEntry,
+                out bool __state)
+            {
+                __state = ___awardFullJournalEntry;
+                if (SaveState.Instance?.IsRoomBound == true && ___journalRecord?.name == "Lace")
+                    ___awardFullJournalEntry = false;
+            }
+
+            [HarmonyFinalizer]
+            private static Exception Finalizer(Exception __exception, ref bool ___awardFullJournalEntry, bool __state)
+            {
+                ___awardFullJournalEntry = __state;
+                return __exception;
+            }
+        }
+
         [HarmonyPatch(typeof(EnemyJournalManager), nameof(EnemyJournalManager.GetKillData))]
         private static class EntryDataPatch
         {

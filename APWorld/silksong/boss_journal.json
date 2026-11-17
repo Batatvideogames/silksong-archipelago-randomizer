@@ -300,7 +300,10 @@
       }
     ],
     "kills_required": 2,
-    "completion_boss": "Boss: Lace (Cradle)"
+    "completion_events": [
+      "Room Event: event:mapper/6491dc3e-3012-4fec-bacd-806f85487759",
+      "Room Event: event:mapper/ed2b70bf-b2f6-4cbc-9718-eb268b77fd90"
+    ]
   },
   {
     "name": "Last Judge",

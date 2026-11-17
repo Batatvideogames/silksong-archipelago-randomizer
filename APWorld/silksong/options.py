@@ -272,8 +272,8 @@ class SilkHeartRandomization(GlobalRandomization):
 class SilkHeartLogic(Toggle):
     """
     Places logical routes for abilities that require silk behind the
-    acquisition of at least one Silk Heart. These include Needolin,
-    Clawline and Silk Soar.
+    acquisition of at least one Silk Heart or an equippable Weavelight.
+    These include Needolin, Clawline and Silk Soar.
 
     Turning this option off may cause more frequent soft locks as you
     may get stuck in a location where you can't get more silk.
@@ -838,7 +838,7 @@ class SpellingBeePhrase(FreeText):
     """
     The word or phrase used by the Spelling Bee goal.
 
-    A-Z letters, spaces, commas, periods, question marks and exclamation marks
+    A-Z letters, spaces, apostrophes, commas, periods, question marks and exclamation marks
     are supported. At least one letter is required. Other characters change the goal to
     Act 2 and do not automatically enable Alphabet Mode.
     """
@@ -863,7 +863,7 @@ class StartingLocation(Choice):
     Choose your starting location and F4 destination. Alternate starts have a checkpoint immediately.
     Bone Bottom's F4 warp unlocks after visiting.
 
-    Songclave requires an Act 2 or later goal.
+    Songclave requires an Act 2 or later goal and is excluded from Random for Act 1.
     Randomized Ledge Grab replaces Vanilla with Bone Bottom.
     """
 
@@ -878,6 +878,13 @@ class StartingLocation(Choice):
     option_shellwood = 9
     option_blasted_steps = 10
     default = option_vanilla
+    was_random = False
+
+    @classmethod
+    def from_text(cls, text: str):
+        option = super().from_text(text)
+        option.was_random = text.lower() == "random"
+        return option
 
 
 class StartingCrest(Choice):

@@ -25,7 +25,7 @@ def parse_spelling_bee_phrase(
     if not isinstance(value, str):
         return None
     if any(
-        character not in " ,.!?"
+        character not in " ,.!?'"
         and not (
             "A" <= character <= "Z"
             or "a" <= character <= "z"
@@ -41,7 +41,7 @@ def parse_spelling_bee_phrase(
     item_names = []
     seen_letters = set()
     for character in phrase:
-        if character in " ,.!?":
+        if character in " ,.!?'":
             continue
         letter = character.upper()
         if letter in seen_letters:

@@ -371,6 +371,11 @@ namespace SilksongRandomizer.Patches
                 Hidden.Remove(actor);
                 if (actor != null && saved.state == SaveState.Instance)
                 {
+                    if (string.Equals(actor.scene.name, "Ward_02b", StringComparison.OrdinalIgnoreCase) &&
+                        Utils.GetHierarchyPath(actor.transform) == "Husk Item Ambush/Husk Dummy" &&
+                        actor.transform.parent.GetComponents<PlayMakerFSM>().Any(fsm =>
+                            fsm.FsmName == "Control" &&
+                            (fsm.ActiveStateName == "Picked Up" || fsm.ActiveStateName == "End"))) continue;
                     if (string.Equals(actor.scene.name, "Bone_12", StringComparison.OrdinalIgnoreCase) &&
                         Utils.GetHierarchyPath(actor.transform) == "Black Thread States/Normal World/Jail Scene 1/Pilgrim Dummy" &&
                         actor.transform.parent.GetComponents<PlayMakerFSM>().Any(fsm =>

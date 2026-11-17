@@ -108762,6 +108762,11 @@
             "all_of": [
               "Usable Longpin"
             ]
+          },
+          {
+            "all_of": [
+              "Usable Needle Phial"
+            ]
           }
         ]
       },
@@ -116977,6 +116982,25 @@
       },
       "Option: Steel Soul On": {
         "alternatives": []
+      },
+      "Passive silk regeneration": {
+        "alternatives": [
+          {
+            "item_counts": [
+              {
+                "items": [
+                  "Progressive Silkheart"
+                ],
+                "minimum": 1
+              }
+            ]
+          },
+          {
+            "all_of": [
+              "Usable Weavelight"
+            ]
+          }
+        ]
       },
       "Path: Abyss - Escape": {
         "alternatives": [
@@ -285884,6 +285908,244 @@
           }
         ]
       },
+      "Usable Weavelight": {
+        "alternatives": [
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Architect",
+              "Crest Slot: Architect (Blue 1)"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Architect",
+              "Crest Slot: Architect (Blue 2)"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Architect",
+              "Blue Vesticrest"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Architect",
+              "Yellow Vesticrest",
+              "Crest Slot: Architect (Blue 1)"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Architect",
+              "Yellow Vesticrest",
+              "Crest Slot: Architect (Blue 2)"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Architect",
+              "Blue Vesticrest",
+              "Yellow Vesticrest"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Beast",
+              "Blue Vesticrest"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Beast",
+              "Blue Vesticrest",
+              "Yellow Vesticrest"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Hunter"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Hunter",
+              "Blue Vesticrest"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Hunter",
+              "Yellow Vesticrest"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Hunter",
+              "Blue Vesticrest",
+              "Yellow Vesticrest"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Reaper"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Reaper",
+              "Blue Vesticrest"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Reaper",
+              "Yellow Vesticrest"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Reaper",
+              "Blue Vesticrest",
+              "Yellow Vesticrest"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Shaman",
+              "Crest Slot: Shaman (Blue 1)"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Shaman",
+              "Crest Slot: Shaman (Blue 2)"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Shaman",
+              "Blue Vesticrest"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Shaman",
+              "Yellow Vesticrest",
+              "Crest Slot: Shaman (Blue 1)"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Shaman",
+              "Yellow Vesticrest",
+              "Crest Slot: Shaman (Blue 2)"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Shaman",
+              "Blue Vesticrest",
+              "Yellow Vesticrest"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Wanderer",
+              "Crest Slot: Wanderer (Blue 1)"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Wanderer",
+              "Crest Slot: Wanderer (Blue 2)"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Wanderer",
+              "Blue Vesticrest"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Wanderer",
+              "Yellow Vesticrest",
+              "Crest Slot: Wanderer (Blue 1)"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Wanderer",
+              "Yellow Vesticrest",
+              "Crest Slot: Wanderer (Blue 2)"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Wanderer",
+              "Blue Vesticrest",
+              "Yellow Vesticrest"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Witch"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Witch",
+              "Blue Vesticrest"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Witch",
+              "Yellow Vesticrest"
+            ]
+          },
+          {
+            "all_of": [
+              "Weavelight",
+              "Crest: Witch",
+              "Blue Vesticrest",
+              "Yellow Vesticrest"
+            ]
+          }
+        ]
+      },
       "Usable Wispfire Lantern": {
         "alternatives": [
           {
@@ -288922,14 +289184,10 @@
         "requirement": {
           "alternatives": [
             {
-              "act": "Act 1",
               "all_of": [
                 "Room Node: wish-menus/bone-bottom-wish-wall#room",
                 "Room Event: event:mapper/0c5b817c-d98d-4905-ab91-1acdfc6859e5",
-                "Pilgrim Shawls: 12",
-                "Act: 1",
-                "Path: The Marrow - Mosshome Gate",
-                "Event: Bell Beast Defeated"
+                "Pilgrim Shawls: 12"
               ]
             }
           ]
@@ -297449,8 +297707,8 @@
         "alternatives": [
           {
             "all_of": [
-              "Room Node: the-cradle/lace-2-fight#arena",
-              "Combat: Lace (The Cradle)"
+              "Room Event: event:mapper/6491dc3e-3012-4fec-bacd-806f85487759",
+              "Room Event: event:mapper/ed2b70bf-b2f6-4cbc-9718-eb268b77fd90"
             ]
           }
         ]
@@ -312610,14 +312868,10 @@
       "Wish: Garb of the Pilgrims": {
         "alternatives": [
           {
-            "act": "Act 1",
             "all_of": [
               "Room Node: wish-menus/bone-bottom-wish-wall#room",
               "Room Event: event:mapper/0c5b817c-d98d-4905-ab91-1acdfc6859e5",
-              "Pilgrim Shawls: 12",
-              "Act: 1",
-              "Path: The Marrow - Mosshome Gate",
-              "Event: Bell Beast Defeated"
+              "Pilgrim Shawls: 12"
             ]
           }
         ]

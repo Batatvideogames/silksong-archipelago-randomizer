@@ -829,11 +829,11 @@ def _compile_named_requirement(
         and requirement_name == USABLE_SCUTTLEBRACE_REQUIREMENT
     ):
         return False_()
-    if requirement_name in abstract_requirement_names:
+    def abstract_rule(name):
         if native_abstract_regions:
-            return NativeRegionRule(requirement_name)
+            return NativeRegionRule(name)
         return AbstractRequirementRule(
-            requirement_name=requirement_name,
+            requirement_name=name,
             split_dash_and_sprint=split_dash_and_sprint,
             allow_bellways_before_bell_beast=(
                 allow_bellways_before_bell_beast
@@ -869,6 +869,9 @@ def _compile_named_requirement(
             silk_heart_logic=silk_heart_logic,
         )
 
+    if requirement_name in abstract_requirement_names:
+        return abstract_rule(requirement_name)
+
     item_name = clean_item_display_name(requirement_name)
     if split_dash_and_sprint and item_name == SWIFT_STEP_ITEM:
         return Has(PROGRESSIVE_SWIFT_STEP_ITEM, 2)
@@ -882,7 +885,7 @@ def _compile_named_requirement(
         item_rules.append(HasAny(*sorted(CREST_ITEMS)))
     for dependency_name in sorted(set(dependencies)):
         item_rules.append(
-            Has(
+            abstract_rule(dependency_name) if dependency_name in abstract_requirement_names else Has(
                 clean_item_display_name(dependency_name),
                 dependencies.count(dependency_name),
             )

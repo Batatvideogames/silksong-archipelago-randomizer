@@ -21,6 +21,7 @@ LOCATION_POSITIONS = (
     {'name': 'Journal: Groal the Great', 'scene': 'Shadow_18', 'x': 60.77, 'y': 16.1, 'width': 117, 'height': 45},
     {'name': 'Journal: Watcher at the Edge', 'scene': 'Coral_39', 'x': 126.11, 'y': 8.44, 'width': 192, 'height': 43},
     {'name': 'Journal: Lace', 'scene': 'Bone_East_12', 'x': 97.39, 'y': 7.55, 'width': 180, 'height': 32},
+    {'name': 'Journal Completion: Lace', 'scene': 'Bone_East_12', 'x': 97.39, 'y': 7.55, 'width': 180, 'height': 32},
     {'name': 'Journal: Savage Beastfly', 'scene': 'Ant_19', 'x': 45.01, 'y': 36.89, 'width': 173, 'height': 106},
     {'name': 'Journal Completion: Savage Beastfly', 'scene': 'Ant_19', 'x': 45.01, 'y': 36.89, 'width': 173, 'height': 106},
     {'name': 'Journal: Savage Beastfly', 'scene': 'Bone_East_08', 'x': 83.87769, 'y': 17.483248, 'width': 150, 'height': 50},

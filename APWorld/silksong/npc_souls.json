@@ -1013,7 +1013,9 @@
         "path": "Mr Mushroom NPC"
       }
     ],
-    "checks": [],
+    "checks": [
+      "Wish: Passing of the Age"
+    ],
     "events": [
       "Room Event: event:mapper/f2776bae-525b-49a3-834d-54bf40d4c347",
       "Room Event: event:mapper/53854fef-f387-40ce-b4c3-1cb8451d9116",
@@ -1021,7 +1023,14 @@
       "Room Event: event:mapper/f279fd42-b44a-4f75-b0c0-1f994b378d52",
       "Room Event: event:mapper/2d04ae0c-d9a8-4ada-b104-dd5f494dd25f",
       "Room Event: event:mapper/e1527a0b-50cb-4261-a93d-c8782090ad4d",
-      "Room Event: event:mapper/023fc748-69fa-495c-b1ea-1523ff0922a2"
+      "Room Event: event:mapper/023fc748-69fa-495c-b1ea-1523ff0922a2",
+      "Room Event: event:mapper/reviewed:herald-visit-1",
+      "Room Event: event:mapper/reviewed:herald-visit-2",
+      "Room Event: event:mapper/reviewed:herald-visit-3",
+      "Room Event: event:mapper/reviewed:herald-visit-4",
+      "Room Event: event:mapper/reviewed:herald-visit-5",
+      "Room Event: event:mapper/reviewed:herald-visit-6",
+      "Room Event: event:mapper/reviewed:herald-visit-7"
     ],
     "item_id": 839028,
     "act": 1

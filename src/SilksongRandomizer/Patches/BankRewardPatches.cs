@@ -9,6 +9,7 @@ namespace SilksongRandomizer.Patches
         private const string SceneName = "hang_06_bank";
         private const string SourceRoot = "Thief Scene Control";
         private const string SourceBranch = "Thieves Not Here/";
+        private const string Necklace = "High Halls - Pale Rosary Necklace";
         private sealed class Reward
         {
             internal readonly string Location;
@@ -33,7 +34,7 @@ namespace SilksongRandomizer.Patches
             new Reward("High Halls - Rosary Cache #4", "rosary_string_medium", true),
             new Reward("High Halls - Rosary Cache #5", "rosary_string_small_half (1)"),
             new Reward("High Halls - Rosary Cache #6", "rosary_string_large_full Variant"),
-            new Reward("High Halls - Pale Rosary Necklace", "Chest/Item/Collectable Item Pickup"),
+            new Reward(Necklace, "Chest/Item/Collectable Item Pickup"),
         };
         private static int sceneHandle = -1;
         private static Transform sourceRoot;
@@ -50,6 +51,8 @@ namespace SilksongRandomizer.Patches
             }
             else if (source.GetComponent<CollectableItemPickup>() != null)
             {
+                if (source.GetComponent<CollectableItemPickup>().Item ==
+                    MinorPickupPatches.GetProxyItem(reward.Location)) return true;
                 location = MinorPickupPatches.FindExactSource(SceneName,
                     "Rosary_Set_Huge_White", source.position)?.LocationName;
             }
@@ -71,11 +74,23 @@ namespace SilksongRandomizer.Patches
         {
             Transform candidate = sourceRoot?.Find(reward.Path);
             if (MatchesSource(reward, candidate)) return candidate;
-            string sourceName = reward.Path.Substring(SourceBranch.Length);
+            string sourceName = reward.Path.Substring(reward.Path.LastIndexOf('/') + 1);
             foreach (GameObject root in scene.GetRootGameObjects())
                 if (root.name == sourceName && MatchesSource(reward, root.transform))
                     return root.transform;
             return null;
+        }
+
+        private static Vector3 PickupPosition(int index) => new Vector3(71.5f + index, 25.5f, 0f);
+
+        private static void RecoverPickup(Transform pickup, int index)
+        {
+            if (pickup == null || !pickup.gameObject.activeInHierarchy || pickup.position.y >= 24f) return;
+            Rigidbody2D body = pickup.GetComponent<Rigidbody2D>();
+            if (body == null) return;
+            body.linearVelocity = Vector2.zero;
+            body.angularVelocity = 0f;
+            pickup.position = PickupPosition(index);
         }
 
         private static void CreatePickup(Reward reward, int index, Scene scene)
@@ -89,7 +104,7 @@ namespace SilksongRandomizer.Patches
                 replacement.name = "AP Bank Reward - " + reward.Location;
                 SceneManager.MoveGameObjectToScene(replacement, scene);
                 // The vault floor left of the central shaft survives both acts.
-                replacement.transform.position = new Vector3(71.5f + index * 1.0f, 25.5f, 0f);
+                replacement.transform.position = PickupPosition(index);
                 CollectableItemPickup pickup = replacement.GetComponent<CollectableItemPickup>();
                 if (pickup == null)
                 {
@@ -136,17 +151,21 @@ namespace SilksongRandomizer.Patches
             for (int i = 0; i < Rewards.Length; i++)
             {
                 Reward reward = Rewards[i];
-                bool unavailable = player.rosaryThievesInBank ||
-                    (player.blackThreadWorld && reward.LostInActThree);
-                if (!unavailable || !state.IsLocationEnabled(reward.Location) ||
+                if (!state.IsLocationEnabled(reward.Location) ||
                     !state.IsLocationInSeed(reward.Location) || state.IsLocationChecked(reward.Location))
                 {
                     RemovePickup(reward);
                     continue;
                 }
                 if (reward.Source == null) reward.Source = FindSource(reward, scene);
-                if (reward.Source != null && !reward.Source.gameObject.activeInHierarchy)
+                if (reward.Location == Necklace) RecoverPickup(reward.Source, i);
+                bool unavailable = player.rosaryThievesInBank ||
+                    (player.blackThreadWorld && reward.LostInActThree);
+                if (unavailable && reward.Source != null && !reward.Source.gameObject.activeInHierarchy)
+                {
                     CreatePickup(reward, i, scene);
+                    if (reward.Pickup != null) RecoverPickup(reward.Pickup.transform, i);
+                }
                 else RemovePickup(reward);
             }
         }
