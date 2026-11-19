@@ -55,7 +55,7 @@ The profile code contains the Archipelago Randomizer Mod, Custom Music Randomize
 
 **NOTE: Please make sure to press "Update Mods" when installing or when new versions release and it'll automatically update you to the latest version of the mod.**
 
-**Cogfly Import Code:** `01a1bd74-2ab1-af6c-d1e3-7d4c97d62492` (Same as R2Modman)
+**Cogfly Import Code:** `01a1bd74-2ab1-af6c-d1e3-7d4c97d62492/` (Same as R2Modman)
 
 ### Using R2Modman (3.2.18+) / Thunderstore Manager (1.123.1+)
 1.) First start off by installing [R2Modman](https://r2modman.com/download-latest/) to the latest version for your preferred operating system.
