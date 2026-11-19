@@ -558,10 +558,21 @@ namespace SilksongRandomizer
             var game = GameManager.UnsafeInstance;
             var state = SaveState.Instance;
             string scene = game.GetSceneNameString();
-            game.inventoryFSM.SendEvent("INVENTORY CANCEL");
-            float deadline = Time.unscaledTime + 3f;
             try
             {
+                // Let go of confirm before gameplay can read the same button.
+                do
+                {
+                    yield return null;
+                    if (game == null || !ReferenceEquals(state, SaveState.Instance) ||
+                        game.GetSceneNameString() != scene || game.IsInSceneTransition ||
+                        PlayerData.instance?.isInventoryOpen != true || !IsPaneActive) yield break;
+                }
+                while (game.inputHandler?.inputActions == null ||
+                       Platform.Current.GetMenuAction(game.inputHandler.inputActions, isContinuous: true) != Platform.MenuActions.None ||
+                       Input.GetMouseButton(0));
+                game.inventoryFSM.SendEvent("INVENTORY CANCEL");
+                float deadline = Time.unscaledTime + 3f;
                 do
                 {
                     yield return null;
