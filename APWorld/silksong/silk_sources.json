@@ -144,7 +144,7 @@
     "room": "deep-docks/deep-docks-chains-west",
     "act": 2,
     "nodes": [
-      "deep-docks/deep-docks-chains-west#main-area",
+      "deep-docks/deep-docks-chains-west#top-left",
       "deep-docks/deep-docks-chains-west#middle-crossing-left",
       "deep-docks/deep-docks-chains-west#lower-left-exit",
       "deep-docks/deep-docks-chains-west#lower-right-exit",

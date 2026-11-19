@@ -344,7 +344,7 @@
  {
   "name": "Wormways Lower West",
   "img": "01-geometry/d2a00bba-bcf6-4785-b810-3c976c497f2b.webp",
-  "location_size": 20,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
@@ -446,7 +446,7 @@
  {
   "name": "Deep Docks Lower West Shaft",
   "img": "01-geometry/a639f597-ac29-4e12-8f6d-ff98649907f0.webp",
-  "location_size": 20,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
@@ -458,7 +458,7 @@
  {
   "name": "Deep Docks Church",
   "img": "01-geometry/ac697211-8e03-48da-a888-c6098d83b509.webp",
-  "location_size": 18,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
@@ -482,8 +482,8 @@
  {
   "name": "Deep Docks Chains Upper East",
   "img": "01-geometry/ed7ce3aa-050f-4579-8076-057084832039.webp",
-  "location_size": 12,
-  "location_border_thickness": 2
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Deep Docks Chains Lower East",
@@ -494,20 +494,20 @@
  {
   "name": "Deep Docks Forebrothers",
   "img": "01-geometry/6b89a223-fd52-402f-900c-f718b01c4f98.webp",
-  "location_size": 16,
-  "location_border_thickness": 2
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Deep Docks Lower East Shaft",
   "img": "01-geometry/1023581a-c725-45a6-bc72-36c406563ec0.webp",
-  "location_size": 20,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
   "name": "Deep Docks Sauna",
   "img": "01-geometry/70214191-adfd-4f11-bcd2-ec8667a629c4.webp",
-  "location_size": 7,
-  "location_border_thickness": 1
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Deep Docks Memory Hole",
@@ -518,7 +518,7 @@
  {
   "name": "Deep Docks Silkeater Room",
   "img": "01-geometry/11b72e39-f203-4874-842f-f86b5e12b7c7.webp",
-  "location_size": 22,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
@@ -530,14 +530,14 @@
  {
   "name": "Deep Docks Diving Bell Room",
   "img": "01-geometry/ec358239-2966-4355-9b03-68f9f7b985e5.webp",
-  "location_size": 15,
-  "location_border_thickness": 2
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Deep Docks Diving Bell Interior",
   "img": "01-geometry/f8f2ede0-c435-4bf7-809b-7915a14b32a3.webp",
-  "location_size": 10,
-  "location_border_thickness": 1
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Far Fields Entrance East",
@@ -608,25 +608,25 @@
  {
   "name": "Far Fields Pinstress Attic",
   "img": "01-geometry/d3c55fee-2ad1-4456-848a-321b85079c7c.webp",
-  "location_size": 14,
-  "location_border_thickness": 2
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Far Fields Pinstress Room",
   "img": "01-geometry/ccc8af18-a103-48e2-91cb-70d8966927f0.webp",
-  "location_size": 20,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
   "name": "Far Fields Pinstress Hut Interior",
   "img": "01-geometry/604afcb4-4b4f-4322-ac02-3c4492927f2b.webp",
-  "location_size": 17,
-  "location_border_thickness": 2
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Far Fields Pinstress Mask Shard",
   "img": "01-geometry/e61a65c9-3352-4f93-804c-93d1e5f879bc.webp",
-  "location_size": 18,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
@@ -656,7 +656,7 @@
  {
   "name": "Far Fields Deep Docks Backdoor",
   "img": "01-geometry/cc5aa691-e3e1-4d2e-8138-b99e3ac6f09a.webp",
-  "location_size": 18,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
@@ -680,13 +680,13 @@
  {
   "name": "Weavenest Cindril",
   "img": "01-geometry/153c050d-86d9-42bf-ae15-f0b203eeed83.webp",
-  "location_size": 9,
-  "location_border_thickness": 1
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Far Fields Deep Entrance",
   "img": "01-geometry/51af5440-91c2-465f-b33b-d593eb5e4784.webp",
-  "location_size": 18,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
@@ -698,19 +698,19 @@
  {
   "name": "Far Fields Pilgrim's Rest Deep Passage",
   "img": "01-geometry/8148e13e-ebc1-4032-803b-e7f4c3413d4c.webp",
-  "location_size": 11,
-  "location_border_thickness": 1
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Far Fields Deep Lower West",
   "img": "01-geometry/f3f59737-6f72-4c16-b9fc-c1571fc0cdac.webp",
-  "location_size": 20,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
   "name": "Far Fields Deep Fort Passage",
   "img": "01-geometry/b65957e1-33db-47a2-be1d-fad978b7a1bd.webp",
-  "location_size": 18,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
@@ -722,8 +722,8 @@
  {
   "name": "Far Fields Deep Fort",
   "img": "01-geometry/71b504cd-1758-4cae-98c4-a50517d85c5c.webp",
-  "location_size": 17,
-  "location_border_thickness": 2
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Current Karmelita",
@@ -1460,8 +1460,8 @@
  {
   "name": "Grand Bridge",
   "img": "01-geometry/c2aa3020-8440-4b10-b989-3d9150e5c6cd.webp",
-  "location_size": 15,
-  "location_border_thickness": 2
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Grand Gate Maintenance Room",
@@ -1478,13 +1478,13 @@
  {
   "name": "Grand Elevator",
   "img": "01-geometry/7375a001-b243-45a8-a047-8167aa5ba637.webp",
-  "location_size": 18,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
   "name": "Entrance to Nyleth",
   "img": "01-geometry/78e0cbf3-c06d-461a-9394-2d1ec0a689ff.webp",
-  "location_size": 20,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
@@ -1582,6 +1582,60 @@
   "img": "01-geometry/0dc1200c-db1c-427d-bf94-3ca3e84cc5f7.webp",
   "location_size": 19,
   "location_border_thickness": 3
+ },
+ {
+  "name": "Mist Entrance",
+  "img": "01-geometry/38ab74db-aac5-493e-ba0e-d53c4dc24d25.webp",
+  "location_size": 96,
+  "location_border_thickness": 16
+ },
+ {
+  "name": "M1",
+  "img": "01-geometry/2a803188-fb25-4c11-a5ba-218113940229.webp",
+  "location_size": 48,
+  "location_border_thickness": 8
+ },
+ {
+  "name": "M2",
+  "img": "01-geometry/f1958eb9-3c83-4162-a95b-a7c5fd051d14.webp",
+  "location_size": 48,
+  "location_border_thickness": 8
+ },
+ {
+  "name": "M3",
+  "img": "01-geometry/15ca3220-ceb2-4554-b928-4a99cc757cc1.webp",
+  "location_size": 48,
+  "location_border_thickness": 8
+ },
+ {
+  "name": "M4",
+  "img": "01-geometry/1034dd75-ee57-42d5-9ae2-0f36f3493da5.webp",
+  "location_size": 48,
+  "location_border_thickness": 8
+ },
+ {
+  "name": "M5",
+  "img": "01-geometry/81681927-d834-4b16-9f7b-20e52ae18403.webp",
+  "location_size": 48,
+  "location_border_thickness": 8
+ },
+ {
+  "name": "M6",
+  "img": "01-geometry/495f61b1-af47-4e3b-b12a-7e51cb203999.webp",
+  "location_size": 48,
+  "location_border_thickness": 8
+ },
+ {
+  "name": "M7",
+  "img": "01-geometry/91a59160-2df0-4b1e-a562-c0731a235407.webp",
+  "location_size": 48,
+  "location_border_thickness": 8
+ },
+ {
+  "name": "M8",
+  "img": "01-geometry/19bb3132-b0ef-4d7f-be66-eeb88be0742c.webp",
+  "location_size": 48,
+  "location_border_thickness": 8
  },
  {
   "name": "Vaults & Bellway Cauldron Entrance",
@@ -1988,8 +2042,8 @@
  {
   "name": "Cogwork Core Architect's Melody (Act 3)",
   "img": "01-geometry/d25ad294-9eee-4b47-9cc0-17a7f56248fa.webp",
-  "location_size": 14,
-  "location_border_thickness": 2
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Cogwork Core Bench & Map",
@@ -2144,8 +2198,8 @@
  {
   "name": "Whiteward Sherma Gauntlet",
   "img": "01-geometry/ffe09fec-0947-4f05-8fe5-e8820ef65a63.webp",
-  "location_size": 192,
-  "location_border_thickness": 32
+  "location_size": 96,
+  "location_border_thickness": 16
  },
  {
   "name": "Whiteward Descent Connection",
@@ -2168,7 +2222,7 @@
  {
   "name": "Whiteward Long Horizontal",
   "img": "01-geometry/c405f716-eb4f-489c-be2c-b70de1c5b397.webp",
-  "location_size": 20,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {

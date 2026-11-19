@@ -1011,7 +1011,7 @@
     ],
     "mapper_kind": "collectible"
   },
-  "event:mapper/a024eccb-84f9-4033-8890-a5cdd7668a97": {
+  "event:mapper/bd44fa5c-6a68-472c-bc2e-8a9fafa9a777": {
     "name": "Wormways Craggler Hallway - Craggler mini boss fight",
     "kind": "miniboss",
     "locations": [],
@@ -1024,7 +1024,7 @@
     "mapper_kind": "lock"
   },
   "event:mapper/46dc6593-9d45-4f47-801f-727cfc2ffed7": {
-    "name": "Wormways Shaft - Door switch",
+    "name": "Wormways Shaft - Shaft Shortcut Hatch Lever",
     "kind": "switch",
     "locations": [],
     "mapper_kind": "switch"
@@ -1058,30 +1058,6 @@
     "kind": "blockade",
     "locations": [],
     "mapper_kind": "blockade"
-  },
-  "event:mapper/7b28fa42-3700-4250-8c68-7811d16feed0": {
-    "name": "Wormways Upper West - plasmid lower",
-    "kind": "enemy",
-    "locations": [],
-    "mapper_kind": "enemy"
-  },
-  "event:mapper/10b5ca05-049a-48df-8071-e8b7374f99fd": {
-    "name": "Wormways Upper West - plasmified blood lower",
-    "kind": "resource",
-    "locations": [],
-    "mapper_kind": "resource"
-  },
-  "event:mapper/dca41c87-5f86-4ec5-b67d-dc77775c9244": {
-    "name": "Wormways Upper West - plasmid upper",
-    "kind": "enemy",
-    "locations": [],
-    "mapper_kind": "enemy"
-  },
-  "event:mapper/1d619ded-fff0-43a1-9f37-802484cfef4a": {
-    "name": "Wormways Upper West - plasmified blood upper",
-    "kind": "resource",
-    "locations": [],
-    "mapper_kind": "resource"
   },
   "event:mapper/reviewed:advanced-alchemy-upper-west-samples": {
     "name": "Wormways Upper West - Advanced Alchemy Upper West Samples",
@@ -1235,30 +1211,6 @@
     "locations": [],
     "mapper_kind": "resource"
   },
-  "event:mapper/114359ba-8f61-4be0-ace4-ad088cf73722": {
-    "name": "Wormways Lower East - plasmid west",
-    "kind": "event",
-    "locations": [],
-    "mapper_kind": "event"
-  },
-  "event:mapper/e41eca0e-2697-4cdd-86ab-7e9359bbd01e": {
-    "name": "Wormways Lower East - plasmified blood west",
-    "kind": "resource",
-    "locations": [],
-    "mapper_kind": "resource"
-  },
-  "event:mapper/8d028d01-3e02-4240-a295-e70985331e83": {
-    "name": "Wormways Lower East - plasmid east",
-    "kind": "enemy",
-    "locations": [],
-    "mapper_kind": "enemy"
-  },
-  "event:mapper/c9a0fc6d-c490-4eb4-aef7-9dca921e5ded": {
-    "name": "Wormways Lower East - plasmified blood east",
-    "kind": "resource",
-    "locations": [],
-    "mapper_kind": "resource"
-  },
   "event:mapper/reviewed:advanced-alchemy-lower-east-samples": {
     "name": "Wormways Lower East - Advanced Alchemy Lower East Samples",
     "kind": "event",
@@ -1313,42 +1265,6 @@
     "locations": [],
     "mapper_kind": "blockade"
   },
-  "event:mapper/e9a8d5b4-990e-4161-85d7-8ca118d2d0b5": {
-    "name": "Wormways Lower West - plasmid upper",
-    "kind": "enemy",
-    "locations": [],
-    "mapper_kind": "enemy"
-  },
-  "event:mapper/f2035266-36d8-4963-b088-0b955d912683": {
-    "name": "Wormways Lower West - plasmified blood upper",
-    "kind": "resource",
-    "locations": [],
-    "mapper_kind": "resource"
-  },
-  "event:mapper/b28d641c-b311-4d5f-b80a-f17abab9342d": {
-    "name": "Wormways Lower West - plasmid lower",
-    "kind": "enemy",
-    "locations": [],
-    "mapper_kind": "enemy"
-  },
-  "event:mapper/ae5dd35e-0397-46a6-a789-c917899027bf": {
-    "name": "Wormways Lower West - plasmified blood lower",
-    "kind": "resource",
-    "locations": [],
-    "mapper_kind": "resource"
-  },
-  "event:mapper/85a3481e-0e8f-42d7-b7c1-ccdfdd5a16f8": {
-    "name": "Wormways Lower West - plasmid east",
-    "kind": "enemy",
-    "locations": [],
-    "mapper_kind": "enemy"
-  },
-  "event:mapper/735abfb2-8da2-4797-a496-982be6432818": {
-    "name": "Wormways Lower West - plasmified blood east",
-    "kind": "resource",
-    "locations": [],
-    "mapper_kind": "resource"
-  },
   "event:mapper/reviewed:advanced-alchemy-lower-west-samples": {
     "name": "Wormways Lower West - Advanced Alchemy Lower West Samples",
     "kind": "event",
@@ -1372,18 +1288,6 @@
     "kind": "event",
     "locations": [],
     "mapper_kind": "event"
-  },
-  "event:mapper/a91200ad-3b54-4994-9fb1-8503f086980b": {
-    "name": "Wormways Weavenest - plasmid",
-    "kind": "enemy",
-    "locations": [],
-    "mapper_kind": "enemy"
-  },
-  "event:mapper/793c74ce-fb47-451e-98b6-44a0c158f716": {
-    "name": "Wormways Weavenest - plasmified blood",
-    "kind": "resource",
-    "locations": [],
-    "mapper_kind": "resource"
   },
   "event:mapper/b94cbf57-5e84-4771-8178-ddcff1955087": {
     "name": "Boss: Plasmified Zango",
@@ -1572,19 +1476,19 @@
     "mapper_kind": "event"
   },
   "event:mapper/4740dd59-a0b4-42f6-b3a9-6bc20e21dcfc": {
-    "name": "Deep Docks Spool East - the lever that makes all of my hard work worthless",
+    "name": "Deep Docks - Spool East lever",
     "kind": "switch",
     "locations": [],
     "mapper_kind": "switch"
   },
   "event:mapper/261237fc-4847-4bca-8f96-35e78fa62d8a": {
-    "name": "Deep Docks Church - church grate switch",
+    "name": "Deep Docks - Church gate switch",
     "kind": "switch",
     "locations": [],
     "mapper_kind": "switch"
   },
   "event:mapper/8fbd9f7b-c363-4485-bf9c-4b8d944a5b33": {
-    "name": "Deep Docks Church - Church Bench",
+    "name": "Deep Docks - Church Bench",
     "kind": "bench",
     "locations": [],
     "mapper_kind": "bench"
@@ -1608,22 +1512,22 @@
     "mapper_kind": "blockade"
   },
   "event:mapper/771aa000-2745-4d88-9ceb-e70b81c33fd7": {
-    "name": "Deep Docks Chains Upper East - Left Side Door Switch",
+    "name": "Deep Docks - Upper East lever",
     "kind": "switch",
     "locations": [],
     "mapper_kind": "switch"
   },
   "event:mapper/6e4052f0-1ee6-44cd-b843-fb9cff76c4e6": {
-    "name": "Deep Docks Chains Upper East - Platforms Clawline Ring",
+    "name": "Deep Docks - Clawline Ring East",
     "kind": "switch",
     "locations": [],
     "mapper_kind": "switch"
   },
   "event:mapper/d5d019bb-6e35-416f-a82a-8eecdfb0e43e": {
-    "name": "Deep Docks Chains Upper East - Craftmetal Breakable Wall",
-    "kind": "collectible",
+    "name": "Deep Docks- Craftmetal Breakable Wall",
+    "kind": "blockade",
     "locations": [],
-    "mapper_kind": "collectible"
+    "mapper_kind": "blockade"
   },
   "event:mapper/reviewed:vendor-region-visit:deep-docks/deep-docks-chains-east#chain-platforms": {
     "name": "Deep Docks Chains Upper East - Visited Deep Docks",
@@ -1754,37 +1658,37 @@
     "mapper_kind": "bench"
   },
   "event:mapper/e15b0a5d-64ba-427d-a05a-6de4488b740e": {
-    "name": "Deep Docks Magma Slug Tunnels - Left door switch",
+    "name": "Deep Docks - Magma slug left door switch",
     "kind": "switch",
     "locations": [],
     "mapper_kind": "switch"
   },
   "event:mapper/60804a19-bd58-435e-8f52-634e3258b0d8": {
-    "name": "Deep Docks Magma Slug Tunnels - Middle door switch",
+    "name": "Deep Docks - Magma slug middle door switch",
     "kind": "switch",
     "locations": [],
     "mapper_kind": "switch"
   },
   "event:mapper/41ccfe0d-2c2b-4eac-8cd7-b7a987dff64a": {
-    "name": "Deep Docks Magma Slug Tunnels - Right door switch",
+    "name": "Deep Docks - Magma slug  right door switch",
     "kind": "switch",
     "locations": [],
     "mapper_kind": "switch"
   },
   "event:mapper/b59196b9-bba7-40ef-9c53-c6d9171e06c5": {
-    "name": "Deep Docks Magma Slug Tunnels - Right tunnel blast rock blockade 1",
+    "name": "Deep Docks - right tunnel blast rock blockade 1",
     "kind": "blockade",
     "locations": [],
     "mapper_kind": "blockade"
   },
   "event:mapper/8e3a4c49-b679-4a86-bef2-736e8aede18c": {
-    "name": "Deep Docks Magma Slug Tunnels - Right tunnel blast rock blockade 2",
+    "name": "Deep Docks - right tunnel blast rock blockade 2",
     "kind": "blockade",
     "locations": [],
     "mapper_kind": "blockade"
   },
   "event:mapper/34ba32d2-e46e-4ede-9d6c-e400e363f753": {
-    "name": "Deep Docks Magma Slug Tunnels - Check alcove blast rock blockade",
+    "name": "Deep Docks - check alcove blast rock blockade",
     "kind": "blockade",
     "locations": [],
     "mapper_kind": "blockade"
@@ -1808,7 +1712,7 @@
     "mapper_kind": "event"
   },
   "event:mapper/f29e495c-62ec-48f7-a49d-3037aebe5c0d": {
-    "name": "Deep Docks Diving Bell Interior - Bell Bench",
+    "name": "Diving Bell Bench",
     "kind": "bench",
     "locations": [],
     "mapper_kind": "bench"
@@ -1942,12 +1846,6 @@
     "kind": "switch",
     "locations": [],
     "mapper_kind": "switch"
-  },
-  "event:mapper/e861049c-1ce3-4669-a233-214875c791a4": {
-    "name": "Far Fields Upper Shaft - greymoor floor blockade",
-    "kind": "blockade",
-    "locations": [],
-    "mapper_kind": "blockade"
   },
   "event:mapper/reviewed:far-fields-greymoor-shortcut": {
     "name": "Far Fields Upper Shaft - Far Fields Greymoor Shortcut",
@@ -2665,12 +2563,6 @@
     "locations": [
       "Hunter's March - Rosary Cache #2"
     ],
-    "mapper_kind": "collectible"
-  },
-  "event:mapper/215b1b63-7f10-45bc-aa21-42b8c946ab9d": {
-    "name": "Hunter's March Early Pathway West - Rosary cache hunters march 3",
-    "kind": "collectible",
-    "locations": [],
     "mapper_kind": "collectible"
   },
   "event:mapper/530f907e-4f64-41c3-91fa-99c0ac0c5647": {
@@ -4842,50 +4734,8 @@
     "locations": [],
     "mapper_kind": "event"
   },
-  "event:mapper/reviewed:visit-blasted-steps:blasted-steps/blasted-steps-wide-long-vertical#bottom-third-left": {
-    "name": "Blasted Steps Wide Long Vertical - Visit Blasted Steps:Blasted Steps/Blasted Steps Wide Long Vertical#Bottom Third Left",
-    "kind": "event",
-    "locations": [],
-    "mapper_kind": "event"
-  },
-  "event:mapper/reviewed:visit-blasted-steps:blasted-steps/blasted-steps-wide-long-vertical#bottom-third-right": {
-    "name": "Blasted Steps Wide Long Vertical - Visit Blasted Steps:Blasted Steps/Blasted Steps Wide Long Vertical#Bottom Third Right",
-    "kind": "event",
-    "locations": [],
-    "mapper_kind": "event"
-  },
-  "event:mapper/reviewed:visit-blasted-steps:blasted-steps/blasted-steps-wide-long-vertical#middle-left-entrance": {
-    "name": "Blasted Steps Wide Long Vertical - Visit Blasted Steps:Blasted Steps/Blasted Steps Wide Long Vertical#Middle Left Entrance",
-    "kind": "event",
-    "locations": [],
-    "mapper_kind": "event"
-  },
-  "event:mapper/reviewed:visit-blasted-steps:blasted-steps/blasted-steps-wide-long-vertical#middle-right-entrance": {
-    "name": "Blasted Steps Wide Long Vertical - Visit Blasted Steps:Blasted Steps/Blasted Steps Wide Long Vertical#Middle Right Entrance",
-    "kind": "event",
-    "locations": [],
-    "mapper_kind": "event"
-  },
-  "event:mapper/reviewed:visit-blasted-steps:blasted-steps/blasted-steps-wide-long-vertical#middle-section-1": {
-    "name": "Blasted Steps Wide Long Vertical - Visit Blasted Steps:Blasted Steps/Blasted Steps Wide Long Vertical#Middle Section 1",
-    "kind": "event",
-    "locations": [],
-    "mapper_kind": "event"
-  },
-  "event:mapper/reviewed:visit-blasted-steps:blasted-steps/blasted-steps-wide-long-vertical#middle-section-2": {
-    "name": "Blasted Steps Wide Long Vertical - Visit Blasted Steps:Blasted Steps/Blasted Steps Wide Long Vertical#Middle Section 2",
-    "kind": "event",
-    "locations": [],
-    "mapper_kind": "event"
-  },
   "event:mapper/reviewed:visit-blasted-steps:blasted-steps/blasted-steps-wide-long-vertical#top-third-entrances": {
     "name": "Blasted Steps Wide Long Vertical - Visit Blasted Steps:Blasted Steps/Blasted Steps Wide Long Vertical#Top Third Entrances",
-    "kind": "event",
-    "locations": [],
-    "mapper_kind": "event"
-  },
-  "event:mapper/reviewed:visit-blasted-steps:blasted-steps/blasted-steps-wide-long-vertical#top-third": {
-    "name": "Blasted Steps Wide Long Vertical - Visit Blasted Steps:Blasted Steps/Blasted Steps Wide Long Vertical#Top Third",
     "kind": "event",
     "locations": [],
     "mapper_kind": "event"
@@ -5017,7 +4867,7 @@
     "mapper_kind": "event"
   },
   "event:mapper/d18eba76-17d1-4b8b-91ef-3f1281224126": {
-    "name": "Grand Gate Maintenance Room - metal wall",
+    "name": "Grand Gate - Maintenance Ceiling",
     "kind": "blockade",
     "locations": [],
     "mapper_kind": "blockade"
@@ -5030,7 +4880,7 @@
     ],
     "mapper_kind": "collectible"
   },
-  "event:mapper/04d41f69-dc9f-42e9-9c38-a5bc4608e086": {
+  "event:mapper/87ebe63b-0cee-4829-b41d-e21f8ad5dec3": {
     "name": "Grand Gate - Map Purchase",
     "kind": "collectible",
     "locations": [
@@ -5039,25 +4889,25 @@
     "mapper_kind": "collectible"
   },
   "event:mapper/85d3c0ce-684b-4c4c-8bd2-fce9c88b69dd": {
-    "name": "Grand Gate Courtroom - metal bars",
+    "name": "Grand Gate - Courtroom metal wall",
     "kind": "blockade",
     "locations": [],
     "mapper_kind": "blockade"
   },
   "event:mapper/cd473caf-feb7-4054-9632-0ba752bd0c51": {
-    "name": "Entrance to Nyleth - Breakable Vines - Exit Hall",
+    "name": "Grand Gate - Breakable Vines Exit Ceiling",
     "kind": "blockade",
     "locations": [],
     "mapper_kind": "blockade"
   },
   "event:mapper/fbf83d7b-98f5-48c2-833b-91a9c2c80be6": {
-    "name": "Entrance to Nyleth - Breakable Chain - Entrance",
+    "name": "Grand Gate - Breakable Chain Nyleth",
     "kind": "blockade",
     "locations": [],
     "mapper_kind": "blockade"
   },
   "event:mapper/f01ef11e-9470-4576-a18a-202468b547a4": {
-    "name": "Entrance to Nyleth - Vined Up door",
+    "name": "Grand Gate - Vine door",
     "kind": "blockade",
     "locations": [],
     "mapper_kind": "blockade"
@@ -5726,12 +5576,6 @@
     "locations": [],
     "mapper_kind": "event"
   },
-  "event:mapper/95cd4c7d-6ac4-4b3d-bda4-a7a98affa50c": {
-    "name": "Choral Chambers Cogheart Room - Choral Chambers Cogheart Piece",
-    "kind": "collectible",
-    "locations": [],
-    "mapper_kind": "collectible"
-  },
   "event:mapper/d564a7a1-fa8b-46ca-aace-a81222d43934": {
     "name": "Choral Chambers Dining Room - Great Taste of Pharloom Wish Promised",
     "kind": "event",
@@ -6341,12 +6185,6 @@
     "locations": [],
     "mapper_kind": "collectible"
   },
-  "event:mapper/f0302eee-1cad-4b24-8b30-881437a6793f": {
-    "name": "Whispering Vaults Music Box - Whispering Vaults: Cogheart Piece",
-    "kind": "collectible",
-    "locations": [],
-    "mapper_kind": "collectible"
-  },
   "event:mapper/b6bc1484-8f03-41f6-8b8b-2a79af94b7c7": {
     "name": "Whiteward - Spool Fragment",
     "kind": "collectible",
@@ -6688,12 +6526,6 @@
     "kind": "blockade",
     "locations": [],
     "mapper_kind": "blockade"
-  },
-  "event:mapper/e5062171-3645-406c-b07e-4b3cbd227b12": {
-    "name": "Memorium puzzle - Memorimum Cogheart Piece",
-    "kind": "collectible",
-    "locations": [],
-    "mapper_kind": "collectible"
   },
   "event:mapper/c79b83a4-3171-4f78-b190-0b1157b25f69": {
     "name": "Memorium - Ventrica",
@@ -8314,7 +8146,7 @@
     "mapper_kind": "lock"
   },
   "event:mapper/87c776f4-cb65-4c93-93f8-e17cf1ca84b2": {
-    "name": "Slab Bellway - Bench",
+    "name": "Slab - Bellway Bench",
     "kind": "bench",
     "locations": [],
     "mapper_kind": "bench"
@@ -8578,7 +8410,7 @@
     "mapper_kind": "collectible"
   },
   "event:mapper/7e81a4e7-8e9e-4cae-a7b6-2594226a6c6b": {
-    "name": "Choral Chambers Over Dininig - Switch over dining",
+    "name": "Over dining - Switch",
     "kind": "switch",
     "locations": [],
     "mapper_kind": "switch"
@@ -8694,7 +8526,7 @@
     "mapper_kind": "switch"
   },
   "event:mapper/f95b192b-1ce4-4298-b7e7-93dd6e46c032": {
-    "name": "Choral Chambers Below Ventrica - Lever Below Ventrica",
+    "name": "Below Ventrica - Lever",
     "kind": "switch",
     "locations": [],
     "mapper_kind": "switch"
@@ -9115,12 +8947,6 @@
     ],
     "mapper_kind": "boss"
   },
-  "event:mapper/0ecfa478-3a5c-4490-ad56-e03e393aabeb": {
-    "name": "Breakable Ceiling Gate Maintenance",
-    "kind": "logic-point",
-    "locations": [],
-    "mapper_kind": "logic-point"
-  },
   "event:mapper/a4c2389b-4b91-40d3-8acf-35fdbb070cb8": {
     "name": "Spa block",
     "kind": "resource",
@@ -9158,19 +8984,13 @@
     "mapper_kind": "blockade"
   },
   "event:mapper/d9a3645e-7da8-4967-ab44-cb4ee440093b": {
-    "name": "Wall over dining",
+    "name": "Over dining - Wall",
     "kind": "blockade",
     "locations": [],
     "mapper_kind": "blockade"
   },
-  "event:mapper/0fb60238-9f37-4dc4-8cb1-c384196af992": {
-    "name": "Below Ventrica to Grand Gate",
-    "kind": "logic-point",
-    "locations": [],
-    "mapper_kind": "logic-point"
-  },
   "event:mapper/2fdae6b8-bdb1-44e6-8f35-1d246f213c1d": {
-    "name": "Breakable Floor Below Ventrica",
+    "name": "Below Ventrica - Breakable Floor",
     "kind": "blockade",
     "locations": [],
     "mapper_kind": "blockade"
@@ -9206,7 +9026,7 @@
     "mapper_kind": "event"
   },
   "event:mapper/fce7967e-04f6-4927-8567-330fa7d056fd": {
-    "name": "Choral Chambers Over Dininig - Rosary Necklace - Choral Chambers #2",
+    "name": "Over dining - Great Gourmand's necklace",
     "kind": "collectible",
     "locations": [],
     "mapper_kind": "collectible"
@@ -9677,6 +9497,354 @@
   },
   "event:mapper/f41d28f3-15c9-4df1-b095-21f526501532": {
     "name": "Whiteward Tunnel Room - Wall 4",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/reviewed:vendor-region-visit:wormways/wormways-upper-east#central-elevator-lower": {
+    "name": "Wormways Upper East - Visited Wormways (central elevator lower)",
+    "kind": "event",
+    "mapper_kind": "event",
+    "locations": []
+  },
+  "event:mapper/reviewed:vendor-region-visit:wormways/wormways-upper-east#elevator-passage": {
+    "name": "Wormways Upper East - Visited Wormways (elevator passage)",
+    "kind": "event",
+    "mapper_kind": "event",
+    "locations": []
+  },
+  "event:mapper/reviewed:vendor-region-visit:wormways/wormways-upper-east#shakra-camp-crawlspace": {
+    "name": "Wormways Upper East - Visited Wormways (shakra camp crawlspace)",
+    "kind": "event",
+    "mapper_kind": "event",
+    "locations": []
+  },
+  "event:mapper/reviewed:vendor-region-visit:wormways/wormways-upper-east#spike-abyss-exit": {
+    "name": "Wormways Upper East - Visited Wormways (spike abyss exit)",
+    "kind": "event",
+    "mapper_kind": "event",
+    "locations": []
+  },
+  "event:mapper/a0a12a8a-994e-46fc-a4f2-9496d155493b": {
+    "name": "Plasmid 1",
+    "kind": "enemy",
+    "mapper_kind": "enemy",
+    "locations": []
+  },
+  "event:mapper/80092ae1-3f6e-4e90-962a-c772696c7845": {
+    "name": "Plasmid 2",
+    "kind": "enemy",
+    "mapper_kind": "enemy",
+    "locations": []
+  },
+  "event:mapper/80c04c4a-cf88-4fac-be69-cfc22c004047": {
+    "name": "Blue Assistant 1",
+    "kind": "boss",
+    "mapper_kind": "boss",
+    "locations": []
+  },
+  "event:mapper/a93c14d9-8e89-4aec-8ccf-99cda3f21768": {
+    "name": "Deep Docks Forge Door",
+    "kind": "logic-point",
+    "mapper_kind": "logic-point",
+    "locations": []
+  },
+  "event:mapper/reviewed:vendor-region-visit:deep-docks/deep-docks-chains-east#upper-right-hallway": {
+    "name": "Visited Deep Docks",
+    "kind": "event",
+    "mapper_kind": "event",
+    "locations": []
+  },
+  "event:mapper/703654b4-833a-4845-88df-4472717dffc9": {
+    "name": "Far Fields - Pinstress Attic Wind Tunnel Boulder",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/0dee3471-3f4e-4ff3-a2f3-ed3680a3f93d": {
+    "name": "Gauntlet",
+    "kind": "gauntlet",
+    "mapper_kind": "gauntlet",
+    "locations": []
+  },
+  "event:mapper/101028ff-304b-4994-860e-8af8c4ce0254": {
+    "name": "Grand Gate - Maintenance metal wall",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/d0fba2cb-04e5-47c6-bb3d-941a028f4c8a": {
+    "name": "Grand Gate - Elevator lever",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/a6201b20-10f1-40f0-a076-39abea9ee11a": {
+    "name": "Grand Gate - Elevator Wall",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/7f4cad23-15ed-4c0b-8b2f-4f7a2410a4f2": {
+    "name": "Grand Gate - Elevator Vine Wall",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/fa98625c-e419-4f22-b47e-2b1cd53f4713": {
+    "name": "Grand Gate - Breakable Vines Vine hell middle",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/a989e073-b84c-4e4b-94be-f7cf71d49a51": {
+    "name": "Grand Gate - Breakable Vines Exit Wall",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/de6ebbf1-40f6-427e-a08c-6579ea19af98": {
+    "name": "Rosary Snipe",
+    "kind": "logic-point",
+    "mapper_kind": "logic-point",
+    "locations": []
+  },
+  "event:mapper/202568f2-8eb1-4642-9f87-7c774f20138d": {
+    "name": "Sinner's - Bench full up",
+    "kind": "logic-point",
+    "mapper_kind": "logic-point",
+    "locations": []
+  },
+  "event:mapper/1155cf0b-6c92-4be9-bed9-ff968a88aa4b": {
+    "name": "M1 - Moth 1",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/9da22dac-ab79-4ac0-9d69-7bfff96cae4e": {
+    "name": "M1 - Moth 2",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/f6690fc6-849e-4d00-8403-a410ce3bb3e8": {
+    "name": "M1 - Moth 3",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/2dedfaf8-4213-4ec9-a08d-2ec3591b5ee9": {
+    "name": "M2 - Moth 1",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/ff816a67-2a1e-461d-975d-0904574e0275": {
+    "name": "M2 - Moth 2",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/4052a0a5-bc27-4e20-a8d7-afaf27859783": {
+    "name": "M2 - Moth 3",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/24ca0fb0-4ef6-408f-9e9a-2f5aed33a0b4": {
+    "name": "M2 - Moth 4",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/2a33b787-bcef-4237-a748-72919f1aa8c4": {
+    "name": "M2 - Moth 5",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/7e0c94df-1724-477e-8544-ce81cf620b41": {
+    "name": "M3 - Moth 1",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/b034b9cd-90d1-489c-8914-3c88e264e59c": {
+    "name": "M3 - Moth 2",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/7989daf5-875d-44f9-bc06-271691d483c2": {
+    "name": "M3 - Moth 3",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/64fb88b3-9abf-4a22-bead-6ab3088f58bb": {
+    "name": "M3 - Moth 4",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/446cad36-5fac-409c-958f-27d1bf198e25": {
+    "name": "M4 - Moth 1",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/09e3b74c-e8a5-4242-ba1c-4109bd693b5f": {
+    "name": "M4 - Moth 2",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/fb9a36ff-79a6-4b06-bad4-1f92cdce262f": {
+    "name": "M4 - Moth 3",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/c2373641-632d-4126-9f33-c99a9d9da474": {
+    "name": "M4 - Moth 4",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/2d246056-e6ee-4fe1-8788-92599c8decf3": {
+    "name": "M4 - Moth 5",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/d11597e5-3ba6-47cf-bcf9-b7532977cff7": {
+    "name": "M4 - Moth 6",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/6a8eca3e-493f-4c6f-af96-305584c8d07d": {
+    "name": "M4 - Moth 7",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/c6519bce-00ca-42fb-8cb5-4b83411cd8b0": {
+    "name": "M5 - Moth 1",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/20e718dd-a72b-40de-9d24-efd9c7f024c5": {
+    "name": "M5 - Moth 2",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/be31bac6-084f-432b-ac31-ea8af7822bc0": {
+    "name": "M5 - Moth 3",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/881b7dd0-3715-4084-963f-4a77fc43084f": {
+    "name": "M5 - Moth 4",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/e37eee5d-ab5e-46b2-97dd-45d3c1688b47": {
+    "name": "M5 - Moth 5",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/1037dc47-6c50-4cf7-a1cd-6fcbb70489b4": {
+    "name": "M5 - Moth 6",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/4c647796-cbcc-45d6-8d66-7a4104bb5212": {
+    "name": "M5 - Moth 7",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/688253cc-c3d8-46ef-8dcc-49e63ce2a385": {
+    "name": "M6 - Moth 1",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/b25dbd85-360e-499f-be16-debfd4254b3b": {
+    "name": "M6 - Moth 2",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/27b6e2cf-eb8d-4f09-a344-33e16bc9bcd4": {
+    "name": "M6 - Moth 3",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/67a9c3f6-24f4-4060-8441-14f2732bd1a2": {
+    "name": "M6 - Moth 4",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/435a4334-d7e7-4ce9-aeef-9e8a420eb719": {
+    "name": "M7 - Moth 1",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/860949d3-45eb-405e-a909-e16ab1f86666": {
+    "name": "M7 - Moth 2",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/183023b6-0832-4f5f-8e20-397c3ad21774": {
+    "name": "M7 - Moth 3",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/cc04a296-dd3b-43ba-91e0-6c6555de2484": {
+    "name": "M7 - Moth 4",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/fd969a13-71e5-45b9-8e40-4908cbb21862": {
+    "name": "M8 - Moth 1",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/7675a4e7-6fd8-4067-b775-100a9b68a848": {
+    "name": "M8 - Moth 2",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/fc431a6b-c779-4324-bb42-db60edcaadf8": {
+    "name": "M8 - Moth 3",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/40901f1a-2a9e-4a14-8640-09bd8fb853c8": {
+    "name": "M8 - Moth 4",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/0ae62b9e-cb14-4662-ac9d-b21aec9be53b": {
+    "name": "High Halls - Big Shaft Wall",
     "kind": "blockade",
     "mapper_kind": "blockade",
     "locations": []

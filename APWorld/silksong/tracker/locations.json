@@ -4406,10 +4406,10 @@
   "name": "Wormways Craggler Hallway",
   "children": [
    {
-    "name": "Craggler - Beast Shard",
+    "name": "Wormways - Craggler Hallway - Craggler Beast Shard",
     "sections": [
      {
-      "name": "Craggler - Beast Shard"
+      "name": "Wormways - Craggler Hallway - Craggler Beast Shard"
      }
     ],
     "map_locations": [
@@ -4456,10 +4456,10 @@
   "name": "Wormways Shaft",
   "children": [
    {
-    "name": "Wormways - Mask Shard",
+    "name": "Wormways Shaft - Mask Shard",
     "sections": [
      {
-      "name": "Wormways - Mask Shard"
+      "name": "Wormways Shaft - Mask Shard"
      }
     ],
     "map_locations": [
@@ -4471,10 +4471,10 @@
     ]
    },
    {
-    "name": "Wormways - Frayed Rosary String",
+    "name": "Wormways Shaft - Unheard Prayer's Rosary String",
     "sections": [
      {
-      "name": "Wormways - Frayed Rosary String"
+      "name": "Wormways Shaft - Unheard Prayer's Rosary String"
      }
     ],
     "map_locations": [
@@ -4725,8 +4725,8 @@
     "map_locations": [
      {
       "map": "Wormways Upper East",
-      "x": 345,
-      "y": 285
+      "x": 352,
+      "y": 424
      }
     ]
    },
@@ -4740,8 +4740,8 @@
     "map_locations": [
      {
       "map": "Wormways Upper East",
-      "x": 335,
-      "y": 289
+      "x": 342,
+      "y": 429
      }
     ]
    },
@@ -4755,8 +4755,8 @@
     "map_locations": [
      {
       "map": "Wormways Upper East",
-      "x": 196,
-      "y": 452
+      "x": 202,
+      "y": 594
      }
     ]
    },
@@ -4770,8 +4770,8 @@
     "map_locations": [
      {
       "map": "Wormways Upper East",
-      "x": 0,
-      "y": 686
+      "x": 3,
+      "y": 825
      }
     ]
    },
@@ -4785,8 +4785,8 @@
     "map_locations": [
      {
       "map": "Wormways Upper East",
-      "x": 952,
-      "y": 127
+      "x": 962,
+      "y": 266
      }
     ]
    }
@@ -4933,7 +4933,7 @@
     "map_locations": [
      {
       "map": "Wormways Lower East",
-      "x": 130,
+      "x": 142,
       "y": 0
      }
     ]
@@ -4963,8 +4963,8 @@
     "map_locations": [
      {
       "map": "Wormways Lower East",
-      "x": 317,
-      "y": 370
+      "x": 349,
+      "y": 368
      }
     ]
    }
@@ -4983,8 +4983,8 @@
     "map_locations": [
      {
       "map": "Wormways Lower West",
-      "x": 836,
-      "y": 367
+      "x": 771,
+      "y": 328
      }
     ]
    },
@@ -4998,8 +4998,8 @@
     "map_locations": [
      {
       "map": "Wormways Lower West",
-      "x": 965,
-      "y": 67
+      "x": 898,
+      "y": 44
      }
     ]
    },
@@ -5013,8 +5013,8 @@
     "map_locations": [
      {
       "map": "Wormways Lower West",
-      "x": 61,
-      "y": 181
+      "x": 3,
+      "y": 152
      }
     ]
    }
@@ -5034,7 +5034,7 @@
      {
       "map": "Wormways Weavenest",
       "x": 145,
-      "y": 118
+      "y": 87
      }
     ]
    },
@@ -5048,8 +5048,8 @@
     "map_locations": [
      {
       "map": "Wormways Weavenest",
-      "x": 1400,
-      "y": 117
+      "x": 1399,
+      "y": 85
      }
     ]
    }
@@ -5398,21 +5398,6 @@
       "map": "Deep Docks Bellway",
       "x": 163,
       "y": 215
-     }
-    ]
-   },
-   {
-    "name": "Deep Docks Bellway - left1 (L)",
-    "sections": [
-     {
-      "name": "Deep Docks Bellway - left1 (L)"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Deep Docks Bellway",
-      "x": 0,
-      "y": 195
      }
     ]
    },
@@ -6052,8 +6037,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Lower West Shaft",
-      "x": 2,
-      "y": 542
+      "x": 3,
+      "y": 514
      }
     ]
    },
@@ -6067,8 +6052,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Lower West Shaft",
-      "x": 152,
-      "y": 341
+      "x": 180,
+      "y": 323
      }
     ]
    },
@@ -6082,8 +6067,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Lower West Shaft",
-      "x": 161,
-      "y": 53
+      "x": 190,
+      "y": 50
      }
     ]
    },
@@ -6097,8 +6082,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Lower West Shaft",
-      "x": 151,
-      "y": 629
+      "x": 178,
+      "y": 597
      }
     ]
    }
@@ -6117,53 +6102,53 @@
     "map_locations": [
      {
       "map": "Deep Docks Spool East",
-      "x": 275,
-      "y": 55
+      "x": 269,
+      "y": 52
      }
     ]
    },
    {
-    "name": "Deep Docks - Shell Shard Cache #1",
+    "name": "Deep Docks - ouch my feet shell shard",
     "sections": [
      {
-      "name": "Deep Docks - Shell Shard Cache #1"
+      "name": "Deep Docks - ouch my feet shell shard"
      }
     ],
     "map_locations": [
      {
       "map": "Deep Docks Spool East",
-      "x": 541,
-      "y": 190
+      "x": 548,
+      "y": 184
      }
     ]
    },
    {
-    "name": "Deep Docks - Shell Shard Cache #2",
+    "name": "Deep Docks - floor is lava shell shard",
     "sections": [
      {
-      "name": "Deep Docks - Shell Shard Cache #2"
+      "name": "Deep Docks - floor is lava shell shard"
      }
     ],
     "map_locations": [
      {
       "map": "Deep Docks Spool East",
-      "x": 464,
-      "y": 194
+      "x": 472,
+      "y": 185
      }
     ]
    },
    {
-    "name": "Deep Docks - Shell Shard Cache #3",
+    "name": "Deep Docks - ever heard of Firewalking? shell shard",
     "sections": [
      {
-      "name": "Deep Docks - Shell Shard Cache #3"
+      "name": "Deep Docks - ever heard of Firewalking? shell shard"
      }
     ],
     "map_locations": [
      {
       "map": "Deep Docks Spool East",
-      "x": 391,
-      "y": 175
+      "x": 452,
+      "y": 187
      }
     ]
    },
@@ -6178,7 +6163,7 @@
      {
       "map": "Deep Docks Spool East",
       "x": 3,
-      "y": 166
+      "y": 158
      }
     ]
    }
@@ -6188,77 +6173,77 @@
   "name": "Deep Docks Church",
   "children": [
    {
-    "name": "Deep Docks - Rosary Cache #3",
+    "name": "Deep Docks - Church donations",
     "sections": [
      {
-      "name": "Deep Docks - Rosary Cache #3"
+      "name": "Deep Docks - Church donations"
      }
     ],
     "map_locations": [
      {
       "map": "Deep Docks Church",
-      "x": 319,
-      "y": 45
+      "x": 239,
+      "y": 23
      }
     ]
    },
    {
-    "name": "Deep Docks - Rosary Cache #4",
+    "name": "Deep Docks - Priest's rosaries",
     "sections": [
      {
-      "name": "Deep Docks - Rosary Cache #4"
+      "name": "Deep Docks - Priest's rosaries"
      }
     ],
     "map_locations": [
      {
       "map": "Deep Docks Church",
-      "x": 328,
-      "y": 53
+      "x": 254,
+      "y": 33
      }
     ]
    },
    {
-    "name": "Deep Docks - Rosary Cache #5",
+    "name": "Deep Docks - Church jewelry",
     "sections": [
      {
-      "name": "Deep Docks - Rosary Cache #5"
+      "name": "Deep Docks - Church jewelry"
      }
     ],
     "map_locations": [
      {
       "map": "Deep Docks Church",
-      "x": 228,
-      "y": 55
+      "x": 182,
+      "y": 24
      }
     ]
    },
    {
-    "name": "Deep Docks - Rosary Cache #6",
+    "name": "Deep Docks - Priest's wage",
     "sections": [
      {
-      "name": "Deep Docks - Rosary Cache #6"
+      "name": "Deep Docks - Priest's wage"
      }
     ],
     "map_locations": [
      {
       "map": "Deep Docks Church",
-      "x": 218,
-      "y": 49
+      "x": 161,
+      "y": 37
      }
     ]
    },
    {
-    "name": "Deep Docks Church - Shell Shard Chest",
+    "name": "Deep Docks - Church's protected chest",
     "sections": [
      {
-      "name": "Deep Docks Church - Shell Shard Chest"
+      "name": "Deep Docks - Church's protected chest"
      }
     ],
     "map_locations": [
      {
       "map": "Deep Docks Church",
-      "x": 84,
-      "y": 71
+      "x": 42,
+      "y": 79
      }
     ]
    },
@@ -6272,8 +6257,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Church",
-      "x": 550,
-      "y": 66
+      "x": 472,
+      "y": 69
      }
     ]
    },
@@ -6287,8 +6272,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Church",
-      "x": 265,
-      "y": 210
+      "x": 228,
+      "y": 222
      }
     ]
    }
@@ -6307,23 +6292,23 @@
     "map_locations": [
      {
       "map": "Deep Docks Chains West",
-      "x": 260,
-      "y": 609
+      "x": 250,
+      "y": 599
      }
     ]
    },
    {
-    "name": "Deep Docks - Shell Shard Cache #5",
+    "name": "Deep Docks - Smokerock Sifter's beloved shell shard",
     "sections": [
      {
-      "name": "Deep Docks - Shell Shard Cache #5"
+      "name": "Deep Docks - Smokerock Sifter's beloved shell shard"
      }
     ],
     "map_locations": [
      {
       "map": "Deep Docks Chains West",
-      "x": 778,
-      "y": 136
+      "x": 748,
+      "y": 134
      }
     ]
    },
@@ -6337,38 +6322,38 @@
     "map_locations": [
      {
       "map": "Deep Docks Chains West",
-      "x": 184,
-      "y": 585
+      "x": 177,
+      "y": 576
      }
     ]
    },
    {
-    "name": "Deep Docks - Rosary Cache #1",
+    "name": "Deep Docks - That bomb thrower's rosary stash",
     "sections": [
      {
-      "name": "Deep Docks - Rosary Cache #1"
+      "name": "Deep Docks - That bomb thrower's rosary stash"
      }
     ],
     "map_locations": [
      {
       "map": "Deep Docks Chains West",
-      "x": 675,
-      "y": 286
+      "x": 649,
+      "y": 282
      }
     ]
    },
    {
-    "name": "Deep Docks - Rosary Cache #2",
+    "name": "Deep Docks - That bomb thrower's bombs budget",
     "sections": [
      {
-      "name": "Deep Docks - Rosary Cache #2"
+      "name": "Deep Docks - That bomb thrower's bombs budget"
      }
     ],
     "map_locations": [
      {
       "map": "Deep Docks Chains West",
-      "x": 684,
-      "y": 284
+      "x": 657,
+      "y": 280
      }
     ]
    },
@@ -6383,7 +6368,7 @@
      {
       "map": "Deep Docks Chains West",
       "x": 3,
-      "y": 122
+      "y": 120
      }
     ]
    },
@@ -6398,7 +6383,7 @@
      {
       "map": "Deep Docks Chains West",
       "x": 0,
-      "y": 554
+      "y": 545
      }
     ]
    },
@@ -6412,8 +6397,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Chains West",
-      "x": 826,
-      "y": 90
+      "x": 794,
+      "y": 88
      }
     ]
    },
@@ -6427,8 +6412,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Chains West",
-      "x": 826,
-      "y": 438
+      "x": 794,
+      "y": 431
      }
     ]
    },
@@ -6442,8 +6427,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Chains West",
-      "x": 826,
-      "y": 612
+      "x": 794,
+      "y": 602
      }
     ]
    }
@@ -6652,8 +6637,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Chains Upper East",
-      "x": 72,
-      "y": 369
+      "x": 49,
+      "y": 235
      }
     ]
    },
@@ -6668,7 +6653,7 @@
      {
       "map": "Deep Docks Chains Upper East",
       "x": 0,
-      "y": 54
+      "y": 82
      }
     ]
    },
@@ -6682,8 +6667,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Chains Upper East",
-      "x": 631,
-      "y": 183
+      "x": 787,
+      "y": 279
      }
     ]
    },
@@ -6697,8 +6682,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Chains Upper East",
-      "x": 675,
-      "y": 54
+      "x": 841,
+      "y": 82
      }
     ]
    }
@@ -6782,8 +6767,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Forebrothers",
-      "x": 253,
-      "y": 132
+      "x": 251,
+      "y": 153
      }
     ]
    },
@@ -6797,8 +6782,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Forebrothers",
-      "x": 195,
-      "y": 113
+      "x": 193,
+      "y": 131
      }
     ]
    },
@@ -6812,8 +6797,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Forebrothers",
-      "x": 493,
-      "y": 54
+      "x": 489,
+      "y": 63
      }
     ]
    },
@@ -6828,7 +6813,7 @@
      {
       "map": "Deep Docks Forebrothers",
       "x": 0,
-      "y": 147
+      "y": 171
      }
     ]
    }
@@ -6848,7 +6833,7 @@
      {
       "map": "Deep Docks Lower East Shaft",
       "x": 0,
-      "y": 181
+      "y": 165
      }
     ]
    },
@@ -6863,7 +6848,7 @@
      {
       "map": "Deep Docks Lower East Shaft",
       "x": 0,
-      "y": 321
+      "y": 291
      }
     ]
    },
@@ -6877,8 +6862,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Lower East Shaft",
-      "x": 175,
-      "y": 111
+      "x": 184,
+      "y": 101
      }
     ]
    },
@@ -6892,8 +6877,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Lower East Shaft",
-      "x": 175,
-      "y": 251
+      "x": 184,
+      "y": 228
      }
     ]
    },
@@ -6907,8 +6892,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Lower East Shaft",
-      "x": 175,
-      "y": 475
+      "x": 184,
+      "y": 431
      }
     ]
    }
@@ -6928,7 +6913,7 @@
      {
       "map": "Deep Docks Sauna",
       "x": 0,
-      "y": 73
+      "y": 82
      }
     ]
    },
@@ -6942,8 +6927,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Sauna",
-      "x": 256,
-      "y": 73
+      "x": 218,
+      "y": 82
      }
     ]
    }
@@ -6997,8 +6982,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Silkeater Room",
-      "x": 163,
-      "y": 79
+      "x": 158,
+      "y": 67
      }
     ]
    },
@@ -7013,7 +6998,7 @@
      {
       "map": "Deep Docks Silkeater Room",
       "x": 0,
-      "y": 82
+      "y": 69
      }
     ]
    }
@@ -7032,8 +7017,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Magma Slug Tunnels",
-      "x": 622,
-      "y": 453
+      "x": 639,
+      "y": 449
      }
     ]
    },
@@ -7048,7 +7033,7 @@
      {
       "map": "Deep Docks Magma Slug Tunnels",
       "x": 0,
-      "y": 83
+      "y": 82
      }
     ]
    },
@@ -7062,8 +7047,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Magma Slug Tunnels",
-      "x": 911,
-      "y": 70
+      "x": 936,
+      "y": 69
      }
     ]
    }
@@ -7082,8 +7067,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Diving Bell Room",
-      "x": 182,
-      "y": 205
+      "x": 192,
+      "y": 230
      }
     ]
    },
@@ -7098,7 +7083,7 @@
      {
       "map": "Deep Docks Diving Bell Room",
       "x": 0,
-      "y": 193
+      "y": 215
      }
     ]
    }
@@ -7117,8 +7102,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Diving Bell Interior",
-      "x": 51,
-      "y": 62
+      "x": 44,
+      "y": 101
      }
     ]
    },
@@ -7132,8 +7117,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Diving Bell Interior",
-      "x": 63,
-      "y": 66
+      "x": 76,
+      "y": 110
      }
     ]
    }
@@ -7362,8 +7347,8 @@
     "map_locations": [
      {
       "map": "Far Fields Fort Flea Rescue",
-      "x": 503,
-      "y": 224
+      "x": 499,
+      "y": 222
      }
     ]
    },
@@ -7378,7 +7363,7 @@
      {
       "map": "Far Fields Fort Flea Rescue",
       "x": 40,
-      "y": 209
+      "y": 207
      }
     ]
    },
@@ -7393,7 +7378,7 @@
      {
       "map": "Far Fields Fort Flea Rescue",
       "x": 30,
-      "y": 211
+      "y": 209
      }
     ]
    },
@@ -7407,8 +7392,8 @@
     "map_locations": [
      {
       "map": "Far Fields Fort Flea Rescue",
-      "x": 48,
-      "y": 333
+      "x": 47,
+      "y": 329
      }
     ]
    },
@@ -7422,7 +7407,7 @@
     "map_locations": [
      {
       "map": "Far Fields Fort Flea Rescue",
-      "x": 275,
+      "x": 272,
       "y": 0
      }
     ]
@@ -7442,8 +7427,8 @@
     "map_locations": [
      {
       "map": "Far Fields Fort Upper Passage",
-      "x": 46,
-      "y": 200
+      "x": 54,
+      "y": 141
      }
     ]
    },
@@ -7457,8 +7442,8 @@
     "map_locations": [
      {
       "map": "Far Fields Fort Upper Passage",
-      "x": 62,
-      "y": 288
+      "x": 65,
+      "y": 146
      }
     ]
    },
@@ -7472,8 +7457,8 @@
     "map_locations": [
      {
       "map": "Far Fields Fort Upper Passage",
-      "x": 268,
-      "y": 60
+      "x": 267,
+      "y": 62
      }
     ]
    },
@@ -7787,8 +7772,8 @@
     "map_locations": [
      {
       "map": "Far Fields Pilgrim's Rest",
-      "x": 223,
-      "y": 222
+      "x": 222,
+      "y": 220
      }
     ]
    },
@@ -7803,7 +7788,7 @@
      {
       "map": "Far Fields Pilgrim's Rest",
       "x": 0,
-      "y": 140
+      "y": 139
      }
     ]
    },
@@ -7818,7 +7803,7 @@
      {
       "map": "Far Fields Pilgrim's Rest",
       "x": 0,
-      "y": 211
+      "y": 209
      }
     ]
    },
@@ -7832,38 +7817,8 @@
     "map_locations": [
      {
       "map": "Far Fields Pilgrim's Rest",
-      "x": 483,
-      "y": 219
-     }
-    ]
-   },
-   {
-    "name": "Far Fields Pilgrim's Rest - right1 (UR)",
-    "sections": [
-     {
-      "name": "Far Fields Pilgrim's Rest - right1 (UR)"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Far Fields Pilgrim's Rest",
-      "x": 806,
-      "y": 67
-     }
-    ]
-   },
-   {
-    "name": "Far Fields Pilgrim's Rest - right2 (LR)",
-    "sections": [
-     {
-      "name": "Far Fields Pilgrim's Rest - right2 (LR)"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Far Fields Pilgrim's Rest",
-      "x": 803,
-      "y": 147
+      "x": 480,
+      "y": 217
      }
     ]
    }
@@ -7991,8 +7946,8 @@
     "map_locations": [
      {
       "map": "Far Fields Chorus",
-      "x": 382,
-      "y": 185
+      "x": 385,
+      "y": 178
      }
     ]
    },
@@ -8009,8 +7964,8 @@
     "map_locations": [
      {
       "map": "Far Fields Chorus",
-      "x": 509,
-      "y": 281
+      "x": 513,
+      "y": 270
      }
     ]
    },
@@ -8027,8 +7982,8 @@
     "map_locations": [
      {
       "map": "Far Fields Chorus",
-      "x": 528,
-      "y": 215
+      "x": 532,
+      "y": 206
      }
     ]
    },
@@ -8042,8 +7997,8 @@
     "map_locations": [
      {
       "map": "Far Fields Chorus",
-      "x": 513,
-      "y": 288
+      "x": 516,
+      "y": 277
      }
     ]
    },
@@ -8058,7 +8013,7 @@
      {
       "map": "Far Fields Chorus",
       "x": 0,
-      "y": 46
+      "y": 44
      }
     ]
    },
@@ -8072,8 +8027,8 @@
     "map_locations": [
      {
       "map": "Far Fields Chorus",
-      "x": 945,
-      "y": 198
+      "x": 952,
+      "y": 190
      }
     ]
    }
@@ -8092,8 +8047,8 @@
     "map_locations": [
      {
       "map": "Far Fields Pinstress Attic",
-      "x": 414,
-      "y": 223
+      "x": 392,
+      "y": 378
      }
     ]
    },
@@ -8107,8 +8062,8 @@
     "map_locations": [
      {
       "map": "Far Fields Pinstress Attic",
-      "x": 430,
-      "y": 225
+      "x": 406,
+      "y": 378
      }
     ]
    },
@@ -8123,7 +8078,7 @@
      {
       "map": "Far Fields Pinstress Attic",
       "x": 0,
-      "y": 432
+      "y": 564
      }
     ]
    },
@@ -8137,8 +8092,8 @@
     "map_locations": [
      {
       "map": "Far Fields Pinstress Attic",
-      "x": 245,
-      "y": 501
+      "x": 200,
+      "y": 656
      }
     ]
    },
@@ -8152,8 +8107,8 @@
     "map_locations": [
      {
       "map": "Far Fields Pinstress Attic",
-      "x": 136,
-      "y": 11
+      "x": 111,
+      "y": 0
      }
     ]
    }
@@ -8172,7 +8127,7 @@
     "map_locations": [
      {
       "map": "Far Fields Pinstress Room",
-      "x": 194,
+      "x": 200,
       "y": 0
      }
     ]
@@ -8188,7 +8143,7 @@
      {
       "map": "Far Fields Pinstress Room",
       "x": 0,
-      "y": 115
+      "y": 107
      }
     ]
    },
@@ -8202,8 +8157,8 @@
     "map_locations": [
      {
       "map": "Far Fields Pinstress Room",
-      "x": 619,
-      "y": 596
+      "x": 635,
+      "y": 558
      }
     ]
    },
@@ -8218,7 +8173,7 @@
      {
       "map": "Far Fields Pinstress Room",
       "x": 0,
-      "y": 440
+      "y": 412
      }
     ]
    },
@@ -8232,8 +8187,8 @@
     "map_locations": [
      {
       "map": "Far Fields Pinstress Room",
-      "x": 619,
-      "y": 467
+      "x": 635,
+      "y": 438
      }
     ]
    },
@@ -8247,8 +8202,8 @@
     "map_locations": [
      {
       "map": "Far Fields Pinstress Room",
-      "x": 274,
-      "y": 366
+      "x": 281,
+      "y": 343
      }
     ]
    }
@@ -8267,8 +8222,8 @@
     "map_locations": [
      {
       "map": "Far Fields Pinstress Hut Interior",
-      "x": 102,
-      "y": 101
+      "x": 118,
+      "y": 61
      }
     ]
    },
@@ -8282,71 +8237,8 @@
     "map_locations": [
      {
       "map": "Far Fields Pinstress Hut Interior",
-      "x": 39,
-      "y": 103
-     }
-    ]
-   },
-   {
-    "name": "Seamstress",
-    "sections": [
-     {
-      "name": "Turn-in: Wish: Bone Bottom Repairs"
-     },
-     {
-      "name": "Turn-in: Wish: A Lifesaving Bridge"
-     },
-     {
-      "name": "Turn-in: Wish: An Icon of Hope"
-     },
-     {
-      "name": "Turn-in: Wish: Garb of the Pilgrims"
-     },
-     {
-      "name": "Turn-in: Wish: Volatile Flintbeetles"
-     },
-     {
-      "name": "Turn-in: Volatile Flintbeetles - Memory Locket"
-     },
-     {
-      "name": "Turn-in: Wish: The Terrible Tyrant"
-     },
-     {
-      "name": "Turn-in: Wish: Restoration of Bellhart"
-     },
-     {
-      "name": "Turn-in: Wish: Bellhart's Glory"
-     },
-     {
-      "name": "Turn-in: Wish: Hero's Call"
-     },
-     {
-      "name": "Turn-in: Wish: Silver Bells"
-     },
-     {
-      "name": "Turn-in: Savage Beastfly - Mask Shard"
-     },
-     {
-      "name": "Turn-in: The Hidden Hunter - Mask Shard"
-     },
-     {
-      "name": "Turn-in: Wish: Fine Pins"
-     },
-     {
-      "name": "Turn-in: Wish: Cloaks of the Choir"
-     },
-     {
-      "name": "Turn-in: Wish: Building Up Songclave"
-     },
-     {
-      "name": "Turn-in: Wish: Strengthening Songclave"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Far Fields Pinstress Hut Interior",
-      "x": 102,
-      "y": 101
+      "x": 9,
+      "y": 63
      }
     ]
    }
@@ -8365,8 +8257,8 @@
     "map_locations": [
      {
       "map": "Far Fields Pinstress Mask Shard",
-      "x": 196,
-      "y": 127
+      "x": 172,
+      "y": 131
      }
     ]
    },
@@ -8380,8 +8272,8 @@
     "map_locations": [
      {
       "map": "Far Fields Pinstress Mask Shard",
-      "x": 509,
-      "y": 78
+      "x": 521,
+      "y": 82
      }
     ]
    }
@@ -8426,21 +8318,6 @@
   "name": "Far Fields Map Shop",
   "children": [
    {
-    "name": "Far Fields - Map Purchase",
-    "sections": [
-     {
-      "name": "Far Fields - Map Purchase"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Far Fields Map Shop",
-      "x": 120,
-      "y": 90
-     }
-    ]
-   },
-   {
     "name": "Far Fields Map Shop - left1",
     "sections": [
      {
@@ -8451,7 +8328,7 @@
      {
       "map": "Far Fields Map Shop",
       "x": 0,
-      "y": 89
+      "y": 50
      }
     ]
    }
@@ -8470,8 +8347,8 @@
     "map_locations": [
      {
       "map": "Far Fields Bellway",
-      "x": 427,
-      "y": 313
+      "x": 423,
+      "y": 310
      }
     ]
    },
@@ -8485,8 +8362,8 @@
     "map_locations": [
      {
       "map": "Far Fields Bellway",
-      "x": 960,
-      "y": 262
+      "x": 952,
+      "y": 260
      }
     ]
    },
@@ -8501,7 +8378,7 @@
      {
       "map": "Far Fields Bellway",
       "x": 0,
-      "y": 320
+      "y": 317
      }
     ]
    },
@@ -8515,8 +8392,8 @@
     "map_locations": [
      {
       "map": "Far Fields Bellway",
-      "x": 452,
-      "y": 327
+      "x": 449,
+      "y": 324
      }
     ]
    }
@@ -8615,8 +8492,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Docks Backdoor",
-      "x": 96,
-      "y": 101
+      "x": 142,
+      "y": 61
      }
     ]
    },
@@ -8630,8 +8507,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Docks Backdoor",
-      "x": 17,
-      "y": 124
+      "x": 18,
+      "y": 126
      }
     ]
    },
@@ -8645,8 +8522,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Docks Backdoor",
-      "x": 227,
-      "y": 237
+      "x": 231,
+      "y": 240
      }
     ]
    }
@@ -8665,8 +8542,8 @@
     "map_locations": [
      {
       "map": "Far Fields Skull Room West",
-      "x": 92,
-      "y": 474
+      "x": 87,
+      "y": 461
      }
     ]
    },
@@ -8680,8 +8557,8 @@
     "map_locations": [
      {
       "map": "Far Fields Skull Room West",
-      "x": 283,
-      "y": 259
+      "x": 268,
+      "y": 252
      }
     ]
    },
@@ -8695,8 +8572,8 @@
     "map_locations": [
      {
       "map": "Far Fields Skull Room West",
-      "x": 585,
-      "y": 245
+      "x": 554,
+      "y": 238
      }
     ]
    },
@@ -8710,8 +8587,8 @@
     "map_locations": [
      {
       "map": "Far Fields Skull Room West",
-      "x": 592,
-      "y": 243
+      "x": 560,
+      "y": 236
      }
     ]
    },
@@ -8726,7 +8603,7 @@
      {
       "map": "Far Fields Skull Room West",
       "x": 0,
-      "y": 339
+      "y": 330
      }
     ]
    },
@@ -8741,7 +8618,7 @@
      {
       "map": "Far Fields Skull Room West",
       "x": 0,
-      "y": 463
+      "y": 450
      }
     ]
    },
@@ -8755,8 +8632,8 @@
     "map_locations": [
      {
       "map": "Far Fields Skull Room West",
-      "x": 939,
-      "y": 117
+      "x": 889,
+      "y": 114
      }
     ]
    },
@@ -8770,8 +8647,8 @@
     "map_locations": [
      {
       "map": "Far Fields Skull Room West",
-      "x": 939,
-      "y": 463
+      "x": 889,
+      "y": 450
      }
     ]
    }
@@ -8790,8 +8667,8 @@
     "map_locations": [
      {
       "map": "Far Fields Skull Room East",
-      "x": 1519,
-      "y": 104
+      "x": 727,
+      "y": 102
      }
     ]
    },
@@ -8805,8 +8682,8 @@
     "map_locations": [
      {
       "map": "Far Fields Skull Room East",
-      "x": 1525,
-      "y": 99
+      "x": 733,
+      "y": 97
      }
     ]
    },
@@ -8820,8 +8697,8 @@
     "map_locations": [
      {
       "map": "Far Fields Skull Room East",
-      "x": 825,
-      "y": 84
+      "x": 3,
+      "y": 82
      }
     ]
    },
@@ -8835,8 +8712,8 @@
     "map_locations": [
      {
       "map": "Far Fields Skull Room East",
-      "x": 825,
-      "y": 427
+      "x": 3,
+      "y": 418
      }
     ]
    },
@@ -8850,8 +8727,8 @@
     "map_locations": [
      {
       "map": "Far Fields Skull Room East",
-      "x": 1142,
-      "y": 333
+      "x": 333,
+      "y": 326
      }
     ]
    },
@@ -8865,8 +8742,8 @@
     "map_locations": [
      {
       "map": "Far Fields Skull Room East",
-      "x": 1866,
-      "y": 408
+      "x": 1089,
+      "y": 399
      }
     ]
    }
@@ -8920,8 +8797,8 @@
     "map_locations": [
      {
       "map": "Weavenest Cindril",
-      "x": 755,
-      "y": 91
+      "x": 725,
+      "y": 186
      }
     ]
    },
@@ -8935,8 +8812,8 @@
     "map_locations": [
      {
       "map": "Weavenest Cindril",
-      "x": 292,
-      "y": 265
+      "x": 262,
+      "y": 359
      }
     ]
    },
@@ -8950,8 +8827,8 @@
     "map_locations": [
      {
       "map": "Weavenest Cindril",
-      "x": 335,
-      "y": 244
+      "x": 308,
+      "y": 346
      }
     ]
    },
@@ -8965,8 +8842,8 @@
     "map_locations": [
      {
       "map": "Weavenest Cindril",
-      "x": 53,
-      "y": 74
+      "x": 3,
+      "y": 152
      }
     ]
    }
@@ -8985,8 +8862,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Entrance",
-      "x": 106,
-      "y": 356
+      "x": 107,
+      "y": 366
      }
     ]
    },
@@ -9000,8 +8877,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Entrance",
-      "x": 109,
-      "y": 354
+      "x": 110,
+      "y": 364
      }
     ]
    },
@@ -9015,8 +8892,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Entrance",
-      "x": 672,
-      "y": 173
+      "x": 681,
+      "y": 178
      }
     ]
    },
@@ -9030,8 +8907,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Entrance",
-      "x": 1218,
-      "y": 436
+      "x": 1235,
+      "y": 448
      }
     ]
    },
@@ -9045,8 +8922,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Entrance",
-      "x": 1540,
-      "y": 70
+      "x": 1561,
+      "y": 72
      }
     ]
    },
@@ -9060,8 +8937,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Entrance",
-      "x": 1550,
-      "y": 67
+      "x": 1572,
+      "y": 69
      }
     ]
    },
@@ -9075,8 +8952,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Entrance",
-      "x": 1550,
-      "y": 51
+      "x": 1572,
+      "y": 52
      }
     ]
    },
@@ -9090,8 +8967,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Entrance",
-      "x": 1477,
-      "y": 470
+      "x": 1498,
+      "y": 483
      }
     ]
    },
@@ -9106,7 +8983,7 @@
      {
       "map": "Far Fields Deep Entrance",
       "x": 0,
-      "y": 191
+      "y": 197
      }
     ]
    },
@@ -9120,8 +8997,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Entrance",
-      "x": 1647,
-      "y": 235
+      "x": 1670,
+      "y": 241
      }
     ]
    }
@@ -9250,8 +9127,8 @@
     "map_locations": [
      {
       "map": "Far Fields Pilgrim's Rest Deep Passage",
-      "x": 402,
-      "y": 49
+      "x": 508,
+      "y": 44
      }
     ]
    },
@@ -9266,7 +9143,7 @@
      {
       "map": "Far Fields Pilgrim's Rest Deep Passage",
       "x": 0,
-      "y": 49
+      "y": 44
      }
     ]
    }
@@ -9285,8 +9162,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Lower West",
-      "x": 810,
-      "y": 177
+      "x": 445,
+      "y": 166
      }
     ]
    },
@@ -9300,8 +9177,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Lower West",
-      "x": 828,
-      "y": 177
+      "x": 463,
+      "y": 167
      }
     ]
    },
@@ -9315,8 +9192,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Lower West",
-      "x": 840,
-      "y": 179
+      "x": 475,
+      "y": 169
      }
     ]
    },
@@ -9330,7 +9207,7 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Lower West",
-      "x": 660,
+      "x": 285,
       "y": 0
      }
     ]
@@ -9345,8 +9222,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Lower West",
-      "x": 393,
-      "y": 337
+      "x": 3,
+      "y": 317
      }
     ]
    },
@@ -9360,8 +9237,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Lower West",
-      "x": 1069,
-      "y": 343
+      "x": 718,
+      "y": 324
      }
     ]
    }
@@ -9380,7 +9257,7 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Fort Passage",
-      "x": 97,
+      "x": 95,
       "y": 0
      }
     ]
@@ -9395,8 +9272,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Fort Passage",
-      "x": 1293,
-      "y": 284
+      "x": 1263,
+      "y": 298
      }
     ]
    }
@@ -9416,7 +9293,7 @@
      {
       "map": "Far Fields Deep Fort Bench",
       "x": 166,
-      "y": 98
+      "y": 97
      }
     ]
    },
@@ -9430,8 +9307,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Fort Bench",
-      "x": 140,
-      "y": 382
+      "x": 139,
+      "y": 380
      }
     ]
    },
@@ -9445,8 +9322,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Fort Bench",
-      "x": 319,
-      "y": 350
+      "x": 318,
+      "y": 349
      }
     ]
    },
@@ -9461,7 +9338,7 @@
      {
       "map": "Far Fields Deep Fort Bench",
       "x": 0,
-      "y": 350
+      "y": 349
      }
     ]
    }
@@ -9480,8 +9357,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Fort",
-      "x": 953,
-      "y": 118
+      "x": 964,
+      "y": 131
      }
     ]
    },
@@ -9496,7 +9373,7 @@
      {
       "map": "Far Fields Deep Fort",
       "x": 0,
-      "y": 109
+      "y": 120
      }
     ]
    },
@@ -9510,8 +9387,8 @@
     "map_locations": [
      {
       "map": "Far Fields Deep Fort",
-      "x": 374,
-      "y": 116
+      "x": 379,
+      "y": 128
      }
     ]
    }
@@ -9828,8 +9705,8 @@
     "map_locations": [
      {
       "map": "Hunter's March Early Pathway West",
-      "x": 41,
-      "y": 49
+      "x": 38,
+      "y": 55
      }
     ]
    },
@@ -9843,8 +9720,8 @@
     "map_locations": [
      {
       "map": "Hunter's March Early Pathway West",
-      "x": 57,
-      "y": 42
+      "x": 49,
+      "y": 55
      }
     ]
    },
@@ -9858,8 +9735,8 @@
     "map_locations": [
      {
       "map": "Hunter's March Early Pathway West",
-      "x": 677,
-      "y": 137
+      "x": 545,
+      "y": 64
      }
     ]
    },
@@ -18795,8 +18672,8 @@
     "map_locations": [
      {
       "map": "Grand Bridge",
-      "x": 21,
-      "y": 120
+      "x": 22,
+      "y": 152
      }
     ]
    },
@@ -18810,8 +18687,8 @@
     "map_locations": [
      {
       "map": "Grand Bridge",
-      "x": 721,
-      "y": 120
+      "x": 749,
+      "y": 152
      }
     ]
    }
@@ -18831,7 +18708,7 @@
      {
       "map": "Grand Gate Maintenance Room",
       "x": 3,
-      "y": 191
+      "y": 190
      }
     ]
    },
@@ -18845,7 +18722,7 @@
     "map_locations": [
      {
       "map": "Grand Gate Maintenance Room",
-      "x": 169,
+      "x": 139,
       "y": 6
      }
     ]
@@ -18866,7 +18743,7 @@
      {
       "map": "Grand Gate Courtroom",
       "x": 134,
-      "y": 298
+      "y": 254
      }
     ]
    },
@@ -18880,8 +18757,8 @@
     "map_locations": [
      {
       "map": "Grand Gate Courtroom",
-      "x": 229,
-      "y": 858
+      "x": 250,
+      "y": 805
      }
     ]
    },
@@ -18896,7 +18773,7 @@
      {
       "map": "Grand Gate Courtroom",
       "x": 15,
-      "y": 832
+      "y": 787
      }
     ]
    },
@@ -18911,7 +18788,7 @@
      {
       "map": "Grand Gate Courtroom",
       "x": 418,
-      "y": 470
+      "y": 425
      }
     ]
    },
@@ -18926,7 +18803,7 @@
      {
       "map": "Grand Gate Courtroom",
       "x": 476,
-      "y": 857
+      "y": 812
      }
     ]
    }
@@ -18946,7 +18823,7 @@
      {
       "map": "Grand Elevator",
       "x": 0,
-      "y": 223
+      "y": 228
      }
     ]
    },
@@ -18961,7 +18838,7 @@
      {
       "map": "Grand Elevator",
       "x": 12,
-      "y": 911
+      "y": 933
      }
     ]
    },
@@ -18976,7 +18853,7 @@
      {
       "map": "Grand Elevator",
       "x": 0,
-      "y": 787
+      "y": 806
      }
     ]
    },
@@ -18990,8 +18867,8 @@
     "map_locations": [
      {
       "map": "Grand Elevator",
-      "x": 349,
-      "y": 923
+      "x": 343,
+      "y": 946
      }
     ]
    }
@@ -19010,8 +18887,8 @@
     "map_locations": [
      {
       "map": "Entrance to Nyleth",
-      "x": 104,
-      "y": 418
+      "x": 105,
+      "y": 393
      }
     ]
    },
@@ -19026,7 +18903,7 @@
      {
       "map": "Entrance to Nyleth",
       "x": 0,
-      "y": 304
+      "y": 286
      }
     ]
    },
@@ -19040,8 +18917,8 @@
     "map_locations": [
      {
       "map": "Entrance to Nyleth",
-      "x": 820,
-      "y": 71
+      "x": 826,
+      "y": 66
      }
     ]
    },
@@ -19055,8 +18932,8 @@
     "map_locations": [
      {
       "map": "Entrance to Nyleth",
-      "x": 810,
-      "y": 189
+      "x": 816,
+      "y": 177
      }
     ]
    }
@@ -19246,8 +19123,8 @@
     "map_locations": [
      {
       "map": "Sinner's Road Bench",
-      "x": 909,
-      "y": 187
+      "x": 903,
+      "y": 158
      }
     ]
    },
@@ -19262,7 +19139,7 @@
      {
       "map": "Sinner's Road Bench",
       "x": 695,
-      "y": 253
+      "y": 224
      }
     ]
    },
@@ -20166,6 +20043,531 @@
       "map": "Sinner's Road Shack",
       "x": 3,
       "y": 38
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Mist Entrance",
+  "children": [
+   {
+    "name": "Mist Entrance - Right (R)",
+    "sections": [
+     {
+      "name": "Mist Entrance - Right (R)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Mist Entrance",
+      "x": 2256,
+      "y": 992
+     }
+    ]
+   },
+   {
+    "name": "Mist Entrance - Left (L)",
+    "sections": [
+     {
+      "name": "Mist Entrance - Left (L)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Mist Entrance",
+      "x": 0,
+      "y": 992
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "M1",
+  "children": [
+   {
+    "name": "M1 - Top (T)",
+    "sections": [
+     {
+      "name": "M1 - Top (T)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M1",
+      "x": 1279,
+      "y": 0
+     }
+    ]
+   },
+   {
+    "name": "M1 - Left (L)",
+    "sections": [
+     {
+      "name": "M1 - Left (L)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M1",
+      "x": 9,
+      "y": 228
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "M2",
+  "children": [
+   {
+    "name": "M2 - Top (T)",
+    "sections": [
+     {
+      "name": "M2 - Top (T)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M2",
+      "x": 448,
+      "y": 360
+     }
+    ]
+   },
+   {
+    "name": "M2 - Bottom (B)",
+    "sections": [
+     {
+      "name": "M2 - Bottom (B)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M2",
+      "x": 1414,
+      "y": 1136
+     }
+    ]
+   },
+   {
+    "name": "M2 - Left Upper (LU)",
+    "sections": [
+     {
+      "name": "M2 - Left Upper (LU)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M2",
+      "x": 0,
+      "y": 115
+     }
+    ]
+   },
+   {
+    "name": "M2 - Left Lower (LL)",
+    "sections": [
+     {
+      "name": "M2 - Left Lower (LL)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M2",
+      "x": 36,
+      "y": 854
+     }
+    ]
+   },
+   {
+    "name": "M2 - Right (R)",
+    "sections": [
+     {
+      "name": "M2 - Right (R)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M2",
+      "x": 1064,
+      "y": 704
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "M3",
+  "children": [
+   {
+    "name": "M3 - Left Lower (LL)",
+    "sections": [
+     {
+      "name": "M3 - Left Lower (LL)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M3",
+      "x": 46,
+      "y": 2310
+     }
+    ]
+   },
+   {
+    "name": "M3 - Top (T)",
+    "sections": [
+     {
+      "name": "M3 - Top (T)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M3",
+      "x": 630,
+      "y": 9
+     }
+    ]
+   },
+   {
+    "name": "M3 - Left Upper (LU)",
+    "sections": [
+     {
+      "name": "M3 - Left Upper (LU)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M3",
+      "x": 33,
+      "y": 1338
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "M4",
+  "children": [
+   {
+    "name": "M4 - Bottom (B)",
+    "sections": [
+     {
+      "name": "M4 - Bottom (B)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M4",
+      "x": 1306,
+      "y": 959
+     }
+    ]
+   },
+   {
+    "name": "M4 - Top Right (TR)",
+    "sections": [
+     {
+      "name": "M4 - Top Right (TR)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M4",
+      "x": 1952,
+      "y": 440
+     }
+    ]
+   },
+   {
+    "name": "M4 - Left (L)",
+    "sections": [
+     {
+      "name": "M4 - Left (L)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M4",
+      "x": 0,
+      "y": 704
+     }
+    ]
+   },
+   {
+    "name": "M4 - Top Left (TL)",
+    "sections": [
+     {
+      "name": "M4 - Top Left (TL)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M4",
+      "x": 720,
+      "y": 440
+     }
+    ]
+   },
+   {
+    "name": "M4 - Right (R)",
+    "sections": [
+     {
+      "name": "M4 - Right (R)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M4",
+      "x": 2360,
+      "y": 880
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "M5",
+  "children": [
+   {
+    "name": "M5 - Left (L)",
+    "sections": [
+     {
+      "name": "M5 - Left (L)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M5",
+      "x": 0,
+      "y": 1024
+     }
+    ]
+   },
+   {
+    "name": "M5 - Right Upper (RU)",
+    "sections": [
+     {
+      "name": "M5 - Right Upper (RU)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M5",
+      "x": 2104,
+      "y": 304
+     }
+    ]
+   },
+   {
+    "name": "M5 - Top (T)",
+    "sections": [
+     {
+      "name": "M5 - Top (T)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M5",
+      "x": 864,
+      "y": 168
+     }
+    ]
+   },
+   {
+    "name": "M5 - Bottom (B)",
+    "sections": [
+     {
+      "name": "M5 - Bottom (B)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M5",
+      "x": 1088,
+      "y": 1320
+     }
+    ]
+   },
+   {
+    "name": "M5 - Right Lower (RL)",
+    "sections": [
+     {
+      "name": "M5 - Right Lower (RL)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M5",
+      "x": 2104,
+      "y": 1056
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "M6",
+  "children": [
+   {
+    "name": "M6 - Left (L)",
+    "sections": [
+     {
+      "name": "M6 - Left (L)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M6",
+      "x": 0,
+      "y": 544
+     }
+    ]
+   },
+   {
+    "name": "M6 - Right (R)",
+    "sections": [
+     {
+      "name": "M6 - Right (R)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M6",
+      "x": 2104,
+      "y": 560
+     }
+    ]
+   },
+   {
+    "name": "M6 - Top (T)",
+    "sections": [
+     {
+      "name": "M6 - Top (T)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M6",
+      "x": 1056,
+      "y": 280
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "M7",
+  "children": [
+   {
+    "name": "M7 - Top (T)",
+    "sections": [
+     {
+      "name": "M7 - Top (T)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M7",
+      "x": 557,
+      "y": 16
+     }
+    ]
+   },
+   {
+    "name": "M7 - Left (L)",
+    "sections": [
+     {
+      "name": "M7 - Left (L)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M7",
+      "x": 9,
+      "y": 590
+     }
+    ]
+   },
+   {
+    "name": "M7 - Bottom (B)",
+    "sections": [
+     {
+      "name": "M7 - Bottom (B)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M7",
+      "x": 606,
+      "y": 1403
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "M8",
+  "children": [
+   {
+    "name": "M8 - Top (T)",
+    "sections": [
+     {
+      "name": "M8 - Top (T)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M8",
+      "x": 320,
+      "y": 0
+     }
+    ]
+   },
+   {
+    "name": "M8 - Right Upper (RU)",
+    "sections": [
+     {
+      "name": "M8 - Right Upper (RU)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M8",
+      "x": 968,
+      "y": 656
+     }
+    ]
+   },
+   {
+    "name": "M8 - Right Lower (RL)",
+    "sections": [
+     {
+      "name": "M8 - Right Lower (RL)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M8",
+      "x": 968,
+      "y": 1200
+     }
+    ]
+   },
+   {
+    "name": "M8 - Left (L)",
+    "sections": [
+     {
+      "name": "M8 - Left (L)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M8",
+      "x": 20,
+      "y": 441
      }
     ]
    }
@@ -23252,10 +23654,10 @@
   "name": "Choral Chambers Over Dining",
   "children": [
    {
-    "name": "Choral Chambers - dining food budget",
+    "name": "Over dining - food budget",
     "sections": [
      {
-      "name": "Choral Chambers - dining food budget"
+      "name": "Over dining - food budget"
      }
     ],
     "map_locations": [
@@ -23267,10 +23669,10 @@
     ]
    },
    {
-    "name": "Choral Chambers - Mergwin's hidden stash",
+    "name": "Over dining - Mergwin's hidden stash",
     "sections": [
      {
-      "name": "Choral Chambers - Mergwin's hidden stash"
+      "name": "Over dining - Mergwin's hidden stash"
      }
     ],
     "map_locations": [
@@ -23282,10 +23684,10 @@
     ]
    },
    {
-    "name": "Choral Chambers - Great Gourmand's treasury",
+    "name": "Over dining - Great Gourmand's treasury",
     "sections": [
      {
-      "name": "Choral Chambers - Great Gourmand's treasury"
+      "name": "Over dining - Great Gourmand's treasury"
      }
     ],
     "map_locations": [
@@ -23970,10 +24372,10 @@
   "name": "Choral Chambers Below Ventrica",
   "children": [
    {
-    "name": "Choral Chambers - Ventrica Basement worker's wage",
+    "name": "Below Ventrica - worker's wage",
     "sections": [
      {
-      "name": "Choral Chambers - Ventrica Basement worker's wage"
+      "name": "Below Ventrica - worker's wage"
      }
     ],
     "map_locations": [
@@ -23985,10 +24387,10 @@
     ]
    },
    {
-    "name": "Choral Chambers - Ventrica Basement's stolen funds",
+    "name": "Below Ventrica - worker's stolen funds",
     "sections": [
      {
-      "name": "Choral Chambers - Ventrica Basement's stolen funds"
+      "name": "Below Ventrica - worker's stolen funds"
      }
     ],
     "map_locations": [
@@ -24000,10 +24402,10 @@
     ]
    },
    {
-    "name": "Choral Chambers - Ventrica Basement worker's remains",
+    "name": "Below Ventrica - worker's remains",
     "sections": [
      {
-      "name": "Choral Chambers - Ventrica Basement worker's remains"
+      "name": "Below Ventrica - worker's remains"
      }
     ],
     "map_locations": [
@@ -24015,10 +24417,10 @@
     ]
    },
    {
-    "name": "Choral Chambers - Ventrica Basement Window's repairing fees",
+    "name": "Below Ventrica - Window's repairing fees",
     "sections": [
      {
-      "name": "Choral Chambers - Ventrica Basement Window's repairing fees"
+      "name": "Below Ventrica - Window's repairing fees"
      }
     ],
     "map_locations": [
@@ -24030,10 +24432,10 @@
     ]
    },
    {
-    "name": "Choral Chambers - Ventrica Basement Window's cleaning fees",
+    "name": "Below Ventrica - Window's cleaning fees",
     "sections": [
      {
-      "name": "Choral Chambers - Ventrica Basement Window's cleaning fees"
+      "name": "Below Ventrica - Window's cleaning fees"
      }
     ],
     "map_locations": [
@@ -24893,8 +25295,8 @@
     "map_locations": [
      {
       "map": "Cogwork Core Architect's Melody (Act 3)",
-      "x": 467,
-      "y": 415
+      "x": 457,
+      "y": 545
      }
     ]
    },
@@ -24908,7 +25310,7 @@
     "map_locations": [
      {
       "map": "Cogwork Core Architect's Melody (Act 3)",
-      "x": 113,
+      "x": 111,
       "y": 0
      }
     ]
@@ -26692,16 +27094,13 @@
     "sections": [
      {
       "name": "Balm for the Wounded - Spool Fragment"
-     },
-     {
-      "name": "Wish: Balm for the Wounded"
      }
     ],
     "map_locations": [
      {
       "map": "Whiteward Sherma Gauntlet",
-      "x": 3883,
-      "y": 810
+      "x": 1682,
+      "y": 307
      }
     ]
    },
@@ -26715,8 +27114,8 @@
     "map_locations": [
      {
       "map": "Whiteward Sherma Gauntlet",
-      "x": 64,
-      "y": 704
+      "x": 32,
+      "y": 352
      }
     ]
    }
@@ -26930,8 +27329,8 @@
     "map_locations": [
      {
       "map": "Whiteward Long Horizontal",
-      "x": 814,
-      "y": 128
+      "x": 727,
+      "y": 112
      }
     ]
    },
@@ -26946,7 +27345,7 @@
      {
       "map": "Whiteward Long Horizontal",
       "x": 0,
-      "y": 80
+      "y": 76
      }
     ]
    }
@@ -27342,7 +27741,7 @@
      {
       "map": "High Halls Big Shaft",
       "x": 122,
-      "y": 209
+      "y": 76
      }
     ]
    },
@@ -27357,7 +27756,7 @@
      {
       "map": "High Halls Big Shaft",
       "x": 0,
-      "y": 1212
+      "y": 1079
      }
     ]
    },
@@ -27372,7 +27771,7 @@
      {
       "map": "High Halls Big Shaft",
       "x": 95,
-      "y": 1460
+      "y": 1327
      }
     ]
    },
@@ -27387,7 +27786,7 @@
      {
       "map": "High Halls Big Shaft",
       "x": 0,
-      "y": 1434
+      "y": 1301
      }
     ]
    },
@@ -27402,7 +27801,7 @@
      {
       "map": "High Halls Big Shaft",
       "x": 190,
-      "y": 1117
+      "y": 984
      }
     ]
    },
@@ -27417,7 +27816,7 @@
      {
       "map": "High Halls Big Shaft",
       "x": 190,
-      "y": 1434
+      "y": 1301
      }
     ]
    },
@@ -27432,7 +27831,7 @@
      {
       "map": "High Halls Big Shaft",
       "x": 0,
-      "y": 888
+      "y": 755
      }
     ]
    },
@@ -27447,7 +27846,7 @@
      {
       "map": "High Halls Big Shaft",
       "x": 0,
-      "y": 482
+      "y": 349
      }
     ]
    }
@@ -27867,21 +28266,6 @@
     ]
    },
    {
-    "name": "Rosary Bank - Mizello's chest",
-    "sections": [
-     {
-      "name": "Rosary Bank - Mizello's chest"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "High Halls Rosary Bank",
-      "x": 589,
-      "y": 157
-     }
-    ]
-   },
-   {
     "name": "Rosary Bank - Ballador's chest",
     "sections": [
      {
@@ -27908,21 +28292,6 @@
       "map": "High Halls Rosary Bank",
       "x": 579,
       "y": 190
-     }
-    ]
-   },
-   {
-    "name": "Rosary Bank - Vault repair funds",
-    "sections": [
-     {
-      "name": "Rosary Bank - Vault repair funds"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "High Halls Rosary Bank",
-      "x": 579,
-      "y": 136
      }
     ]
    },
@@ -27974,6 +28343,36 @@
       "map": "High Halls Rosary Bank",
       "x": 545,
       "y": 119
+     }
+    ]
+   },
+   {
+    "name": "Rosary Bank - Vault repair funds",
+    "sections": [
+     {
+      "name": "Rosary Bank - Vault repair funds"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "High Halls Rosary Bank",
+      "x": 583,
+      "y": 129
+     }
+    ]
+   },
+   {
+    "name": "Rosary Bank - Mizello's chest",
+    "sections": [
+     {
+      "name": "Rosary Bank - Mizello's chest"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "High Halls Rosary Bank",
+      "x": 590,
+      "y": 153
      }
     ]
    },

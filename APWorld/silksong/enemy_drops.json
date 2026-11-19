@@ -1,5 +1,5 @@
 {
-  "mapper_source": "54492a49c0825cd67a54518c179d39269a8738cc2e7b725f16b538d3bd6ddddd",
+  "mapper_source": "a32c562ab0cd0f58ba38467adfafc504ec9a9ebf224fd9babaad187adf88319e",
   "scenes": {
     "moss-grotto/moss-grotto-center": "tut_01",
     "moss-grotto/moss-grotto-west": "tut_02",
@@ -3991,7 +3991,7 @@
     },
     "e6174eb5-bd2c-47ae-b1a0-fd0ebd4780f5": {
       "name": "Winged Pilgrim 1",
-      "node": "wormways/wormways-shaft#middle-platform-area",
+      "node": "wormways/wormways-shaft#lower-platform-area",
       "drops": "both",
       "reset": "rest",
       "species": "Winged Pilgrim",
@@ -4279,57 +4279,178 @@
     },
     "8dcf1b4e-018c-4eb7-8d6b-9d59b5890932": {
       "name": "Gromling 1",
-      "node": "wormways/wormways-lower-east#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "wormways/wormways-lower-east#left-exit-area",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_07.bundle:4786",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "36267c7d-0c3f-47bf-abd9-8d12d4623629": {
       "name": "Grom 1",
-      "node": "wormways/wormways-lower-east#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "wormways/wormways-lower-east#lower-main-tunnel",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_07.bundle:4876",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "de34188f-7365-4144-8585-78023e19b4dd": {
       "name": "Grom 2",
-      "node": "wormways/wormways-lower-east#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "wormways/wormways-lower-east#lower-main-tunnel",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_07.bundle:4881",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "e43365a1-c4dd-4e90-8444-28f6be6dd7a1": {
       "name": "Grom 3",
-      "node": "wormways/wormways-lower-east#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "wormways/wormways-lower-east#lower-main-tunnel",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_07.bundle:4878",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "c5d8c572-7f6e-4cf8-bd83-615675822247": {
       "name": "Grom 4",
-      "node": "wormways/wormways-lower-east#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "wormways/wormways-lower-east#upper-main-tunnel",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_07.bundle:4879",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "bd9ebc39-3493-4229-bfb8-563eb1844cf8": {
       "name": "Grom 5",
-      "node": "wormways/wormways-lower-east#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "wormways/wormways-lower-east#upper-main-tunnel",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_07.bundle:4880",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "c825d093-0472-4c99-896c-e4f956ffe763": {
       "name": "Grom 6",
-      "node": "wormways/wormways-lower-east#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "wormways/wormways-lower-east#upper-main-tunnel",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_07.bundle:4877",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "a0a12a8a-994e-46fc-a4f2-9496d155493b": {
       "name": "Plasmid 1",
-      "node": "wormways/wormways-lower-east#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "wormways/wormways-lower-east#bud-alcove",
+      "drops": "shell_shards",
+      "reset": "rest",
+      "species": "Plasmid",
+      "native_source": "scenes_scenes_scenes/crawl_07.bundle:4784",
+      "routes": [
+        {
+          "act": 3,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "state:act-3"
+            ]
+          ]
+        }
+      ],
+      "farm": false
     },
     "80092ae1-3f6e-4e90-962a-c772696c7845": {
       "name": "Plasmid 2",
-      "node": "wormways/wormways-lower-east#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "wormways/wormways-lower-east#left-offshoot",
+      "drops": "shell_shards",
+      "reset": "rest",
+      "species": "Plasmid",
+      "native_source": "scenes_scenes_scenes/crawl_07.bundle:4785",
+      "routes": [
+        {
+          "act": 3,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "state:act-3"
+            ]
+          ]
+        }
+      ],
+      "farm": false
     },
     "cd859437-77b3-4697-98ba-e0937c58479f": {
       "name": "Smelt Shoveller 1",
@@ -4819,7 +4940,7 @@
     },
     "ddbd7a41-10df-4b54-9481-d7a6055c4dbf": {
       "name": "Skarrwing 3",
-      "node": "deep-docks/is-this-still-deep-docks-east#upper",
+      "node": "deep-docks/is-this-still-deep-docks-east#ground",
       "drops": "shell_shards",
       "reset": "scene",
       "species": "Skarrwing",
@@ -5100,249 +5221,748 @@
     },
     "45913043-3c03-4cb1-bad1-f9dace265c49": {
       "name": "Lavalug 1",
-      "node": "deep-docks/deep-docks-lower-west-shaft#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-lower-west-shaft#top",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Lavalug",
+      "native_source": "scenes_scenes_scenes/dock_04.bundle:5570",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "b3595ae9-9bc7-4d57-83fe-f68d50258862": {
       "name": "Lavalug 2",
-      "node": "deep-docks/deep-docks-lower-west-shaft#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-lower-west-shaft#middle",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Lavalug",
+      "native_source": "scenes_scenes_scenes/dock_04.bundle:5569",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "7b4ed5dd-a2c2-40ee-ae3b-16bd5f046988": {
       "name": "Flintstone Flyer 1",
-      "node": "deep-docks/deep-docks-lower-west-shaft#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-lower-west-shaft#bottom",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Flintstone Flyer",
+      "native_source": "scenes_scenes_scenes/dock_04.bundle:5388",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "c092a1cb-c6a5-41d3-ba4d-9a5cb9753bcf": {
       "name": "Smelt Shoveller 1",
-      "node": "deep-docks/deep-docks-lower-west-shaft#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-lower-west-shaft#middle",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Smelt Shoveller",
+      "native_source": "scenes_scenes_scenes/dock_04.bundle:5635",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "b96d7304-b1f0-45e8-8fce-fbc0db5a8893": {
       "name": "Lavalug 3",
-      "node": "deep-docks/deep-docks-lower-west-shaft#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-lower-west-shaft#top",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Lavalug",
+      "native_source": "scenes_scenes_scenes/dock_04.bundle:5568",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "30a5d799-8966-46b3-a9f9-0225918f0168": {
       "name": "Flintstone Flyer 2",
-      "node": "deep-docks/deep-docks-lower-west-shaft#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-lower-west-shaft#top",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Flintstone Flyer",
+      "native_source": "scenes_scenes_scenes/dock_04.bundle:5389",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "d49fe4a3-6499-4c5b-a49c-7b2196861c06": {
       "name": "Void Mass 1",
-      "node": "deep-docks/deep-docks-lower-west-shaft#unassigned",
+      "node": "deep-docks/deep-docks-lower-west-shaft#top",
       "drops": "unknown",
       "reset": "unverified"
     },
     "0c461251-f56f-47ae-abb1-64a3645c44eb": {
       "name": "Flintstone Flyer 3",
-      "node": "deep-docks/deep-docks-lower-west-shaft#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-lower-west-shaft#top",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Flintstone Flyer",
+      "native_source": "scenes_scenes_scenes/dock_04.bundle:5389",
+      "routes": [
+        {
+          "act": 3,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "state:act-3"
+            ]
+          ]
+        }
+      ],
+      "farm": false
     },
     "c655f2ae-50e4-4fc9-afda-deff30e0d8cd": {
       "name": "Smelt Shoveller 2",
-      "node": "deep-docks/deep-docks-lower-west-shaft#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-lower-west-shaft#middle",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Smelt Shoveller",
+      "native_source": "scenes_scenes_scenes/dock_04.bundle:5635",
+      "routes": [
+        {
+          "act": 3,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "state:act-3"
+            ]
+          ]
+        }
+      ],
+      "farm": false
     },
     "f2a57662-adce-4618-8b86-a54a74d159ae": {
       "name": "Lavalug 1",
-      "node": "deep-docks/deep-docks-chains-west#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-chains-west#top-left",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Lavalug",
+      "native_source": "scenes_scenes_scenes/dock_02.bundle:17171",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "457272ad-7637-4a53-9dd1-f1e33a66cbe5": {
       "name": "Lavalug 2",
-      "node": "deep-docks/deep-docks-chains-west#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-chains-west#top-left",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Lavalug",
+      "native_source": "scenes_scenes_scenes/dock_02.bundle:17172",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "140a9371-4cde-442d-aa33-179985535b7c": {
       "name": "Lavalug 3",
-      "node": "deep-docks/deep-docks-chains-west#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-chains-west#shard-bundle",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Lavalug",
+      "native_source": "scenes_scenes_scenes/dock_02.bundle:17172",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "623942f6-c0bf-43b5-b5ca-a1b119b6e474": {
       "name": "Flintstone Flyer 1",
-      "node": "deep-docks/deep-docks-chains-west#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-chains-west#top-left",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Flintstone Flyer",
+      "native_source": "scenes_scenes_scenes/dock_02.bundle:16746",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "0feff34b-95a1-47ca-a8d1-edccf790a7cd": {
       "name": "Smokerock Sifter 1",
-      "node": "deep-docks/deep-docks-chains-west#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-chains-west#top-right",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Smokerock Sifter",
+      "native_source": "scenes_scenes_scenes/dock_02.bundle:16721",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": true
     },
     "53cb2e47-50f6-44a4-9476-f20c7203a921": {
       "name": "Flintflame Flyer 1",
-      "node": "deep-docks/deep-docks-chains-west#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-chains-west#top-rosaries",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Flintflame Flyer",
+      "native_source": "scenes_scenes_scenes/dock_02.bundle:16747",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "f927e5ce-0d6c-4217-9ea0-7467138596ad": {
       "name": "Caranid 1",
-      "node": "deep-docks/deep-docks-chains-west#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-chains-west#shard-bundle",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Caranid",
+      "native_source": "scenes_scenes_scenes/dock_02.bundle:16917",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "1cf085bb-4a6b-4d17-8e5d-9e572493df1c": {
       "name": "Vicious Caranid 1",
-      "node": "deep-docks/deep-docks-chains-west#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-chains-west#shard-bundle",
+      "drops": "shell_shards",
+      "reset": "rest",
+      "species": "Vicious Caranid",
+      "native_source": "scenes_scenes_scenes/dock_02.bundle:16916",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "event:mapper/e3836a7a-fb8a-4ee0-a080-f1e550b07168"
+            ]
+          ]
+        }
+      ],
+      "farm": false
     },
     "d21b35d4-b917-4e50-b19a-c74337c5d4fe": {
       "name": "Caranid 2",
-      "node": "deep-docks/deep-docks-chains-west#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-chains-west#shard-bundle",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Caranid",
+      "native_source": "scenes_scenes_scenes/dock_02.bundle:16915",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "db309651-0bb9-471f-8033-a3463f6df66f": {
       "name": "Caranid 3",
-      "node": "deep-docks/deep-docks-chains-west#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-chains-west#shard-bundle",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Caranid",
+      "native_source": "scenes_scenes_scenes/dock_02.bundle:16914",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "b2b08cc8-c00f-4aab-9ea2-a480aeaaa154": {
       "name": "Vicious Caranid 2",
-      "node": "deep-docks/deep-docks-chains-west#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-chains-west#lower-right-exit",
+      "drops": "shell_shards",
+      "reset": "rest",
+      "species": "Vicious Caranid",
+      "native_source": "scenes_scenes_scenes/dock_02.bundle:16918",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "event:mapper/e3836a7a-fb8a-4ee0-a080-f1e550b07168"
+            ]
+          ]
+        }
+      ],
+      "farm": false
     },
     "7decf31e-43fa-43e7-a793-f31e63c2805d": {
       "name": "Smokerock Sifter 2",
-      "node": "deep-docks/deep-docks-chains-west#unassigned",
+      "node": "deep-docks/deep-docks-chains-west#top-rosaries",
       "drops": "unknown",
       "reset": "unverified"
     },
     "3a9d089c-bfcd-4f40-9df1-68a44c5439c9": {
       "name": "Smelt Shoveller 1",
-      "node": "deep-docks/deep-docks-chains-west#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-chains-west#top-left",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Smelt Shoveller",
+      "native_source": "scenes_scenes_scenes/dock_02.bundle:17333",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "445931ac-70b8-4839-82ef-1560e0f9ab15": {
       "name": "Lavalug 4",
-      "node": "deep-docks/deep-docks-chains-west#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-chains-west#top-left",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Lavalug",
+      "native_source": "scenes_scenes_scenes/dock_02.bundle:17170",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "6e4254f6-68a5-418f-af43-4bc20c5e5832": {
       "name": "Lavalug 5",
-      "node": "deep-docks/deep-docks-chains-west#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-chains-west#top-right",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Lavalug",
+      "native_source": "scenes_scenes_scenes/dock_02.bundle:17169",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "df95611a-b067-4bd2-a08a-27938d5aae4f": {
       "name": "Dock Guard Thrower 1",
-      "node": "deep-docks/deep-docks-forebrothers#unassigned",
+      "node": "deep-docks/deep-docks-forebrothers#boss-area",
       "drops": "unknown",
       "reset": "unverified"
     },
     "cc7b0b93-3f28-429b-a94d-49d6e1f10cff": {
       "name": "Flintstone Flyer 1",
-      "node": "deep-docks/deep-docks-forebrothers#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-forebrothers#boss-area",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Flintstone Flyer",
+      "native_source": "scenes_scenes_scenes/dock_09.bundle:5538",
+      "routes": [
+        {
+          "act": 1,
+          "events": [
+            "Combat: Forebrothers Signis & Gron"
+          ],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "c2d6de9c-6561-49c5-88ea-4f1b63316bd6": {
       "name": "Smokerock Sifter 1",
-      "node": "deep-docks/deep-docks-forebrothers#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-forebrothers#boss-area",
+      "drops": "none",
+      "reset": "rest",
+      "species": "Smokerock Sifter",
+      "native_source": "scenes_scenes_scenes/dock_09.bundle:5527",
+      "routes": [
+        {
+          "act": 2,
+          "events": [
+            "Combat: Forebrothers Signis & Gron"
+          ],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "33bbb71a-316b-41d2-96b0-2d3504a9210b": {
       "name": "Flintstone Flyer 2",
-      "node": "deep-docks/deep-docks-forebrothers#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-forebrothers#boss-area",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Flintstone Flyer",
+      "native_source": "scenes_scenes_scenes/dock_09.bundle:5538",
+      "routes": [
+        {
+          "act": 1,
+          "events": [
+            "Combat: Forebrothers Signis & Gron"
+          ],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "5d5b61d7-9b48-4350-b443-2309a9b77a45": {
       "name": "Flintstone Flyer 3",
-      "node": "deep-docks/deep-docks-forebrothers#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-forebrothers#boss-area",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Flintstone Flyer",
+      "native_source": "scenes_scenes_scenes/dock_09.bundle:5280",
+      "routes": [
+        {
+          "act": 1,
+          "events": [
+            "Combat: Forebrothers Signis & Gron"
+          ],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "f6276001-4314-45ec-b5e7-bee903ae6684": {
       "name": "Smelt Shoveller 1",
-      "node": "deep-docks/deep-docks-forebrothers#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-forebrothers#boss-area",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Smelt Shoveller",
+      "native_source": "scenes_scenes_scenes/dock_09.bundle:5306",
+      "routes": [
+        {
+          "act": 1,
+          "events": [
+            "Combat: Forebrothers Signis & Gron"
+          ],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "cf30ef14-2f32-4c5a-ab59-8c71edde9e8b": {
       "name": "Dock Guard Slasher 1",
-      "node": "deep-docks/deep-docks-forebrothers#unassigned",
+      "node": "deep-docks/deep-docks-forebrothers#boss-area",
       "drops": "unknown",
       "reset": "unverified"
     },
     "fbeac637-42db-4fa7-8a0c-0052d18365dc": {
       "name": "Lavalarga 1",
-      "node": "deep-docks/deep-docks-magma-slug-tunnels#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-magma-slug-tunnels#worst-spot-in-the-game",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Lavalarga",
+      "native_source": "scenes_scenes_scenes/dock_11.bundle:26697",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "1ff84304-88c9-4400-86d6-d2c26bcbf1cd": {
       "name": "Lavalarga 2",
-      "node": "deep-docks/deep-docks-magma-slug-tunnels#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-magma-slug-tunnels#right-tunnel-1",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Lavalarga",
+      "native_source": "scenes_scenes_scenes/dock_11.bundle:26701",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "f74665fc-5825-4932-8592-9a873698d868": {
       "name": "Lavalarga 3",
-      "node": "deep-docks/deep-docks-magma-slug-tunnels#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-magma-slug-tunnels#right-tunnel-3",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Lavalarga",
+      "native_source": "scenes_scenes_scenes/dock_11.bundle:26695",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "64928279-30cf-44bd-800f-31726be8a7c4": {
       "name": "Lavalarga 4",
-      "node": "deep-docks/deep-docks-magma-slug-tunnels#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-magma-slug-tunnels#upper-far-left",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Lavalarga",
+      "native_source": "scenes_scenes_scenes/dock_11.bundle:26698",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "2547fb59-b33d-4f06-930a-00786933ec4e": {
       "name": "Lavalug 1",
-      "node": "deep-docks/deep-docks-magma-slug-tunnels#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-magma-slug-tunnels#worst-spot-in-the-game",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Lavalug",
+      "native_source": "scenes_scenes_scenes/dock_11.bundle:26700",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "4a459065-1484-4630-ab82-d6f6466d71ed": {
       "name": "Lavalug 2",
-      "node": "deep-docks/deep-docks-magma-slug-tunnels#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-magma-slug-tunnels#worst-spot-in-the-game",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Lavalug",
+      "native_source": "scenes_scenes_scenes/dock_11.bundle:26696",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "c9183712-7241-44fd-b3bf-34862756feb1": {
       "name": "Lavalarga 5",
-      "node": "deep-docks/deep-docks-magma-slug-tunnels#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-magma-slug-tunnels#right-tunnel-3",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Lavalarga",
+      "native_source": "scenes_scenes_scenes/dock_11.bundle:26695",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "c74dd1d5-d1b3-4d22-8d59-0f84ba736289": {
       "name": "Lavalarga 6",
-      "node": "deep-docks/deep-docks-magma-slug-tunnels#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-magma-slug-tunnels#right-tunnel-3",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Lavalarga",
+      "native_source": "scenes_scenes_scenes/dock_11.bundle:26694",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "8f742f4f-f410-44c0-a6fb-b692c9af8977": {
       "name": "Lavalarga 7",
-      "node": "deep-docks/deep-docks-magma-slug-tunnels#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-magma-slug-tunnels#check-alcove",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Lavalarga",
+      "native_source": "scenes_scenes_scenes/dock_11.bundle:26693",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "5ecb4417-3529-4b9e-8190-db6844691a22": {
       "name": "Lavalarga 8",
-      "node": "deep-docks/deep-docks-magma-slug-tunnels#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "deep-docks/deep-docks-magma-slug-tunnels#worst-spot-in-the-game",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Lavalarga",
+      "native_source": "scenes_scenes_scenes/dock_11.bundle:26692",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "969212cd-e1aa-41ba-8ae0-0cf2ea8168af": {
       "name": "Fertid 1",
@@ -6246,7 +6866,7 @@
     },
     "af04f824-b471-4887-a35c-fa6251dd8b36": {
       "name": "Fertid 1",
-      "node": "far-fields/far-fields-pinstress-attic#thorn-pit-spire-landing",
+      "node": "far-fields/far-fields-pinstress-attic#upper-right-area",
       "drops": "shell_shards",
       "reset": "scene",
       "species": "Fertid",
@@ -6341,7 +6961,7 @@
     },
     "ce30fba4-7337-4562-9626-13ba092240fb": {
       "name": "Fertid 1",
-      "node": "far-fields/far-fields-pinstress-room#lower-left-exit-area",
+      "node": "far-fields/far-fields-pinstress-room#lonely-fertid-hangoff",
       "drops": "shell_shards",
       "reset": "scene",
       "species": "Fertid",
@@ -6418,9 +7038,10 @@
     "170d0f30-f1f9-474f-bb11-051a3e78dc61": {
       "name": "Fertid",
       "node": "far-fields/far-fields-pinstress-mask-shard#left-side-tunnel",
-      "drops": "unknown",
-      "reset": "unverified",
+      "drops": "shell_shards",
+      "reset": "scene",
       "species": "Fertid",
+      "native_source": "scenes_scenes_scenes/bone_east_20.bundle:4656",
       "routes": [
         {
           "act": 1,
@@ -6484,9 +7105,22 @@
     },
     "cba4391c-2aff-4758-ac3f-a34ebf68669f": {
       "name": "Fertid 1",
-      "node": "far-fields/far-fields-deep-docks-backdoor#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "far-fields/far-fields-deep-docks-backdoor#fields-docks-rise",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Fertid",
+      "native_source": "scenes_scenes_scenes/dock_03b.bundle:2778",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "3dcf1409-2b0b-42ac-b336-4ec74524d1c4": {
       "name": "Fertid 1",
@@ -6863,12 +7497,6 @@
       "drops": "unknown",
       "reset": "unverified"
     },
-    "c03f9983-1a90-4b62-9cdd-961eab7b1942": {
-      "name": "servitor ignim",
-      "node": "far-fields/weavenest-cindril#entrance",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
     "5f7e722c-df70-483e-b498-fd83805ce27e": {
       "name": "Weaver Servitor Broken (1) 1",
       "node": "far-fields/weavenest-cindril#unassigned",
@@ -6895,9 +7523,24 @@
     },
     "922ce38e-c71f-4673-ba26-736f144b7095": {
       "name": "Servitor Ignim 2",
-      "node": "far-fields/weavenest-cindril#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "far-fields/weavenest-cindril#entrance",
+      "drops": "shell_shards",
+      "reset": "rest",
+      "species": "Servitor Ignim",
+      "native_source": "scenes_scenes_scenes/bone_east_weavehome.bundle:6866",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "mapper:attack:up"
+            ]
+          ]
+        }
+      ],
+      "farm": false
     },
     "30353fca-a186-416e-a8c8-54cca8506584": {
       "name": "Weaver Servitor Broken (1) 2",
@@ -7529,8 +8172,21 @@
     "0cbfc838-1a68-430b-a7d0-6d183fca1a15": {
       "name": "Skarr Scout 1",
       "node": "hunter-s-march/hunters-march-early-pathway-west#upper-right-platforms",
-      "drops": "unknown",
-      "reset": "unverified"
+      "drops": "both",
+      "reset": "rest",
+      "species": "Skarr Scout",
+      "native_source": "scenes_scenes_scenes/ant_04_left.bundle:7908",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": true
     },
     "3377856c-065f-464d-ad4a-1a3495f93ac3": {
       "name": "Skarr Stalker 2",
@@ -7538,7 +8194,7 @@
       "drops": "both",
       "reset": "rest",
       "species": "Skarr Stalker",
-      "native_source": "scenes_scenes_scenes/ant_04_left.bundle:8004",
+      "native_source": "scenes_scenes_scenes/ant_04_left.bundle:8005",
       "routes": [
         {
           "act": 1,
@@ -7606,12 +8262,27 @@
     "74879516-715e-49a3-90da-b583dab7ecca": {
       "name": "Spear Skarr 2",
       "node": "hunter-s-march/hunters-march-early-pathway-west#upper-left-platforms",
-      "drops": "unknown",
-      "reset": "unverified"
+      "drops": "both",
+      "reset": "one-time",
+      "species": "Spear Skarr",
+      "native_source": "scenes_scenes_scenes/ant_04_left.bundle:7975",
+      "routes": [
+        {
+          "act": 3,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "state:act-3"
+            ]
+          ]
+        }
+      ],
+      "farm": false
     },
     "bfc839a3-ff9d-4659-af96-b3a12ab485f5": {
       "name": "Phacia 1",
-      "node": "shellwood/cling-grip-room#central-level",
+      "node": "shellwood/cling-grip-room#core",
       "drops": "none",
       "reset": "scene",
       "species": "Phacia",
@@ -7649,7 +8320,7 @@
     },
     "9faab46d-8210-4000-8c7d-c158f4deb74d": {
       "name": "Phacia 3",
-      "node": "shellwood/cling-grip-room#central-level",
+      "node": "shellwood/cling-grip-room#lower-right-transition",
       "drops": "none",
       "reset": "scene",
       "species": "Phacia",
@@ -7668,7 +8339,7 @@
     },
     "f2629ae7-8a48-47eb-bcf1-263647a01821": {
       "name": "Gahlia 1",
-      "node": "shellwood/cling-grip-room#central-level",
+      "node": "shellwood/cling-grip-room#core",
       "drops": "none",
       "reset": "scene",
       "species": "Gahlia",
@@ -7687,7 +8358,7 @@
     },
     "a5dd4797-6f2d-49cc-92dc-c084f25a003e": {
       "name": "Gahlia 2",
-      "node": "shellwood/cling-grip-room#central-level",
+      "node": "shellwood/cling-grip-room#core",
       "drops": "none",
       "reset": "scene",
       "species": "Gahlia",
@@ -7706,7 +8377,7 @@
     },
     "320a1ad5-3933-42eb-b101-3d52791da2f2": {
       "name": "Gahlia 3",
-      "node": "shellwood/cling-grip-room#central-level",
+      "node": "shellwood/cling-grip-room#core",
       "drops": "none",
       "reset": "scene",
       "species": "Gahlia",
@@ -7725,7 +8396,7 @@
     },
     "128501e2-b382-425d-94d6-a1e0746e8916": {
       "name": "Gahlia 4",
-      "node": "shellwood/cling-grip-room#central-level",
+      "node": "shellwood/cling-grip-room#core",
       "drops": "none",
       "reset": "scene",
       "species": "Gahlia",
@@ -7955,25 +8626,25 @@
     },
     "e18f12f2-5c00-4a00-b823-c95f4235a77e": {
       "name": "Shellwood Goomba Flyer (3) 1",
-      "node": "shellwood/shellwood-big-room-left#platforms",
+      "node": "shellwood/shellwood-big-room-left#below-pollip",
       "drops": "unknown",
       "reset": "unverified"
     },
     "0928abbf-a497-4ebc-9ca8-8c70cf290fbf": {
       "name": "Shellwood Goomba Flyer 1",
-      "node": "shellwood/shellwood-big-room-left#platforms",
+      "node": "shellwood/shellwood-big-room-left#yop-left-flying-cocoon-goomba",
       "drops": "unknown",
       "reset": "unverified"
     },
     "12f4f2ee-b19f-49e1-a707-1a86f206ef50": {
       "name": "Control 1",
-      "node": "shellwood/shellwood-big-room-left#platforms",
+      "node": "shellwood/shellwood-big-room-left#wood-wasp-nest",
       "drops": "unknown",
       "reset": "unverified"
     },
     "5b3cf847-74b2-4c4d-a43a-ba0268968066": {
       "name": "Wood Wasp 1",
-      "node": "shellwood/shellwood-big-room-left#platforms",
+      "node": "shellwood/shellwood-big-room-left#wood-wasp-nest",
       "drops": "none",
       "reset": "scene",
       "species": "Wood Wasp",
@@ -7992,13 +8663,26 @@
     },
     "a820da33-b1c8-44c2-9689-804c3a5ea70f": {
       "name": "Wood Wasp 2",
-      "node": "shellwood/shellwood-big-room-left#platforms",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "shellwood/shellwood-big-room-left#wood-wasp-nest",
+      "drops": "none",
+      "reset": "one-time",
+      "species": "Wood Wasp",
+      "native_source": "scenes_scenes_scenes/shellwood_02.bundle:9811",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "7450d277-d480-4712-95bd-d3a87f48e55f": {
       "name": "Wood Wasp 3",
-      "node": "shellwood/shellwood-big-room-left#platforms",
+      "node": "shellwood/shellwood-big-room-left#wood-wasp-nest",
       "drops": "none",
       "reset": "scene",
       "species": "Wood Wasp",
@@ -8017,7 +8701,7 @@
     },
     "271e2180-cc23-4714-bb02-d21961c7dded": {
       "name": "Wood Wasp 4",
-      "node": "shellwood/shellwood-big-room-left#platforms",
+      "node": "shellwood/shellwood-big-room-left#pollip",
       "drops": "none",
       "reset": "scene",
       "species": "Wood Wasp",
@@ -8036,7 +8720,7 @@
     },
     "9207bde0-09e6-40ec-a6ae-1fa5aecd5530": {
       "name": "Wood Wasp 5",
-      "node": "shellwood/shellwood-big-room-left#platforms",
+      "node": "shellwood/shellwood-big-room-left#pollip",
       "drops": "none",
       "reset": "scene",
       "species": "Wood Wasp",
@@ -8099,7 +8783,7 @@
     },
     "71c4b4d7-119b-4447-935f-26a8a97426f1": {
       "name": "Splinter 1",
-      "node": "shellwood/shellwood-big-room-left#platforms",
+      "node": "shellwood/shellwood-big-room-left#twig-platform",
       "drops": "shell_shards",
       "reset": "rest",
       "species": "Splinter",
@@ -8118,7 +8802,7 @@
     },
     "2b39f6ba-8a0e-4d82-8143-3cc37c68ee8d": {
       "name": "Splinterhorn 1",
-      "node": "shellwood/shellwood-big-room-left#platforms",
+      "node": "shellwood/shellwood-big-room-left#other-twig-platform",
       "drops": "shell_shards",
       "reset": "rest",
       "species": "Splinterhorn",
@@ -8137,19 +8821,19 @@
     },
     "cb2625c1-f1af-48b7-a7ab-57b1816c4921": {
       "name": "Void Mass 1",
-      "node": "shellwood/shellwood-big-room-left#platforms",
+      "node": "shellwood/shellwood-big-room-left#yop-left-flying-cocoon-goomba",
       "drops": "unknown",
       "reset": "unverified"
     },
     "cc9308c9-3708-4aad-ac59-ce0d11cb07c2": {
       "name": "Shellwood Gnat 1",
-      "node": "shellwood/shellwood-big-room-left#ground-centre",
+      "node": "shellwood/shellwood-big-room-left#yop-left-flying-cocoon-goomba",
       "drops": "unknown",
       "reset": "unverified"
     },
     "f1b34fb1-70c4-4fad-8364-ffbcf0d01e47": {
       "name": "Shellwood Gnat 2",
-      "node": "shellwood/shellwood-big-room-left#ground-centre",
+      "node": "shellwood/shellwood-big-room-left#below-pollip",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -8167,7 +8851,7 @@
     },
     "2844cb83-b1d1-4c1d-af10-899294f965d1": {
       "name": "Wood Wasp 6",
-      "node": "shellwood/shellwood-big-room-left#platforms",
+      "node": "shellwood/shellwood-big-room-left#wood-wasp-nest",
       "drops": "none",
       "reset": "scene",
       "species": "Wood Wasp",
@@ -8186,7 +8870,7 @@
     },
     "94c52323-ff2c-4e46-8db8-3146d979f118": {
       "name": "Wood Wasp 7",
-      "node": "shellwood/shellwood-big-room-left#platforms",
+      "node": "shellwood/shellwood-big-room-left#wood-wasp-nest",
       "drops": "none",
       "reset": "scene",
       "species": "Wood Wasp",
@@ -8808,31 +9492,76 @@
     },
     "9f081233-2bb3-4baa-9867-cb8a38949628": {
       "name": "Control 1",
-      "node": "shellwood/shellwood-right-side-big-room#right-platforms",
+      "node": "shellwood/shellwood-right-side-big-room#nested-door",
       "drops": "unknown",
       "reset": "unverified"
     },
     "3119c1c3-9819-4c4d-9f5e-374d45fcb0ea": {
       "name": "Wood Wasp 1",
-      "node": "shellwood/shellwood-right-side-big-room#right-platforms",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "shellwood/shellwood-right-side-big-room#nested-door",
+      "drops": "none",
+      "reset": "one-time",
+      "species": "Wood Wasp",
+      "native_source": "scenes_scenes_scenes/shellwood_01.bundle:11027",
+      "routes": [
+        {
+          "act": 1,
+          "events": [
+            "Room Event: event:mapper/73f29fa5-ad19-466b-a0c5-55396e3644c6"
+          ],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "0e48ce7d-6eb4-4185-8b18-9c80a614cf30": {
       "name": "Wood Wasp 2",
-      "node": "shellwood/shellwood-right-side-big-room#right-platforms",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "shellwood/shellwood-right-side-big-room#nested-door",
+      "drops": "none",
+      "reset": "one-time",
+      "species": "Wood Wasp",
+      "native_source": "scenes_scenes_scenes/shellwood_01.bundle:11029",
+      "routes": [
+        {
+          "act": 1,
+          "events": [
+            "Room Event: event:mapper/73f29fa5-ad19-466b-a0c5-55396e3644c6"
+          ],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "a3c78b22-c651-410b-a2f2-d20dc05d5327": {
       "name": "Wood Wasp 3",
-      "node": "shellwood/shellwood-right-side-big-room#right-platforms",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "shellwood/shellwood-right-side-big-room#nested-door",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Wood Wasp",
+      "native_source": "scenes_scenes_scenes/shellwood_01.bundle:11026",
+      "routes": [
+        {
+          "act": 1,
+          "events": [
+            "Room Event: event:mapper/73f29fa5-ad19-466b-a0c5-55396e3644c6"
+          ],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "2501e4e3-c2e6-42d7-bad0-758c75790c93": {
       "name": "Shellwood Goomba Flyer (2) 1",
-      "node": "shellwood/shellwood-right-side-big-room#central-platforms",
+      "node": "shellwood/shellwood-right-side-big-room#next-to-below-pollip",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -8844,13 +9573,13 @@
     },
     "f87f75d3-bc86-4418-b69e-45409d313103": {
       "name": "Shellwood Goomba 1",
-      "node": "shellwood/shellwood-right-side-big-room#ground-level-left",
+      "node": "shellwood/shellwood-right-side-big-room#goomba-platform",
       "drops": "unknown",
       "reset": "unverified"
     },
     "c83cca8e-8cd8-4636-b768-33783d86a71c": {
       "name": "Pond Skipper 1",
-      "node": "shellwood/shellwood-right-side-big-room#ground-level-left",
+      "node": "shellwood/shellwood-right-side-big-room#left-pond-platform",
       "drops": "none",
       "reset": "scene",
       "species": "Pond Skipper",
@@ -8869,7 +9598,7 @@
     },
     "03bd23db-dee7-437e-9fbc-b525201cb163": {
       "name": "Pond Skipper 2",
-      "node": "shellwood/shellwood-right-side-big-room#ground-level-left",
+      "node": "shellwood/shellwood-right-side-big-room#right-pond-platform",
       "drops": "none",
       "reset": "scene",
       "species": "Pond Skipper",
@@ -8888,7 +9617,7 @@
     },
     "faa4d835-9262-48e8-baa1-90ea3bccaffc": {
       "name": "Shellwood Goomba (2) 1",
-      "node": "shellwood/shellwood-right-side-big-room#ground-level-left",
+      "node": "shellwood/shellwood-right-side-big-room#top-goomba-platform",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -8913,31 +9642,74 @@
     },
     "63c4781b-7fac-4c7e-8a0d-36ff9afdea7c": {
       "name": "Wood Wasp 4",
-      "node": "shellwood/shellwood-right-side-big-room#right-platforms",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "shellwood/shellwood-right-side-big-room#pollip",
+      "drops": "none",
+      "reset": "one-time",
+      "species": "Wood Wasp",
+      "native_source": "scenes_scenes_scenes/shellwood_01.bundle:11029",
+      "routes": [
+        {
+          "act": 1,
+          "events": [
+            "Room Event: event:mapper/73f29fa5-ad19-466b-a0c5-55396e3644c6"
+          ],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "07b403ea-e67f-40ea-ab71-83ee4c6087bc": {
       "name": "Wood Wasp 5",
-      "node": "shellwood/shellwood-right-side-big-room#right-platforms",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "shellwood/shellwood-right-side-big-room#pollip",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Wood Wasp",
+      "native_source": "scenes_scenes_scenes/shellwood_01.bundle:11026",
+      "routes": [
+        {
+          "act": 1,
+          "events": [
+            "Room Event: event:mapper/73f29fa5-ad19-466b-a0c5-55396e3644c6"
+          ],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "b8807d16-729c-4b8c-9f3f-e40a49a4c9da": {
       "name": "Shellwood Goomba Flyer 1",
-      "node": "shellwood/shellwood-right-side-big-room#right-platforms",
+      "node": "shellwood/shellwood-right-side-big-room#central-flying-goomba-platform",
       "drops": "unknown",
       "reset": "unverified"
     },
     "fdae2d06-cb73-4800-95cf-a55a94bbaec2": {
       "name": "Pondcatcher 1",
-      "node": "shellwood/shellwood-right-side-big-room#ground-level-left",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "shellwood/shellwood-right-side-big-room#left-pond-platform",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Pondcatcher",
+      "native_source": "scenes_scenes_scenes/shellwood_01.bundle:11211",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": true
     },
     "554a5ce8-b66d-49e2-a693-2c78f66c3cf1": {
       "name": "Shellwood Goomba (6) 1",
-      "node": "shellwood/shellwood-right-side-big-room#right-platforms",
+      "node": "shellwood/shellwood-right-side-big-room#shell-platform",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -8967,63 +9739,93 @@
     },
     "5daedbbf-db57-4a66-ab53-d40a6bb61e3e": {
       "name": "Shellwood Goomba Flyer (4) 1",
-      "node": "shellwood/shellwood-right-side-big-room#right-platforms",
+      "node": "shellwood/shellwood-right-side-big-room#below-below-pollip",
       "drops": "unknown",
       "reset": "unverified"
     },
     "dfd839a8-c394-43fd-ad4e-c8f83bf91966": {
       "name": "Shellwood Gnat 1",
-      "node": "shellwood/shellwood-right-side-big-room#ground-level-left",
+      "node": "shellwood/shellwood-right-side-big-room#goomba-platform",
       "drops": "unknown",
       "reset": "unverified"
     },
     "b5cba00a-412b-4836-b7db-af5e45d315ee": {
       "name": "Shellwood Gnat 2",
-      "node": "shellwood/shellwood-right-side-big-room#ground-level-left",
+      "node": "shellwood/shellwood-right-side-big-room#shell-platform",
       "drops": "unknown",
       "reset": "unverified"
     },
     "a142dddb-8083-4530-bb9b-24e1d9031d7d": {
       "name": "Shellwood Gnat 3",
-      "node": "shellwood/shellwood-right-side-big-room#ground-level-left",
+      "node": "shellwood/shellwood-right-side-big-room#top-goomba-platform",
       "drops": "unknown",
       "reset": "unverified"
     },
     "1d22d323-9afd-4c92-a2d8-0f1e7fbec8c8": {
       "name": "Shellwood Gnat 4",
-      "node": "shellwood/shellwood-right-side-big-room#ground-level-left",
+      "node": "shellwood/shellwood-right-side-big-room#central-flying-goomba-platform",
       "drops": "unknown",
       "reset": "unverified"
     },
     "6c3d1cc7-f1eb-41e1-8514-4183ec39c6a1": {
       "name": "Shellwood Gnat 5",
-      "node": "shellwood/shellwood-right-side-big-room#ground-level-left",
+      "node": "shellwood/shellwood-right-side-big-room#below-below-pollip",
       "drops": "unknown",
       "reset": "unverified"
     },
     "1b0f994f-82ff-458e-bfe1-7ced94694c0d": {
       "name": "Shellwood Gnat 6",
-      "node": "shellwood/shellwood-right-side-big-room#ground-level-left",
+      "node": "shellwood/shellwood-right-side-big-room#next-to-below-pollip",
       "drops": "unknown",
       "reset": "unverified"
     },
     "2b97b720-a4c2-4456-955b-5a3b8a662ae8": {
       "name": "Shellwood Gnat 7",
-      "node": "shellwood/shellwood-right-side-big-room#ground-level-left",
+      "node": "shellwood/shellwood-right-side-big-room#central-platforms",
       "drops": "unknown",
       "reset": "unverified"
     },
     "2fab4211-e2c9-4846-9765-e7ea3a28d108": {
       "name": "Wood Wasp 6",
-      "node": "shellwood/shellwood-right-side-big-room#right-platforms",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "shellwood/shellwood-right-side-big-room#nested-door",
+      "drops": "none",
+      "reset": "one-time",
+      "species": "Wood Wasp",
+      "native_source": "scenes_scenes_scenes/shellwood_01.bundle:11027",
+      "routes": [
+        {
+          "act": 1,
+          "events": [
+            "Room Event: event:mapper/73f29fa5-ad19-466b-a0c5-55396e3644c6"
+          ],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "bf86c130-992e-45cb-a87f-6a534fdae6d5": {
       "name": "Wood Wasp 7",
-      "node": "shellwood/shellwood-right-side-big-room#right-platforms",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "shellwood/shellwood-right-side-big-room#nested-door",
+      "drops": "none",
+      "reset": "one-time",
+      "species": "Wood Wasp",
+      "native_source": "scenes_scenes_scenes/shellwood_01.bundle:11027",
+      "routes": [
+        {
+          "act": 1,
+          "events": [
+            "Room Event: event:mapper/73f29fa5-ad19-466b-a0c5-55396e3644c6"
+          ],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "aae9e71c-6381-44e2-9f2d-40c68132820f": {
       "name": "Shellwood Gnat 8",
@@ -13969,37 +14771,89 @@
     },
     "635c63ea-8559-47bc-a904-718018ddf265": {
       "name": "Phacia 1",
-      "node": "grand-gate/entrance-to-nyleth#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "grand-gate/entrance-to-nyleth#vine-hell-left",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Phacia",
+      "native_source": "scenes_scenes_scenes/under_27.bundle:11373",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "ab46a1e2-b668-4b33-943b-2ab3082d00a2": {
       "name": "Phacia 2",
-      "node": "grand-gate/entrance-to-nyleth#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "grand-gate/entrance-to-nyleth#entrance-lower",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Phacia",
+      "native_source": "scenes_scenes_scenes/under_27.bundle:11372",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "969e693d-cf6e-4ba4-9acc-708b132111e5": {
       "name": "Phacia 3",
-      "node": "grand-gate/entrance-to-nyleth#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "grand-gate/entrance-to-nyleth#vine-hell-left",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Phacia",
+      "native_source": "scenes_scenes_scenes/under_27.bundle:11371",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "1611c74a-b53e-4788-b29b-fd82ad2497fd": {
       "name": "Phacia 4",
-      "node": "grand-gate/entrance-to-nyleth#unassigned",
+      "node": "grand-gate/entrance-to-nyleth#vine-hell-right",
       "drops": "unknown",
       "reset": "unverified"
     },
     "e9fa190a-5ee2-4d11-b87f-296283941785": {
       "name": "Pollenica 1",
-      "node": "grand-gate/entrance-to-nyleth#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
+      "node": "grand-gate/entrance-to-nyleth#vine-hell-left",
+      "drops": "none",
+      "reset": "rest",
+      "species": "Pollenica",
+      "native_source": "scenes_scenes_scenes/under_27.bundle:11213",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
     },
     "66e8b255-13f6-4607-9adc-d36ef960a571": {
       "name": "Void Mass 1",
-      "node": "grand-gate/entrance-to-nyleth#unassigned",
+      "node": "grand-gate/entrance-to-nyleth#exit",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -14625,8 +15479,8 @@
       "node": "sinner-s-road/sinner-s-road-vertical-hall-east#upper",
       "drops": "both",
       "reset": "scene",
-      "native_source": "scenes_scenes_scenes/dust_06.bundle:14295",
       "species": "Roachkeeper",
+      "native_source": "scenes_scenes_scenes/dust_06.bundle:14295",
       "routes": [
         {
           "act": 1,
@@ -14640,7 +15494,7 @@
             ],
             [
               "mapper:cling-grip-direction:both",
-              "macro:progressive-swift-step-full",
+              "mapper:dash-direction:left",
               "mapper:attack:up"
             ],
             [
@@ -16220,8 +17074,23 @@
     "b1976ba1-f073-45ab-bffb-eff11f2897f1": {
       "name": "Choristor 2",
       "node": "choral-chambers/grand-bellway-shaft#bottom-right",
-      "drops": "unknown",
-      "reset": "unverified"
+      "drops": "both",
+      "reset": "rest",
+      "species": "Choristor",
+      "native_source": "scenes_scenes_scenes/song_20.bundle:10921",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "event:mapper/f0e546ed-9791-4077-bcee-2bb58e51fe49"
+            ]
+          ]
+        }
+      ],
+      "farm": true
     },
     "bae8de2d-3bff-4b62-8395-f41d398d6b2f": {
       "name": "Choristor 3",
@@ -16238,8 +17107,23 @@
     "feb8c6d6-cd91-480b-a4fc-60ce928f63be": {
       "name": "Envoy 2",
       "node": "choral-chambers/grand-bellway-shaft#bottom-right",
-      "drops": "unknown",
-      "reset": "unverified"
+      "drops": "both",
+      "reset": "rest",
+      "species": "Envoy",
+      "native_source": "scenes_scenes_scenes/song_20.bundle:10928",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "event:mapper/f0e546ed-9791-4077-bcee-2bb58e51fe49"
+            ]
+          ]
+        }
+      ],
+      "farm": true
     },
     "ece3a402-ff4b-4b44-a6ef-fced7322219f": {
       "name": "Reed 1",
@@ -17320,8 +18204,21 @@
     "40a6c68e-8a38-46d3-8197-d95f125c42a8": {
       "name": "Snitchfly 1",
       "node": "high-halls/high-halls-rosary-bank#vault",
-      "drops": "unknown",
-      "reset": "unverified"
+      "drops": "both",
+      "reset": "rest",
+      "species": "Snitchfly",
+      "native_source": "scenes_scenes_scenes/hang_06_bank.bundle:9864",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": true
     },
     "eaff27aa-3a85-4202-ac0c-e23e40d02e83": {
       "name": "Drapefly 1",
@@ -24394,8 +25291,53 @@
     "1f09526a-6ae0-456b-8f5f-881ba171901d": {
       "name": "Barnak 1",
       "node": "putrified-ducts/putrified-ducts-tall-room#middle-platform",
-      "drops": "unknown",
-      "reset": "unverified"
+      "drops": "none",
+      "reset": "rest",
+      "species": "Barnak",
+      "native_source": "scenes_scenes_scenes/aqueduct_02.bundle:6262",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "mapper:enemy-type-pogo:Swamp Mosquito Skinny:hard"
+            ],
+            [
+              "item:silk-soar"
+            ],
+            [
+              "item:faydown-cloak"
+            ],
+            [
+              "mapper:cling-grip-direction:right",
+              "mapper:ledge-grab-direction:left"
+            ],
+            [
+              "mapper:cling-grip-direction:right",
+              "mapper:beast-crest-needle-strike:easy"
+            ],
+            [
+              "mapper:cling-grip-direction:right",
+              "mapper:shaman-crest-pogo:easy"
+            ],
+            [
+              "mapper:cling-grip-direction:right",
+              "mapper:cling-grip-direction:left"
+            ],
+            [
+              "mapper:cling-grip-direction:right",
+              "mapper:plasmium-phial-stall:easy"
+            ],
+            [
+              "mapper:cling-grip-direction:right",
+              "mapper:voltvessels-stall:hard"
+            ]
+          ]
+        }
+      ],
+      "farm": false
     },
     "8f043390-da3b-469c-84d1-a4c62be5c2d7": {
       "name": "Barnak 2",
@@ -24432,11 +25374,6 @@
             [
               "mapper:cling-grip-direction:right",
               "mapper:beast-crest-needle-strike:easy"
-            ],
-            [
-              "mapper:cling-grip-direction:right",
-              "mapper:heal-stall:easy",
-              "mapper:beast-crest-pogo:easy"
             ],
             [
               "mapper:cling-grip-direction:right",
@@ -24961,62 +25898,382 @@
     "a7243cb0-ce73-443b-b2da-fb58016e8fcc": {
       "name": "Skullwing 3",
       "node": "the-abyss/abyss-escape#start",
-      "drops": "unknown",
-      "reset": "unverified"
+      "drops": "none",
+      "reset": "scene",
+      "species": "Skullwing",
+      "native_source": "scenes_scenes_scenes/abyss_09.bundle:47491",
+      "routes": [
+        {
+          "act": 3,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "item:silk-soar",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "item:faydown-cloak",
+              "mapper:cling-grip-direction:left",
+              "mapper:clawline:left:1",
+              "mapper:sharpdart:1",
+              "mapper:shaman-crest-pogo:hard",
+              "mapper:proficient-movement:none",
+              "macro:spike-pogo"
+            ],
+            [
+              "item:silk-soar",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "mapper:clawline:both:1",
+              "mapper:cling-grip-direction:both",
+              "item:faydown-cloak"
+            ]
+          ]
+        }
+      ],
+      "farm": false
     },
     "6264852b-3c39-4abb-bae0-8b4c1bfced9b": {
       "name": "Skullwing 4",
       "node": "the-abyss/abyss-escape#start",
-      "drops": "unknown",
-      "reset": "unverified"
+      "drops": "none",
+      "reset": "scene",
+      "species": "Skullwing",
+      "native_source": "scenes_scenes_scenes/abyss_09.bundle:47492",
+      "routes": [
+        {
+          "act": 3,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "item:silk-soar",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "item:faydown-cloak",
+              "mapper:cling-grip-direction:left",
+              "mapper:clawline:left:1",
+              "mapper:sharpdart:1",
+              "mapper:shaman-crest-pogo:hard",
+              "mapper:proficient-movement:none",
+              "macro:spike-pogo"
+            ],
+            [
+              "item:silk-soar",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "mapper:clawline:both:1",
+              "mapper:cling-grip-direction:both",
+              "item:faydown-cloak"
+            ]
+          ]
+        }
+      ],
+      "farm": false
     },
     "20b097fe-c8bb-40db-9280-64c534e5d414": {
       "name": "Skullwing 5",
       "node": "the-abyss/abyss-escape#start",
-      "drops": "unknown",
-      "reset": "unverified"
+      "drops": "none",
+      "reset": "scene",
+      "species": "Skullwing",
+      "native_source": "scenes_scenes_scenes/abyss_09.bundle:47488",
+      "routes": [
+        {
+          "act": 3,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "item:silk-soar",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "item:faydown-cloak",
+              "mapper:cling-grip-direction:left",
+              "mapper:clawline:left:1",
+              "mapper:sharpdart:1",
+              "mapper:shaman-crest-pogo:hard",
+              "mapper:proficient-movement:none",
+              "macro:spike-pogo"
+            ],
+            [
+              "item:silk-soar",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "mapper:clawline:both:1",
+              "mapper:cling-grip-direction:both",
+              "item:faydown-cloak"
+            ]
+          ]
+        }
+      ],
+      "farm": false
     },
     "5883bd0e-c3a9-441c-b219-5e6e9fad8cee": {
       "name": "Skullwing 6",
       "node": "the-abyss/abyss-escape#start",
-      "drops": "unknown",
-      "reset": "unverified"
+      "drops": "none",
+      "reset": "scene",
+      "species": "Skullwing",
+      "native_source": "scenes_scenes_scenes/abyss_09.bundle:47494",
+      "routes": [
+        {
+          "act": 3,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "item:silk-soar",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "item:faydown-cloak",
+              "mapper:cling-grip-direction:left",
+              "mapper:clawline:left:1",
+              "mapper:sharpdart:1",
+              "mapper:shaman-crest-pogo:hard",
+              "mapper:proficient-movement:none",
+              "macro:spike-pogo"
+            ],
+            [
+              "item:silk-soar",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "mapper:clawline:both:1",
+              "mapper:cling-grip-direction:both",
+              "item:faydown-cloak"
+            ]
+          ]
+        }
+      ],
+      "farm": false
     },
     "ab5687ae-cc02-43d9-9845-1527bed0a2f5": {
       "name": "Skullwing 7",
       "node": "the-abyss/abyss-escape#start",
-      "drops": "unknown",
-      "reset": "unverified"
+      "drops": "none",
+      "reset": "scene",
+      "species": "Skullwing",
+      "native_source": "scenes_scenes_scenes/abyss_09.bundle:47493",
+      "routes": [
+        {
+          "act": 3,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "item:silk-soar",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "item:faydown-cloak",
+              "mapper:cling-grip-direction:left",
+              "mapper:clawline:left:1",
+              "mapper:sharpdart:1",
+              "mapper:shaman-crest-pogo:hard",
+              "mapper:proficient-movement:none",
+              "macro:spike-pogo"
+            ],
+            [
+              "item:silk-soar",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "mapper:clawline:both:1",
+              "mapper:cling-grip-direction:both",
+              "item:faydown-cloak"
+            ]
+          ]
+        }
+      ],
+      "farm": false
     },
     "099a70b8-bd56-41c2-a7ac-9f6fb8bdd254": {
       "name": "Skullwing 8",
       "node": "the-abyss/abyss-escape#start",
-      "drops": "unknown",
-      "reset": "unverified"
+      "drops": "none",
+      "reset": "scene",
+      "species": "Skullwing",
+      "native_source": "scenes_scenes_scenes/abyss_09.bundle:47496",
+      "routes": [
+        {
+          "act": 3,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "item:silk-soar",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "item:faydown-cloak",
+              "mapper:cling-grip-direction:left",
+              "mapper:clawline:left:1",
+              "mapper:sharpdart:1",
+              "mapper:shaman-crest-pogo:hard",
+              "mapper:proficient-movement:none",
+              "macro:spike-pogo"
+            ],
+            [
+              "item:silk-soar",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "mapper:clawline:both:1",
+              "mapper:cling-grip-direction:both",
+              "item:faydown-cloak"
+            ]
+          ]
+        }
+      ],
+      "farm": false
     },
     "fabfa1ac-f01c-43f7-82fa-86434acf51f4": {
       "name": "Skullwing 9",
       "node": "the-abyss/abyss-escape#start",
-      "drops": "unknown",
-      "reset": "unverified"
+      "drops": "none",
+      "reset": "scene",
+      "species": "Skullwing",
+      "native_source": "scenes_scenes_scenes/abyss_09.bundle:47495",
+      "routes": [
+        {
+          "act": 3,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "item:silk-soar",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "item:faydown-cloak",
+              "mapper:cling-grip-direction:left",
+              "mapper:clawline:left:1",
+              "mapper:sharpdart:1",
+              "mapper:shaman-crest-pogo:hard",
+              "mapper:proficient-movement:none",
+              "macro:spike-pogo"
+            ],
+            [
+              "item:silk-soar",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "mapper:clawline:both:1",
+              "mapper:cling-grip-direction:both",
+              "item:faydown-cloak"
+            ]
+          ]
+        }
+      ],
+      "farm": false
     },
     "37761261-e10b-4734-8f0e-ba7561aba612": {
       "name": "Skullwing 10",
       "node": "the-abyss/abyss-escape#start",
-      "drops": "unknown",
-      "reset": "unverified"
+      "drops": "none",
+      "reset": "scene",
+      "species": "Skullwing",
+      "native_source": "scenes_scenes_scenes/abyss_09.bundle:47498",
+      "routes": [
+        {
+          "act": 3,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "item:silk-soar",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "item:faydown-cloak",
+              "mapper:cling-grip-direction:left",
+              "mapper:clawline:left:1",
+              "mapper:sharpdart:1",
+              "mapper:shaman-crest-pogo:hard",
+              "mapper:proficient-movement:none",
+              "macro:spike-pogo"
+            ],
+            [
+              "item:silk-soar",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "mapper:clawline:both:1",
+              "mapper:cling-grip-direction:both",
+              "item:faydown-cloak"
+            ]
+          ]
+        }
+      ],
+      "farm": false
     },
     "6142ddb8-1edb-4ac9-bfb6-843c39bf0013": {
       "name": "Skullwing 11",
       "node": "the-abyss/abyss-escape#start",
-      "drops": "unknown",
-      "reset": "unverified"
+      "drops": "none",
+      "reset": "scene",
+      "species": "Skullwing",
+      "native_source": "scenes_scenes_scenes/abyss_09.bundle:47499",
+      "routes": [
+        {
+          "act": 3,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "item:silk-soar",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "item:faydown-cloak",
+              "mapper:cling-grip-direction:left",
+              "mapper:clawline:left:1",
+              "mapper:sharpdart:1",
+              "mapper:shaman-crest-pogo:hard",
+              "mapper:proficient-movement:none",
+              "macro:spike-pogo"
+            ],
+            [
+              "item:silk-soar",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "mapper:clawline:both:1",
+              "mapper:cling-grip-direction:both",
+              "item:faydown-cloak"
+            ]
+          ]
+        }
+      ],
+      "farm": false
     },
     "e846e297-3330-4aca-8ae6-5ab420264afa": {
       "name": "Skullwing 12",
       "node": "the-abyss/abyss-escape#start",
-      "drops": "unknown",
-      "reset": "unverified"
+      "drops": "none",
+      "reset": "scene",
+      "species": "Skullwing",
+      "native_source": "scenes_scenes_scenes/abyss_09.bundle:47497",
+      "routes": [
+        {
+          "act": 3,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "item:silk-soar",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "item:faydown-cloak",
+              "mapper:cling-grip-direction:left",
+              "mapper:clawline:left:1",
+              "mapper:sharpdart:1",
+              "mapper:shaman-crest-pogo:hard",
+              "mapper:proficient-movement:none",
+              "macro:spike-pogo"
+            ],
+            [
+              "item:silk-soar",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "mapper:clawline:both:1",
+              "mapper:cling-grip-direction:both",
+              "item:faydown-cloak"
+            ]
+          ]
+        }
+      ],
+      "farm": false
     },
     "71bcd0db-61ab-452a-9800-3cc57358162e": {
       "name": "Shadow Creeper 1",
@@ -25179,106 +26436,6 @@
       "node": "the-abyss/weavenest-absolom#farsight",
       "drops": "unknown",
       "reset": "unverified"
-    },
-    "8d028d01-3e02-4240-a295-e70985331e83": {
-      "drops": "none",
-      "reset": "unknown",
-      "name": "plasmid east",
-      "node": "wormways/wormways-lower-east#bud-alcove",
-      "species": "Plasmid",
-      "routes": [
-        {
-          "act": 3,
-          "events": [],
-          "souls": [],
-          "dnf": [
-            [
-              "state:act-3"
-            ]
-          ]
-        }
-      ],
-      "farm": false
-    },
-    "e9a8d5b4-990e-4161-85d7-8ca118d2d0b5": {
-      "drops": "none",
-      "reset": "unknown",
-      "name": "plasmid upper",
-      "node": "wormways/wormways-lower-west#upper-tunnels",
-      "species": "Plasmid",
-      "routes": [
-        {
-          "act": 3,
-          "events": [],
-          "souls": [],
-          "dnf": [
-            [
-              "state:act-3"
-            ]
-          ]
-        }
-      ],
-      "farm": false
-    },
-    "b28d641c-b311-4d5f-b80a-f17abab9342d": {
-      "drops": "none",
-      "reset": "unknown",
-      "name": "plasmid lower",
-      "node": "wormways/wormways-lower-west#lower-tunnels",
-      "species": "Plasmid",
-      "routes": [
-        {
-          "act": 3,
-          "events": [],
-          "souls": [],
-          "dnf": [
-            [
-              "state:act-3"
-            ]
-          ]
-        }
-      ],
-      "farm": false
-    },
-    "85a3481e-0e8f-42d7-b7c1-ccdfdd5a16f8": {
-      "drops": "none",
-      "reset": "unknown",
-      "name": "plasmid east",
-      "node": "wormways/wormways-lower-west#right-exit-basement",
-      "species": "Plasmid",
-      "routes": [
-        {
-          "act": 3,
-          "events": [],
-          "souls": [],
-          "dnf": [
-            [
-              "state:act-3"
-            ]
-          ]
-        }
-      ],
-      "farm": false
-    },
-    "a91200ad-3b54-4994-9fb1-8503f086980b": {
-      "drops": "none",
-      "reset": "unknown",
-      "name": "plasmid",
-      "node": "wormways/wormways-weavenest#room",
-      "species": "Plasmid",
-      "routes": [
-        {
-          "act": 3,
-          "events": [],
-          "souls": [],
-          "dnf": [
-            [
-              "state:act-3"
-            ]
-          ]
-        }
-      ],
-      "farm": false
     },
     "ed2b70bf-b2f6-4cbc-9718-eb268b77fd90": {
       "drops": "none",
@@ -25804,12 +26961,12 @@
       "farm": false
     },
     "65b40771-f07b-4bc5-b679-e7b343a77ecb": {
-      "drops": "both",
-      "reset": "encounter",
       "name": "Smelt Shoveller 1",
       "node": "deep-docks/deep-docks-chains-lower-east#gauntlet",
-      "native_source": "scenes_scenes_scenes/dock_03c.bundle:14919",
+      "drops": "both",
+      "reset": "encounter",
       "species": "Smelt Shoveller",
+      "native_source": "scenes_scenes_scenes/dock_03c.bundle:14919",
       "routes": [
         {
           "act": 1,
@@ -25835,12 +26992,12 @@
       "farm": false
     },
     "5e048df7-f43f-4a9d-8035-07aba4d4c2b8": {
-      "drops": "both",
-      "reset": "encounter",
       "name": "Smokerock Sifter 1",
       "node": "deep-docks/deep-docks-chains-lower-east#gauntlet",
-      "native_source": "scenes_scenes_scenes/dock_03c.bundle:14329",
+      "drops": "both",
+      "reset": "encounter",
       "species": "Smokerock Sifter",
+      "native_source": "scenes_scenes_scenes/dock_03c.bundle:14329",
       "routes": [
         {
           "act": 2,
@@ -25866,12 +27023,12 @@
       "farm": false
     },
     "499e13b0-8e02-4901-878b-74c1f0ce2caa": {
-      "drops": "both",
-      "reset": "encounter",
       "name": "Flintstone Flyer 1",
       "node": "deep-docks/deep-docks-chains-lower-east#gauntlet",
-      "native_source": "scenes_scenes_scenes/dock_03c.bundle:14368",
+      "drops": "both",
+      "reset": "encounter",
       "species": "Flintstone Flyer",
+      "native_source": "scenes_scenes_scenes/dock_03c.bundle:14368",
       "routes": [
         {
           "act": 1,
@@ -25897,12 +27054,12 @@
       "farm": false
     },
     "1bbe4212-9d58-4dfb-b8c0-7fed813cbc61": {
-      "drops": "both",
-      "reset": "encounter",
       "name": "Flintflame Flyer 1",
       "node": "deep-docks/deep-docks-chains-lower-east#gauntlet",
-      "native_source": "scenes_scenes_scenes/dock_03c.bundle:14361",
+      "drops": "both",
+      "reset": "encounter",
       "species": "Flintflame Flyer",
+      "native_source": "scenes_scenes_scenes/dock_03c.bundle:14361",
       "routes": [
         {
           "act": 1,
@@ -25928,12 +27085,12 @@
       "farm": false
     },
     "462a4825-0b59-43f3-a068-6b3f66840c26": {
-      "drops": "both",
-      "reset": "encounter",
       "name": "Smokerock Sifter 2",
       "node": "deep-docks/deep-docks-chains-lower-east#gauntlet",
-      "native_source": "scenes_scenes_scenes/dock_03c.bundle:14328",
+      "drops": "both",
+      "reset": "encounter",
       "species": "Smokerock Sifter",
+      "native_source": "scenes_scenes_scenes/dock_03c.bundle:14328",
       "routes": [
         {
           "act": 2,
@@ -25959,12 +27116,12 @@
       "farm": false
     },
     "58f6f510-b992-467e-9f64-1e9414e7ad18": {
-      "drops": "both",
-      "reset": "encounter",
       "name": "Deep Diver 1",
       "node": "deep-docks/deep-docks-chains-lower-east#gauntlet",
-      "native_source": "scenes_scenes_scenes/dock_03c.bundle:14921",
+      "drops": "both",
+      "reset": "encounter",
       "species": "Deep Diver",
+      "native_source": "scenes_scenes_scenes/dock_03c.bundle:14921",
       "routes": [
         {
           "act": 1,
@@ -25990,12 +27147,12 @@
       "farm": false
     },
     "51a5fcdc-636a-4c69-a93e-f153568c05da": {
-      "drops": "both",
-      "reset": "encounter",
       "name": "Flintstone Flyer 2",
       "node": "deep-docks/deep-docks-chains-lower-east#gauntlet",
-      "native_source": "scenes_scenes_scenes/dock_03c.bundle:14366",
+      "drops": "both",
+      "reset": "encounter",
       "species": "Flintstone Flyer",
+      "native_source": "scenes_scenes_scenes/dock_03c.bundle:14366",
       "routes": [
         {
           "act": 1,
@@ -26021,12 +27178,12 @@
       "farm": false
     },
     "a6019949-237f-4520-8fa0-aee71e4f7b0b": {
-      "drops": "both",
-      "reset": "encounter",
       "name": "Flintflame Flyer 2",
       "node": "deep-docks/deep-docks-chains-lower-east#gauntlet",
-      "native_source": "scenes_scenes_scenes/dock_03c.bundle:14362",
+      "drops": "both",
+      "reset": "encounter",
       "species": "Flintflame Flyer",
+      "native_source": "scenes_scenes_scenes/dock_03c.bundle:14362",
       "routes": [
         {
           "act": 1,
@@ -26052,12 +27209,12 @@
       "farm": false
     },
     "9dcb9172-9ea1-42b6-953b-40af560514d3": {
-      "drops": "both",
-      "reset": "encounter",
       "name": "Flintflame Flyer 3",
       "node": "deep-docks/deep-docks-chains-lower-east#gauntlet",
-      "native_source": "scenes_scenes_scenes/dock_03c.bundle:14365",
+      "drops": "both",
+      "reset": "encounter",
       "species": "Flintflame Flyer",
+      "native_source": "scenes_scenes_scenes/dock_03c.bundle:14365",
       "routes": [
         {
           "act": 1,
@@ -26083,12 +27240,12 @@
       "farm": false
     },
     "24223ce7-c8bf-49fa-960e-cc32a4e22a84": {
-      "drops": "both",
-      "reset": "encounter",
       "name": "Flintflame Flyer 4",
       "node": "deep-docks/deep-docks-chains-lower-east#gauntlet",
-      "native_source": "scenes_scenes_scenes/dock_03c.bundle:14363",
+      "drops": "both",
+      "reset": "encounter",
       "species": "Flintflame Flyer",
+      "native_source": "scenes_scenes_scenes/dock_03c.bundle:14363",
       "routes": [
         {
           "act": 1,
@@ -27452,6 +28609,1893 @@
             "Skarrlid",
             "Skarrwing"
           ],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "b5d7f660-5237-41dd-bd57-4bfca24371e9": {
+      "name": "Gromling 19",
+      "node": "wormways/wormways-lower-west#lower-tunnels",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9575",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "99ee0b36-8f58-49ad-8ae2-e935e7c89e99": {
+      "name": "Wraith 5",
+      "node": "the-mist/m4#unassigned",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "702343a1-d5d7-45f5-b6bc-9e9a46da7e8a": {
+      "name": "Wraith 2",
+      "node": "the-mist/m8#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "8dd76a77-bf1e-4c08-b9aa-ac2b09d0725f": {
+      "name": "Grom 5",
+      "node": "wormways/wormways-upper-east#elevator-passage",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_01.bundle:12194",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "b6ecfe5c-a545-4399-a1fa-a5a3d82d9775": {
+      "name": "Gromling 18",
+      "node": "wormways/wormways-lower-west#lower-tunnels",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9595",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "f0ef6474-564a-4f59-8581-e1da54c33614": {
+      "name": "Wraith 1",
+      "node": "the-mist/m4#unassigned",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "f57c5439-856d-4570-a728-69756f5e8bb4": {
+      "name": "Wraith 2",
+      "node": "the-mist/m7#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "7a8281d3-c5a8-474b-a18b-223129065ecf": {
+      "name": "Lavalug 2",
+      "node": "deep-docks/deep-docks-chains-east#lower-chain-platforms",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Lavalug",
+      "native_source": "scenes_scenes_scenes/dock_03.bundle:12628",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "824fc6b0-491f-4db9-ad58-042f8a579a5e": {
+      "name": "Smelt Shoveller 1",
+      "node": "deep-docks/deep-docks-chains-east#upper-left-hallway",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Smelt Shoveller",
+      "native_source": "scenes_scenes_scenes/dock_03.bundle:12732",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "e40448c2-3e1a-4123-9b66-8e4855fd57e1": {
+      "name": "Gromling 3",
+      "node": "wormways/wormways-lower-west#right-exit-tunnel",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9592",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "c3660cb7-f4df-4d72-871a-7b4f9e02fd8f": {
+      "name": "Grom 4",
+      "node": "wormways/wormways-upper-east#elevator-passage",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_01.bundle:12196",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "5585f93f-bacd-4c66-8ba7-7af3387a2a1f": {
+      "name": "Wraith 2",
+      "node": "the-mist/m4#unassigned",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "0d4df272-2ef0-40d4-8515-77ee74b0fdc8": {
+      "name": "Wraith 5",
+      "node": "the-mist/m3#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "007e09d9-2ed7-4c43-85e5-19d5b5877d4f": {
+      "name": "Grom 4",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_05.bundle:10765",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "12dce083-91b4-45f2-ad05-4818f4123b76": {
+      "name": "Gromling 20",
+      "node": "wormways/wormways-lower-west#lower-tunnels",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9579",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "054c497b-5417-44cf-a95e-dac84069be20": {
+      "name": "Gromling 8",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_05.bundle:10592",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "769fc020-7a93-4054-a89a-f47198fc23a0": {
+      "name": "Lavalug 1",
+      "node": "deep-docks/deep-docks-chains-east#lower-chain-platforms",
+      "drops": "none",
+      "reset": "scene",
+      "species": "Lavalug",
+      "native_source": "scenes_scenes_scenes/dock_03.bundle:12629",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "03852ea3-e0f1-4b5a-8aa6-6f0ccebb7e75": {
+      "name": "Plasmid 2",
+      "node": "wormways/wormways-lower-west#upper-tunnels",
+      "drops": "shell_shards",
+      "reset": "rest",
+      "species": "Plasmid",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9588",
+      "routes": [
+        {
+          "act": 3,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "state:act-3"
+            ]
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "9492930d-0830-48b9-9767-f02b02f6f16d": {
+      "name": "Grom 6",
+      "node": "wormways/wormways-upper-east#central-elevator-upper",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_01.bundle:12197",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "dc53dba9-c1cb-4e44-bc80-bd52a61ba89d": {
+      "name": "Wraith 2",
+      "node": "the-mist/m6#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "18b01ce8-d268-4541-bace-53304e13132e": {
+      "name": "Grom 3",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_05.bundle:10757",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "455b7304-b7e9-4546-a2ee-5cbccd772edb": {
+      "name": "Gromling 6",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_05.bundle:10593",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "58e8a7f1-a7af-4e8f-99ae-be0d92846dbe": {
+      "name": "Flintstone Flyer 1",
+      "node": "deep-docks/deep-docks-chains-east#lower-left-chest-room",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Flintstone Flyer",
+      "native_source": "scenes_scenes_scenes/dock_03.bundle:12324",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "a4ad85f3-f07e-4820-a605-3bc94af908df": {
+      "name": "Grom 7",
+      "node": "wormways/wormways-upper-east#upper-exit-tunnel",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_01.bundle:12195",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "83201323-b4b4-4e17-a031-60dc59e899e5": {
+      "name": "Wraith 4",
+      "node": "the-mist/m8#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "32d8d2d3-4294-4c0f-bd5a-7f0c7f7b5d63": {
+      "name": "Grom 9",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_05.bundle:10764",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "94b583d4-a0a3-43a3-b238-81e23900c638": {
+      "name": "Gromling 4",
+      "node": "wormways/wormways-lower-west#upper-tunnels",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9574",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "099b3fdd-49f8-4b26-b2c6-7f18a6744816": {
+      "name": "Wraith 6",
+      "node": "the-mist/m1#unassigned",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "082ceb53-7fc9-4493-8396-c0d096305eef": {
+      "name": "Gromling 16",
+      "node": "wormways/wormways-lower-west#lower-tunnels",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9572",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "63b17e52-c8d2-45ba-86db-9f545c9771eb": {
+      "name": "Plasmid 1",
+      "node": "wormways/wormways-lower-west#right-exit-basement",
+      "drops": "shell_shards",
+      "reset": "rest",
+      "species": "Plasmid",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9587",
+      "routes": [
+        {
+          "act": 3,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "state:act-3"
+            ]
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "7ea5a4f6-16b1-4844-ba45-3d4a309d07fe": {
+      "name": "Grom 2",
+      "node": "wormways/wormways-lower-west#right-exit-tunnel",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9762",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "e7c2ad0c-201f-4f6e-a109-3720c3664a9c": {
+      "name": "Gromling 6",
+      "node": "wormways/wormways-lower-west#upper-tunnels",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9583",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "af793df8-e9fc-4f5d-9caa-050ede4db50f": {
+      "name": "Drapemite 1",
+      "node": "grand-gate/grand-elevator#top",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Drapemite",
+      "native_source": "scenes_scenes_scenes/under_01.bundle:7663",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "7339db35-c4a0-43f0-abaa-6cb3127d539c": {
+      "name": "Gromling 11",
+      "node": "wormways/wormways-lower-west#upper-tunnels",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9580",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "102cf914-90cb-4385-8e2c-2c41c73ee02b": {
+      "name": "Flintstone Flyer 1",
+      "node": "deep-docks/deep-docks-spool-east#the-floor-is-lava",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "4aa9f402-d84b-4677-bc2b-cccbe669274a": {
+      "name": "Wraith 3",
+      "node": "the-mist/m7#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "4a4e6724-b79e-45e9-a304-2b2b715b04f1": {
+      "name": "Wraith 6",
+      "node": "the-mist/m5#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "0af08617-0f94-4e6e-af7f-1323d37d96db": {
+      "name": "Grom 4",
+      "node": "wormways/wormways-lower-west#lower-tunnels",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9759",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "ca2ad8af-9126-4bcb-b3dc-03aa0c730240": {
+      "name": "Wraith 5",
+      "node": "the-mist/m8#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "a1060dd8-27a2-403d-8db2-5c7fde5fac6f": {
+      "name": "Gromling 4",
+      "node": "wormways/wormways-upper-east#shakra-camp-crawlspace",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_01.bundle:11979",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "35233e3c-d92b-4c83-b300-a3d68ebf9e3e": {
+      "name": "Flintflame Flyer 3",
+      "node": "deep-docks/deep-docks-chains-east#lower-chain-platforms",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Flintflame Flyer",
+      "native_source": "scenes_scenes_scenes/dock_03.bundle:12322",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "ad92fe99-ce30-412e-8037-327250ebe9c1": {
+      "name": "Wraith 2",
+      "node": "the-mist/m5#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "2a264f89-d14e-4148-8c8d-e861f85a47ac": {
+      "name": "Gromling 14",
+      "node": "wormways/wormways-lower-west#lower-tunnels",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9581",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "69d073d9-c43c-4803-ad47-2f55a978fa9a": {
+      "name": "Cragglite 2",
+      "node": "wormways/wormways-craggler-hallway#crab-street",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "3166d5cc-0245-44dd-84e9-84690781f263": {
+      "name": "Gromling 2",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_05.bundle:10594",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "aed017cd-a702-4b74-a598-804daf2ae964": {
+      "name": "Grom 2",
+      "node": "wormways/wormways-upper-east#spike-abyss-exit",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_01.bundle:12200",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "9ea619d6-a94d-434f-a1da-fc5164fd1944": {
+      "name": "Gromling 1",
+      "node": "wormways/wormways-upper-east#spike-abyss-exit",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_01.bundle:11976",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "992ce099-efdf-4a3b-9dbc-ffbb7546fb94": {
+      "name": "Flintflame Flyer 1",
+      "node": "deep-docks/deep-docks-chains-east#lower-left-chest-room",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Flintflame Flyer",
+      "native_source": "scenes_scenes_scenes/dock_03.bundle:12326",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "53d77ff3-8090-4175-ba46-5f3c0f74e5c2": {
+      "name": "Cragglite 1",
+      "node": "wormways/wormways-craggler-hallway#crab-street",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "bcfb45b0-af06-4a54-aa32-175b4a02927b": {
+      "name": "Grom 9",
+      "node": "wormways/wormways-upper-east#upper-exit-tunnel",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_01.bundle:12198",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "6719a61f-b8f3-4ed7-828b-3a8243a810db": {
+      "name": "Gromling 5",
+      "node": "wormways/wormways-lower-west#upper-tunnels",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9589",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "fb83c00c-8780-4913-a74b-b13350b0bd88": {
+      "name": "Wraith 1",
+      "node": "the-mist/m1#unassigned",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "6341bc88-1f6b-469c-9dff-cdc59f147a7d": {
+      "name": "Wraith 1",
+      "node": "the-mist/m5#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "b0ea07a7-fe5e-4bc5-8180-1e94d6cc72a3": {
+      "name": "Cragglite 3",
+      "node": "wormways/wormways-craggler-hallway#crab-street",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "cf41423c-8880-4db4-84ae-2e803cbdec95": {
+      "name": "Wraith 5",
+      "node": "the-mist/m2#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "58474f7c-5974-475b-97bc-35aadc2446b6": {
+      "name": "Wraith 5",
+      "node": "the-mist/m5#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "fcaac341-90ad-4e5d-9bd5-5e2f233e8ebb": {
+      "name": "Flintflame Flyer 2",
+      "node": "deep-docks/deep-docks-chains-east#lower-left-chest-room",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Flintflame Flyer",
+      "native_source": "scenes_scenes_scenes/dock_03.bundle:12325",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "3421b124-ede5-4983-b29b-4960f727aefd": {
+      "name": "Wraith 6",
+      "node": "the-mist/m4#unassigned",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "517730af-4562-48a2-bd4d-bc5520a7f519": {
+      "name": "Gromling 4",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_05.bundle:10585",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "f1e8726a-25c9-43ed-aa15-b7f74a89f208": {
+      "name": "Wraith 3",
+      "node": "the-mist/m2#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "9b87c6f8-81ed-43a2-b599-043a7456021a": {
+      "name": "Flintstone Flyer 1",
+      "node": "deep-docks/deep-docks-church#top",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Flintstone Flyer",
+      "native_source": "scenes_scenes_scenes/dock_06_church.bundle:4603",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "state:act-1"
+            ],
+            [
+              "mapper:act-2"
+            ]
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "86cb9cfe-5db8-4bc2-a650-c26840ec9d40": {
+      "name": "Gromling 15",
+      "node": "wormways/wormways-lower-west#lower-tunnels",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9591",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "83aa1d80-a4ea-4ce9-bebb-6dc740a0d22b": {
+      "name": "Wraith 3",
+      "node": "the-mist/m1#unassigned",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "df85a05b-138e-411c-9c9f-a8b3521b18f1": {
+      "name": "Gromling 1",
+      "node": "wormways/wormways-lower-west#right-exit-basement",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9594",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "4d53227f-e78a-4aff-a757-9206ed950ffb": {
+      "name": "Grom 1",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_05.bundle:10761",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "9ec7e838-dadc-4e8e-9666-eff788166de6": {
+      "name": "Grom 8",
+      "node": "wormways/wormways-upper-east#upper-exit-tunnel",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_01.bundle:12201",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "1cb9f0e6-7f90-45db-89b0-71a18fe23835": {
+      "name": "Gromling 1",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_05.bundle:10591",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "97e4b311-cefe-410a-9e64-8006cee1136b": {
+      "name": "Wraith 2",
+      "node": "the-mist/m1#unassigned",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "b8225674-de21-44d6-b3b1-9416693341b7": {
+      "name": "Smelt Shoveller 2",
+      "node": "deep-docks/deep-docks-church#top",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Smelt Shoveller",
+      "native_source": "scenes_scenes_scenes/dock_06_church.bundle:4806",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "state:act-1"
+            ],
+            [
+              "mapper:act-2"
+            ]
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "db6984eb-d33d-4f68-895f-81d3a9d8e5c1": {
+      "name": "Wraith 1",
+      "node": "the-mist/m8#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "c68573e4-dfeb-4681-be16-e4fae86fc7e3": {
+      "name": "Wraith 4",
+      "node": "the-mist/m1#unassigned",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "adc816f5-e1c5-481d-b429-5062c9e0a49d": {
+      "name": "Wraith 5",
+      "node": "the-mist/m1#unassigned",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "0f27b372-e787-4616-9ce5-fa5c28768920": {
+      "name": "Wraith 7",
+      "node": "the-mist/m4#right-entrance",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "aee83e24-fce0-433c-8503-5cda53daec48": {
+      "name": "Wraith 1",
+      "node": "the-mist/m3#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "c1818312-aec6-482a-8e8a-4d2d64326997": {
+      "name": "Gromling 10",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_05.bundle:10597",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "40847056-996e-48eb-a3e4-733aec04522d": {
+      "name": "Gromling 8",
+      "node": "wormways/wormways-lower-west#upper-tunnels",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9582",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "f69da147-55ca-4af7-9451-ff28fda7e8e2": {
+      "name": "Wraith 3",
+      "node": "the-mist/m6#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "43503684-59b8-4e6d-b7fa-16dcc6b099c4": {
+      "name": "Wraith 4",
+      "node": "the-mist/m4#unassigned",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "f1430bc3-7adc-43bc-94cc-2fad30722985": {
+      "name": "Gromling 7",
+      "node": "wormways/wormways-lower-west#upper-tunnels",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9586",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "9019bfa5-df46-4347-b2eb-419a6d759bdd": {
+      "name": "Wraith 3",
+      "node": "the-mist/m3#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "e020cebe-c902-40b5-abed-c1bdaae1ea3f": {
+      "name": "Wraith 4",
+      "node": "the-mist/m5#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "17f5ffb7-9b2c-4ec8-9071-b827274e16b0": {
+      "name": "Wraith 4",
+      "node": "the-mist/m6#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "1336db7c-794e-4317-a203-d2ee20970cd8": {
+      "name": "Grom 2",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_05.bundle:10758",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "f79454ea-f581-44ff-bac7-78cf28ffc698": {
+      "name": "Grom 3",
+      "node": "wormways/wormways-lower-west#right-exit-tunnel",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9764",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "1ae3fcfa-4dec-4e3c-b3a7-0f89b9c32db1": {
+      "name": "Grom 1",
+      "node": "wormways/wormways-upper-east#spike-abyss-exit",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_01.bundle:12202",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "753f3b00-6e86-43f7-b328-76ee70bcca51": {
+      "name": "Grom 10",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_05.bundle:10759",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "4262abda-60e5-430c-b363-3fc14e565bd2": {
+      "name": "Gromling 13",
+      "node": "wormways/wormways-lower-west#lower-tunnels",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9584",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "4d91fe1f-c2f6-4502-9fbf-f0421802a51e": {
+      "name": "Wraith 6",
+      "node": "the-mist/m2#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "8abddc2a-ecaf-45ec-a479-b2eaef70237d": {
+      "name": "Smokerock Sifter 1",
+      "node": "deep-docks/deep-docks-chains-east#lower-chain-platforms",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Smokerock Sifter",
+      "native_source": "scenes_scenes_scenes/dock_03.bundle:12285",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": true
+    },
+    "7e64ecf8-d2ea-4df3-b89e-fb617b3edd8a": {
+      "name": "Gromling 12",
+      "node": "wormways/wormways-lower-west#left-exit-shaft",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9576",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "c5f41a0a-020b-49ba-b9d8-805a66e97de0": {
+      "name": "Gromling 2",
+      "node": "wormways/wormways-lower-west#right-exit-basement",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9573",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "0b5e0e3b-cd42-4f25-9b01-776483b8aa49": {
+      "name": "Smelt Shoveller 2",
+      "node": "deep-docks/deep-docks-chains-east#upper-left-hallway",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Smelt Shoveller",
+      "native_source": "scenes_scenes_scenes/dock_03.bundle:12734",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "6fb869ec-b214-4fda-b0a5-f8212a3083e3": {
+      "name": "Gromling 8",
+      "node": "wormways/wormways-upper-east#pilgrim-grave",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_01.bundle:11977",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "cbef79eb-ad64-46d7-9971-0ff57d31da8a": {
+      "name": "Gromling 9",
+      "node": "wormways/wormways-lower-west#upper-tunnels",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9590",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "00720879-8828-4d4c-8454-b6e35a1357bf": {
+      "name": "Gromling 11",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_05.bundle:10587",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "6fe987b6-8991-4c33-a8b7-b3bae0cb4d0b": {
+      "name": "Wraith 1",
+      "node": "the-mist/m2#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "8e851f6d-2585-49a1-ba82-3d3d6e2b495f": {
+      "name": "Weaver Servitor Broken (1) 1",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "0f4d47e5-c847-466c-99b8-08c9f8d1656b": {
+      "name": "Plasmid 4",
+      "node": "wormways/wormways-lower-west#lower-tunnels",
+      "drops": "shell_shards",
+      "reset": "rest",
+      "species": "Plasmid",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9578",
+      "routes": [
+        {
+          "act": 3,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "state:act-3"
+            ]
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "d702a2cc-03ea-4ad5-a7d2-b93e392edd6c": {
+      "name": "Gromling 10",
+      "node": "wormways/wormways-lower-west#upper-tunnels",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9585",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "4e5037c8-0726-4f18-86ce-ebbb01d71221": {
+      "name": "Wraith 1",
+      "node": "the-mist/m7#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "bc6cfc94-4b20-4b85-85b5-b3b9690714df": {
+      "name": "Grom 1",
+      "node": "wormways/wormways-lower-west#right-exit-tunnel",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9761",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "c54635fc-a30d-4220-95a7-1a9839714d78": {
+      "name": "Wraith 7",
+      "node": "the-mist/m1#unassigned",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "13e98beb-b3ab-4426-b8bd-aad2548124b4": {
+      "name": "Flintstone Flyer 2",
+      "node": "deep-docks/deep-docks-chains-east#lower-left-chest-room",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Flintstone Flyer",
+      "native_source": "scenes_scenes_scenes/dock_03.bundle:12323",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "83319181-b3b7-4188-90eb-99345f0bd0f6": {
+      "name": "Wraith 3",
+      "node": "the-mist/m5#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "95d915b4-fa1b-4ff6-868b-fc4ecdf97eb7": {
+      "name": "Grom 5",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_05.bundle:10762",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "84f1fa09-957f-4365-b62a-75201cb54597": {
+      "name": "Drapefly 1",
+      "node": "grand-gate/grand-elevator#top",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Drapefly",
+      "native_source": "scenes_scenes_scenes/under_01.bundle:7529",
+      "routes": [
+        {
+          "act": 2,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "bdc0fe5a-a900-4cfb-99aa-b456dc8f49de": {
+      "name": "Wraith 6",
+      "node": "the-mist/m8#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "80a539f2-fc57-49c6-b984-210e0804ae52": {
+      "name": "Smelt Shoveller 1",
+      "node": "deep-docks/deep-docks-church#top",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Smelt Shoveller",
+      "native_source": "scenes_scenes_scenes/dock_06_church.bundle:4807",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "state:act-1"
+            ],
+            [
+              "mapper:act-2"
+            ]
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "edf41193-0310-4f7f-a8af-01ecc146f01d": {
+      "name": "Wraith 3",
+      "node": "the-mist/m4#unassigned",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "7e8d8952-da03-4486-8840-d3117d252d26": {
+      "name": "Wraith 4",
+      "node": "the-mist/m2#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "402dc86e-3a48-4e5a-ade0-7683b3191cce": {
+      "name": "Gromling 9",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_05.bundle:10590",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "b75ddbd8-7313-4c14-84cc-12715f23c3c6": {
+      "name": "Plasmid 2",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "5df6f023-6ca0-4772-97d9-aaf61bfa9f47": {
+      "name": "Deep Diver 1",
+      "node": "deep-docks/deep-docks-chains-east#upper-left-hallway",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Deep Diver",
+      "native_source": "scenes_scenes_scenes/dock_03.bundle:12733",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "b0d2cd55-705b-475a-9545-e0b4f0e60a32": {
+      "name": "Grom 8",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_05.bundle:10756",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "4ff87344-646e-46f9-93d8-29275b26b50e": {
+      "name": "Gromling 5",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_05.bundle:10596",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "87a9a59d-cd9b-466b-90fd-ecc7099cebdd": {
+      "name": "Wraith 3",
+      "node": "the-mist/m8#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "8c380e96-2c67-494b-9ae6-c44d92d653c6": {
+      "name": "Wraith 4",
+      "node": "the-mist/m3#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "278e9cbe-4607-4e30-8f4a-a95476f9cf20": {
+      "name": "Flintstone Flyer 3",
+      "node": "deep-docks/deep-docks-spool-east#the-floor-is-lava",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Flintstone Flyer",
+      "native_source": "scenes_scenes_scenes/bone_east_13.bundle:7897",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "fd6e4de7-d7e2-472c-a5f2-482542126bea": {
+      "name": "Plasmid 3",
+      "node": "wormways/wormways-lower-west#lower-tunnels",
+      "drops": "shell_shards",
+      "reset": "rest",
+      "species": "Plasmid",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9593",
+      "routes": [
+        {
+          "act": 3,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            [
+              "state:act-3"
+            ]
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "a20791a1-eba4-4e8a-b6b7-668e1797c203": {
+      "name": "Plasmid 1",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "300e64c2-e831-462e-915a-2067fab81621": {
+      "name": "Wraith 1",
+      "node": "the-mist/m6#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "07fceae6-a1db-4f86-9662-3fe4abe7c735": {
+      "name": "Grom 7",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_05.bundle:10760",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "961eeb84-814f-4ed4-9428-12c414552e0e": {
+      "name": "Flintstone Flyer 2",
+      "node": "deep-docks/deep-docks-spool-east#the-floor-is-lava",
+      "drops": "both",
+      "reset": "rest",
+      "species": "Flintstone Flyer",
+      "native_source": "scenes_scenes_scenes/bone_east_13.bundle:7896",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "6db92eaa-4b48-48c3-8c85-3402d54d85e2": {
+      "name": "Grom 6",
+      "node": "wormways/wormways-lower-west#lower-tunnels",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9760",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "9bf62296-962d-4364-a735-7b06cdfae03d": {
+      "name": "Gromling 17",
+      "node": "wormways/wormways-lower-west#lower-tunnels",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9577",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "3b5afb6d-bc7d-4585-a20a-a4fe61bc170c": {
+      "name": "Gromling 3",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_05.bundle:10595",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "93c08578-c68e-4011-95cb-beb95748008d": {
+      "name": "Grom 5",
+      "node": "wormways/wormways-lower-west#lower-tunnels",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_09.bundle:9763",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "fa76476b-260a-4035-b705-cf262bc306db": {
+      "name": "Grom 3",
+      "node": "wormways/wormways-upper-east#elevator-passage",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_01.bundle:12199",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "bf8a5f32-1a10-4d2f-b448-0e73c737555e": {
+      "name": "Gromling 7",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_05.bundle:10589",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "2869d98b-2fda-4095-89ed-1986c73f2579": {
+      "name": "Wraith 2",
+      "node": "the-mist/m3#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "4835bd7c-7cc5-40a5-b631-b2594a908a57": {
+      "name": "Grom 6",
+      "node": "wormways/wormways-weavenest#weavenest-hall",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Grom",
+      "native_source": "scenes_scenes_scenes/crawl_05.bundle:10763",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
+          "dnf": [
+            []
+          ]
+        }
+      ],
+      "farm": false
+    },
+    "07d7772b-29ee-42af-b529-04200852695c": {
+      "name": "Wraith 2",
+      "node": "the-mist/m2#room",
+      "drops": "unknown",
+      "reset": "unverified"
+    },
+    "597b229e-6d86-448d-8d2a-f123427efa32": {
+      "name": "Gromling 9",
+      "node": "wormways/wormways-upper-east#pilgrim-grave",
+      "drops": "shell_shards",
+      "reset": "scene",
+      "species": "Gromling",
+      "native_source": "scenes_scenes_scenes/crawl_01.bundle:11981",
+      "routes": [
+        {
+          "act": 1,
+          "events": [],
+          "souls": [],
           "dnf": [
             []
           ]

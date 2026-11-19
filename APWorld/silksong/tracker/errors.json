@@ -1,9 +1,17 @@
 {
  "coverage_source": "map_logic.json",
- "missing_locs": [],
+ "missing_locs": [
+  "Far Fields - Map Purchase",
+  "Wish: Balm for the Wounded"
+ ],
  "missing_ents": [
   "Coral Tower Memory - door_wakeInMemory (D)",
+  "Deep Docks Bellway - left1 (L)",
+  "Far Fields Pilgrim's Rest - right1 (UR)",
+  "Far Fields Pilgrim's Rest - right2 (LR)",
   "High Halls Not Implemented Room - left1 (L)",
+  "M1 - Right (R)",
+  "M3 - Right (R)",
   "The Marrow Bellshrine - right (R)",
   "Varga Caravan Room - right1 (R)",
   "Whispering Vaults Totally Not White Palace - bot2 (B2)",
@@ -19,11 +27,46 @@
    "gate": "door_wakeInMemory"
   },
   {
+   "name": "Deep Docks Bellway - left1 (L)",
+   "room": "Deep Docks Bellway",
+   "scene": "Bellway_02",
+   "id": "deep-docks/deep-docks-bellway@l",
+   "gate": "left1"
+  },
+  {
+   "name": "Far Fields Pilgrim's Rest - right1 (UR)",
+   "room": "Far Fields Pilgrim's Rest",
+   "scene": "Bone_East_10",
+   "id": "far-fields/far-fields-pilgrims-rest@ur",
+   "gate": "right1"
+  },
+  {
+   "name": "Far Fields Pilgrim's Rest - right2 (LR)",
+   "room": "Far Fields Pilgrim's Rest",
+   "scene": "Bone_East_10",
+   "id": "far-fields/far-fields-pilgrims-rest@lr",
+   "gate": "right2"
+  },
+  {
    "name": "High Halls Not Implemented Room - left1 (L)",
    "room": "High Halls Not Implemented Room",
    "scene": "Cog_11",
    "id": "high-halls/high-halls-not-implemented-room@l",
    "gate": null
+  },
+  {
+   "name": "M1 - Right (R)",
+   "room": "M1",
+   "scene": "Dust_Maze_01",
+   "id": "the-mist/m1@r",
+   "gate": "right1"
+  },
+  {
+   "name": "M3 - Right (R)",
+   "room": "M3",
+   "scene": "Dust_Maze_03",
+   "id": "the-mist/m3@r",
+   "gate": "right1"
   },
   {
    "name": "The Marrow Bellshrine - right (R)",
@@ -80,8 +123,52 @@
   }
  ],
  "image_mismatches": [],
- "rejected_positions": [],
- "missing_turn_ins": [],
+ "rejected_positions": [
+  {
+   "name": "Far Fields - Map Purchase",
+   "scene": "Bone_East_21",
+   "room": "Far Fields Map Shop",
+   "reason": "coordinate frames differ",
+   "source_dimensions": [
+    28,
+    20
+   ],
+   "map_dimensions": [
+    28,
+    14
+   ]
+  },
+  {
+   "name": "Wish: Balm for the Wounded",
+   "scene": "Ward_09",
+   "room": "Whiteward Sherma Gauntlet",
+   "reason": "coordinate frames differ",
+   "source_dimensions": [
+    150,
+    18
+   ],
+   "map_dimensions": [
+    72,
+    18
+   ]
+  }
+ ],
+ "missing_turn_ins": [
+  {
+   "host": "Seamstress",
+   "room": "Far Fields Pinstress Hut Interior",
+   "scene": "Bone_East_Umbrella",
+   "reason": "coordinate frames differ",
+   "source_dimensions": [
+    55.0,
+    26.0
+   ],
+   "map_dimensions": [
+    37,
+    18
+   ]
+  }
+ ],
  "skipped_locs": [],
  "skipped_ents": [],
  "unpositioned_locs": [],
@@ -112,20 +199,20 @@
   ],
   "geometry_objects": {
    "bench": 59,
-   "blockade": 157,
-   "boss": 8,
+   "blockade": 165,
+   "boss": 9,
    "collectible": 88,
-   "enemy": 2346,
-   "event": 173,
-   "gauntlet": 27,
+   "enemy": 2473,
+   "event": 172,
+   "gauntlet": 28,
    "lock": 32,
-   "logic-point": 28,
+   "logic-point": 29,
    "lore": 17,
    "miniboss": 13,
-   "resource": 17,
-   "switch": 142,
+   "resource": 14,
+   "switch": 181,
    "travel": 4,
-   "unknown": 66
+   "unknown": 51
   },
   "aliases_resolved_elsewhere": [
    {
@@ -324,6 +411,134 @@
    },
    {
     "name": "Flea Caravan - kratt spa  (KS)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M1 Top (1T)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M1 Left (1L)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M1 Right (1R)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M2 Top (2T)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M2 Bottom (2B)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M2 Left Upper (2LU)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M2 Left Lower (2LL)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M2 Right (2R)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M3 Left Lower (3LL)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M3 Right (3R)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M3 Top (3T)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M3 Left Upper (3LU)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M4 Bottom (4B)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M4 Top Right (4TR)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M4 Left (4L)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M4 Top Left (4TL)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M4 Right (4R)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M5 Left (5L)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M5 Right Upper (5RU)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M5 Top (5T)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M5 Bottom (5B)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M5 Right Lower (5RL)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M6 Left (6L)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M6 Right (6R)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M6 Top (6T)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M7 Top (7T)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M7 Left (7L)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M7 Bottom (7B)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M8 Top (8T)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M8 Right Upper (8RU)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M8 Right Lower (8RL)",
+    "reason": "menu, scripted link or placeholder"
+   },
+   {
+    "name": "The Mist Fog - M8 Left (8L)",
     "reason": "menu, scripted link or placeholder"
    },
    {

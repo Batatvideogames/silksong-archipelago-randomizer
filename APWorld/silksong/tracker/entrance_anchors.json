@@ -14,13 +14,13 @@
  "moss-grotto/moss-grotto-center@lr": {
   "scene": "Tut_01",
   "gate": "right2",
-  "x": 0.670833,
+  "x": 0.676471,
   "y": 0.316667
  },
  "moss-grotto/moss-grotto-center@ur": {
   "scene": "Tut_01",
   "gate": "right1",
-  "x": 0.670833,
+  "x": 0.676471,
   "y": 0.758333
  },
  "moss-grotto/moss-grotto-west@ur": {
@@ -680,14 +680,14 @@
  "wormways/wormways-upper-east@l": {
   "scene": "Crawl_01",
   "gate": "left1",
-  "x": 0.0,
-  "y": 0.169231
+  "x": 0.003268,
+  "y": 0.144737
  },
  "wormways/wormways-upper-east@r": {
   "scene": "Crawl_01",
   "gate": "right1",
-  "x": 1.0,
-  "y": 0.846154
+  "x": 0.990196,
+  "y": 0.723684
  },
  "wormways/wormways-laboratory@f": {
   "scene": "Crawl_08",
@@ -716,14 +716,14 @@
  "wormways/wormways-lower-west@r": {
   "scene": "Crawl_09",
   "gate": "right1",
-  "x": 1.0,
-  "y": 0.827586
+  "x": 0.996479,
+  "y": 0.872727
  },
  "wormways/wormways-weavenest@wd": {
   "scene": "Crawl_05",
   "gate": "right1",
-  "x": 0.98,
-  "y": 0.471429
+  "x": 0.997738,
+  "y": 0.413043
  },
  "deep-docks/deep-docks-entrance@ul": {
   "scene": "Dock_08",
@@ -879,7 +879,7 @@
   "scene": "Bone_East_13",
   "gate": "left1",
   "x": 0.003906,
-  "y": 0.285714
+  "y": 0.193548
  },
  "deep-docks/deep-docks-chains-west@ll": {
   "scene": "Dock_02",
@@ -939,13 +939,13 @@
   "scene": "Dock_03",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.891667
+  "y": 0.704545
  },
  "deep-docks/deep-docks-chains-east@f": {
   "scene": "Dock_03",
   "gate": "bot1",
-  "x": 0.738095,
-  "y": 0.633333
+  "x": 0.932331,
+  "y": 0.0
  },
  "deep-docks/deep-docks-chains-lower-east@rc": {
   "scene": "Dock_03c",
@@ -963,55 +963,55 @@
   "scene": "Dock_09",
   "gate": "right1",
   "x": 1.0,
-  "y": 0.714286
+  "y": 0.666667
  },
  "deep-docks/deep-docks-forebrothers@l": {
   "scene": "Dock_09",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.228571
+  "y": 0.1
  },
  "deep-docks/deep-docks-lower-east-shaft@ul": {
   "scene": "Dock_15",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.662338
+  "y": 0.653333
  },
  "deep-docks/deep-docks-lower-east-shaft@ll": {
   "scene": "Dock_15",
   "gate": "left2",
   "x": 0.0,
-  "y": 0.402597
+  "y": 0.386667
  },
  "deep-docks/deep-docks-lower-east-shaft@ur": {
   "scene": "Dock_15",
   "gate": "right1",
   "x": 1.0,
-  "y": 0.792208
+  "y": 0.786667
  },
  "deep-docks/deep-docks-lower-east-shaft@mr": {
   "scene": "Dock_15",
   "gate": "right2",
   "x": 1.0,
-  "y": 0.532468
+  "y": 0.52
  },
  "deep-docks/deep-docks-lower-east-shaft@lr": {
   "scene": "Dock_15",
   "gate": "right3",
   "x": 1.0,
-  "y": 0.116883
+  "y": 0.093333
  },
  "deep-docks/deep-docks-sauna@l": {
   "scene": "Dock_10",
   "gate": "left1",
   "x": 0.001714,
-  "y": 0.516667
+  "y": 0.235294
  },
  "deep-docks/deep-docks-sauna@r": {
   "scene": "Dock_10",
   "gate": "right1",
   "x": 0.985714,
-  "y": 0.516667
+  "y": 0.235294
  },
  "deep-docks/deep-docks-memory-hole@r": {
   "scene": "Dock_13",
@@ -1023,7 +1023,7 @@
   "scene": "Dock_14",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.352941
+  "y": 0.266667
  },
  "deep-docks/deep-docks-magma-slug-tunnels@l": {
   "scene": "Dock_11",
@@ -1041,7 +1041,7 @@
   "scene": "Dock_12",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.447761
+  "y": 0.306122
  },
  "far-fields/far-fields-entrance@r": {
   "scene": "Bone_East_02",
@@ -1185,13 +1185,13 @@
   "scene": "Bone_East_09b",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.178571
+  "y": 0.144231
  },
  "far-fields/far-fields-pinstress-attic@c": {
   "scene": "Bone_East_09b",
   "gate": "top1",
-  "x": 0.213415,
-  "y": 0.977679
+  "x": 0.175,
+  "y": 1.0
  },
  "far-fields/far-fields-pinstress-room@ul": {
   "scene": "Bone_East_09",
@@ -1226,8 +1226,8 @@
  "far-fields/far-fields-pinstress-hut-interior@l": {
   "scene": "Bone_East_Umbrella",
   "gate": "left1",
-  "x": 0.190909,
-  "y": 0.307692
+  "x": 0.053571,
+  "y": 0.285714
  },
  "far-fields/far-fields-pinstress-mask-shard@r": {
   "scene": "Bone_East_20",
@@ -1245,7 +1245,7 @@
   "scene": "Bone_East_21",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.3
+  "y": 0.428571
  },
  "far-fields/far-fields-bellway@r": {
   "scene": "Bellway_03",
@@ -1298,19 +1298,19 @@
  "far-fields/far-fields-skull-room-east@ul": {
   "scene": "Bone_East_14b",
   "gate": "left1",
-  "x": 0.438511,
+  "x": 0.002874,
   "y": 0.826667
  },
  "far-fields/far-fields-skull-room-east@d": {
   "scene": "Bone_East_14b",
   "gate": "door1",
-  "x": 0.606893,
+  "x": 0.301897,
   "y": 0.314667
  },
  "far-fields/far-fields-skull-room-east@r": {
   "scene": "Bone_East_14b",
   "gate": "right1",
-  "x": 0.991909,
+  "x": 0.985632,
   "y": 0.16
  },
  "far-fields/far-fields-skull-arena@l": {
@@ -1322,8 +1322,8 @@
  "far-fields/weavenest-cindril@l": {
   "scene": "Bone_East_Weavehome",
   "gate": "left1",
-  "x": 0.05122,
-  "y": 0.8
+  "x": 0.002564,
+  "y": 0.652174
  },
  "far-fields/far-fields-deep-entrance@f": {
   "scene": "Bone_East_24",
@@ -1359,18 +1359,18 @@
   "scene": "Bone_East_18c",
   "gate": "right1",
   "x": 1.0,
-  "y": 0.48
+  "y": 0.416667
  },
  "far-fields/far-fields-deep-lower-west@c": {
   "scene": "Bone_East_18",
   "gate": "top1",
-  "x": 0.617978,
+  "x": 0.39823,
   "y": 1.0
  },
  "far-fields/far-fields-deep-lower-west@l": {
   "scene": "Bone_East_18",
   "gate": "left1",
-  "x": 0.367978,
+  "x": 0.004425,
   "y": 0.193548
  },
  "far-fields/far-fields-deep-lower-west@r": {
@@ -1413,13 +1413,13 @@
   "scene": "Bone_East_25",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.296296
+  "y": 0.24
  },
  "far-fields/far-fields-deep-fort@d": {
   "scene": "Bone_East_25",
   "gate": "door1",
   "x": 0.380191,
-  "y": 0.251481
+  "y": 0.1916
  },
  "far-fields/current-karmelita@l": {
   "scene": "Ant_Queen",
@@ -2673,19 +2673,19 @@
   "scene": "Song_19_entrance",
   "gate": "right2",
   "x": 1.0,
-  "y": 0.049296
+  "y": 0.022901
  },
  "grand-gate/grand-elevator@tl": {
   "scene": "Under_01",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.775
+  "y": 0.764706
  },
  "grand-gate/grand-elevator@r": {
   "scene": "Under_01",
   "gate": "right1",
   "x": 1.0,
-  "y": 0.06875
+  "y": 0.026144
  },
  "grand-gate/entrance-to-nyleth@l": {
   "scene": "Under_27",
@@ -3321,7 +3321,7 @@
   "scene": "Cog_09_Destroyed",
   "gate": "right1",
   "x": 1.0,
-  "y": 0.264957
+  "y": 0.065217
  },
  "cogwork-core/cogwork-core-bench-map@l": {
   "scene": "Cog_Bench",
@@ -3795,25 +3795,25 @@
   "scene": "Hang_08",
   "gate": "left3",
   "x": 0.0,
-  "y": 0.169565
+  "y": 0.186603
  },
  "high-halls/high-halls-big-shaft@l": {
   "scene": "Hang_08",
   "gate": "left4",
   "x": 0.0,
-  "y": 0.017391
+  "y": 0.019139
  },
  "high-halls/high-halls-big-shaft@ml": {
   "scene": "Hang_08",
   "gate": "left2",
   "x": 0.0,
-  "y": 0.391304
+  "y": 0.430622
  },
  "high-halls/high-halls-big-shaft@tl": {
   "scene": "Hang_08",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.669565
+  "y": 0.736842
  },
  "high-halls/high-halls-flooded-room@r": {
   "scene": "Hang_10",

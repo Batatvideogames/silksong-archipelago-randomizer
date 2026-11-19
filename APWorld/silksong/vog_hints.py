@@ -111,7 +111,7 @@ VOG_HINT_AREA_OVERRIDES: dict[str, frozenset[str]] = {
     "Wish: Building Up Songclave": frozenset(("Songclave",)),
     "Wish: Strengthening Songclave": frozenset(("Songclave",)),
     "Craw Summons": frozenset(("Greymoor",)),
-    "Craggler - Beast Shard": frozenset(("Wormways",)),
+    'Wormways - Craggler Hallway - Craggler Beast Shard': frozenset(("Wormways",)),
     "Boss: Gurr the Outcast": frozenset(("Far Fields",)),
     "Boss: Raging Conchfly": frozenset(("Sands of Karak",)),
     "Pin Purchase: Bellway Pins": VOG_HINT_SHAKRA_AREAS,

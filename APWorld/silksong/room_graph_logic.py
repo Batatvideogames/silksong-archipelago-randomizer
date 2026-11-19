@@ -1441,6 +1441,8 @@ def _event_requirement_name(atom: str) -> str:
 
 
 def _atom_alternatives(atom: str) -> tuple[CompiledRoomClause, ...]:
+    if atom.startswith('usable:'):
+        return (_part('Usable ' + atom.removeprefix('usable:')),)
     if atom.startswith('mapper:rosary-price:'):
         return (CompiledRoomClause(rosary_prices=(atom.removeprefix('mapper:rosary-price:'),)),)
     if atom.startswith('mapper:enemy-presence:'):

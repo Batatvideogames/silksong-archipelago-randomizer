@@ -420,9 +420,10 @@ _quest_item_clauses = {
     'Seeker Soul': (CompiledRoomClause(all_of=(
         room_node_name('bilewater/bilewater-arena-shack#room'),
     )),),
-    'Pollen Heart': COMPILED_ROOM_GRAPH.check_requirements['Boss: Nyleth'],
-    "Hunter's Heart": COMPILED_ROOM_GRAPH.check_requirements['Boss: Skarrsinger Karmelita'],
+    'Pollen Heart': COMPILED_ROOM_GRAPH.check_requirements.get('Boss: Nyleth', ()),
+    "Hunter's Heart": COMPILED_ROOM_GRAPH.check_requirements.get('Boss: Skarrsinger Karmelita', ()),
 }
+_quest_item_clauses = {name: clauses for name, clauses in _quest_item_clauses.items() if clauses}
 _quest_item_nodes = {
     'Loddie - Heavy Rosary Necklace': 'the-marrow/the-marrow-jail#ground-floor',
     'Maiden Soul': 'bone-bottom/bone-bottom-town#ground-level',
@@ -1004,7 +1005,7 @@ VERIFIED_MINOR_PICKUP_LOCATIONS: frozenset[str] = (
         canonicalize_location_name(location_name)
         for location_name in (
             'Deep Docks - Beast Shard',
-            'Wormways - Frayed Rosary String',
+            "Wormways Shaft - Unheard Prayer's Rosary String",
             'Shellwood - Shard Bundle',
         )
     )
@@ -1076,9 +1077,9 @@ MANUALLY_VERIFIED_MINOR_CACHE_LOCATIONS: frozenset[str] = frozenset(
         'Greymoor - Shell Shard Cache next to the pit with with fat fuck',
         'Greymoor - The other Shell Shard Cache in the pit with the fat fuck',
         # Deep Docks #1-3 share Bone_East_13 and require Magma Bell.
-        'Deep Docks - Shell Shard Cache #1',
-        'Deep Docks - Shell Shard Cache #2',
-        'Deep Docks - Shell Shard Cache #3',
+        'Deep Docks - ouch my feet shell shard',
+        'Deep Docks - floor is lava shell shard',
+        'Deep Docks - ever heard of Firewalking? shell shard',
     )
 ) | (
     ROOM_GRAPH_CANONICAL_CHECK_NAMES
@@ -1622,6 +1623,10 @@ EQUIPPED_SILK_SKILL_REQUIREMENTS: Mapping[
     str,
     tuple[LocationRequirement, ...],
 ] = {
+    'Usable Pale Nails': tuple(
+        req('Pale Nails', crest, crest=False)
+        for crest in sorted(NON_ARCHITECT_CREST_ITEMS)
+    ),
     # Architect has no Silk Skill slot. Explicit crest alternatives keep this
     # equipped-skill rule data-driven for both AP generation and the client map.
     USABLE_SHARPDART_REQUIREMENT: tuple(
@@ -3564,9 +3569,9 @@ def _minor_cache_requirement(location_name: str) -> LocationRequirement:
     if scene_name == 'bone_east_24':
         return area(3, 'Far Fields - Sprintmaster')
     if source_location_name in {
-        'Deep Docks - Shell Shard Cache #1',
-        'Deep Docks - Shell Shard Cache #2',
-        'Deep Docks - Shell Shard Cache #3',
+        'Deep Docks - ouch my feet shell shard',
+        'Deep Docks - floor is lava shell shard',
+        'Deep Docks - ever heard of Firewalking? shell shard',
     }:
         return area(
             1,
@@ -5510,7 +5515,7 @@ REQUIREMENT_ROW_SOURCE: tuple[tuple[str, LocationRequirement], ...] = (
         ),
     ),
     (
-        'Wormways - Frayed Rosary String',
+        "Wormways Shaft - Unheard Prayer's Rosary String",
         area(
             1,
             'Wormways Middle',
@@ -5588,8 +5593,8 @@ _ROOM_GRAPH_ESTABLISHED_ONLY_LOCATIONS: frozenset[str] = frozenset(
         'Bone Bottom - Rosary Cache #8',
         'Bone Bottom - Rosary Cache #9',
         # Their graph records are not yet connected by a complete route.
-        'Deep Docks - Rosary Cache #1',
-        'Deep Docks - Rosary Cache #2',
+        "Deep Docks - That bomb thrower's rosary stash",
+        "Deep Docks - That bomb thrower's bombs budget",
     )
 )
 
