@@ -1,5 +1,7 @@
 using HarmonyLib;
 using System;
+using System.Collections.Generic;
+using System.Reflection;
 
 namespace SilksongRandomizer.Patches
 {
@@ -17,6 +19,14 @@ namespace SilksongRandomizer.Patches
             internal bool NativeWallJump;
             internal bool NativeSuperJump;
             internal bool NativeHarpoonDash;
+            internal bool NativeNeedolin;
+        }
+
+        private sealed class SpoolSnapshot
+        {
+            internal PlayerData PlayerData;
+            internal bool NativeNeedolin;
+            internal int NativeSilkHearts;
         }
 
         private sealed class DressesSnapshot
@@ -64,6 +74,10 @@ namespace SilksongRandomizer.Patches
                         string.Equals(
                             fieldName,
                             nameof(PlayerData.hasHarpoonDash),
+                            StringComparison.Ordinal) ||
+                        string.Equals(
+                            fieldName,
+                            nameof(PlayerData.hasNeedolin),
                             StringComparison.Ordinal))
                     {
                         return true;
@@ -187,11 +201,13 @@ namespace SilksongRandomizer.Patches
                     NativeWallJump = playerData.hasWalljump,
                     NativeSuperJump = playerData.hasSuperJump,
                     NativeHarpoonDash = playerData.hasHarpoonDash,
+                    NativeNeedolin = playerData.hasNeedolin,
                 };
                 playerData.hasDash = state.canSprint;
                 playerData.hasWalljump = state.canWallJump;
                 playerData.hasSuperJump = state.canSilkSoar;
                 playerData.hasHarpoonDash = state.canUseHarpoon;
+                playerData.hasNeedolin = state.canUseNeedolin;
             }
 
             [HarmonyFinalizer]
@@ -210,8 +226,70 @@ namespace SilksongRandomizer.Patches
                         __state.NativeSuperJump;
                     __state.PlayerData.hasHarpoonDash =
                         __state.NativeHarpoonDash;
+                    __state.PlayerData.hasNeedolin =
+                        __state.NativeNeedolin;
                 }
 
+                return __exception;
+            }
+        }
+
+        [HarmonyPatch]
+        private static class RandomizedSpoolDisplayPatch
+        {
+            private static IEnumerable<MethodBase> TargetMethods()
+            {
+                yield return AccessTools.Method(typeof(InventoryItemSpool), "UpdateDisplay");
+                yield return AccessTools.PropertyGetter(typeof(InventoryItemSpool), "Description");
+                yield return AccessTools.PropertyGetter(typeof(InventoryItemSpool), "IsSeen");
+                yield return AccessTools.PropertySetter(typeof(InventoryItemSpool), "IsSeen");
+                yield return AccessTools.Method(typeof(SilkSpoolInventoryDescription), "OnEnable");
+            }
+
+            [HarmonyPrefix]
+            [HarmonyPriority(Priority.First)]
+            private static void Prefix(out SpoolSnapshot __state)
+            {
+                __state = null;
+                SaveState state = SaveState.Instance;
+                PlayerData playerData = PlayerData.instance;
+                if (state == null || !state.IsRoomBound || playerData == null)
+                {
+                    return;
+                }
+
+                bool skills = state.IsRandomized(ItemType.Skill);
+                bool hearts = state.IsRandomized(ItemType.SilkHeart);
+                if (!skills && !hearts)
+                {
+                    return;
+                }
+
+                __state = new SpoolSnapshot
+                {
+                    PlayerData = playerData,
+                    NativeNeedolin = playerData.hasNeedolin,
+                    NativeSilkHearts = playerData.silkRegenMax,
+                };
+                if (skills)
+                {
+                    playerData.hasNeedolin = state.canUseNeedolin;
+                }
+                if (hearts)
+                {
+                    playerData.silkRegenMax = Math.Max(0, Math.Min(3, state.silkHeartLevel));
+                }
+            }
+
+            [HarmonyFinalizer]
+            [HarmonyPriority(Priority.Last)]
+            private static Exception Finalizer(Exception __exception, SpoolSnapshot __state)
+            {
+                if (__state != null && __state.PlayerData != null)
+                {
+                    __state.PlayerData.hasNeedolin = __state.NativeNeedolin;
+                    __state.PlayerData.silkRegenMax = __state.NativeSilkHearts;
+                }
                 return __exception;
             }
         }
