@@ -1475,6 +1475,7 @@ def get_dynamic_trap_capacity(
     act_one_restored_locations: frozenset[str] = frozenset(),
     shuffle_wish_offers: bool = False,
     starting_silk_soar: bool = False,
+    starting_craw_summons: bool = False,
 ) -> int:
     """Count filler entries that can be replaced by traps."""
 
@@ -1505,6 +1506,7 @@ def get_dynamic_trap_capacity(
             minimum_memory_lockets=minimum_memory_lockets,
             required_goal_items=required_goal_items,
             starting_silk_soar=starting_silk_soar,
+            starting_craw_summons=starting_craw_summons,
             silk_soar_begone=silk_soar_begone,
             directional_abilities=directional_abilities,
             soul_pool_entries=soul_pool_entries,
@@ -1600,6 +1602,7 @@ def build_item_pool_entries(
     act_one_restored_locations: frozenset[str] = frozenset(),
     shuffle_wish_offers: bool = False,
     starting_silk_soar: bool = False,
+    starting_craw_summons: bool = False,
 ) -> tuple[ItemPoolEntry, ...]:
     """Build the unfilled-location pool for the selected category modes."""
     from .act1_scope import get_act_one_excluded_location_names
@@ -1634,7 +1637,8 @@ def build_item_pool_entries(
         if act_one_only
         else get_act_two_excluded_location_names(
             starting_crest_item, category_modes.get("Skill", "anywhere"), cursed_ending, silk_soar_begone,
-            required_goal_items, starting_silk_soar)
+            required_goal_items, starting_silk_soar,
+            category_modes.get('MajorKey', 'vanilla') == 'anywhere' or starting_craw_summons)
         if act_two_only
         else frozenset()
     )
@@ -1740,6 +1744,8 @@ def build_item_pool_entries(
     if act_one_only or act_two_only:
         required_goal_items = tuple(dict.fromkeys((
             *required_goal_items,
+            *(('Craw Summons',) if 'Crow bell' not in goal_excluded_location_names
+              and category_modes.get('MajorKey', 'vanilla') == 'anywhere' else ()),
             *(entry.name for entry in entries_before_goal_trim
               if entry.source_category == 'Skill' and can_include_later_act_item(
                   entry.name, entry.source_category, category_modes,
@@ -1763,7 +1769,8 @@ def build_item_pool_entries(
         entries = list(
             trim_act_two_pool_entries(
                 entries, starting_crest_item, category_modes.get("Skill", "anywhere"), cursed_ending, silk_soar_begone,
-                required_goal_items, starting_silk_soar)
+                required_goal_items, starting_silk_soar,
+                category_modes.get('MajorKey', 'vanilla') == 'anywhere' or starting_craw_summons)
         )
 
     from .game_modes import excluded_locations

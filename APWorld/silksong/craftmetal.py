@@ -281,9 +281,11 @@ class SpendingAudit:
              if not failure.bought & (1 << index)
              and location in self.baseline_locations
              and location.address is not None and not location.locked
-             and location.item.advancement and location.item.name != MEMORY_LOCKET_ITEM),
+             and location.item.advancement),
             key=lambda location: location.item.name == CRAFTMETAL_ITEM,
         )
+        lockets = [location for location in sources if location.item.name == MEMORY_LOCKET_ITEM]
+        sources = [location for location in sources if location.item.name != MEMORY_LOCKET_ITEM]
         sources.extend(sorted(
             (location for location in self.free
              if location.address is not None and not location.locked
@@ -302,7 +304,7 @@ class SpendingAudit:
              and not location.can_reach(failure.state)),
             key=lambda location: (ranks.get(location, -1), location.player, location.name),
         )
-        return chain(sources, self.funding_sources(failure, ranks), optional_rewards)
+        return chain(sources, self.funding_sources(failure, ranks), optional_rewards, lockets)
 
     def repair(self, failure, ranks, *, allow_progression=True):
         self.can_resume = False

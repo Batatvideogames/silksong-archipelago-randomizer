@@ -22,9 +22,10 @@ def restored_locations(category_modes, starting_crest, starting_items=(), silk_s
     excluded = get_act_one_excluded_location_names(starting_crest_item=starting_crest)
     protected = {canonicalize_location_name(name) for name in ACT_TWO_EXCLUDED_LOCATION_NAMES}
     protected.discard("Far Fields - Deep Entrance -Queen's Pearls of Hero")
+    protected.discard('Crow bell')
     candidates = (ACT_ONE_EXCLUDED_LOCATION_NAMES & logic.ROOM_GRAPH_CANONICAL_CHECK_NAMES
                   - protected - _POST_ACT_ONE_ROOM_GRAPH_LOCATION_NAMES)
-    candidates = {name for name in candidates if location_data_table[name].category not in {
+    candidates = {name for name in candidates if name == 'Crow bell' or location_data_table[name].category not in {
         'Quest', 'Memento', 'Soul', 'OldHeart', 'Everbloom', 'Farsight', 'Bellhome', 'Materium',
     }}
     rewards = {name: get_vanilla_reward_name(name, data.category)
@@ -33,6 +34,8 @@ def restored_locations(category_modes, starting_crest, starting_items=(), silk_s
     for name, count in dict(starting_items).items():
         available[name] = max(available[name], count)
     available[starting_crest] = 1
+    if category_modes.get('MajorKey') == 'anywhere':
+        available['Craw Summons'] = max(available['Craw Summons'], 1)
     if category_modes.get('Skill') == 'anywhere':
         for name, reward in rewards.items():
             if location_data_table[name].category == 'Skill':

@@ -101,6 +101,10 @@ def get_native_abstract_requirements(world):
     ))
     from .game_modes import RESTING_SITES_VISITED, resting_site_requirements
     requirements[RESTING_SITES_VISITED] = resting_site_requirements(world._steel_soul_sites)
+    from .weavenest_doors import prepare
+    prepare(world, requirements)
+    from .tracker.tricks import apply_trick_rules
+    apply_trick_rules(world, requirements)
     return requirements
 
 

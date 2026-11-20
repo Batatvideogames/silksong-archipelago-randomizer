@@ -251,6 +251,8 @@ class SilksongWorld(CachedRuleBuilderWorld):
         super().register_rule_dependencies(resolved_rule)
 
     def collect_item(self, state: CollectionState, item: Item, remove: bool = False):
+        if item.name == 'Scuttlebrace' and self.glitches_item_name:
+            return item.name
         if item.name == PROGRESSIVE_SWIFT_STEP_ITEM and 'Dash' in self.get_directional_abilities():
             from .directional_abilities import progressive_steps
             steps = progressive_steps(self._swift_step_first_right)
@@ -522,6 +524,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
             (*enemy_soul_required_pool_items(self),
              *(('Crest: Shaman',) if self.get_category_mode('Crest') == 'anywhere' else ())),
             starting_silk_soar=self.starts_with_silk_soar(),
+            craw_summons_available=self.get_category_mode('MajorKey') == 'anywhere' or self.starts_with_craw_summons(),
         )
         if self.get_category_mode('Soul') == 'vanilla':
             return excluded | {'Maiden Soul', 'Hermit Soul', 'Seeker Soul'}
@@ -529,6 +532,10 @@ class SilksongWorld(CachedRuleBuilderWorld):
 
     def starts_with_silk_soar(self) -> bool:
         return any(inventory.value.get('Silk Soar', 0) > 0
+                   for inventory in (self.options.start_inventory, self.options.start_inventory_from_pool))
+
+    def starts_with_craw_summons(self) -> bool:
+        return any(inventory.value.get('Craw Summons', 0) > 0
                    for inventory in (self.options.start_inventory, self.options.start_inventory_from_pool))
 
     def get_goal_excluded_location_names(self) -> frozenset[str]:
@@ -774,6 +781,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
             silk_soar_begone=bool(self.options.silk_soar_begone),
             soul_pool_entries=self._soul_pool_entries(),
             starting_silk_soar=self.starts_with_silk_soar(),
+            starting_craw_summons=self.starts_with_craw_summons(),
         )
         if self.is_early_sprint_enabled():
             player_early_items = self.multiworld.local_early_items[
@@ -1110,6 +1118,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
             required_goal_items=enemy_soul_required_pool_items(self),
             soul_pool_entries=self._soul_pool_entries(),
             starting_silk_soar=self.starts_with_silk_soar(),
+            starting_craw_summons=self.starts_with_craw_summons(),
         )
         total_traps = (trap_capacity * percentage + 50) // 100
         weights = {
@@ -1153,6 +1162,8 @@ class SilksongWorld(CachedRuleBuilderWorld):
         name: str,
         placement_category: str | None = None,
     ) -> Item:
+        if name and name == self.glitches_item_name:
+            return self.create_event(name)
         data = item_data_table[name]
         classification = data.classification
         if data.category == 'MaskShard' and self.options.proficient_combat.value == 2:
@@ -1384,6 +1395,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
             required_goal_items=enemy_soul_required_pool_items(self),
             soul_pool_entries=self._soul_pool_entries(),
             starting_silk_soar=self.starts_with_silk_soar(),
+            starting_craw_summons=self.starts_with_craw_summons(),
         ))
 
         from .enemy_souls import add_souls_to_pool as add_enemy_souls
@@ -1510,6 +1522,11 @@ class SilksongWorld(CachedRuleBuilderWorld):
                 self._silksong_wish_logic_event_anchors.pop(name, None)
 
     @property
+    def glitches_item_name(self):
+        from .tracker.tricks import TRICKS_ITEM, is_tracker
+        return TRICKS_ITEM if is_tracker(self) else ''
+
+    @property
     def found_entrances_datastorage_key(self):
         keys = ["Silksong:Warps:{team}:{player}", "Silksong:Act3:{team}:{player}"]
         if self.options.entrance_randomization:
@@ -1544,9 +1561,10 @@ class SilksongWorld(CachedRuleBuilderWorld):
         label = getattr(entrance, "display_name", None)
         if isinstance(entrance.access_rule, Or.Resolved):
             j_return: list = [{"type":"color","color":"blue","text": (label if label is not None else entrance.name)}]
-            for child in entrance.access_rule.children:
+            alternatives = [(child, child(state)) for child in entrance.access_rule.children]
+            for child, reachable in sorted(alternatives, key=lambda entry: not entry[1]):
                 j_return.append({"type":"text","text":"\n"})
-                if child(state):
+                if reachable:
                     j_return.append({"type":"color","text":"TRUE","color":"green"})
                 else:
                     j_return.append({"type":"color","text":"FALSE","color":"red"})
@@ -1566,9 +1584,10 @@ class SilksongWorld(CachedRuleBuilderWorld):
         label = getattr(location, "display_name", None)
         if isinstance(location.access_rule, Or.Resolved):
             j_return: list = [{"type":"color","color":"green","text": (label if label is not None else location.name)}]
-            for child in location.access_rule.children:
+            alternatives = [(child, child(state)) for child in location.access_rule.children]
+            for child, reachable in sorted(alternatives, key=lambda entry: not entry[1]):
                 j_return.append({"type":"text","text":"\n"})
-                if child(state):
+                if reachable:
                     j_return.append({"type":"color","text":"TRUE","color":"green"})
                 else:
                     j_return.append({"type":"color","text":"FALSE","color":"red"})
@@ -2317,9 +2336,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
             randomize_pale_oils=(
                 self.is_pale_oil_randomization_enabled()
             ),
-            scuttlebrace_logic_enabled=(
-                self.is_scuttlebrace_logic_enabled()
-            ),
+            scuttlebrace_logic_enabled=True,
             spelling_bee_item_names=(
                 self.get_spelling_bee_required_item_names()
             ),
@@ -2422,7 +2439,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
                 self.get_category_mode('CrestSlot') != 'vanilla',
                 self.get_starting_location_key(),
                 self.get_trails_end_requirement_key(),
-                self.is_scuttlebrace_logic_enabled(),
+                True,
                 (
                     POLLIP_HEART_COUNT
                     if self.get_category_mode('PollipHeart') != 'vanilla'
@@ -2507,6 +2524,8 @@ class SilksongWorld(CachedRuleBuilderWorld):
         export_rosary_economy(self, slot_data)
         from .bind import export_world as export_bind
         export_bind(self, slot_data)
+        from .weavenest_doors import export_world as export_weavenest_doors
+        export_weavenest_doors(self, slot_data)
         unknown = self.get_logic_unknown_locations()
         for location in self.get_locations():
             if location.address is not None and location.name in unknown:
@@ -2524,6 +2543,8 @@ class SilksongWorld(CachedRuleBuilderWorld):
                         'native_source': True,
                         'requirement': slot_data['requirements'][location.name],
                     })
+        from .tracker.tricks import export_map_tricks
+        export_map_tricks(self, slot_data)
         return slot_data
 
     def modify_multidata(self, multidata: dict) -> None:

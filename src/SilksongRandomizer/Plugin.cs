@@ -77,6 +77,7 @@ namespace SilksongRandomizer
         private bool mapMarkerSettingsChanged;
         private ConfigEntry<int> mapMarkerTooltipFontSize;
         private ConfigEntry<bool> showMapMarkerLogic;
+        private ConfigEntry<bool> showMapTricks;
         private ConfigEntry<bool> recentItemsDisplayEnabled;
         private ConfigEntry<bool> deathLinkEnabled;
         private ConfigEntry<string> deathLinkCocoon;
@@ -244,11 +245,15 @@ namespace SilksongRandomizer
                                 ? "Show unchecked locations in areas whose maps you own."
                                 : "Show all unchecked locations on your map."));
             locationMapMarkers.SettingChanged += (_, __) => mapMarkerSettingsChanged = true;
-            mapMarkerStyle = Config.Bind("Map Markers", "Marker Style", "Rosary AP",
+            mapMarkerStyle = Config.Bind("Map Markers", "Marker Style", "Category Icons",
                 ModMenuOptions.Describe("Map Markers", "Marker Style",
                     "Choose Rosary AP icons or pins for each location's original category.",
                     new AcceptableValueList<string>("Rosary AP", "Category Icons")));
             mapMarkerStyle.SettingChanged += (_, __) => mapMarkerSettingsChanged = true;
+            showMapTricks = Config.Bind("Map Markers", "Show Trick Routes", false,
+                ModMenuOptions.Describe("Map Markers", "Show Trick Routes",
+                    "Mark checks reachable with tricks beyond your logic settings with a ! badge."));
+            showMapTricks.SettingChanged += (_, __) => mapMarkerSettingsChanged = true;
             mapMarkerTooltipFontSize = Config.Bind(
                 "Map Markers",
                 "Tooltip Font Size",
@@ -268,7 +273,7 @@ namespace SilksongRandomizer
                     "Show the requirements for a check when you focus its map marker. Toggle with F6.")
             );
             recentItemsDisplayEnabled = Config.Bind(
-                "Recent Items Display", "Enable Recent Items Display", false,
+                "Recent Items Display", "Enable Recent Items Display", true,
                 ModMenuOptions.Describe("Recent Items Display", "Recent Items Display",
                     "Show your five most recent sent and received items. Toggle with F9."));
         }
@@ -302,6 +307,7 @@ namespace SilksongRandomizer
                 ? Archipelago.DeathLinkCocoonless : Archipelago.DeathLinkCocoonProtected;
 
         internal bool UseCategoryMapIcons => mapMarkerStyle?.Value == "Category Icons";
+        internal bool ShowMapTricks => showMapTricks?.Value == true;
 
         internal CheckMapMarkerMode LocationMapMarkers => locationMapMarkers?.Value switch
         {

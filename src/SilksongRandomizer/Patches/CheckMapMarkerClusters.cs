@@ -40,6 +40,7 @@ namespace SilksongRandomizer.Patches
             if (groups.Length == 0) return false;
 
             anchor.MarkerObject.SetActive(visible);
+            RefreshTrickBadge(anchor, false);
             if (anchor.OutlineRenderer != null)
                 anchor.OutlineRenderer.gameObject.SetActive(false);
             float spacing = Math.Min(CategoryPinSpacing, 0.54f / (groups.Length - 1));
@@ -112,6 +113,8 @@ namespace SilksongRandomizer.Patches
             marker.Renderer.sortingOrder = marker.SortingOrder + (hoveredMarker == marker ? 100 : 0);
             if (marker.OutlineRenderer != null)
                 marker.OutlineRenderer.sortingOrder = marker.Renderer.sortingOrder + 1;
+            if (marker.TrickBadge != null)
+                marker.TrickBadge.sortingOrder = marker.Renderer.sortingOrder + 2;
         }
     }
 }

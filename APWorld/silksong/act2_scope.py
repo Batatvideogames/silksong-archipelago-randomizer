@@ -28,7 +28,6 @@ ACT_THREE_ONLY_GOAL_LOCATION_NAMES: frozenset[str] = frozenset(
         "Pollen Heart",
         "Everbloom",
         "Farsight",
-        "Crow bell",
         "Ruined Chapel - Rosary Cache",
         "Sprintmaster's Memento",
         "Guardian's Memento",
@@ -73,6 +72,7 @@ ACT_TWO_HAND_TESTED_UNAVAILABLE_LOCATION_NAMES: frozenset[str] = frozenset(
         "Far Fields - Deep Entrance -Queen's Pearls of Hero",
         "Elegy of the Deep",
         "Craw Summons",
+        "Crow bell",
         "Boss: Crawfather",
         'Greymoor - craw court rosary vault stash',
         'Greymoor - the other craw court rosary vault stash',
@@ -162,10 +162,13 @@ def get_act_two_excluded_location_names(
     silk_soar_begone: bool = False,
     retained_items: tuple[str, ...] = (),
     starting_silk_soar: bool = False,
+    craw_summons_available: bool = False,
 ) -> frozenset[str]:
     """Exclude later-act sources in every Skill randomization mode."""
 
     excluded = ACT_TWO_EXCLUDED_LOCATION_NAMES
+    if craw_summons_available:
+        excluded -= {'Crow bell'}
     if starting_crest_item != "Crest: Shaman" and "Crest: Shaman" not in retained_items:
         excluded |= ACT_TWO_SHAMAN_SLOT_LOCATION_NAMES
 
@@ -243,6 +246,7 @@ def trim_act_two_pool_entries(
     silk_soar_begone: bool = False,
     retained_items: tuple[str, ...] = (),
     starting_silk_soar: bool = False,
+    craw_summons_available: bool = False,
 ):
     remaining = list(entries)
     removals = {
@@ -250,10 +254,13 @@ def trim_act_two_pool_entries(
         for category, item_counts in
         ACT_TWO_POOL_REMOVALS_BY_SOURCE_CATEGORY.items()
     }
+    if craw_summons_available:
+        removals.pop('Bellhome')
     from .items import get_vanilla_reward_name
     from .locations import LOCATION_NAMES_BY_CATEGORY
     excluded = get_act_two_excluded_location_names(
-        starting_crest_item, skill_mode, cursed_ending, silk_soar_begone, retained_items, starting_silk_soar)
+        starting_crest_item, skill_mode, cursed_ending, silk_soar_begone, retained_items, starting_silk_soar,
+        craw_summons_available)
     removals['QuestCollectible'] = Counter(
         get_vanilla_reward_name(name, 'QuestCollectible')
         for name in LOCATION_NAMES_BY_CATEGORY['QuestCollectible'] if name in excluded)
@@ -286,7 +293,8 @@ def trim_act_two_pool_entries(
 
     if cursed_ending:
         excluded = get_act_two_excluded_location_names(
-            starting_crest_item, skill_mode, cursed_ending, silk_soar_begone, retained_items, starting_silk_soar)
+            starting_crest_item, skill_mode, cursed_ending, silk_soar_begone, retained_items, starting_silk_soar,
+            craw_summons_available)
         removals.setdefault("Eva", Counter()).update(
             reward for name, (reward, _, _) in EVA_REWARDS.items() if name in excluded)
 

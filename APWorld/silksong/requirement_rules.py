@@ -67,11 +67,33 @@ GAME_NAME = "Hollow Knight: Silksong"
 @dataclasses.dataclass()
 class NativeRegionRule(Rule, game=GAME_NAME):
     name: str
+    tracker_only: bool = False
 
     def _instantiate(self, world):
+        if self.tracker_only and not getattr(world.multiworld, 'generation_is_fake', False):
+            return False_().resolve(world)
         if self.name in getattr(world, '_silksong_unreachable_abstract_names', ()):
             return False_().resolve(world)
+        description = getattr(world, '_tracker_tricks', {}).get(self.name)
+        if description is not None:
+            return self.Resolved(native_region_name(self.name), description,
+                                 player=world.player, caching_enabled=False)
         return CanReachRegion(native_region_name(self.name)).resolve(world)
+
+    class Resolved(Rule.Resolved):
+        name: str
+        description: str
+        force_recalculate = True
+
+        def _evaluate(self, state):
+            return state.can_reach_region(self.name, self.player)
+
+        def region_dependencies(self):
+            return {self.name: {id(self)}}
+
+        def explain_json(self, state=None):
+            color = 'yellow' if state is None or self(state) else 'salmon'
+            return [{'type': 'color', 'color': color, 'text': self.description}]
 
 
 @dataclasses.dataclass()
@@ -828,7 +850,7 @@ def _compile_named_requirement(
         not scuttlebrace_logic_enabled
         and requirement_name == USABLE_SCUTTLEBRACE_REQUIREMENT
     ):
-        return False_()
+        return NativeRegionRule(requirement_name, tracker_only=True) if native_abstract_regions else False_()
     def abstract_rule(name):
         if native_abstract_regions:
             return NativeRegionRule(name)

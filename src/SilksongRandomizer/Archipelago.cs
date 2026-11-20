@@ -2358,6 +2358,8 @@ namespace SilksongRandomizer
                     StringComparer.Ordinal
                 );
             payload["scuttlebrace_logic"] = GetIntegerSlotData(login, "scuttlebrace_logic", 0, 3) > 0;
+            if (login.SlotData.ContainsKey("map_tricks"))
+                payload["tricks"] = GetRequiredObjectSlotData(login, "map_tricks");
             JObject compressedPayload = login.SlotData.ContainsKey("logic_base")
                 ? BundledMapLogic.Restore(
                     GetRequiredStringSlotData(login, "logic_base"),

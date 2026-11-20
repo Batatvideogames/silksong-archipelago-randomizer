@@ -179,7 +179,7 @@ class CogheartPieceRandomization(GlobalRandomization):
 
 
 class BellhomeRandomization(GlobalRandomization):
-    """Randomizes Desk, Gleamlights, Bell Lacquer, Personal Spa, Gramophone and Crawbell. Crawbell is only included for Act 3 goals."""
+    """Randomizes Desk, Gleamlights, Bell Lacquer, Personal Spa, Gramophone and Crawbell. Before Act 3, Crawbell needs access to Craw Summons."""
 
     display_name = "Bellhome Item Randomization"
     default = GlobalRandomization.option_false
@@ -274,6 +274,9 @@ class SilkHeartLogic(Toggle):
     Places logical routes for abilities that require silk behind the
     acquisition of at least one Silk Heart or an equippable Weavelight.
     These include Needolin, Clawline and Silk Soar.
+
+    Weavenest doors are exempt when Entrance Randomization and Enemy Souls
+    are off. Murglin keeps its own silk requirements.
 
     Turning this option off may cause more frequent soft locks as you
     may get stuck in a location where you can't get more silk.

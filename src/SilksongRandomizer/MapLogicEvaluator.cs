@@ -11,6 +11,7 @@ namespace SilksongRandomizer
         Unknown = 0,
         Reachable = 1,
         Unreachable = 2,
+        TrickOnly = 3,
     }
 
     internal sealed class LogicTooltipLine
@@ -41,6 +42,8 @@ namespace SilksongRandomizer
 
         private sealed class LogicPayload
         {
+            [JsonProperty("tricks")]
+            internal TrickRules Tricks { get; set; }
             [JsonProperty("skips")]
             internal int SkipsTier { get; set; }
 
@@ -157,9 +160,11 @@ namespace SilksongRandomizer
             internal readonly string[] AbstractNames;
             internal readonly LogicRequirement[] EvaluationRules;
             internal readonly Dictionary<string, int[]> AbstractDependents, ItemDependents;
+            internal readonly TrickRules Tricks;
 
             internal ParsedPayload(LogicPayload payload)
             {
+                Tricks = payload?.Tricks;
                 Requirements = CanonicalizeLocationKeys(
                     payload?.Requirements
                 );
@@ -187,10 +192,8 @@ namespace SilksongRandomizer
                 SkipsTier = payload?.SkipsTier ?? 0;
                 if (payload != null && !payload.ScuttlebraceLogic)
                 {
-                    RemoveScuttlebraceAlternatives(Requirements);
-                    RemoveScuttlebraceAlternatives(
-                        AbstractRequirements
-                    );
+                    AbstractRequirements[UsableScuttlebraceRequirement] = new LogicRequirement
+                        { Alternatives = new List<LogicRequirement>() };
                 }
                 AbstractNames = AbstractRequirements.Keys.ToArray();
                 EvaluationRules = AbstractNames.Select(name => AbstractRequirements[name])
@@ -423,7 +426,8 @@ namespace SilksongRandomizer
             MapCheckReachability
         > EvaluateAll(
             SaveState state,
-            IEnumerable<string> locationNames
+            IEnumerable<string> locationNames,
+            bool showTricks = false
         )
         {
             var requestedLocations = (locationNames ?? Enumerable.Empty<string>())
@@ -496,6 +500,7 @@ namespace SilksongRandomizer
                     ? MapCheckReachability.Reachable
                     : MapCheckReachability.Unreachable;
             }
+            if (showTricks) AddTrickLocations(state, payload, results);
             return results;
         }
 
@@ -583,6 +588,8 @@ namespace SilksongRandomizer
                     );
                     return lines;
                 }
+                if (reachability == MapCheckReachability.TrickOnly)
+                    return ExplainTricks(state, payload, group);
                 HoverLogicContext context = GetHoverLogicContext(
                     state,
                     payload
@@ -1862,7 +1869,8 @@ namespace SilksongRandomizer
 
         private static Dictionary<string, bool> ResolveFreshRequirements(
             ParsedPayload payload, Dictionary<string, int> inventory, bool goalCompleted,
-            SaveState state, out bool[] completed)
+            SaveState state, out bool[] completed,
+            Dictionary<string, HashSet<string>> proofs = null)
         {
             Dictionary<string, bool> values =
                 payload.AbstractRequirements.Keys.ToDictionary(
@@ -1878,14 +1886,15 @@ namespace SilksongRandomizer
                 if (values.ContainsKey(node)) values[node] = true;
             completed = new bool[payload.EvaluationRules.Length];
             ResolvePendingRequirements(payload, inventory, inventory, goalCompleted, state,
-                values, completed, Enumerable.Range(0, payload.EvaluationRules.Length));
+                values, completed, Enumerable.Range(0, payload.EvaluationRules.Length), proofs);
             return values;
         }
 
         private static void ResolvePendingRequirements(
             ParsedPayload payload, Dictionary<string, int> inventory,
             Dictionary<string, int> startingInventory, bool goalCompleted, SaveState state,
-            Dictionary<string, bool> values, bool[] completed, IEnumerable<int> initialPending)
+            Dictionary<string, bool> values, bool[] completed, IEnumerable<int> initialPending,
+            Dictionary<string, HashSet<string>> proofs = null)
         {
             bool hasCrest = CrestItemNames.Any(name => CountItem(startingInventory, name) > 0);
             bool hasSilkSpear = CountItem(startingInventory, "Silkspear") > 0 &&
@@ -1928,6 +1937,17 @@ namespace SilksongRandomizer
                         hasCrest, hasSilkSpear, payload.Requirements, payload.Dependencies, payload.SkipsTier, activeLocations))
                     continue;
                 completed[index] = true;
+                if (proofs != null)
+                {
+                    string name = isEvent ? logicEvent.Item : payload.AbstractNames[index];
+                    var proof = !string.IsNullOrWhiteSpace(logicEvent?.CheckedSource)
+                        ? new HashSet<string>()
+                        : TrickProof(payload.EvaluationRules[index], payload, inventory, values, proofs,
+                            goalCompleted, hasCrest, hasSilkSpear);
+                    if (!isEvent && payload.Tricks.Descriptions.ContainsKey(name)) proof.Add(name);
+                    if (proofs.TryGetValue(name, out var prior)) proof.UnionWith(prior);
+                    proofs[name] = proof;
+                }
                 if (isEvent)
                 {
                     if (logicEvent.NativeSource)

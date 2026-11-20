@@ -21,6 +21,7 @@ namespace SilksongRandomizer.Patches
             internal readonly Vector2 MapPosition;
             internal readonly Dictionary<string, MarkerRecord> CategoryMarkers = new Dictionary<string, MarkerRecord>();
             internal int SortingOrder;
+            internal SpriteRenderer TrickBadge;
 
             internal MarkerRecord(
                 string locationName,
@@ -191,7 +192,8 @@ namespace SilksongRandomizer.Patches
                 reachabilityByLocation =
                     MapLogicEvaluator.EvaluateAll(
                         state,
-                        MarkersByLocation.Keys
+                        MarkersByLocation.Keys,
+                        RandomizerPlugin.Instance?.ShowMapTricks == true
                     );
             ReachabilityByLocation.Clear();
             foreach (KeyValuePair<string, MapCheckReachability> entry in
@@ -259,12 +261,15 @@ namespace SilksongRandomizer.Patches
                             EnemySoulMapMarkers.LogicName(locationName, marker.Scene.Name),
                             out MapCheckReachability reachability
                         ) &&
-                        reachability ==
-                            MapCheckReachability.Unreachable
+                        reachability == MapCheckReachability.Unreachable
                     );
                 float alpha = allUnreachable ? 0.48f : 1f;
                 marker.Renderer.color = new Color(1f, 1f, 1f, alpha);
             }
+            RefreshTrickBadge(marker, visible && activeLocationNames.Any(name =>
+                reachabilityByLocation != null && reachabilityByLocation.TryGetValue(
+                    EnemySoulMapMarkers.LogicName(name, marker.Scene.Name), out var result) &&
+                result == MapCheckReachability.TrickOnly));
 
             bool hinted = activeLocationNames.Any(locationName =>
                 HasCachedHint(state, locationName)
@@ -1568,7 +1573,7 @@ namespace SilksongRandomizer.Patches
                     haveReachability &&
                     reachability == MapCheckReachability.Unreachable
                         ? outOfLogicNameColor
-                        : Color.white;
+                        : reachability == MapCheckReachability.TrickOnly ? MapLogicEvaluator.TrickColor : Color.white;
                 lines.Add(
                     new LogicTooltipLine(
                         locationName,
@@ -1576,7 +1581,7 @@ namespace SilksongRandomizer.Patches
                     )
                 );
                 if (RandomizerPlugin.Instance != null &&
-                    !RandomizerPlugin.Instance.ShowMapMarkerLogic)
+                    !RandomizerPlugin.Instance.ShowMapMarkerLogic && reachability != MapCheckReachability.TrickOnly)
                 {
                     continue;
                 }

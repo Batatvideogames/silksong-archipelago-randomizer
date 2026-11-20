@@ -112,7 +112,8 @@ class TestDefaultWorld(SilksongTestBase):
                 self.assertEqual(explanation[0]["text"], entrance.display_name)
                 if isinstance(entrance.access_rule, Or.Resolved):
                     verdicts = [part["text"] for part in explanation if part.get("text") in ("TRUE", "FALSE")]
-                    self.assertEqual(verdicts, ["TRUE" if child(state) else "FALSE" for child in entrance.access_rule.children])
+                    self.assertEqual(verdicts, ["TRUE" if value else "FALSE" for value in
+                                               sorted((child(state) for child in entrance.access_rule.children), reverse=True)])
                 else:
                     self.assertEqual(explanation[2:], entrance.access_rule.explain_json(state))
         self.assertEqual(self.world.explain_path(SimpleNamespace(access_rule=lambda state: True), state), [])

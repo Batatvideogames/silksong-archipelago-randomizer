@@ -50,9 +50,15 @@ namespace SilksongRandomizer
         {
             var available = new HashSet<string>(SpeciesByLocation.Keys.Where(location => IsAvailable(state, location)));
             foreach (Source source in Sources.Values)
-                if (available.Contains(source.Location))
+            {
+                if (!available.Contains(source.Location)) continue;
+                if (source.Species == "Swamp Squit" && source.Scene == "Shadow_04b")
+                    yield return new MapCheckPosition(source.Location, source.Scene, 164.89f, 58.33f, 185f, 74f,
+                        MapMarkerPositionConfidence.ExactUpstream);
+                else
                     yield return new MapCheckPosition(source.Location, source.Scene, .5f, .5f, 1f, 1f,
                         MapMarkerPositionConfidence.RoomCenter);
+            }
         }
 
         internal static string LogicName(string location, string scene)
