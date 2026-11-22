@@ -1656,56 +1656,6 @@
   ]
  },
  {
-  "name": "Mosshome Side Room",
-  "children": [
-   {
-    "name": "Mosshome - Mossberry",
-    "sections": [
-     {
-      "name": "Mosshome - Mossberry"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Mosshome Side Room",
-      "x": 381,
-      "y": 31
-     }
-    ]
-   },
-   {
-    "name": "Mosshome Side Room - left",
-    "sections": [
-     {
-      "name": "Mosshome Side Room - left"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Mosshome Side Room",
-      "x": 0,
-      "y": 82
-     }
-    ]
-   },
-   {
-    "name": "Mosshome Side Room - ceiling",
-    "sections": [
-     {
-      "name": "Mosshome Side Room - ceiling"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Mosshome Side Room",
-      "x": 222,
-      "y": 0
-     }
-    ]
-   }
-  ]
- },
- {
   "name": "Mosshome Druid",
   "children": [
    {
@@ -2098,6 +2048,56 @@
       "map": "Mosshome Lower",
       "x": 523,
       "y": 193
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Mosshome Side Room",
+  "children": [
+   {
+    "name": "Mosshome - Mossberry",
+    "sections": [
+     {
+      "name": "Mosshome - Mossberry"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Mosshome Side Room",
+      "x": 381,
+      "y": 31
+     }
+    ]
+   },
+   {
+    "name": "Mosshome Side Room - left",
+    "sections": [
+     {
+      "name": "Mosshome Side Room - left"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Mosshome Side Room",
+      "x": 0,
+      "y": 82
+     }
+    ]
+   },
+   {
+    "name": "Mosshome Side Room - ceiling",
+    "sections": [
+     {
+      "name": "Mosshome Side Room - ceiling"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Mosshome Side Room",
+      "x": 222,
+      "y": 0
      }
     ]
    }
@@ -5396,8 +5396,23 @@
     "map_locations": [
      {
       "map": "Deep Docks Bellway",
-      "x": 163,
-      "y": 215
+      "x": 252,
+      "y": 196
+     }
+    ]
+   },
+   {
+    "name": "Deep Docks Bellway - left1 (L)",
+    "sections": [
+     {
+      "name": "Deep Docks Bellway - left1 (L)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Deep Docks Bellway",
+      "x": 0,
+      "y": 184
      }
     ]
    },
@@ -5411,8 +5426,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Bellway",
-      "x": 151,
-      "y": 209
+      "x": 240,
+      "y": 190
      }
     ]
    },
@@ -5426,8 +5441,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Bellway",
-      "x": 394,
-      "y": 44
+      "x": 483,
+      "y": 25
      }
     ]
    }
@@ -7828,10 +7843,10 @@
   "name": "Far Fields Pilgrim's Rest Church",
   "children": [
    {
-    "name": "Flea: Pilgrim's Rest",
+    "name": "Far Fields - Pilgrim's Rest Church - Flea",
     "sections": [
      {
-      "name": "Flea: Pilgrim's Rest"
+      "name": "Far Fields - Pilgrim's Rest Church - Flea"
      }
     ],
     "map_locations": [
@@ -7893,16 +7908,40 @@
   "name": "Far Fields Pilgrim's Rest Shop",
   "children": [
    {
+    "name": "Far Fields - Pilgrim's Rest Shop - Mort's Sin Memory Locket",
+    "sections": [
+     {
+      "name": "Far Fields - Pilgrim's Rest Shop - Mort's Sin Memory Locket"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Far Fields Pilgrim's Rest Shop",
+      "x": 61,
+      "y": 82
+     }
+    ]
+   },
+   {
+    "name": "Far Fields - Pilgrim's Rest Shop - Mort's Door Tools Pouch",
+    "sections": [
+     {
+      "name": "Far Fields - Pilgrim's Rest Shop - Mort's Door Tools Pouch"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Far Fields Pilgrim's Rest Shop",
+      "x": 62,
+      "y": 84
+     }
+    ]
+   },
+   {
     "name": "Weighted Belt",
     "sections": [
      {
       "name": "Weighted Belt"
-     },
-     {
-      "name": "Pilgrim's Rest Shop - Memory Locket"
-     },
-     {
-      "name": "Pilgrim's Rest - Tool Pouch"
      },
      {
       "name": "Wish: Pilgrim's Rest Supplies"
@@ -8347,8 +8386,8 @@
     "map_locations": [
      {
       "map": "Far Fields Bellway",
-      "x": 423,
-      "y": 310
+      "x": 421,
+      "y": 317
      }
     ]
    },
@@ -8928,10 +8967,10 @@
     ]
    },
    {
-    "name": "Far Fields - Deep Entrance -Bounty Rosary Stash - \"To be paid in full to the Hunter who fells Gurr\"",
+    "name": "Far Fields - Deep Entrance - Rosary Bounty on Gurr",
     "sections": [
      {
-      "name": "Far Fields - Deep Entrance -Bounty Rosary Stash - \"To be paid in full to the Hunter who fells Gurr\""
+      "name": "Far Fields - Deep Entrance - Rosary Bounty on Gurr"
      }
     ],
     "map_locations": [
@@ -9008,21 +9047,6 @@
   "name": "Far Fields Deep Lower East",
   "children": [
    {
-    "name": "Boss: Gurr the Outcast",
-    "sections": [
-     {
-      "name": "Boss: Gurr the Outcast"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Far Fields Deep Lower East",
-      "x": 1048,
-      "y": 583
-     }
-    ]
-   },
-   {
     "name": "Far Fields - Rosary Cache #19",
     "sections": [
      {
@@ -9049,6 +9073,21 @@
       "map": "Far Fields Deep Lower East",
       "x": 678,
       "y": 526
+     }
+    ]
+   },
+   {
+    "name": "Boss: Gurr the Outcast",
+    "sections": [
+     {
+      "name": "Boss: Gurr the Outcast"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Far Fields Deep Lower East",
+      "x": 1048,
+      "y": 583
      }
     ]
    },
@@ -10491,8 +10530,8 @@
     "map_locations": [
      {
       "map": "Cling Grip Room",
-      "x": 236,
-      "y": 140
+      "x": 258,
+      "y": 150
      }
     ]
    },
@@ -10506,8 +10545,8 @@
     "map_locations": [
      {
       "map": "Cling Grip Room",
-      "x": 44,
-      "y": 470
+      "x": 49,
+      "y": 503
      }
     ]
    },
@@ -10521,8 +10560,8 @@
     "map_locations": [
      {
       "map": "Cling Grip Room",
-      "x": 235,
-      "y": 566
+      "x": 257,
+      "y": 607
      }
     ]
    },
@@ -10536,8 +10575,8 @@
     "map_locations": [
      {
       "map": "Cling Grip Room",
-      "x": 459,
-      "y": 47
+      "x": 502,
+      "y": 50
      }
     ]
    },
@@ -10551,8 +10590,8 @@
     "map_locations": [
      {
       "map": "Cling Grip Room",
-      "x": 459,
-      "y": 444
+      "x": 502,
+      "y": 476
      }
     ]
    },
@@ -10567,7 +10606,7 @@
      {
       "map": "Cling Grip Room",
       "x": 0,
-      "y": 219
+      "y": 235
      }
     ]
    },
@@ -10582,7 +10621,7 @@
      {
       "map": "Cling Grip Room",
       "x": 0,
-      "y": 130
+      "y": 139
      }
     ]
    },
@@ -10596,8 +10635,8 @@
     "map_locations": [
      {
       "map": "Cling Grip Room",
-      "x": 459,
-      "y": 219
+      "x": 502,
+      "y": 235
      }
     ]
    },
@@ -10612,7 +10651,7 @@
      {
       "map": "Cling Grip Room",
       "x": 0,
-      "y": 533
+      "y": 571
      }
     ]
    }
@@ -10631,8 +10670,8 @@
     "map_locations": [
      {
       "map": "Cling Grip Side Room",
-      "x": 373,
-      "y": 168
+      "x": 381,
+      "y": 149
      }
     ]
    },
@@ -10646,8 +10685,8 @@
     "map_locations": [
      {
       "map": "Cling Grip Side Room",
-      "x": 638,
-      "y": 233
+      "x": 650,
+      "y": 178
      }
     ]
    },
@@ -10661,8 +10700,8 @@
     "map_locations": [
      {
       "map": "Cling Grip Side Room",
-      "x": 638,
-      "y": 174
+      "x": 650,
+      "y": 82
      }
     ]
    }
@@ -10681,8 +10720,8 @@
     "map_locations": [
      {
       "map": "Greyroot",
-      "x": 124,
-      "y": 113
+      "x": 127,
+      "y": 91
      }
     ]
    },
@@ -10696,8 +10735,8 @@
     "map_locations": [
      {
       "map": "Greyroot",
-      "x": 27,
-      "y": 94
+      "x": 28,
+      "y": 76
      }
     ]
    },
@@ -10759,8 +10798,8 @@
     "map_locations": [
      {
       "map": "Greyroot",
-      "x": 104,
-      "y": 84
+      "x": 106,
+      "y": 67
      }
     ]
    }
@@ -10779,8 +10818,8 @@
     "map_locations": [
      {
       "map": "Long Pin",
-      "x": 130,
-      "y": 91
+      "x": 137,
+      "y": 119
      }
     ]
    },
@@ -10794,8 +10833,8 @@
     "map_locations": [
      {
       "map": "Long Pin",
-      "x": 50,
-      "y": 85
+      "x": 41,
+      "y": 114
      }
     ]
    }
@@ -10814,8 +10853,8 @@
     "map_locations": [
      {
       "map": "Shellgrave",
-      "x": 43,
-      "y": 124
+      "x": 15,
+      "y": 78
      }
     ]
    },
@@ -10829,8 +10868,8 @@
     "map_locations": [
      {
       "map": "Shellgrave",
-      "x": 395,
-      "y": 198
+      "x": 341,
+      "y": 136
      }
     ]
    },
@@ -10844,8 +10883,8 @@
     "map_locations": [
      {
       "map": "Shellgrave",
-      "x": 519,
-      "y": 198
+      "x": 527,
+      "y": 136
      }
     ]
    }
@@ -10864,8 +10903,8 @@
     "map_locations": [
      {
       "map": "Shellwood Bellshrine",
-      "x": 113,
-      "y": 119
+      "x": 122,
+      "y": 127
      }
     ]
    },
@@ -10879,8 +10918,8 @@
     "map_locations": [
      {
       "map": "Shellwood Bellshrine",
-      "x": 44,
-      "y": 119
+      "x": 47,
+      "y": 127
      }
     ]
    },
@@ -10894,8 +10933,8 @@
     "map_locations": [
      {
       "map": "Shellwood Bellshrine",
-      "x": 194,
-      "y": 119
+      "x": 209,
+      "y": 127
      }
     ]
    }
@@ -10914,8 +10953,8 @@
     "map_locations": [
      {
       "map": "Shellwood Bellway\n",
-      "x": 320,
-      "y": 127
+      "x": 343,
+      "y": 104
      }
     ]
    },
@@ -10929,8 +10968,8 @@
     "map_locations": [
      {
       "map": "Shellwood Bellway\n",
-      "x": 714,
-      "y": 108
+      "x": 724,
+      "y": 76
      }
     ]
    },
@@ -10944,8 +10983,8 @@
     "map_locations": [
      {
       "map": "Shellwood Bellway\n",
-      "x": 81,
-      "y": 90
+      "x": 9,
+      "y": 63
      }
     ]
    },
@@ -10959,8 +10998,8 @@
     "map_locations": [
      {
       "map": "Shellwood Bellway\n",
-      "x": 329,
-      "y": 114
+      "x": 289,
+      "y": 80
      }
     ]
    }
@@ -10979,8 +11018,8 @@
     "map_locations": [
      {
       "map": "Shellwood Big Room Left",
-      "x": 443,
-      "y": 125
+      "x": 470,
+      "y": 130
      }
     ]
    },
@@ -10994,8 +11033,8 @@
     "map_locations": [
      {
       "map": "Shellwood Big Room Left",
-      "x": 476,
-      "y": 67
+      "x": 504,
+      "y": 69
      }
     ]
    },
@@ -11009,8 +11048,8 @@
     "map_locations": [
      {
       "map": "Shellwood Big Room Left",
-      "x": 17,
-      "y": 539
+      "x": 19,
+      "y": 559
      }
     ]
    },
@@ -11025,7 +11064,7 @@
      {
       "map": "Shellwood Big Room Left",
       "x": 0,
-      "y": 251
+      "y": 260
      }
     ]
    },
@@ -11039,8 +11078,8 @@
     "map_locations": [
      {
       "map": "Shellwood Big Room Left",
-      "x": 473,
-      "y": 551
+      "x": 501,
+      "y": 571
      }
     ]
    }
@@ -11059,8 +11098,8 @@
     "map_locations": [
      {
       "map": "Shellwood Connection To Blasted steps",
-      "x": 608,
-      "y": 118
+      "x": 593,
+      "y": 89
      }
     ]
    },
@@ -11075,7 +11114,7 @@
      {
       "map": "Shellwood Connection To Blasted steps",
       "x": 0,
-      "y": 110
+      "y": 82
      }
     ]
    },
@@ -11089,8 +11128,8 @@
     "map_locations": [
      {
       "map": "Shellwood Connection To Blasted steps",
-      "x": 221,
-      "y": 161
+      "x": 215,
+      "y": 121
      }
     ]
    }
@@ -11109,8 +11148,8 @@
     "map_locations": [
      {
       "map": "Shellwood Diddy Basement Main",
-      "x": 568,
-      "y": 87
+      "x": 543,
+      "y": 93
      }
     ]
    },
@@ -11124,8 +11163,8 @@
     "map_locations": [
      {
       "map": "Shellwood Diddy Basement Main",
-      "x": 1827,
-      "y": 88
+      "x": 1746,
+      "y": 94
      }
     ]
    },
@@ -11139,8 +11178,8 @@
     "map_locations": [
      {
       "map": "Shellwood Diddy Basement Main",
-      "x": 209,
-      "y": 168
+      "x": 199,
+      "y": 179
      }
     ]
    },
@@ -11155,7 +11194,7 @@
      {
       "map": "Shellwood Diddy Basement Main",
       "x": 0,
-      "y": 202
+      "y": 215
      }
     ]
    },
@@ -11169,8 +11208,8 @@
     "map_locations": [
      {
       "map": "Shellwood Diddy Basement Main",
-      "x": 1361,
-      "y": 173
+      "x": 1301,
+      "y": 185
      }
     ]
    }
@@ -11189,8 +11228,8 @@
     "map_locations": [
      {
       "map": "Greyroots Basement Tall room",
-      "x": 70,
-      "y": 376
+      "x": 68,
+      "y": 421
      }
     ]
    },
@@ -11204,8 +11243,8 @@
     "map_locations": [
      {
       "map": "Greyroots Basement Tall room",
-      "x": 85,
-      "y": 371
+      "x": 82,
+      "y": 415
      }
     ]
    },
@@ -11219,8 +11258,8 @@
     "map_locations": [
      {
       "map": "Greyroots Basement Tall room",
-      "x": 57,
-      "y": 377
+      "x": 55,
+      "y": 422
      }
     ]
    },
@@ -11234,8 +11273,8 @@
     "map_locations": [
      {
       "map": "Greyroots Basement Tall room",
-      "x": 224,
-      "y": 238
+      "x": 216,
+      "y": 266
      }
     ]
    },
@@ -11249,8 +11288,8 @@
     "map_locations": [
      {
       "map": "Greyroots Basement Tall room",
-      "x": 224,
-      "y": 646
+      "x": 216,
+      "y": 723
      }
     ]
    },
@@ -11264,7 +11303,7 @@
     "map_locations": [
      {
       "map": "Greyroots Basement Tall room",
-      "x": 131,
+      "x": 127,
       "y": 0
      }
     ]
@@ -11284,7 +11323,7 @@
     "map_locations": [
      {
       "map": "shellwood Far Left Tall Room",
-      "x": 88,
+      "x": 95,
       "y": 0
      }
     ]
@@ -11299,8 +11338,8 @@
     "map_locations": [
      {
       "map": "shellwood Far Left Tall Room",
-      "x": 88,
-      "y": 527
+      "x": 95,
+      "y": 508
      }
     ]
    }
@@ -11319,8 +11358,8 @@
     "map_locations": [
      {
       "map": "Shellwood Flower Pogo Upper Hall",
-      "x": 241,
-      "y": 65
+      "x": 259,
+      "y": 67
      }
     ]
    },
@@ -11334,8 +11373,8 @@
     "map_locations": [
      {
       "map": "Shellwood Flower Pogo Upper Hall",
-      "x": 562,
-      "y": 211
+      "x": 603,
+      "y": 215
      }
     ]
    },
@@ -11350,7 +11389,7 @@
      {
       "map": "Shellwood Flower Pogo Upper Hall",
       "x": 0,
-      "y": 211
+      "y": 215
      }
     ]
    }
@@ -11369,8 +11408,8 @@
     "map_locations": [
      {
       "map": "Shellwood Greyroot Entrance",
-      "x": 104,
-      "y": 113
+      "x": 112,
+      "y": 146
      }
     ]
    },
@@ -11384,8 +11423,8 @@
     "map_locations": [
      {
       "map": "Shellwood Greyroot Entrance",
-      "x": 295,
-      "y": 107
+      "x": 318,
+      "y": 139
      }
     ]
    }
@@ -11404,8 +11443,8 @@
     "map_locations": [
      {
       "map": "Shellwood Hidden Bellhart Connection",
-      "x": 63,
-      "y": 123
+      "x": 61,
+      "y": 120
      }
     ]
    },
@@ -11420,7 +11459,7 @@
      {
       "map": "Shellwood Hidden Bellhart Connection",
       "x": 0,
-      "y": 39
+      "y": 38
      }
     ]
    },
@@ -11434,8 +11473,8 @@
     "map_locations": [
      {
       "map": "Shellwood Hidden Bellhart Connection",
-      "x": 884,
-      "y": 104
+      "x": 857,
+      "y": 101
      }
     ]
    }
@@ -11454,8 +11493,8 @@
     "map_locations": [
      {
       "map": "Shellwood Left Side Long Pond Room",
-      "x": 1370,
-      "y": 122
+      "x": 1460,
+      "y": 101
      }
     ]
    },
@@ -11469,7 +11508,7 @@
     "map_locations": [
      {
       "map": "Shellwood Left Side Long Pond Room",
-      "x": 1203,
+      "x": 1282,
       "y": 0
      }
     ]
@@ -11484,8 +11523,8 @@
     "map_locations": [
      {
       "map": "Shellwood Left Side Long Pond Room",
-      "x": 169,
-      "y": 130
+      "x": 180,
+      "y": 107
      }
     ]
    },
@@ -11499,7 +11538,7 @@
     "map_locations": [
      {
       "map": "Shellwood Left Side Long Pond Room",
-      "x": 244,
+      "x": 260,
       "y": 0
      }
     ]
@@ -11629,8 +11668,8 @@
     "map_locations": [
      {
       "map": "Shellwood Lower Toll bench",
-      "x": 2,
-      "y": 110
+      "x": 3,
+      "y": 114
      }
     ]
    },
@@ -11644,8 +11683,8 @@
     "map_locations": [
      {
       "map": "Shellwood Lower Toll bench",
-      "x": 208,
-      "y": 116
+      "x": 257,
+      "y": 120
      }
     ]
    }
@@ -11664,8 +11703,8 @@
     "map_locations": [
      {
       "map": "Shellwood Mask Shard Room",
-      "x": 779,
-      "y": 70
+      "x": 808,
+      "y": 41
      }
     ]
    },
@@ -11680,7 +11719,7 @@
      {
       "map": "Shellwood Mask Shard Room",
       "x": 0,
-      "y": 87
+      "y": 76
      }
     ]
    }
@@ -11839,8 +11878,8 @@
     "map_locations": [
      {
       "map": "shellwood Shakra",
-      "x": 321,
-      "y": 78
+      "x": 272,
+      "y": 84
      }
     ]
    },
@@ -11855,7 +11894,7 @@
      {
       "map": "shellwood Shakra",
       "x": 0,
-      "y": 83
+      "y": 89
      }
     ]
    },
@@ -11869,8 +11908,8 @@
     "map_locations": [
      {
       "map": "shellwood Shakra",
-      "x": 625,
-      "y": 71
+      "x": 530,
+      "y": 76
      }
     ]
    }
@@ -11889,8 +11928,8 @@
     "map_locations": [
      {
       "map": "Shellwood Sister Splinter Bench",
-      "x": 309,
-      "y": 235
+      "x": 210,
+      "y": 233
      }
     ]
    },
@@ -11904,8 +11943,8 @@
     "map_locations": [
      {
       "map": "Shellwood Sister Splinter Bench",
-      "x": 448,
-      "y": 108
+      "x": 305,
+      "y": 107
      }
     ]
    },
@@ -11919,8 +11958,8 @@
     "map_locations": [
      {
       "map": "Shellwood Sister Splinter Bench",
-      "x": 448,
-      "y": 319
+      "x": 305,
+      "y": 317
      }
     ]
    },
@@ -11935,7 +11974,7 @@
      {
       "map": "Shellwood Sister Splinter Bench",
       "x": 0,
-      "y": 510
+      "y": 507
      }
     ]
    },
@@ -11950,7 +11989,7 @@
      {
       "map": "Shellwood Sister Splinter Bench",
       "x": 0,
-      "y": 191
+      "y": 190
      }
     ]
    },
@@ -11964,8 +12003,8 @@
     "map_locations": [
      {
       "map": "Shellwood Sister Splinter Bench",
-      "x": 448,
-      "y": 549
+      "x": 305,
+      "y": 545
      }
     ]
    }
@@ -11984,8 +12023,8 @@
     "map_locations": [
      {
       "map": "Shellwood Top Room",
-      "x": 254,
-      "y": 289
+      "x": 170,
+      "y": 308
      }
     ]
    },
@@ -11999,7 +12038,7 @@
     "map_locations": [
      {
       "map": "Shellwood Top Room",
-      "x": 694,
+      "x": 611,
       "y": 351
      }
     ]
@@ -12015,7 +12054,7 @@
      {
       "map": "Shellwood Top Room",
       "x": 0,
-      "y": 272
+      "y": 444
      }
     ]
    },
@@ -12029,8 +12068,8 @@
     "map_locations": [
      {
       "map": "Shellwood Top Room",
-      "x": 706,
-      "y": 293
+      "x": 679,
+      "y": 479
      }
     ]
    }
@@ -12049,8 +12088,8 @@
     "map_locations": [
      {
       "map": "Shellwood Upper Bellhart Entrance",
-      "x": 496,
-      "y": 81
+      "x": 522,
+      "y": 80
      }
     ]
    },
@@ -12065,7 +12104,7 @@
      {
       "map": "Shellwood Upper Bellhart Entrance",
       "x": 0,
-      "y": 313
+      "y": 311
      }
     ]
    },
@@ -12079,8 +12118,8 @@
     "map_locations": [
      {
       "map": "Shellwood Upper Bellhart Entrance",
-      "x": 851,
-      "y": 300
+      "x": 895,
+      "y": 298
      }
     ]
    },
@@ -12095,7 +12134,7 @@
      {
       "map": "Shellwood Upper Bellhart Entrance",
       "x": 0,
-      "y": 473
+      "y": 469
      }
     ]
    }
@@ -12114,8 +12153,8 @@
     "map_locations": [
      {
       "map": "Sister Splinter",
-      "x": 397,
-      "y": 106
+      "x": 362,
+      "y": 143
      }
     ]
    },
@@ -12129,8 +12168,8 @@
     "map_locations": [
      {
       "map": "Sister Splinter",
-      "x": 319,
-      "y": 85
+      "x": 291,
+      "y": 114
      }
     ]
    },
@@ -12145,7 +12184,7 @@
      {
       "map": "Sister Splinter",
       "x": 0,
-      "y": 122
+      "y": 164
      }
     ]
    },
@@ -12159,8 +12198,8 @@
     "map_locations": [
      {
       "map": "Sister Splinter",
-      "x": 973,
-      "y": 122
+      "x": 889,
+      "y": 164
      }
     ]
    },
@@ -12174,7 +12213,7 @@
     "map_locations": [
      {
       "map": "Sister Splinter",
-      "x": 840,
+      "x": 768,
       "y": 0
      }
     ]
@@ -12294,8 +12333,8 @@
     "map_locations": [
      {
       "map": "Bellhart Hallway to Shellwood",
-      "x": 190,
-      "y": 27
+      "x": 169,
+      "y": 73
      }
     ]
    },
@@ -12309,8 +12348,8 @@
     "map_locations": [
      {
       "map": "Bellhart Hallway to Shellwood",
-      "x": 405,
-      "y": 110
+      "x": 377,
+      "y": 162
      }
     ]
    },
@@ -12324,8 +12363,8 @@
     "map_locations": [
      {
       "map": "Bellhart Hallway to Shellwood",
-      "x": 7,
-      "y": 94
+      "x": 6,
+      "y": 152
      }
     ]
    },
@@ -12339,8 +12378,8 @@
     "map_locations": [
      {
       "map": "Bellhart Hallway to Shellwood",
-      "x": 511,
-      "y": 94
+      "x": 444,
+      "y": 152
      }
     ]
    }
@@ -12359,8 +12398,8 @@
     "map_locations": [
      {
       "map": "Bellhart Lower",
-      "x": 91,
-      "y": 250
+      "x": 145,
+      "y": 211
      }
     ]
    },
@@ -12374,8 +12413,8 @@
     "map_locations": [
      {
       "map": "Bellhart Lower",
-      "x": 317,
-      "y": 570
+      "x": 369,
+      "y": 541
      }
     ]
    },
@@ -12389,8 +12428,8 @@
     "map_locations": [
      {
       "map": "Bellhart Lower",
-      "x": 68,
-      "y": 947
+      "x": 111,
+      "y": 913
      }
     ]
    },
@@ -12404,8 +12443,8 @@
     "map_locations": [
      {
       "map": "Bellhart Lower",
-      "x": 347,
-      "y": 300
+      "x": 296,
+      "y": 292
      }
     ]
    },
@@ -12419,7 +12458,7 @@
     "map_locations": [
      {
       "map": "Bellhart Lower",
-      "x": 498,
+      "x": 559,
       "y": 0
      }
     ]
@@ -12434,8 +12473,8 @@
     "map_locations": [
      {
       "map": "Bellhart Lower",
-      "x": 212,
-      "y": 939
+      "x": 63,
+      "y": 913
      }
     ]
    }
@@ -12584,8 +12623,8 @@
     "map_locations": [
      {
       "map": "Bellhart Right Entrance",
-      "x": 97,
-      "y": 455
+      "x": 94,
+      "y": 473
      }
     ]
    },
@@ -12600,7 +12639,7 @@
      {
       "map": "Bellhart Right Entrance",
       "x": 0,
-      "y": 67
+      "y": 69
      }
     ]
    },
@@ -12615,7 +12654,7 @@
      {
       "map": "Bellhart Right Entrance",
       "x": 0,
-      "y": 445
+      "y": 463
      }
     ]
    },
@@ -12629,8 +12668,8 @@
     "map_locations": [
      {
       "map": "Bellhart Right Entrance",
-      "x": 517,
-      "y": 445
+      "x": 501,
+      "y": 463
      }
     ]
    }
@@ -12649,8 +12688,8 @@
     "map_locations": [
      {
       "map": "Belltown",
-      "x": 385,
-      "y": 50
+      "x": 375,
+      "y": 55
      }
     ]
    },
@@ -12664,8 +12703,8 @@
     "map_locations": [
      {
       "map": "Belltown",
-      "x": 280,
-      "y": 385
+      "x": 272,
+      "y": 421
      }
     ]
    },
@@ -12679,8 +12718,8 @@
     "map_locations": [
      {
       "map": "Belltown",
-      "x": 280,
-      "y": 364
+      "x": 273,
+      "y": 399
      }
     ]
    },
@@ -12694,8 +12733,8 @@
     "map_locations": [
      {
       "map": "Belltown",
-      "x": 279,
-      "y": 351
+      "x": 271,
+      "y": 384
      }
     ]
    },
@@ -12709,8 +12748,8 @@
     "map_locations": [
      {
       "map": "Belltown",
-      "x": 279,
-      "y": 374
+      "x": 271,
+      "y": 409
      }
     ]
    },
@@ -12724,8 +12763,8 @@
     "map_locations": [
      {
       "map": "Belltown",
-      "x": 283,
-      "y": 337
+      "x": 275,
+      "y": 369
      }
     ]
    },
@@ -12739,8 +12778,8 @@
     "map_locations": [
      {
       "map": "Belltown",
-      "x": 280,
-      "y": 323
+      "x": 272,
+      "y": 353
      }
     ]
    },
@@ -12754,8 +12793,8 @@
     "map_locations": [
      {
       "map": "Belltown",
-      "x": 278,
-      "y": 310
+      "x": 270,
+      "y": 339
      }
     ]
    },
@@ -12769,8 +12808,8 @@
     "map_locations": [
      {
       "map": "Belltown",
-      "x": 276,
-      "y": 296
+      "x": 268,
+      "y": 323
      }
     ]
    },
@@ -12784,8 +12823,8 @@
     "map_locations": [
      {
       "map": "Belltown",
-      "x": 523,
-      "y": 390
+      "x": 509,
+      "y": 427
      }
     ]
    },
@@ -12844,8 +12883,8 @@
     "map_locations": [
      {
       "map": "Belltown",
-      "x": 411,
-      "y": 290
+      "x": 400,
+      "y": 317
      }
     ]
    },
@@ -12862,8 +12901,8 @@
     "map_locations": [
      {
       "map": "Belltown",
-      "x": 667,
-      "y": 302
+      "x": 649,
+      "y": 331
      }
     ]
    },
@@ -12880,8 +12919,8 @@
     "map_locations": [
      {
       "map": "Belltown",
-      "x": 316,
-      "y": 401
+      "x": 307,
+      "y": 439
      }
     ]
    },
@@ -12895,8 +12934,8 @@
     "map_locations": [
      {
       "map": "Belltown",
-      "x": 396,
-      "y": 202
+      "x": 385,
+      "y": 221
      }
     ]
    },
@@ -12910,8 +12949,8 @@
     "map_locations": [
      {
       "map": "Belltown",
-      "x": 536,
-      "y": 233
+      "x": 522,
+      "y": 255
      }
     ]
    },
@@ -12925,8 +12964,8 @@
     "map_locations": [
      {
       "map": "Belltown",
-      "x": 133,
-      "y": 377
+      "x": 130,
+      "y": 412
      }
     ]
    },
@@ -12940,8 +12979,8 @@
     "map_locations": [
      {
       "map": "Belltown",
-      "x": 711,
-      "y": 377
+      "x": 692,
+      "y": 412
      }
     ]
    },
@@ -12955,8 +12994,8 @@
     "map_locations": [
      {
       "map": "Belltown",
-      "x": 552,
-      "y": 396
+      "x": 537,
+      "y": 433
      }
     ]
    },
@@ -13018,8 +13057,8 @@
     "map_locations": [
      {
       "map": "Belltown",
-      "x": 316,
-      "y": 401
+      "x": 307,
+      "y": 439
      }
     ]
    },
@@ -13081,8 +13120,8 @@
     "map_locations": [
      {
       "map": "Belltown",
-      "x": 291,
-      "y": 311
+      "x": 284,
+      "y": 340
      }
     ]
    }
@@ -13101,8 +13140,8 @@
     "map_locations": [
      {
       "map": "Upper Bellhart",
-      "x": 437,
-      "y": 494
+      "x": 393,
+      "y": 466
      }
     ]
    },
@@ -13116,8 +13155,8 @@
     "map_locations": [
      {
       "map": "Upper Bellhart",
-      "x": 440,
-      "y": 494
+      "x": 396,
+      "y": 466
      }
     ]
    },
@@ -13131,8 +13170,8 @@
     "map_locations": [
      {
       "map": "Upper Bellhart",
-      "x": 537,
-      "y": 332
+      "x": 484,
+      "y": 313
      }
     ]
    },
@@ -13146,8 +13185,8 @@
     "map_locations": [
      {
       "map": "Upper Bellhart",
-      "x": 107,
-      "y": 80
+      "x": 96,
+      "y": 75
      }
     ]
    },
@@ -13162,7 +13201,7 @@
      {
       "map": "Upper Bellhart",
       "x": 0,
-      "y": 154
+      "y": 146
      }
     ]
    },
@@ -13177,7 +13216,7 @@
      {
       "map": "Upper Bellhart",
       "x": 0,
-      "y": 626
+      "y": 590
      }
     ]
    },
@@ -13191,8 +13230,8 @@
     "map_locations": [
      {
       "map": "Upper Bellhart",
-      "x": 134,
-      "y": 653
+      "x": 120,
+      "y": 616
      }
     ]
    }
@@ -13211,8 +13250,8 @@
     "map_locations": [
      {
       "map": "Widow Boss Fight",
-      "x": 362,
-      "y": 170
+      "x": 371,
+      "y": 210
      }
     ]
    },
@@ -13226,8 +13265,8 @@
     "map_locations": [
      {
       "map": "Widow Boss Fight",
-      "x": 305,
-      "y": 171
+      "x": 312,
+      "y": 211
      }
     ]
    },
@@ -13244,8 +13283,8 @@
     "map_locations": [
      {
       "map": "Widow Boss Fight",
-      "x": 376,
-      "y": 104
+      "x": 386,
+      "y": 129
      }
     ]
    },
@@ -13259,8 +13298,8 @@
     "map_locations": [
      {
       "map": "Widow Boss Fight",
-      "x": 588,
-      "y": 148
+      "x": 603,
+      "y": 184
      }
     ]
    },
@@ -13274,7 +13313,7 @@
     "map_locations": [
      {
       "map": "Widow Boss Fight",
-      "x": 43,
+      "x": 44,
       "y": 0
      }
     ]
@@ -21780,7 +21819,7 @@
      {
       "map": "Broken Elevator",
       "x": 0,
-      "y": 89
+      "y": 95
      }
     ]
    },
@@ -21794,8 +21833,8 @@
     "map_locations": [
      {
       "map": "Broken Elevator",
-      "x": 284,
-      "y": 89
+      "x": 305,
+      "y": 95
      }
     ]
    }
@@ -22089,8 +22128,8 @@
     "map_locations": [
      {
       "map": "Underworks Shaft",
-      "x": 277,
-      "y": 84
+      "x": 267,
+      "y": 82
      }
     ]
    },
@@ -22104,8 +22143,8 @@
     "map_locations": [
      {
       "map": "Underworks Shaft",
-      "x": 277,
-      "y": 194
+      "x": 267,
+      "y": 190
      }
     ]
    },
@@ -22119,8 +22158,8 @@
     "map_locations": [
      {
       "map": "Underworks Shaft",
-      "x": 277,
-      "y": 480
+      "x": 267,
+      "y": 469
      }
     ]
    },
@@ -22135,7 +22174,7 @@
      {
       "map": "Underworks Shaft",
       "x": 0,
-      "y": 545
+      "y": 533
      }
     ]
    },
@@ -22150,7 +22189,7 @@
      {
       "map": "Underworks Shaft",
       "x": 0,
-      "y": 1104
+      "y": 1079
      }
     ]
    },
@@ -22164,8 +22203,8 @@
     "map_locations": [
      {
       "map": "Underworks Shaft",
-      "x": 277,
-      "y": 1448
+      "x": 267,
+      "y": 1415
      }
     ]
    }
@@ -22954,10 +22993,10 @@
   "name": "Choral Chambers Outside Spa",
   "children": [
    {
-    "name": "Choral Chambers - Spa guest's lost necklace",
+    "name": "Choral Chambers - Citadel Visitor's lost necklace outside spa",
     "sections": [
      {
-      "name": "Choral Chambers - Spa guest's lost necklace"
+      "name": "Choral Chambers - Citadel Visitor's lost necklace outside spa"
      }
     ],
     "map_locations": [
@@ -28877,10 +28916,10 @@
     ]
    },
    {
-    "name": "Bilewater Groal Arena - right1",
+    "name": "Bilewater Groal Arena - right (R)",
     "sections": [
      {
-      "name": "Bilewater Groal Arena - right1"
+      "name": "Bilewater Groal Arena - right (R)"
      }
     ],
     "map_locations": [
@@ -29231,8 +29270,8 @@
     "map_locations": [
      {
       "map": "Bilewater Mothleaf Hall",
-      "x": 1162,
-      "y": 94
+      "x": 1233,
+      "y": 89
      }
     ]
    },
@@ -29792,10 +29831,10 @@
   "name": "Bilewater Upper Trap Gauntlet Hall",
   "children": [
    {
-    "name": "Bilewater Upper Trap Gauntlet Hall - right1",
+    "name": "Bilewater Upper Trap Gauntlet Hall - right (R)",
     "sections": [
      {
-      "name": "Bilewater Upper Trap Gauntlet Hall - right1"
+      "name": "Bilewater Upper Trap Gauntlet Hall - right (R)"
      }
     ],
     "map_locations": [
@@ -29807,10 +29846,10 @@
     ]
    },
    {
-    "name": "Bilewater Upper Trap Gauntlet Hall - left1",
+    "name": "Bilewater Upper Trap Gauntlet Hall - left (L)",
     "sections": [
      {
-      "name": "Bilewater Upper Trap Gauntlet Hall - left1"
+      "name": "Bilewater Upper Trap Gauntlet Hall - left (L)"
      }
     ],
     "map_locations": [
@@ -29907,10 +29946,10 @@
     ]
    },
    {
-    "name": "Bilewater Vertical Sac Pogo Room - left1",
+    "name": "Bilewater Vertical Sac Pogo Room - upper left (UL)",
     "sections": [
      {
-      "name": "Bilewater Vertical Sac Pogo Room - left1"
+      "name": "Bilewater Vertical Sac Pogo Room - upper left (UL)"
      }
     ],
     "map_locations": [
@@ -31181,1008 +31220,6 @@
       "map": "Shopkeeper Hides",
       "x": 1757,
       "y": 172
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Coral Tower",
-  "children": [
-   {
-    "name": "Journal: Crust King Khann",
-    "sections": [
-     {
-      "name": "Journal: Crust King Khann"
-     },
-     {
-      "name": "Boss: Crust King Khann"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Coral Tower",
-      "x": 386,
-      "y": 81
-     }
-    ]
-   },
-   {
-    "name": "Encrusted Heart",
-    "sections": [
-     {
-      "name": "Encrusted Heart"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Coral Tower",
-      "x": 398,
-      "y": 106
-     }
-    ]
-   },
-   {
-    "name": "Conchcutter",
-    "sections": [
-     {
-      "name": "Conchcutter"
-     },
-     {
-      "name": "Coral Tower - door_wakeOnGround (DR)"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Coral Tower",
-      "x": 390,
-      "y": 100
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak - Upper Coral Tablet",
-    "sections": [
-     {
-      "name": "Sands of Karak - Upper Coral Tablet"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Coral Tower",
-      "x": 119,
-      "y": 110
-     }
-    ]
-   },
-   {
-    "name": "Coral Tower - left1",
-    "sections": [
-     {
-      "name": "Coral Tower - left1"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Coral Tower",
-      "x": 7,
-      "y": 88
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Coral Tower Entrance",
-  "children": [
-   {
-    "name": "Coral Tower Entrance - right1",
-    "sections": [
-     {
-      "name": "Coral Tower Entrance - right1"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Coral Tower Entrance",
-      "x": 695,
-      "y": 394
-     }
-    ]
-   },
-   {
-    "name": "Coral Tower Entrance - door1",
-    "sections": [
-     {
-      "name": "Coral Tower Entrance - door1"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Coral Tower Entrance",
-      "x": 328,
-      "y": 405
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Crustnut",
-  "children": [
-   {
-    "name": "Sands of Karak - Shell Shard Cache #11",
-    "sections": [
-     {
-      "name": "Sands of Karak - Shell Shard Cache #11"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Crustnut",
-      "x": 893,
-      "y": 67
-     }
-    ]
-   },
-   {
-    "name": "Crustnut - right1 (R)",
-    "sections": [
-     {
-      "name": "Crustnut - right1 (R)"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Crustnut",
-      "x": 930,
-      "y": 186
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Sands of Karak Bellshrine",
-  "children": [
-   {
-    "name": "Sands of Karak East Bench - Simple Key",
-    "sections": [
-     {
-      "name": "Sands of Karak East Bench - Simple Key"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Bellshrine",
-      "x": 134,
-      "y": 76
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Bellshrine - left1 (L)",
-    "sections": [
-     {
-      "name": "Sands of Karak Bellshrine - left1 (L)"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Bellshrine",
-      "x": 35,
-      "y": 75
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Sands of Karak Elevator to Blasted Steps",
-  "children": [
-   {
-    "name": "Sands of Karak - Shell Shard Cache #5",
-    "sections": [
-     {
-      "name": "Sands of Karak - Shell Shard Cache #5"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Elevator to Blasted Steps",
-      "x": 353,
-      "y": 294
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak - Shell Shard Cache #6",
-    "sections": [
-     {
-      "name": "Sands of Karak - Shell Shard Cache #6"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Elevator to Blasted Steps",
-      "x": 378,
-      "y": 278
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak - Shell Shard Cache #7",
-    "sections": [
-     {
-      "name": "Sands of Karak - Shell Shard Cache #7"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Elevator to Blasted Steps",
-      "x": 411,
-      "y": 279
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak - Shell Shard Cache #8",
-    "sections": [
-     {
-      "name": "Sands of Karak - Shell Shard Cache #8"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Elevator to Blasted Steps",
-      "x": 425,
-      "y": 291
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Elevator to Blasted Steps - left1 (L)",
-    "sections": [
-     {
-      "name": "Sands of Karak Elevator to Blasted Steps - left1 (L)"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Elevator to Blasted Steps",
-      "x": 0,
-      "y": 105
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Elevator to Blasted Steps - right1 (R)",
-    "sections": [
-     {
-      "name": "Sands of Karak Elevator to Blasted Steps - right1 (R)"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Elevator to Blasted Steps",
-      "x": 815,
-      "y": 111
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Elevator to Blasted Steps - bot1 (F)",
-    "sections": [
-     {
-      "name": "Sands of Karak Elevator to Blasted Steps - bot1 (F)"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Elevator to Blasted Steps",
-      "x": 399,
-      "y": 590
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Sands of Karak Entrance",
-  "children": [
-   {
-    "name": "Sands of Karak - Lower Coral Tablet",
-    "sections": [
-     {
-      "name": "Sands of Karak - Lower Coral Tablet"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Entrance",
-      "x": 44,
-      "y": 88
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Entrance - bot1",
-    "sections": [
-     {
-      "name": "Sands of Karak Entrance - bot1"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Entrance",
-      "x": 298,
-      "y": 669
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Entrance - right1",
-    "sections": [
-     {
-      "name": "Sands of Karak Entrance - right1"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Entrance",
-      "x": 315,
-      "y": 177
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Sands of Karak Lower Left Long Room",
-  "children": [
-   {
-    "name": "Sands of Karak - Memory Locket",
-    "sections": [
-     {
-      "name": "Sands of Karak - Memory Locket"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Lower Left Long Room",
-      "x": 506,
-      "y": 292
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Lower Left Long Room - left2",
-    "sections": [
-     {
-      "name": "Sands of Karak Lower Left Long Room - left2"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Lower Left Long Room",
-      "x": 452,
-      "y": 73
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Lower Left Long Room - right1",
-    "sections": [
-     {
-      "name": "Sands of Karak Lower Left Long Room - right1"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Lower Left Long Room",
-      "x": 1765,
-      "y": 62
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Lower Left Long Room - left1",
-    "sections": [
-     {
-      "name": "Sands of Karak Lower Left Long Room - left1"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Lower Left Long Room",
-      "x": 198,
-      "y": 493
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Sands of Karak Lower Right Long Room",
-  "children": [
-   {
-    "name": "Sands of Karak - Shell Shard Cache #1",
-    "sections": [
-     {
-      "name": "Sands of Karak - Shell Shard Cache #1"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Lower Right Long Room",
-      "x": 771,
-      "y": 218
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak - Shell Shard Cache #2",
-    "sections": [
-     {
-      "name": "Sands of Karak - Shell Shard Cache #2"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Lower Right Long Room",
-      "x": 785,
-      "y": 216
-     }
-    ]
-   },
-   {
-    "name": "Flea: Sands of Karak",
-    "sections": [
-     {
-      "name": "Flea: Sands of Karak"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Lower Right Long Room",
-      "x": 210,
-      "y": 77
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Lower Right Long Room - left1",
-    "sections": [
-     {
-      "name": "Sands of Karak Lower Right Long Room - left1"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Lower Right Long Room",
-      "x": 0,
-      "y": 333
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Lower Right Long Room - right1 (R)",
-    "sections": [
-     {
-      "name": "Sands of Karak Lower Right Long Room - right1 (R)"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Lower Right Long Room",
-      "x": 1149,
-      "y": 55
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Sands of Karak Right Side Tall room",
-  "children": [
-   {
-    "name": "Sands of Karak Right Side Tall room - left2",
-    "sections": [
-     {
-      "name": "Sands of Karak Right Side Tall room - left2"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Right Side Tall room",
-      "x": 0,
-      "y": 33
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Right Side Tall room - left1 (LL)",
-    "sections": [
-     {
-      "name": "Sands of Karak Right Side Tall room - left1 (LL)"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Right Side Tall room",
-      "x": 0,
-      "y": 298
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Right Side Tall room - right1 (R)",
-    "sections": [
-     {
-      "name": "Sands of Karak Right Side Tall room - right1 (R)"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Right Side Tall room",
-      "x": 187,
-      "y": 298
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Sands of Karak Tall Centre Room",
-  "children": [
-   {
-    "name": "Sands of Karak Tall Centre Room - door1",
-    "sections": [
-     {
-      "name": "Sands of Karak Tall Centre Room - door1"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Tall Centre Room",
-      "x": 100,
-      "y": 67
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Tall Centre Room - left3",
-    "sections": [
-     {
-      "name": "Sands of Karak Tall Centre Room - left3"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Tall Centre Room",
-      "x": 0,
-      "y": 991
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Tall Centre Room - bot1 (F)",
-    "sections": [
-     {
-      "name": "Sands of Karak Tall Centre Room - bot1 (F)"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Tall Centre Room",
-      "x": 96,
-      "y": 1022
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Tall Centre Room - right2",
-    "sections": [
-     {
-      "name": "Sands of Karak Tall Centre Room - right2"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Tall Centre Room",
-      "x": 186,
-      "y": 973
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Tall Centre Room - left2",
-    "sections": [
-     {
-      "name": "Sands of Karak Tall Centre Room - left2"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Tall Centre Room",
-      "x": 0,
-      "y": 358
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Tall Centre Room - left5 (UML)",
-    "sections": [
-     {
-      "name": "Sands of Karak Tall Centre Room - left5 (UML)"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Tall Centre Room",
-      "x": 0,
-      "y": 559
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Tall Centre Room - right1",
-    "sections": [
-     {
-      "name": "Sands of Karak Tall Centre Room - right1"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Tall Centre Room",
-      "x": 186,
-      "y": 358
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Tall Centre Room - left4",
-    "sections": [
-     {
-      "name": "Sands of Karak Tall Centre Room - left4"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Tall Centre Room",
-      "x": 0,
-      "y": 900
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Sands of Karak Upper Left Long Room",
-  "children": [
-   {
-    "name": "Sands of Karak - Shell Shard Cache #3",
-    "sections": [
-     {
-      "name": "Sands of Karak - Shell Shard Cache #3"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Upper Left Long Room",
-      "x": 394,
-      "y": 103
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak - Shell Shard Cache #4",
-    "sections": [
-     {
-      "name": "Sands of Karak - Shell Shard Cache #4"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Upper Left Long Room",
-      "x": 386,
-      "y": 102
-     }
-    ]
-   },
-   {
-    "name": "Boss: Raging Conchfly",
-    "sections": [
-     {
-      "name": "Boss: Raging Conchfly"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Upper Left Long Room",
-      "x": 126,
-      "y": 62
-     }
-    ]
-   },
-   {
-    "name": "Journal: Great Conchflies",
-    "sections": [
-     {
-      "name": "Journal: Great Conchflies"
-     },
-     {
-      "name": "Journal Completion: Great Conchflies"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Upper Left Long Room",
-      "x": 99,
-      "y": 122
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Upper Left Long Room - left1",
-    "sections": [
-     {
-      "name": "Sands of Karak Upper Left Long Room - left1"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Upper Left Long Room",
-      "x": 0,
-      "y": 75
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Upper Left Long Room - right1",
-    "sections": [
-     {
-      "name": "Sands of Karak Upper Left Long Room - right1"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Upper Left Long Room",
-      "x": 1264,
-      "y": 240
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Sands of Karak Upper Right Long Room",
-  "children": [
-   {
-    "name": "Sands of Karak Upper Right Long Room - left1",
-    "sections": [
-     {
-      "name": "Sands of Karak Upper Right Long Room - left1"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Upper Right Long Room",
-      "x": 0,
-      "y": 95
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak Upper Right Long Room - right1",
-    "sections": [
-     {
-      "name": "Sands of Karak Upper Right Long Room - right1"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Karak Upper Right Long Room",
-      "x": 1150,
-      "y": 140
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Sands of Shakra",
-  "children": [
-   {
-    "name": "Sands of Karak - Map Purchase",
-    "sections": [
-     {
-      "name": "Sands of Karak - Map Purchase"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Shakra",
-      "x": 105,
-      "y": 85
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak - Shell Shard Cache #9",
-    "sections": [
-     {
-      "name": "Sands of Karak - Shell Shard Cache #9"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Shakra",
-      "x": 111,
-      "y": 13
-     }
-    ]
-   },
-   {
-    "name": "Sands of Karak - Shell Shard Cache #10",
-    "sections": [
-     {
-      "name": "Sands of Karak - Shell Shard Cache #10"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Shakra",
-      "x": 94,
-      "y": 10
-     }
-    ]
-   },
-   {
-    "name": "Sands of Shakra - right1",
-    "sections": [
-     {
-      "name": "Sands of Shakra - right1"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Sands of Shakra",
-      "x": 342,
-      "y": 95
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Watcher at the Edge",
-  "children": [
-   {
-    "name": "Boss: Watcher at the Edge",
-    "sections": [
-     {
-      "name": "Boss: Watcher at the Edge"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Watcher at the Edge",
-      "x": 260,
-      "y": 335
-     }
-    ]
-   },
-   {
-    "name": "Grey Memento",
-    "sections": [
-     {
-      "name": "Grey Memento"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Watcher at the Edge",
-      "x": 254,
-      "y": 347
-     }
-    ]
-   },
-   {
-    "name": "Journal: Watcher at the Edge",
-    "sections": [
-     {
-      "name": "Journal: Watcher at the Edge"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Watcher at the Edge",
-      "x": 438,
-      "y": 310
-     }
-    ]
-   },
-   {
-    "name": "Watcher at the Edge - right1",
-    "sections": [
-     {
-      "name": "Watcher at the Edge - right1"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Watcher at the Edge",
-      "x": 668,
-      "y": 287
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Voltnest",
-  "children": [
-   {
-    "name": "Volt Filament",
-    "sections": [
-     {
-      "name": "Volt Filament"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Voltnest",
-      "x": 1041,
-      "y": 430
-     }
-    ]
-   },
-   {
-    "name": "Voltridian",
-    "sections": [
-     {
-      "name": "Voltridian"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Voltnest",
-      "x": 1884,
-      "y": 468
-     }
-    ]
-   },
-   {
-    "name": "Boss: Voltvyrm",
-    "sections": [
-     {
-      "name": "Boss: Voltvyrm"
-     },
-     {
-      "name": "Journal: Voltvyrm"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Voltnest",
-      "x": 1099,
-      "y": 373
-     }
-    ]
-   },
-   {
-    "name": "Voltnest - left1",
-    "sections": [
-     {
-      "name": "Voltnest - left1"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Voltnest",
-      "x": 206,
-      "y": 431
      }
     ]
    }
@@ -34157,8 +33194,8 @@
     "map_locations": [
      {
       "map": "Brightvein",
-      "x": 40,
-      "y": 1234
+      "x": 32,
+      "y": 1217
      }
     ]
    },
@@ -34172,8 +33209,8 @@
     "map_locations": [
      {
       "map": "Brightvein",
-      "x": 22,
-      "y": 1252
+      "x": 17,
+      "y": 1236
      }
     ]
    },
@@ -34187,7 +33224,7 @@
     "map_locations": [
      {
       "map": "Brightvein",
-      "x": 194,
+      "x": 154,
       "y": 29
      }
     ]
@@ -34202,8 +33239,8 @@
     "map_locations": [
      {
       "map": "Brightvein",
-      "x": 4,
-      "y": 1454
+      "x": 3,
+      "y": 1435
      }
     ]
    }
@@ -34223,7 +33260,7 @@
      {
       "map": "Brightvein Entrance",
       "x": 0,
-      "y": 74
+      "y": 114
      }
     ]
    },
@@ -34237,8 +33274,8 @@
     "map_locations": [
      {
       "map": "Brightvein Entrance",
-      "x": 195,
-      "y": 79
+      "x": 190,
+      "y": 122
      }
     ]
    }
@@ -34257,8 +33294,8 @@
     "map_locations": [
      {
       "map": "FayForn",
-      "x": 483,
-      "y": 237
+      "x": 508,
+      "y": 224
      }
     ]
    },
@@ -34272,8 +33309,8 @@
     "map_locations": [
      {
       "map": "FayForn",
-      "x": 660,
-      "y": 463
+      "x": 482,
+      "y": 450
      }
     ]
    },
@@ -34287,8 +33324,8 @@
     "map_locations": [
      {
       "map": "FayForn",
-      "x": 801,
-      "y": 900
+      "x": 857,
+      "y": 876
      }
     ]
    },
@@ -34302,8 +33339,8 @@
     "map_locations": [
      {
       "map": "FayForn",
-      "x": 498,
-      "y": 378
+      "x": 50,
+      "y": 368
      }
     ]
    },
@@ -34317,8 +33354,8 @@
     "map_locations": [
      {
       "map": "FayForn",
-      "x": 648,
-      "y": 900
+      "x": 450,
+      "y": 876
      }
     ]
    },
@@ -34332,8 +33369,8 @@
     "map_locations": [
      {
       "map": "FayForn",
-      "x": 739,
-      "y": 900
+      "x": 691,
+      "y": 876
      }
     ]
    }
@@ -34342,21 +33379,6 @@
  {
   "name": "Mask Maker",
   "children": [
-   {
-    "name": "Wish: Liquid Lacquer",
-    "sections": [
-     {
-      "name": "Wish: Liquid Lacquer"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Mask Maker",
-      "x": 50,
-      "y": 99
-     }
-    ]
-   },
    {
     "name": "Mask Maker - right1",
     "sections": [
@@ -34367,8 +33389,8 @@
     "map_locations": [
      {
       "map": "Mask Maker",
-      "x": 104,
-      "y": 103
+      "x": 158,
+      "y": 51
      }
     ]
    }
@@ -34387,8 +33409,8 @@
     "map_locations": [
      {
       "map": "Mask Maker Passage",
-      "x": 264,
-      "y": 165
+      "x": 361,
+      "y": 485
      }
     ]
    },
@@ -34402,8 +33424,8 @@
     "map_locations": [
      {
       "map": "Mask Maker Passage",
-      "x": 201,
-      "y": 28
+      "x": 37,
+      "y": 83
      }
     ]
    }
@@ -34472,8 +33494,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Bench Toll",
-      "x": 71,
-      "y": 88
+      "x": 64,
+      "y": 90
      }
     ]
    },
@@ -34487,8 +33509,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Bench Toll",
-      "x": 81,
-      "y": 82
+      "x": 73,
+      "y": 83
      }
     ]
    },
@@ -34502,8 +33524,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Bench Toll",
-      "x": 95,
-      "y": 83
+      "x": 85,
+      "y": 85
      }
     ]
    },
@@ -34517,8 +33539,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Bench Toll",
-      "x": 201,
-      "y": 161
+      "x": 180,
+      "y": 164
      }
     ]
    },
@@ -34532,8 +33554,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Bench Toll",
-      "x": 205,
-      "y": 304
+      "x": 184,
+      "y": 310
      }
     ]
    },
@@ -34547,7 +33569,7 @@
     "map_locations": [
      {
       "map": "Mount Fay Bench Toll",
-      "x": 102,
+      "x": 92,
       "y": 0
      }
     ]
@@ -34563,7 +33585,7 @@
      {
       "map": "Mount Fay Bench Toll",
       "x": 3,
-      "y": 161
+      "y": 164
      }
     ]
    },
@@ -34578,7 +33600,7 @@
      {
       "map": "Mount Fay Bench Toll",
       "x": 3,
-      "y": 261
+      "y": 266
      }
     ]
    }
@@ -34597,8 +33619,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Frozen Flea",
-      "x": 424,
-      "y": 139
+      "x": 444,
+      "y": 130
      }
     ]
    },
@@ -34612,8 +33634,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Frozen Flea",
-      "x": 547,
-      "y": 294
+      "x": 572,
+      "y": 342
      }
     ]
    },
@@ -34627,8 +33649,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Frozen Flea",
-      "x": 363,
-      "y": 59
+      "x": 0,
+      "y": 69
      }
     ]
    }
@@ -34647,8 +33669,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Ice Lake Platforming Room",
-      "x": 510,
-      "y": 114
+      "x": 34,
+      "y": 133
      }
     ]
    },
@@ -34662,8 +33684,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Ice Lake Platforming Room",
-      "x": 1408,
-      "y": 119
+      "x": 1460,
+      "y": 139
      }
     ]
    }
@@ -34682,8 +33704,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Large Servitor Hallway",
-      "x": 700,
-      "y": 79
+      "x": 730,
+      "y": 95
      }
     ]
    },
@@ -34698,7 +33720,7 @@
      {
       "map": "Mount Fay Large Servitor Hallway",
       "x": 0,
-      "y": 79
+      "y": 95
      }
     ]
    }
@@ -34717,8 +33739,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Lore Room",
-      "x": 102,
-      "y": 104
+      "x": 105,
+      "y": 111
      }
     ]
    },
@@ -34732,8 +33754,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Lore Room",
-      "x": 536,
-      "y": 35
+      "x": 508,
+      "y": 76
      }
     ]
    }
@@ -34752,7 +33774,7 @@
     "map_locations": [
      {
       "map": "Mount Fay Lower Slope",
-      "x": 1145,
+      "x": 1390,
       "y": 0
      }
     ]
@@ -34767,8 +33789,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Lower Slope",
-      "x": 313,
-      "y": 1265
+      "x": 380,
+      "y": 1137
      }
     ]
    },
@@ -34782,8 +33804,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Lower Slope",
-      "x": 1116,
-      "y": 480
+      "x": 1355,
+      "y": 431
      }
     ]
    }
@@ -34802,8 +33824,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Magnetite Outcropping",
-      "x": 57,
-      "y": 78
+      "x": 59,
+      "y": 75
      }
     ]
    },
@@ -34817,8 +33839,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Magnetite Outcropping",
-      "x": 710,
-      "y": 39
+      "x": 730,
+      "y": 38
      }
     ]
    },
@@ -34832,8 +33854,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Magnetite Outcropping",
-      "x": 710,
-      "y": 367
+      "x": 730,
+      "y": 355
      }
     ]
    },
@@ -34848,7 +33870,7 @@
      {
       "map": "Mount Fay Magnetite Outcropping",
       "x": 0,
-      "y": 367
+      "y": 355
      }
     ]
    }
@@ -34867,8 +33889,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Mask Shard",
-      "x": 291,
-      "y": 150
+      "x": 213,
+      "y": 130
      }
     ]
    },
@@ -34882,8 +33904,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Mask Shard",
-      "x": 445,
-      "y": 308
+      "x": 441,
+      "y": 266
      }
     ]
    },
@@ -34897,8 +33919,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Mask Shard",
-      "x": 445,
-      "y": 183
+      "x": 441,
+      "y": 158
      }
     ]
    }
@@ -34917,8 +33939,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Peak Bench",
-      "x": 54,
-      "y": 94
+      "x": 58,
+      "y": 93
      }
     ]
    },
@@ -34932,8 +33954,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Peak Bench",
-      "x": 101,
-      "y": 89
+      "x": 47,
+      "y": 88
      }
     ]
    }
@@ -34952,8 +33974,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Right Side Middle Room",
-      "x": 171,
-      "y": 593
+      "x": 205,
+      "y": 590
      }
     ]
    },
@@ -34967,8 +33989,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Right Side Middle Room",
-      "x": 187,
-      "y": 613
+      "x": 225,
+      "y": 609
      }
     ]
    },
@@ -34982,8 +34004,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Right Side Middle Room",
-      "x": 200,
-      "y": 632
+      "x": 240,
+      "y": 628
      }
     ]
    },
@@ -34997,8 +34019,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Right Side Middle Room",
-      "x": 209,
-      "y": 402
+      "x": 251,
+      "y": 400
      }
     ]
    },
@@ -35018,8 +34040,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Right Side Middle Room",
-      "x": 201,
-      "y": 380
+      "x": 241,
+      "y": 377
      }
     ]
    },
@@ -35033,7 +34055,7 @@
     "map_locations": [
      {
       "map": "Mount Fay Right Side Middle Room",
-      "x": 364,
+      "x": 438,
       "y": 0
      }
     ]
@@ -35048,8 +34070,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Right Side Middle Room",
-      "x": 581,
-      "y": 958
+      "x": 698,
+      "y": 952
      }
     ]
    },
@@ -35063,7 +34085,7 @@
     "map_locations": [
      {
       "map": "Mount Fay Right Side Middle Room",
-      "x": 471,
+      "x": 565,
       "y": 0
      }
     ]
@@ -35078,8 +34100,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Right Side Middle Room",
-      "x": 253,
-      "y": 958
+      "x": 304,
+      "y": 952
      }
     ]
    },
@@ -35093,7 +34115,7 @@
     "map_locations": [
      {
       "map": "Mount Fay Right Side Middle Room",
-      "x": 200,
+      "x": 241,
       "y": 0
      }
     ]
@@ -35108,8 +34130,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Right Side Middle Room",
-      "x": 338,
-      "y": 958
+      "x": 406,
+      "y": 952
      }
     ]
    },
@@ -35123,8 +34145,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Right Side Middle Room",
-      "x": 441,
-      "y": 958
+      "x": 530,
+      "y": 952
      }
     ]
    },
@@ -35138,8 +34160,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Right Side Middle Room",
-      "x": 384,
-      "y": 958
+      "x": 461,
+      "y": 952
      }
     ]
    }
@@ -35158,8 +34180,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Shakra",
-      "x": 409,
-      "y": 1365
+      "x": 382,
+      "y": 1285
      }
     ]
    },
@@ -35173,8 +34195,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Shakra",
-      "x": 680,
-      "y": 1355
+      "x": 635,
+      "y": 1276
      }
     ]
    },
@@ -35188,8 +34210,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Shakra",
-      "x": 680,
-      "y": 87
+      "x": 635,
+      "y": 82
      }
     ]
    },
@@ -35204,7 +34226,7 @@
      {
       "map": "Mount Fay Shakra",
       "x": 0,
-      "y": 694
+      "y": 653
      }
     ]
    },
@@ -35219,7 +34241,7 @@
      {
       "map": "Mount Fay Shakra",
       "x": 0,
-      "y": 1315
+      "y": 1238
      }
     ]
    },
@@ -35233,8 +34255,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Shakra",
-      "x": 680,
-      "y": 148
+      "x": 635,
+      "y": 139
      }
     ]
    },
@@ -35248,8 +34270,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Shakra",
-      "x": 680,
-      "y": 1227
+      "x": 635,
+      "y": 1155
      }
     ]
    },
@@ -35264,7 +34286,7 @@
      {
       "map": "Mount Fay Shakra",
       "x": 0,
-      "y": 87
+      "y": 82
      }
     ]
    }
@@ -35283,8 +34305,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Upper Slope",
-      "x": 469,
-      "y": 1243
+      "x": 482,
+      "y": 1181
      }
     ]
    },
@@ -35298,8 +34320,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Upper Slope",
-      "x": 240,
-      "y": 858
+      "x": 247,
+      "y": 815
      }
     ]
    },
@@ -35313,8 +34335,1042 @@
     "map_locations": [
      {
       "map": "Mount Fay Upper Slope",
-      "x": 2118,
+      "x": 2178,
+      "y": 88
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Coral Tower",
+  "children": [
+   {
+    "name": "Journal: Crust King Khann",
+    "sections": [
+     {
+      "name": "Journal: Crust King Khann"
+     },
+     {
+      "name": "Boss: Crust King Khann"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Coral Tower",
+      "x": 507,
+      "y": 76
+     }
+    ]
+   },
+   {
+    "name": "Encrusted Heart",
+    "sections": [
+     {
+      "name": "Encrusted Heart"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Coral Tower",
+      "x": 524,
+      "y": 99
+     }
+    ]
+   },
+   {
+    "name": "Conchcutter",
+    "sections": [
+     {
+      "name": "Conchcutter"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Coral Tower",
+      "x": 513,
       "y": 93
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak - Upper Coral Tablet",
+    "sections": [
+     {
+      "name": "Sands of Karak - Upper Coral Tablet"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Coral Tower",
+      "x": 156,
+      "y": 102
+     }
+    ]
+   },
+   {
+    "name": "Coral Tower - left1",
+    "sections": [
+     {
+      "name": "Coral Tower - left1"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Coral Tower",
+      "x": 9,
+      "y": 82
+     }
+    ]
+   },
+   {
+    "name": "Coral Tower - door_wakeOnGround (DR)",
+    "sections": [
+     {
+      "name": "Coral Tower - door_wakeOnGround (DR)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Coral Tower",
+      "x": 513,
+      "y": 94
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Coral Tower Entrance",
+  "children": [
+   {
+    "name": "Coral Tower Entrance - right1",
+    "sections": [
+     {
+      "name": "Coral Tower Entrance - right1"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Coral Tower Entrance",
+      "x": 826,
+      "y": 298
+     }
+    ]
+   },
+   {
+    "name": "Coral Tower Entrance - door1",
+    "sections": [
+     {
+      "name": "Coral Tower Entrance - door1"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Coral Tower Entrance",
+      "x": 390,
+      "y": 306
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Crustnut",
+  "children": [
+   {
+    "name": "Sands of Karak - Shell Shard Cache #11",
+    "sections": [
+     {
+      "name": "Sands of Karak - Shell Shard Cache #11"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Crustnut",
+      "x": 933,
+      "y": 67
+     }
+    ]
+   },
+   {
+    "name": "Crustnut - right1 (R)",
+    "sections": [
+     {
+      "name": "Crustnut - right1 (R)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Crustnut",
+      "x": 972,
+      "y": 184
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Sands of Karak Bellshrine",
+  "children": [
+   {
+    "name": "Sands of Karak East Bench - Simple Key",
+    "sections": [
+     {
+      "name": "Sands of Karak East Bench - Simple Key"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Bellshrine",
+      "x": 179,
+      "y": 148
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Bellshrine - left1 (L)",
+    "sections": [
+     {
+      "name": "Sands of Karak Bellshrine - left1 (L)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Bellshrine",
+      "x": 47,
+      "y": 146
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Sands of Karak Elevator to Blasted Steps",
+  "children": [
+   {
+    "name": "Sands of Karak - Shell Shard Cache #5",
+    "sections": [
+     {
+      "name": "Sands of Karak - Shell Shard Cache #5"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Elevator to Blasted Steps",
+      "x": 354,
+      "y": 301
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak - Shell Shard Cache #6",
+    "sections": [
+     {
+      "name": "Sands of Karak - Shell Shard Cache #6"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Elevator to Blasted Steps",
+      "x": 379,
+      "y": 284
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak - Shell Shard Cache #7",
+    "sections": [
+     {
+      "name": "Sands of Karak - Shell Shard Cache #7"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Elevator to Blasted Steps",
+      "x": 411,
+      "y": 285
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak - Shell Shard Cache #8",
+    "sections": [
+     {
+      "name": "Sands of Karak - Shell Shard Cache #8"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Elevator to Blasted Steps",
+      "x": 426,
+      "y": 297
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Elevator to Blasted Steps - left1 (L)",
+    "sections": [
+     {
+      "name": "Sands of Karak Elevator to Blasted Steps - left1 (L)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Elevator to Blasted Steps",
+      "x": 0,
+      "y": 107
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Elevator to Blasted Steps - right1 (R)",
+    "sections": [
+     {
+      "name": "Sands of Karak Elevator to Blasted Steps - right1 (R)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Elevator to Blasted Steps",
+      "x": 816,
+      "y": 114
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Elevator to Blasted Steps - bot1 (F)",
+    "sections": [
+     {
+      "name": "Sands of Karak Elevator to Blasted Steps - bot1 (F)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Elevator to Blasted Steps",
+      "x": 400,
+      "y": 603
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Sands of Karak Entrance",
+  "children": [
+   {
+    "name": "Sands of Karak - Lower Coral Tablet",
+    "sections": [
+     {
+      "name": "Sands of Karak - Lower Coral Tablet"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Entrance",
+      "x": 49,
+      "y": 56
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Entrance - bot1",
+    "sections": [
+     {
+      "name": "Sands of Karak Entrance - bot1"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Entrance",
+      "x": 133,
+      "y": 622
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Entrance - right1",
+    "sections": [
+     {
+      "name": "Sands of Karak Entrance - right1"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Entrance",
+      "x": 184,
+      "y": 165
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Sands of Karak Lower Left Long Room",
+  "children": [
+   {
+    "name": "Sands of Karak - Memory Locket",
+    "sections": [
+     {
+      "name": "Sands of Karak - Memory Locket"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Lower Left Long Room",
+      "x": 347,
+      "y": 328
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Lower Left Long Room - left2",
+    "sections": [
+     {
+      "name": "Sands of Karak Lower Left Long Room - left2"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Lower Left Long Room",
+      "x": 285,
+      "y": 82
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Lower Left Long Room - right1",
+    "sections": [
+     {
+      "name": "Sands of Karak Lower Left Long Room - right1"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Lower Left Long Room",
+      "x": 1778,
+      "y": 69
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Lower Left Long Room - left1",
+    "sections": [
+     {
+      "name": "Sands of Karak Lower Left Long Room - left1"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Lower Left Long Room",
+      "x": 0,
+      "y": 552
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Sands of Karak Lower Right Long Room",
+  "children": [
+   {
+    "name": "Sands of Karak - Shell Shard Cache #1",
+    "sections": [
+     {
+      "name": "Sands of Karak - Shell Shard Cache #1"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Lower Right Long Room",
+      "x": 779,
+      "y": 199
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak - Shell Shard Cache #2",
+    "sections": [
+     {
+      "name": "Sands of Karak - Shell Shard Cache #2"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Lower Right Long Room",
+      "x": 794,
+      "y": 197
+     }
+    ]
+   },
+   {
+    "name": "Flea: Sands of Karak",
+    "sections": [
+     {
+      "name": "Flea: Sands of Karak"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Lower Right Long Room",
+      "x": 212,
+      "y": 70
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Lower Right Long Room - left1",
+    "sections": [
+     {
+      "name": "Sands of Karak Lower Right Long Room - left1"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Lower Right Long Room",
+      "x": 0,
+      "y": 304
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Lower Right Long Room - right1 (R)",
+    "sections": [
+     {
+      "name": "Sands of Karak Lower Right Long Room - right1 (R)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Lower Right Long Room",
+      "x": 1162,
+      "y": 50
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Sands of Karak Right Side Tall room",
+  "children": [
+   {
+    "name": "Sands of Karak Right Side Tall room - left2",
+    "sections": [
+     {
+      "name": "Sands of Karak Right Side Tall room - left2"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Right Side Tall room",
+      "x": 0,
+      "y": 38
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Right Side Tall room - left1 (LL)",
+    "sections": [
+     {
+      "name": "Sands of Karak Right Side Tall room - left1 (LL)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Right Side Tall room",
+      "x": 0,
+      "y": 336
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Right Side Tall room - right1 (R)",
+    "sections": [
+     {
+      "name": "Sands of Karak Right Side Tall room - right1 (R)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Right Side Tall room",
+      "x": 190,
+      "y": 336
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Sands of Karak Tall Centre Room",
+  "children": [
+   {
+    "name": "Sands of Karak Tall Centre Room - door1",
+    "sections": [
+     {
+      "name": "Sands of Karak Tall Centre Room - door1"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Tall Centre Room",
+      "x": 99,
+      "y": 70
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Tall Centre Room - left3",
+    "sections": [
+     {
+      "name": "Sands of Karak Tall Centre Room - left3"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Tall Centre Room",
+      "x": 0,
+      "y": 1035
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Tall Centre Room - bot1 (F)",
+    "sections": [
+     {
+      "name": "Sands of Karak Tall Centre Room - bot1 (F)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Tall Centre Room",
+      "x": 95,
+      "y": 1067
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Tall Centre Room - right2",
+    "sections": [
+     {
+      "name": "Sands of Karak Tall Centre Room - right2"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Tall Centre Room",
+      "x": 184,
+      "y": 1016
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Tall Centre Room - left2",
+    "sections": [
+     {
+      "name": "Sands of Karak Tall Centre Room - left2"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Tall Centre Room",
+      "x": 0,
+      "y": 374
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Tall Centre Room - left5 (UML)",
+    "sections": [
+     {
+      "name": "Sands of Karak Tall Centre Room - left5 (UML)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Tall Centre Room",
+      "x": 0,
+      "y": 584
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Tall Centre Room - right1",
+    "sections": [
+     {
+      "name": "Sands of Karak Tall Centre Room - right1"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Tall Centre Room",
+      "x": 184,
+      "y": 374
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Tall Centre Room - left4",
+    "sections": [
+     {
+      "name": "Sands of Karak Tall Centre Room - left4"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Tall Centre Room",
+      "x": 0,
+      "y": 939
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Sands of Karak Upper Left Long Room",
+  "children": [
+   {
+    "name": "Sands of Karak - Shell Shard Cache #3",
+    "sections": [
+     {
+      "name": "Sands of Karak - Shell Shard Cache #3"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Upper Left Long Room",
+      "x": 400,
+      "y": 103
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak - Shell Shard Cache #4",
+    "sections": [
+     {
+      "name": "Sands of Karak - Shell Shard Cache #4"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Upper Left Long Room",
+      "x": 392,
+      "y": 103
+     }
+    ]
+   },
+   {
+    "name": "Boss: Raging Conchfly",
+    "sections": [
+     {
+      "name": "Boss: Raging Conchfly"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Upper Left Long Room",
+      "x": 128,
+      "y": 63
+     }
+    ]
+   },
+   {
+    "name": "Journal: Great Conchflies",
+    "sections": [
+     {
+      "name": "Journal: Great Conchflies"
+     },
+     {
+      "name": "Journal Completion: Great Conchflies"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Upper Left Long Room",
+      "x": 101,
+      "y": 122
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Upper Left Long Room - left1",
+    "sections": [
+     {
+      "name": "Sands of Karak Upper Left Long Room - left1"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Upper Left Long Room",
+      "x": 0,
+      "y": 76
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Upper Left Long Room - right1",
+    "sections": [
+     {
+      "name": "Sands of Karak Upper Left Long Room - right1"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Upper Left Long Room",
+      "x": 1283,
+      "y": 241
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Sands of Karak Upper Right Long Room",
+  "children": [
+   {
+    "name": "Sands of Karak Upper Right Long Room - left1",
+    "sections": [
+     {
+      "name": "Sands of Karak Upper Right Long Room - left1"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Upper Right Long Room",
+      "x": 0,
+      "y": 95
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak Upper Right Long Room - right1",
+    "sections": [
+     {
+      "name": "Sands of Karak Upper Right Long Room - right1"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Karak Upper Right Long Room",
+      "x": 1162,
+      "y": 139
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Sands of Shakra",
+  "children": [
+   {
+    "name": "Sands of Karak - Map Purchase",
+    "sections": [
+     {
+      "name": "Sands of Karak - Map Purchase"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Shakra",
+      "x": 117,
+      "y": 96
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak - Shell Shard Cache #9",
+    "sections": [
+     {
+      "name": "Sands of Karak - Shell Shard Cache #9"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Shakra",
+      "x": 124,
+      "y": 15
+     }
+    ]
+   },
+   {
+    "name": "Sands of Karak - Shell Shard Cache #10",
+    "sections": [
+     {
+      "name": "Sands of Karak - Shell Shard Cache #10"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Shakra",
+      "x": 105,
+      "y": 12
+     }
+    ]
+   },
+   {
+    "name": "Sands of Shakra - right1",
+    "sections": [
+     {
+      "name": "Sands of Shakra - right1"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Sands of Shakra",
+      "x": 381,
+      "y": 107
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Watcher at the Edge",
+  "children": [
+   {
+    "name": "Boss: Watcher at the Edge",
+    "sections": [
+     {
+      "name": "Boss: Watcher at the Edge"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Watcher at the Edge",
+      "x": 213,
+      "y": 215
+     }
+    ]
+   },
+   {
+    "name": "Grey Memento",
+    "sections": [
+     {
+      "name": "Grey Memento"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Watcher at the Edge",
+      "x": 211,
+      "y": 220
+     }
+    ]
+   },
+   {
+    "name": "Journal: Watcher at the Edge",
+    "sections": [
+     {
+      "name": "Journal: Watcher at the Edge"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Watcher at the Edge",
+      "x": 254,
+      "y": 219
+     }
+    ]
+   },
+   {
+    "name": "Watcher at the Edge - right1",
+    "sections": [
+     {
+      "name": "Watcher at the Edge - right1"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Watcher at the Edge",
+      "x": 673,
+      "y": 203
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Voltnest",
+  "children": [
+   {
+    "name": "Volt Filament",
+    "sections": [
+     {
+      "name": "Volt Filament"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Voltnest",
+      "x": 1041,
+      "y": 430
+     }
+    ]
+   },
+   {
+    "name": "Voltridian",
+    "sections": [
+     {
+      "name": "Voltridian"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Voltnest",
+      "x": 1884,
+      "y": 468
+     }
+    ]
+   },
+   {
+    "name": "Boss: Voltvyrm",
+    "sections": [
+     {
+      "name": "Boss: Voltvyrm"
+     },
+     {
+      "name": "Journal: Voltvyrm"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Voltnest",
+      "x": 1099,
+      "y": 373
+     }
+    ]
+   },
+   {
+    "name": "Voltnest - left1",
+    "sections": [
+     {
+      "name": "Voltnest - left1"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Voltnest",
+      "x": 206,
+      "y": 431
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Coral Tower Memory",
+  "children": [
+   {
+    "name": "Coral Tower Memory - door_wakeInMemory (D)",
+    "sections": [
+     {
+      "name": "Coral Tower Memory - door_wakeInMemory (D)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Coral Tower Memory",
+      "x": 346,
+      "y": 2220
      }
     ]
    }
@@ -35339,36 +35395,6 @@
     ]
    },
    {
-    "name": "Putrified Ducts - Shell Shard Cache #9",
-    "sections": [
-     {
-      "name": "Putrified Ducts - Shell Shard Cache #9"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Fleatopia",
-      "x": 1613,
-      "y": 383
-     }
-    ]
-   },
-   {
-    "name": "Putrified Ducts - Shell Shard Cache #10",
-    "sections": [
-     {
-      "name": "Putrified Ducts - Shell Shard Cache #10"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Fleatopia",
-      "x": 1643,
-      "y": 380
-     }
-    ]
-   },
-   {
     "name": "Putrified Ducts - Shell Shard Cache #11",
     "sections": [
      {
@@ -35384,6 +35410,36 @@
     ]
    },
    {
+    "name": "Putrified Ducts - Shell Shard Cache #10",
+    "sections": [
+     {
+      "name": "Putrified Ducts - Shell Shard Cache #10"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Fleatopia",
+      "x": 1644,
+      "y": 380
+     }
+    ]
+   },
+   {
+    "name": "Putrified Ducts - Shell Shard Cache #9",
+    "sections": [
+     {
+      "name": "Putrified Ducts - Shell Shard Cache #9"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Fleatopia",
+      "x": 1615,
+      "y": 381
+     }
+    ]
+   },
+   {
     "name": "Putrified Ducts - Shell Shard Cache #8",
     "sections": [
      {
@@ -35393,8 +35449,8 @@
     "map_locations": [
      {
       "map": "Fleatopia",
-      "x": 1273,
-      "y": 419
+      "x": 1321,
+      "y": 416
      }
     ]
    },
@@ -35438,8 +35494,8 @@
     "map_locations": [
      {
       "map": "Fleatopia",
-      "x": 662,
-      "y": 544
+      "x": 664,
+      "y": 566
      }
     ]
    },
@@ -37014,8 +37070,8 @@
     "map_locations": [
      {
       "map": "Abyss Bottom Left Lore Room",
-      "x": 202,
-      "y": 63
+      "x": 212,
+      "y": 62
      }
     ]
    },
@@ -37029,8 +37085,8 @@
     "map_locations": [
      {
       "map": "Abyss Bottom Left Lore Room",
-      "x": 363,
-      "y": 259
+      "x": 381,
+      "y": 254
      }
     ]
    }
@@ -37050,7 +37106,7 @@
      {
       "map": "Abyss Collapsing Hallway",
       "x": 0,
-      "y": 93
+      "y": 69
      }
     ]
    },
@@ -37064,8 +37120,8 @@
     "map_locations": [
      {
       "map": "Abyss Collapsing Hallway",
-      "x": 926,
-      "y": 93
+      "x": 826,
+      "y": 69
      }
     ]
    }
@@ -37119,8 +37175,8 @@
     "map_locations": [
      {
       "map": "Abyss Diving Bell Fixed",
-      "x": 24,
-      "y": 55
+      "x": 20,
+      "y": 46
      }
     ]
    },
@@ -37134,8 +37190,8 @@
     "map_locations": [
      {
       "map": "Abyss Diving Bell Fixed",
-      "x": 30,
-      "y": 59
+      "x": 50,
+      "y": 66
      }
     ]
    }
@@ -37154,8 +37210,8 @@
     "map_locations": [
      {
       "map": "Abyss Drop Down From Escape Hall",
-      "x": 167,
-      "y": 61
+      "x": 279,
+      "y": 57
      }
     ]
    },
@@ -37169,8 +37225,8 @@
     "map_locations": [
      {
       "map": "Abyss Drop Down From Escape Hall",
-      "x": 132,
-      "y": 398
+      "x": 221,
+      "y": 368
      }
     ]
    }
@@ -37189,7 +37245,7 @@
     "map_locations": [
      {
       "map": "Abyss Escape",
-      "x": 480,
+      "x": 1352,
       "y": 0
      }
     ]
@@ -37204,8 +37260,8 @@
     "map_locations": [
      {
       "map": "Abyss Escape",
-      "x": 784,
-      "y": 16368
+      "x": 1460,
+      "y": 2728
      }
     ]
    }
@@ -37225,7 +37281,7 @@
      {
       "map": "Abyss Escape Hallway",
       "x": 0,
-      "y": 110
+      "y": 108
      }
     ]
    },
@@ -37239,8 +37295,8 @@
     "map_locations": [
      {
       "map": "Abyss Escape Hallway",
-      "x": 1602,
-      "y": 143
+      "x": 1524,
+      "y": 139
      }
     ]
    },
@@ -37254,7 +37310,7 @@
     "map_locations": [
      {
       "map": "Abyss Escape Hallway",
-      "x": 140,
+      "x": 133,
       "y": 0
      }
     ]
@@ -37274,8 +37330,8 @@
     "map_locations": [
      {
       "map": "Abyss Final Bench",
-      "x": 78,
-      "y": 90
+      "x": 94,
+      "y": 96
      }
     ]
    },
@@ -37289,8 +37345,8 @@
     "map_locations": [
      {
       "map": "Abyss Final Bench",
-      "x": 174,
-      "y": 185
+      "x": 210,
+      "y": 196
      }
     ]
    },
@@ -37305,7 +37361,7 @@
      {
       "map": "Abyss Final Bench",
       "x": 0,
-      "y": 185
+      "y": 196
      }
     ]
    }
@@ -37325,7 +37381,7 @@
      {
       "map": "Abyss Hallway To Upper Big Room",
       "x": 0,
-      "y": 158
+      "y": 178
      }
     ]
    },
@@ -37339,8 +37395,8 @@
     "map_locations": [
      {
       "map": "Abyss Hallway To Upper Big Room",
-      "x": 1496,
-      "y": 90
+      "x": 1219,
+      "y": 101
      }
     ]
    }
@@ -37359,8 +37415,8 @@
     "map_locations": [
      {
       "map": "Abyss Landing Zone",
-      "x": 452,
-      "y": 508
+      "x": 460,
+      "y": 444
      }
     ]
    },
@@ -37374,8 +37430,8 @@
     "map_locations": [
      {
       "map": "Abyss Landing Zone",
-      "x": 478,
-      "y": 508
+      "x": 487,
+      "y": 445
      }
     ]
    },
@@ -37389,8 +37445,8 @@
     "map_locations": [
      {
       "map": "Abyss Landing Zone",
-      "x": 490,
-      "y": 527
+      "x": 499,
+      "y": 461
      }
     ]
    },
@@ -37404,8 +37460,8 @@
     "map_locations": [
      {
       "map": "Abyss Landing Zone",
-      "x": 475,
-      "y": 543
+      "x": 483,
+      "y": 475
      }
     ]
    },
@@ -37420,7 +37476,7 @@
      {
       "map": "Abyss Landing Zone",
       "x": 0,
-      "y": 87
+      "y": 76
      }
     ]
    },
@@ -37434,8 +37490,8 @@
     "map_locations": [
      {
       "map": "Abyss Landing Zone",
-      "x": 367,
-      "y": 414
+      "x": 373,
+      "y": 362
      }
     ]
    },
@@ -37449,8 +37505,8 @@
     "map_locations": [
      {
       "map": "Abyss Landing Zone",
-      "x": 345,
-      "y": 414
+      "x": 351,
+      "y": 362
      }
     ]
    },
@@ -37465,7 +37521,7 @@
      {
       "map": "Abyss Landing Zone",
       "x": 0,
-      "y": 573
+      "y": 501
      }
     ]
    }
@@ -37484,8 +37540,8 @@
     "map_locations": [
      {
       "map": "Abyss Lower Big Room",
-      "x": 771,
-      "y": 382
+      "x": 839,
+      "y": 362
      }
     ]
    },
@@ -37499,8 +37555,8 @@
     "map_locations": [
      {
       "map": "Abyss Lower Big Room",
-      "x": 791,
-      "y": 401
+      "x": 861,
+      "y": 380
      }
     ]
    },
@@ -37514,8 +37570,8 @@
     "map_locations": [
      {
       "map": "Abyss Lower Big Room",
-      "x": 805,
-      "y": 417
+      "x": 876,
+      "y": 394
      }
     ]
    },
@@ -37529,8 +37585,8 @@
     "map_locations": [
      {
       "map": "Abyss Lower Big Room",
-      "x": 247,
-      "y": 336
+      "x": 269,
+      "y": 318
      }
     ]
    },
@@ -37544,8 +37600,8 @@
     "map_locations": [
      {
       "map": "Abyss Lower Big Room",
-      "x": 219,
-      "y": 354
+      "x": 239,
+      "y": 335
      }
     ]
    },
@@ -37559,8 +37615,8 @@
     "map_locations": [
      {
       "map": "Abyss Lower Big Room",
-      "x": 1038,
-      "y": 73
+      "x": 1129,
+      "y": 69
      }
     ]
    },
@@ -37574,8 +37630,8 @@
     "map_locations": [
      {
       "map": "Abyss Lower Big Room",
-      "x": 58,
-      "y": 644
+      "x": 63,
+      "y": 609
      }
     ]
    },
@@ -37589,8 +37645,8 @@
     "map_locations": [
      {
       "map": "Abyss Lower Big Room",
-      "x": 135,
-      "y": 666
+      "x": 147,
+      "y": 630
      }
     ]
    }
@@ -37609,8 +37665,8 @@
     "map_locations": [
      {
       "map": "Abyss Tall Room",
-      "x": 293,
-      "y": 61
+      "x": 318,
+      "y": 69
      }
     ]
    },
@@ -37625,7 +37681,7 @@
      {
       "map": "Abyss Tall Room",
       "x": 0,
-      "y": 741
+      "y": 837
      }
     ]
    },
@@ -37639,8 +37695,8 @@
     "map_locations": [
      {
       "map": "Abyss Tall Room",
-      "x": 293,
-      "y": 729
+      "x": 318,
+      "y": 825
      }
     ]
    },
@@ -37654,8 +37710,8 @@
     "map_locations": [
      {
       "map": "Abyss Tall Room",
-      "x": 293,
-      "y": 241
+      "x": 318,
+      "y": 272
      }
     ]
    }
@@ -37674,8 +37730,8 @@
     "map_locations": [
      {
       "map": "Abyss Upper Big Room",
-      "x": 928,
-      "y": 40
+      "x": 927,
+      "y": 42
      }
     ]
    },
@@ -37690,7 +37746,7 @@
      {
       "map": "Abyss Upper Big Room",
       "x": 0,
-      "y": 245
+      "y": 253
      }
     ]
    },
@@ -37704,7 +37760,7 @@
     "map_locations": [
      {
       "map": "Abyss Upper Big Room",
-      "x": 1074,
+      "x": 1073,
       "y": 0
      }
     ]
@@ -37719,8 +37775,8 @@
     "map_locations": [
      {
       "map": "Abyss Upper Big Room",
-      "x": 1450,
-      "y": 233
+      "x": 1448,
+      "y": 241
      }
     ]
    }
@@ -37739,8 +37795,8 @@
     "map_locations": [
      {
       "map": "Arcane Egg Room",
-      "x": 637,
-      "y": 204
+      "x": 654,
+      "y": 198
      }
     ]
    },
@@ -37755,7 +37811,7 @@
      {
       "map": "Arcane Egg Room",
       "x": 0,
-      "y": 131
+      "y": 126
      }
     ]
    }
@@ -37774,8 +37830,8 @@
     "map_locations": [
      {
       "map": "Weavenest Absolom",
-      "x": 962,
-      "y": 100
+      "x": 1000,
+      "y": 99
      }
     ]
    },
@@ -37789,8 +37845,8 @@
     "map_locations": [
      {
       "map": "Weavenest Absolom",
-      "x": 531,
-      "y": 649
+      "x": 552,
+      "y": 637
      }
     ]
    },
@@ -37804,8 +37860,8 @@
     "map_locations": [
      {
       "map": "Weavenest Absolom",
-      "x": 24,
-      "y": 77
+      "x": 25,
+      "y": 76
      }
     ]
    }

@@ -2,11 +2,10 @@
  "coverage_source": "map_logic.json",
  "missing_locs": [
   "Far Fields - Map Purchase",
-  "Wish: Balm for the Wounded"
+  "Wish: Balm for the Wounded",
+  "Wish: Liquid Lacquer"
  ],
  "missing_ents": [
-  "Coral Tower Memory - door_wakeInMemory (D)",
-  "Deep Docks Bellway - left1 (L)",
   "Far Fields Pilgrim's Rest - right1 (UR)",
   "Far Fields Pilgrim's Rest - right2 (LR)",
   "High Halls Not Implemented Room - left1 (L)",
@@ -19,20 +18,6 @@
   "Wisp Thicket Grounds - top1 (T)"
  ],
  "entrance_details": [
-  {
-   "name": "Coral Tower Memory - door_wakeInMemory (D)",
-   "room": "Coral Tower Memory",
-   "scene": "Memory_Coral_Tower",
-   "id": "sands-of-karak/coral-tower-memory@d",
-   "gate": "door_wakeInMemory"
-  },
-  {
-   "name": "Deep Docks Bellway - left1 (L)",
-   "room": "Deep Docks Bellway",
-   "scene": "Bellway_02",
-   "id": "deep-docks/deep-docks-bellway@l",
-   "gate": "left1"
-  },
   {
    "name": "Far Fields Pilgrim's Rest - right1 (UR)",
    "room": "Far Fields Pilgrim's Rest",
@@ -112,11 +97,6 @@
    "image": "01-geometry/5d6dfe6f-edbf-4649-ac34-374a0a4d1326.webp"
   },
   {
-   "room": "Coral Tower Memory",
-   "scene": "Memory_Coral_Tower",
-   "image": "01-geometry/6133e10a-57ee-4798-843c-56f86d955a67.webp"
-  },
-  {
    "room": "Varga Caravan Room",
    "scene": "Room_Caravan_Interior",
    "image": "01-geometry/0a285a48-f688-4596-a071-50dd43f5e348.webp"
@@ -150,6 +130,20 @@
    "map_dimensions": [
     72,
     18
+   ]
+  },
+  {
+   "name": "Wish: Liquid Lacquer",
+   "scene": "Peak_Mask_Maker",
+   "room": "Mask Maker",
+   "reason": "position outside room",
+   "source_dimensions": [
+    33,
+    30
+   ],
+   "map_dimensions": [
+    33,
+    30
    ]
   }
  ],
@@ -198,21 +192,21 @@
    "Goal"
   ],
   "geometry_objects": {
-   "bench": 59,
-   "blockade": 165,
-   "boss": 9,
-   "collectible": 88,
-   "enemy": 2473,
+   "bench": 62,
+   "blockade": 170,
+   "boss": 10,
+   "collectible": 87,
+   "enemy": 2472,
    "event": 172,
    "gauntlet": 28,
-   "lock": 32,
-   "logic-point": 29,
-   "lore": 17,
+   "lock": 34,
+   "logic-point": 28,
+   "lore": 18,
    "miniboss": 13,
-   "resource": 14,
-   "switch": 181,
+   "resource": 12,
+   "switch": 182,
    "travel": 4,
-   "unknown": 51
+   "unknown": 47
   },
   "aliases_resolved_elsewhere": [
    {

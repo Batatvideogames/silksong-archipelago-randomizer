@@ -187,9 +187,9 @@
       ]
     }
   ],
-  "Pilgrim's Rest - Tool Pouch": [
+  "Far Fields - Pilgrim's Rest Shop - Mort's Door Tools Pouch": [
     {
-      "node": "Room Node: far-fields/far-fields-pilgrims-rest-shop#room",
+      "node": "Room Node: far-fields/far-fields-pilgrims-rest-shop#mort-is-in-the-shop",
       "prices": [
         "shop:Pilgrims Rest Tool Pouch"
       ]
@@ -591,7 +591,7 @@
   ],
   "Weighted Belt": [
     {
-      "node": "Room Node: far-fields/far-fields-pilgrims-rest-shop#room",
+      "node": "Room Node: far-fields/far-fields-pilgrims-rest-shop#mort-is-in-the-shop",
       "prices": [
         "shop:Pilgrims Rest Weighted Anklet Tool"
       ]
@@ -833,9 +833,9 @@
       ]
     }
   ],
-  "Pilgrim's Rest Shop - Memory Locket": [
+  "Far Fields - Pilgrim's Rest Shop - Mort's Sin Memory Locket": [
     {
-      "node": "Room Node: far-fields/far-fields-pilgrims-rest-shop#room",
+      "node": "Room Node: far-fields/far-fields-pilgrims-rest-shop#mort-is-in-the-shop",
       "prices": [
         "shop:Pilgrims Rest Crest Socket Unlocker"
       ]

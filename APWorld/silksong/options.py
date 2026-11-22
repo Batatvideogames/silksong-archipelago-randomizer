@@ -179,7 +179,7 @@ class CogheartPieceRandomization(GlobalRandomization):
 
 
 class BellhomeRandomization(GlobalRandomization):
-    """Randomizes Desk, Gleamlights, Bell Lacquer, Personal Spa, Gramophone and Crawbell. Before Act 3, Crawbell needs access to Craw Summons."""
+    """Randomizes Desk, Gleamlights, Bell Lacquer, Personal Spa, Gramophone and Crawbell."""
 
     display_name = "Bellhome Item Randomization"
     default = GlobalRandomization.option_false
@@ -1109,7 +1109,45 @@ class TechniqueDifficulty(Choice):
     option_easy = 1
     option_moderate = 2
     option_difficult = 3
+    option_cbt = 4
     default = option_none
+
+    @classmethod
+    def get_option_name(cls, value):
+        return 'CBT' if value == cls.option_cbt else super().get_option_name(value)
+
+
+class SmartToolUsageLogic(TechniqueDifficulty):
+    """
+    Use tools to hit enemies, switches and other objects from tricky positions.
+    Requires the tool and a crest with room to equip it.
+
+    None disables these routes. Higher settings also allow easier uses.
+    """
+
+    display_name = "Smart Tool Usage Logic"
+
+
+class SmartSkillUsageLogic(TechniqueDifficulty):
+    """
+    Use Silk Skills to hit enemies, switches and other objects from tricky positions.
+    Requires the skill and a crest that can equip it.
+
+    None disables these routes. Higher settings also allow easier uses.
+    """
+
+    display_name = "Smart Skill Usage Logic"
+
+
+class VoltvesselWaterPogo(TechniqueDifficulty):
+    """
+    Pogo on water electrified by Voltvessels to gain height or cross gaps.
+    Requires Voltvessels and the crest specified by the route.
+
+    None disables these routes. Higher settings also allow easier pogos.
+    """
+
+    display_name = "Voltvessel Water Pogo"
 
 
 class DamageBoostLogic(TechniqueDifficulty):
@@ -1662,6 +1700,9 @@ class SilksongOptions(PerGameCommonOptions):
     damage_boost_logic: DamageBoostLogic
     platforming_capability: PlatformingCapability
     flea_brew_jump_logic: FleaBrewJumpLogic
+    smart_tool_usage_logic: SmartToolUsageLogic
+    smart_skill_usage_logic: SmartSkillUsageLogic
+    voltvessel_water_pogo: VoltvesselWaterPogo
     red_tool_stall_logic: RedToolStallLogic
     drill_crystal_pogo_logic: DrillCrystalPogoLogic
     crest_pogo_logic: CrestPogoLogic
@@ -1795,6 +1836,9 @@ silksong_option_groups = [
         ProficientCombat,
         DamageBoostLogic,
         FleaBrewJumpLogic,
+        SmartToolUsageLogic,
+        SmartSkillUsageLogic,
+        VoltvesselWaterPogo,
         RedToolStallLogic,
         DrillCrystalPogoLogic,
         EnemyPogoLogic,

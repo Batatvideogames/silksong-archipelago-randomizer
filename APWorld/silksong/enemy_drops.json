@@ -1,5 +1,5 @@
 {
-  "mapper_source": "a32c562ab0cd0f58ba38467adfafc504ec9a9ebf224fd9babaad187adf88319e",
+  "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
   "scenes": {
     "moss-grotto/moss-grotto-center": "tut_01",
     "moss-grotto/moss-grotto-west": "tut_02",
@@ -6761,7 +6761,7 @@
     },
     "e327bc9c-3da1-4679-8a88-f2f40f82e07d": {
       "name": "Vicious Caranid 3",
-      "node": "far-fields/far-fields-upper-shaft#the-bottom",
+      "node": "far-fields/far-fields-upper-shaft#bottom-platforms",
       "drops": "shell_shards",
       "reset": "rest",
       "species": "Vicious Caranid",
@@ -6780,7 +6780,7 @@
     },
     "cef4cbd3-ac03-481c-9878-371ab7464cb0": {
       "name": "Caranid 4",
-      "node": "far-fields/far-fields-upper-shaft#the-bottom",
+      "node": "far-fields/far-fields-upper-shaft#bottom-platforms",
       "drops": "shell_shards",
       "reset": "scene",
       "species": "Caranid",
@@ -6799,7 +6799,7 @@
     },
     "d471c2d1-b21e-4fa5-b133-5b0ddc0f2e9e": {
       "name": "Vicious Caranid 4",
-      "node": "far-fields/far-fields-upper-shaft#the-bottom",
+      "node": "far-fields/far-fields-upper-shaft#bottom-platforms",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -6835,13 +6835,13 @@
     },
     "ace48cd5-665a-4684-ab74-35ec5f70ab0f": {
       "name": "Rhinogrund 1",
-      "node": "far-fields/far-fields-pilgrims-rest-shop#room",
+      "node": "far-fields/far-fields-pilgrims-rest-shop#mort-is-in-the-shop",
       "drops": "unknown",
       "reset": "unverified"
     },
     "f1b26e1d-4496-4058-aadc-81834f442500": {
       "name": "Snitchfly 1",
-      "node": "far-fields/far-fields-pilgrims-rest-shop#room",
+      "node": "far-fields/far-fields-pilgrims-rest-shop#mort-is-in-the-shop",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -7344,7 +7344,7 @@
     },
     "475bd47d-1149-4a41-8400-4248d1e96410": {
       "name": "Hoker 4",
-      "node": "far-fields/far-fields-skull-room-east#upper-passage",
+      "node": "far-fields/far-fields-skull-room-east#upper-passage-spike-exit",
       "drops": "shell_shards",
       "reset": "scene",
       "species": "Hoker",
@@ -7499,25 +7499,25 @@
     },
     "5f7e722c-df70-483e-b498-fd83805ce27e": {
       "name": "Weaver Servitor Broken (1) 1",
-      "node": "far-fields/weavenest-cindril#unassigned",
+      "node": "far-fields/weavenest-cindril#secret-room",
       "drops": "unknown",
       "reset": "unverified"
     },
     "58e9c5d8-37fb-406e-acef-43ac961ddab0": {
       "name": "Servitor Ignim 1",
-      "node": "far-fields/weavenest-cindril#unassigned",
+      "node": "far-fields/weavenest-cindril#entrance",
       "drops": "unknown",
       "reset": "unverified"
     },
     "f09666dd-0841-4200-a008-34b42e3ff416": {
       "name": "Weaver Servitor Broken 1",
-      "node": "far-fields/weavenest-cindril#unassigned",
+      "node": "far-fields/weavenest-cindril#secret-room",
       "drops": "unknown",
       "reset": "unverified"
     },
     "4de73c04-e2be-431f-8738-3237ff23d399": {
       "name": "Weaver Servitor Broken (2) 1",
-      "node": "far-fields/weavenest-cindril#unassigned",
+      "node": "far-fields/weavenest-cindril#secret-room",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -7544,7 +7544,7 @@
     },
     "30353fca-a186-416e-a8c8-54cca8506584": {
       "name": "Weaver Servitor Broken (1) 2",
-      "node": "far-fields/weavenest-cindril#unassigned",
+      "node": "far-fields/weavenest-cindril#secret-room",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -7657,7 +7657,7 @@
     },
     "6edc5a6d-f469-4649-9439-86417b88bc98": {
       "name": "Fertid 1ffde",
-      "node": "far-fields/far-fields-deep-entrance#lower-right-area",
+      "node": "far-fields/far-fields-deep-entrance#under-gate-nook",
       "drops": "shell_shards",
       "reset": "scene",
       "species": "Fertid",
@@ -15764,49 +15764,49 @@
     },
     "1c8374cc-469e-4e1a-a858-e0ae271d57bb": {
       "name": "Underloft 1",
-      "node": "underworks/underworks-shaft#unassigned",
+      "node": "underworks/underworks-shaft#overtop",
       "drops": "unknown",
       "reset": "unverified"
     },
     "bc3aad79-6a1c-4d32-915f-bbfe02baa68d": {
       "name": "Underpoke 1",
-      "node": "underworks/underworks-shaft#unassigned",
+      "node": "underworks/underworks-shaft#that-guy",
       "drops": "unknown",
       "reset": "unverified"
     },
     "d62151eb-b065-4221-b323-2a514cfc5279": {
       "name": "Underloft 2",
-      "node": "underworks/underworks-shaft#unassigned",
+      "node": "underworks/underworks-shaft#bottom",
       "drops": "unknown",
       "reset": "unverified"
     },
     "55c54000-7202-4bc6-8b5f-a5572cb93158": {
       "name": "Underpoke 2",
-      "node": "underworks/underworks-shaft#unassigned",
+      "node": "underworks/underworks-shaft#bottom",
       "drops": "unknown",
       "reset": "unverified"
     },
     "31ecf88f-44b3-4466-ba33-4a3393b6a6d5": {
       "name": "Underpoke 3",
-      "node": "underworks/underworks-shaft#unassigned",
+      "node": "underworks/underworks-shaft#this-last-guy-as-well",
       "drops": "unknown",
       "reset": "unverified"
     },
     "1a1c86a8-a07b-40a6-8353-a76e61edb2a1": {
       "name": "Underworker 1",
-      "node": "underworks/underworks-shaft#unassigned",
+      "node": "underworks/underworks-shaft#this-other-guy-too",
       "drops": "unknown",
       "reset": "unverified"
     },
     "47b3074f-36c5-4eef-81d4-3460f205edeb": {
       "name": "Underworker 2",
-      "node": "underworks/underworks-shaft#unassigned",
+      "node": "underworks/underworks-shaft#bottom-lever",
       "drops": "unknown",
       "reset": "unverified"
     },
     "aa661898-0d8d-4332-aa1f-b5684c63d64a": {
       "name": "Void Mass 1",
-      "node": "underworks/underworks-shaft#unassigned",
+      "node": "underworks/underworks-shaft#this-guy",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -19120,7 +19120,7 @@
     },
     "a9351ba5-2318-483f-b98f-e169e04152c1": {
       "name": "Mothleaf Lagnia 1",
-      "node": "bilewater/bilewater-northeast-tiny-room#room",
+      "node": "bilewater/bilewater-northeast-tiny-room#floor",
       "drops": "none",
       "reset": "scene",
       "species": "Mothleaf Lagnia",
@@ -19139,7 +19139,7 @@
     },
     "b87eddfb-6740-4a43-92ec-e624e05e1511": {
       "name": "Mothleaf Lagnia 2",
-      "node": "bilewater/bilewater-northeast-tiny-room#room",
+      "node": "bilewater/bilewater-northeast-tiny-room#floor",
       "drops": "none",
       "reset": "scene",
       "species": "Mothleaf Lagnia",
@@ -19158,7 +19158,7 @@
     },
     "67db7b5a-cd5d-4bc8-b788-01f5bc69ffde": {
       "name": "Mothleaf Lagnia 3",
-      "node": "bilewater/bilewater-northeast-tiny-room#room",
+      "node": "bilewater/bilewater-northeast-tiny-room#floor",
       "drops": "none",
       "reset": "scene",
       "species": "Mothleaf Lagnia",

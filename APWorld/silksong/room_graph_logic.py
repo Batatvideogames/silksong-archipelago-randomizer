@@ -1441,6 +1441,8 @@ def _event_requirement_name(atom: str) -> str:
 
 
 def _atom_alternatives(atom: str) -> tuple[CompiledRoomClause, ...]:
+    if atom == 'macro:spike-pogo-except-witch':
+        return tuple(clause for clause in _ATOM_ALTERNATIVES['macro:spike-pogo'] if 'Crest: Witch' not in clause.all_of)
     if atom.startswith('usable:'):
         return (_part('Usable ' + atom.removeprefix('usable:')),)
     if atom.startswith('mapper:rosary-price:'):
@@ -1451,7 +1453,7 @@ def _atom_alternatives(atom: str) -> tuple[CompiledRoomClause, ...]:
         return (_part('Option: Elite Ball Knowledge'),)
     if atom.startswith(('mapper:damage-boost:', 'mapper:enemy-damage-boost:')):
         difficulty = atom.rsplit(':', 1)[-1]
-        tier = {'none': 1, 'easy': 1, 'medium': 2, 'hard': 3}[difficulty]
+        tier = {'none': 1, 'easy': 1, 'medium': 2, 'hard': 3, 'cbt': 4}[difficulty]
         return (_part(f'Technique: Damage Boost {tier}'),)
     if atom.startswith("combat:"):
         return (_part(combat_requirement_name(atom.removeprefix("combat:"))),)
@@ -1459,23 +1461,46 @@ def _atom_alternatives(atom: str) -> tuple[CompiledRoomClause, ...]:
         return (_part("Act: 2"),)
     if atom.startswith("mapper:enemy-type-pogo:"):
         _, _, enemy, difficulty = atom.split(":")
-        if not enemy or difficulty not in {"none", "easy", "medium", "hard"}:
+        if not enemy or difficulty not in {"none", "easy", "medium", "hard", "cbt"}:
             raise ValueError(f"unsupported enemy pogo: {atom}")
-        tier = {"none": 0, "easy": 1, "medium": 2, "hard": 3}[difficulty]
+        tier = {"none": 0, "easy": 1, "medium": 2, "hard": 3, "cbt": 4}[difficulty]
         return (_part(f"Technique: Enemy Pogo {tier}"),) if tier else (_part(),)
     if atom.startswith("mapper:clawline:") and len(atom.split(":")) == 4:
         _, _, direction, casts = atom.split(":")
         if direction not in {"up", "down", "left", "right", "any", "both"}:
             raise ValueError(f"unsupported Clawline direction: {direction}")
-        if not 1 <= int(casts) <= 8:
+        if not 1 <= int(casts) <= 18:
             raise ValueError(f"unsupported Clawline quantity: {casts}")
+        fragments = max(0, (int(casts) - 9) * 2)
+        counts = ((SPOOL_FRAGMENT_COUNT_ITEM, fragments),) if fragments else ()
         if direction in {'left', 'right'}:
-            return (_part('Directional: Clawline ' + direction.title()),)
+            return (_part('Directional: Clawline ' + direction.title(), item_counts=counts),)
         if direction == 'any':
-            return (_part('Directional: Clawline Left'), _part('Directional: Clawline Right'))
+            return tuple(_part('Directional: Clawline ' + side, item_counts=counts) for side in ('Left', 'Right'))
         if direction == 'both':
-            return (_part('Directional: Clawline Left', 'Directional: Clawline Right'),)
-        return _atom_alternatives('item:clawline')
+            return (_part('Directional: Clawline Left', 'Directional: Clawline Right', item_counts=counts),)
+        return (_part('Ancestral Art: Clawline', item_counts=counts),)
+    if atom.startswith(('mapper:smart-tool:', 'mapper:smart-skill:', 'mapper:voltvessel-water-pogo:', 'mapper:tool-stall:')):
+        from .tool_usage import ammo_loadouts
+        _, kind, name, difficulty, quantity = atom.split(':')
+        uses = int(quantity)
+        if uses < 1:
+            raise ValueError(f'invalid use count: {atom}')
+        tier = {'intended': 0, 'easy': 1, 'medium': 2, 'hard': 3, 'cbt': 4}[difficulty]
+        if kind == 'smart-skill':
+            fragments = max(0, (uses * 4 - 9) * 2)
+            return (_part('Usable Skill: ' + name, *((f'Technique: Smart Skill Usage {tier}',) if tier else ()),
+                          item_counts=((SPOOL_FRAGMENT_COUNT_ITEM, fragments),) if fragments else ()),)
+        crest = ('Crest: ' + name.title(),) if kind == 'voltvessel-water-pogo' else ()
+        tool = 'Voltvessels' if crest else name
+        technique = tool + ' Stall' if kind == 'tool-stall' else 'Voltvessel Water Pogo' if crest else 'Smart Tool Usage'
+        counts = (("Progressive Curveclaw", 2),) if tool == 'Curvesickle' else ()
+        if tool.startswith('Silkshot (') and uses > 9:
+            counts += ((SPOOL_FRAGMENT_COUNT_ITEM, 2 * (uses - 9)),)
+        return tuple(_part('Usable ' + tool, *crest, *((f'Technique: {technique} {tier}',) if tier else ()),
+                           *(('Usable Shell Satchel',) if satchel else ()),
+                           item_counts=counts + ((("Progressive Tool Pouch", pouches),) if pouches else ()))
+                     for pouches, satchel in ammo_loadouts(tool, uses))
     if atom.startswith("mapper:"):
         _, kind, difficulty = atom.split(":")
         if kind.endswith("-direction") and difficulty in {"up", "down", "left", "right", "any", "both"}:
@@ -1502,16 +1527,25 @@ def _atom_alternatives(atom: str) -> tuple[CompiledRoomClause, ...]:
             return (_part('Crest: ' + kind.removesuffix('-crest-longclaw').title(), 'Usable Longclaw'),)
         if kind == "clawline":
             casts = int(difficulty)
-            if not 1 <= casts <= 8:
+            if not 1 <= casts <= 18:
                 raise ValueError(f"unsupported Clawline quantity: {casts}")
-            return (_part("Ancestral Art: Clawline"),)
+            fragments = max(0, (casts - 9) * 2)
+            return (_part("Ancestral Art: Clawline", item_counts=((SPOOL_FRAGMENT_COUNT_ITEM, fragments),) if fragments else ()),)
+        if kind == 'silk-soar':
+            casts = int(difficulty)
+            if not 1 <= casts <= 18:
+                raise ValueError(f'unsupported Silk Soar quantity: {casts}')
+            fragments = max(0, (casts - 9) * 2)
+            return (_part('Ancestral Art: Silk Soar', item_counts=((SPOOL_FRAGMENT_COUNT_ITEM, fragments),) if fragments else ()),)
         if kind == "sharpdart":
             casts = int(difficulty)
             if not 1 <= casts <= 4:
                 raise ValueError(f"unsupported Sharpdart quantity: {casts}")
             fragments = max(0, (casts * 4 - 9) * 2)
             return (_part("Usable Sharpdart", item_counts=((SPOOL_FRAGMENT_COUNT_ITEM, fragments),) if fragments else ()),)
-        tier = {"none": 0, "easy": 1, "medium": 2, "hard": 3}[difficulty]
+        if kind.endswith('-crest-pogo') and difficulty == 'intended':
+            return (_part('Crest: ' + kind.removesuffix('-crest-pogo').title()),)
+        tier = {"none": 0, "easy": 1, "medium": 2, "hard": 3, "cbt": 4}[difficulty]
         if kind == "trails-end-maps":
             return (_part("Trail's End Maps"),)
         if kind == "bellway-network":
@@ -1680,8 +1714,25 @@ def _compile_spec(
 
     compiled: list[CompiledRoomClause] = []
     for source_clause in requirement.dnf:
+        counted_silk = any(atom.startswith(('mapper:clawline:', 'mapper:sharpdart:', 'mapper:silk-soar:',
+                                           'mapper:smart-skill:', 'mapper:smart-tool:Silkshot (')) for atom in source_clause)
+        tool_uses = {}
+        tool_atoms = {}
+        for atom in source_clause:
+            if atom.startswith(('mapper:smart-tool:', 'mapper:tool-stall:', 'mapper:voltvessel-water-pogo:')):
+                _, kind, name, _, quantity = atom.split(':')
+                tool = 'Voltvessels' if kind == 'voltvessel-water-pogo' else name
+                tool_uses[tool] = tool_uses.get(tool, 0) + int(quantity)
+                tool_atoms[tool] = tool_atoms.get(tool, 0) + 1
+        stock = []
+        for tool, uses in tool_uses.items():
+            if tool_atoms[tool] > 1:
+                from .tool_usage import ammo_loadouts
+                stock.append(tuple(_part(*(('Usable Shell Satchel',) if satchel else ()),
+                                         item_counts=((("Progressive Tool Pouch", pouches),) if pouches else ()))
+                                   for pouches, satchel in ammo_loadouts(tool, uses)))
         products: Iterable[tuple[CompiledRoomClause, ...]] = product(
-            *(_atom_alternatives(atom) for atom in source_clause)
+            *(_atom_alternatives(atom) for atom in source_clause), *stock
         ) if source_clause else ((),)
         for product_parts in products:
             clause = _part(*prefix)
@@ -1693,9 +1744,13 @@ def _compile_spec(
                                      if name.startswith(("Usable ", "Crest: "))))
             if any(name.startswith("Usable ") for name in equipment) and len(equipment) > 1:
                 clause = _merge(clause, _part("Loadout: " + " + ".join(equipment)))
-            if silk_costs:
+            if silk_costs or counted_silk:
                 from .silk_economy import atom_cost
-                clause = replace(clause, silk_cost=atom_cost(source_clause, clause))
+                cost = atom_cost(source_clause, clause)
+                if counted_silk and cost > 9:
+                    clause = _merge(clause, _part(item_counts=((SPOOL_FRAGMENT_COUNT_ITEM, 2 * (cost - 9)),)))
+                if silk_costs:
+                    clause = replace(clause, silk_cost=cost)
             compiled.append(clause)
     return tuple(dict.fromkeys(compiled))
 

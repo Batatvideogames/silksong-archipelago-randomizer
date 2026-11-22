@@ -1623,6 +1623,10 @@ EQUIPPED_SILK_SKILL_REQUIREMENTS: Mapping[
     str,
     tuple[LocationRequirement, ...],
 ] = {
+    **{f'Usable {skill}': tuple(req(skill, crest, crest=False) for crest in sorted(NON_ARCHITECT_CREST_ITEMS))
+       for skill in ('Silkspear', 'Cross Stitch')},
+    **{f'Usable Skill: {skill}': tuple(req(skill, crest, crest=False) for crest in sorted(NON_ARCHITECT_CREST_ITEMS))
+       for skill in ('Silkspear', 'Cross Stitch', 'Pale Nails', 'Sharpdart', 'Rune Rage', 'Thread Storm')},
     'Usable Pale Nails': tuple(
         req('Pale Nails', crest, crest=False)
         for crest in sorted(NON_ARCHITECT_CREST_ITEMS)
@@ -1717,6 +1721,9 @@ COLORED_TOOL_LOADOUTS: Mapping[
     USABLE_SCUTTLEBRACE_REQUIREMENT: (
         ('Tool: Scuttlebrace', YELLOW_TOOL_SLOT),
     ),
+    'Usable Shell Satchel': (('Tool: Shell Satchel', YELLOW_TOOL_SLOT),),
+    'Usable Curveclaw': (('Progressive Curveclaw', RED_TOOL_SLOT),),
+    'Usable Curvesickle': (('Progressive Curveclaw', RED_TOOL_SLOT),),
     'Usable Plasmium Phial': (('Tool: Plasmium Phial', RED_TOOL_SLOT),),
     'Usable Silkspeed Anklets': (('Tool: Silkspeed Anklets', YELLOW_TOOL_SLOT),),
     'Usable Longclaw': (('Tool: Longclaw', BLUE_TOOL_SLOT),),
@@ -1784,7 +1791,7 @@ def _build_route_loadout_requirements(randomized_crest_slots_enabled: bool):
                 extras.update(COLORED_TOOL_ACTIVATION_ITEMS.get(part, ()))
             elif part in EQUIPPED_SILK_SKILL_REQUIREMENTS:
                 allowed_crests.intersection_update(NON_ARCHITECT_CREST_ITEMS)
-                extras.add(part.removeprefix("Usable "))
+                extras.add(part.removeprefix("Usable Skill: ").removeprefix("Usable "))
             else:
                 raise ValueError(f"Unknown route equipment requirement: {part}")
         alternatives = (_build_equipped_colored_tool_requirements(
@@ -3034,8 +3041,8 @@ ABSTRACT_REQUIREMENTS = _VersionedRequirementMap(
         **directional_requirements(req),
         "Option: Flea Brew Jump Logic": (),
         **{f"Technique: {technique} {tier}": ()
-           for technique in ("Damage Boost", "Heal Stall", "Hazard Respawn", "Scuttlebrace", "Crest Pogo", "Needle Strike", "Enemy Pogo", "Drill Crystal Pogo", 'Flea Brew Stall', 'Flintslate Stall', 'Plasmium Phial Stall', 'Voltvessels Stall')
-           for tier in (1, 2, 3)},
+           for technique in ("Damage Boost", "Heal Stall", "Hazard Respawn", "Scuttlebrace", "Crest Pogo", "Needle Strike", "Enemy Pogo", "Drill Crystal Pogo", 'Flea Brew Stall', 'Flintslate Stall', 'Plasmium Phial Stall', 'Voltvessels Stall', 'Smart Tool Usage', 'Smart Skill Usage', 'Voltvessel Water Pogo')
+           for tier in (1, 2, 3, 4)},
         "Capability: Has Any Map": tuple(req("Map: " + area, crest=False) for area in (
             "Mosslands", "The Marrow", "Deep Docks", "Far Fields", "Wormways", "Hunter's March",
             "Greymoor", "Bellhart", "Shellwood", "Blasted Steps", "Sinner's Road", "Mount Fay",
@@ -3222,6 +3229,9 @@ def technique_requirement_overrides(
     enemy_pogo_tier: int,
     drill_crystal_pogo_tier: int = 0,
     damage_boost_tier: int = 0,
+    smart_tool_usage_tier: int = 0,
+    smart_skill_usage_tier: int = 0,
+    voltvessel_water_pogo_tier: int = 0,
 ) -> dict[str, tuple[LocationRequirement, ...]]:
     return {
         f"Technique: {name} {tier}": (
@@ -3241,8 +3251,11 @@ def technique_requirement_overrides(
             ("Flintslate Stall", red_tool_stall_tier),
             ("Plasmium Phial Stall", red_tool_stall_tier),
             ("Voltvessels Stall", red_tool_stall_tier),
+            ("Smart Tool Usage", smart_tool_usage_tier),
+            ("Smart Skill Usage", smart_skill_usage_tier),
+            ("Voltvessel Water Pogo", voltvessel_water_pogo_tier),
         )
-        for tier in (1, 2, 3)
+        for tier in (1, 2, 3, 4)
     }
 
 
@@ -3261,6 +3274,9 @@ def get_abstract_requirements(
     flea_brew_jump_logic: bool = False,
     sharpdart_logic: bool = True,
     red_tool_stall_tier: int = 0,
+    smart_tool_usage_tier: int = 0,
+    smart_skill_usage_tier: int = 0,
+    voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -3309,6 +3325,9 @@ def get_abstract_requirements(
         and not hazard_respawn_tier
         and not scuttlebrace_tier
         and not red_tool_stall_tier
+        and not smart_tool_usage_tier
+        and not smart_skill_usage_tier
+        and not voltvessel_water_pogo_tier
         and not crest_pogo_tier
         and not needle_strike_tier
         and not enemy_pogo_tier
@@ -3342,6 +3361,7 @@ def get_abstract_requirements(
     adjusted_requirements.update(technique_requirement_overrides(
         heal_stall_tier, hazard_respawn_tier, scuttlebrace_tier,
         red_tool_stall_tier, crest_pogo_tier, needle_strike_tier, enemy_pogo_tier, drill_crystal_pogo_tier, damage_boost_tier,
+        smart_tool_usage_tier, smart_skill_usage_tier, voltvessel_water_pogo_tier,
     ))
     adjusted_requirements.update(combat_requirement_overrides(proficient_combat))
     if randomize_ledge_grab and "Ledge Grab" not in directional_abilities:
@@ -5806,8 +5826,8 @@ _ROOM_GRAPH_EXTERNAL_SOURCE_ALTERNATIVES: Mapping[
     "Hunter's March - Map Purchase": (
         req('Event: Act 2 Started', crest=False),
     ),
-    "Pilgrim's Rest Shop - Memory Locket": grindle_access(3),
-    "Pilgrim's Rest - Tool Pouch": grindle_access(3),
+    "Far Fields - Pilgrim's Rest Shop - Mort's Sin Memory Locket": grindle_access(3),
+    "Far Fields - Pilgrim's Rest Shop - Mort's Door Tools Pouch": grindle_access(3),
     'Pin Purchase: Vendor Pins': (
         req('Path: Greymoor - Halfway House', crest=False),
     ),
@@ -6186,6 +6206,9 @@ def _get_static_abstract_requirement_items(
     flea_brew_jump_logic: bool = False,
     sharpdart_logic: bool = True,
     red_tool_stall_tier: int = 0,
+    smart_tool_usage_tier: int = 0,
+    smart_skill_usage_tier: int = 0,
+    voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -6266,6 +6289,7 @@ def _get_static_abstract_requirement_items(
     technique_overrides = technique_requirement_overrides(
         heal_stall_tier, hazard_respawn_tier, scuttlebrace_tier,
         red_tool_stall_tier, crest_pogo_tier, needle_strike_tier, enemy_pogo_tier, drill_crystal_pogo_tier, damage_boost_tier,
+        smart_tool_usage_tier, smart_skill_usage_tier, voltvessel_water_pogo_tier,
     )
     requirement_items = tuple((name, technique_overrides.get(name, alternatives)) for name, alternatives in requirement_items)
 
@@ -6454,6 +6478,9 @@ def _compile_static_abstract_worklist_plan(
     flea_brew_jump_logic: bool = False,
     sharpdart_logic: bool = True,
     red_tool_stall_tier: int = 0,
+    smart_tool_usage_tier: int = 0,
+    smart_skill_usage_tier: int = 0,
+    voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -6481,6 +6508,9 @@ def _compile_static_abstract_worklist_plan(
         flea_brew_jump_logic=flea_brew_jump_logic,
         sharpdart_logic=sharpdart_logic,
         red_tool_stall_tier=red_tool_stall_tier,
+        smart_tool_usage_tier=smart_tool_usage_tier,
+        smart_skill_usage_tier=smart_skill_usage_tier,
+        voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
         crest_pogo_tier=crest_pogo_tier,
         needle_strike_tier=needle_strike_tier,
         enemy_pogo_tier=enemy_pogo_tier,
@@ -6515,6 +6545,9 @@ def _matches_static_abstract_requirements(
     flea_brew_jump_logic: bool = False,
     sharpdart_logic: bool = True,
     red_tool_stall_tier: int = 0,
+    smart_tool_usage_tier: int = 0,
+    smart_skill_usage_tier: int = 0,
+    voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -6544,6 +6577,9 @@ def _matches_static_abstract_requirements(
         flea_brew_jump_logic=flea_brew_jump_logic,
         sharpdart_logic=sharpdart_logic,
         red_tool_stall_tier=red_tool_stall_tier,
+        smart_tool_usage_tier=smart_tool_usage_tier,
+        smart_skill_usage_tier=smart_skill_usage_tier,
+        voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
         crest_pogo_tier=crest_pogo_tier,
         needle_strike_tier=needle_strike_tier,
         enemy_pogo_tier=enemy_pogo_tier,
@@ -6585,6 +6621,9 @@ def _compute_abstract_values(
     flea_brew_jump_logic: bool = False,
     sharpdart_logic: bool = True,
     red_tool_stall_tier: int = 0,
+    smart_tool_usage_tier: int = 0,
+    smart_skill_usage_tier: int = 0,
+    voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -6642,6 +6681,9 @@ def _compute_abstract_values(
             flea_brew_jump_logic,
             sharpdart_logic,
             red_tool_stall_tier,
+            smart_tool_usage_tier,
+            smart_skill_usage_tier,
+            voltvessel_water_pogo_tier,
             crest_pogo_tier,
             needle_strike_tier,
             enemy_pogo_tier,
@@ -6714,6 +6756,9 @@ def _compute_abstract_values(
         flea_brew_jump_logic=flea_brew_jump_logic,
         sharpdart_logic=sharpdart_logic,
         red_tool_stall_tier=red_tool_stall_tier,
+        smart_tool_usage_tier=smart_tool_usage_tier,
+        smart_skill_usage_tier=smart_skill_usage_tier,
+        voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
         crest_pogo_tier=crest_pogo_tier,
         needle_strike_tier=needle_strike_tier,
         enemy_pogo_tier=enemy_pogo_tier,
@@ -6742,6 +6787,9 @@ def _compute_abstract_values(
         flea_brew_jump_logic=flea_brew_jump_logic,
         sharpdart_logic=sharpdart_logic,
         red_tool_stall_tier=red_tool_stall_tier,
+        smart_tool_usage_tier=smart_tool_usage_tier,
+        smart_skill_usage_tier=smart_skill_usage_tier,
+        voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
         crest_pogo_tier=crest_pogo_tier,
         needle_strike_tier=needle_strike_tier,
         enemy_pogo_tier=enemy_pogo_tier,
@@ -6769,6 +6817,9 @@ def _compute_abstract_values(
             flea_brew_jump_logic=flea_brew_jump_logic,
             sharpdart_logic=sharpdart_logic,
             red_tool_stall_tier=red_tool_stall_tier,
+            smart_tool_usage_tier=smart_tool_usage_tier,
+            smart_skill_usage_tier=smart_skill_usage_tier,
+            voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
             crest_pogo_tier=crest_pogo_tier,
             needle_strike_tier=needle_strike_tier,
             enemy_pogo_tier=enemy_pogo_tier,
@@ -6997,6 +7048,9 @@ def _has_named_requirement(
     flea_brew_jump_logic: bool = False,
     sharpdart_logic: bool = True,
     red_tool_stall_tier: int = 0,
+    smart_tool_usage_tier: int = 0,
+    smart_skill_usage_tier: int = 0,
+    voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -7037,6 +7091,9 @@ def _has_named_requirement(
         flea_brew_jump_logic=flea_brew_jump_logic,
         sharpdart_logic=sharpdart_logic,
         red_tool_stall_tier=red_tool_stall_tier,
+        smart_tool_usage_tier=smart_tool_usage_tier,
+        smart_skill_usage_tier=smart_skill_usage_tier,
+        voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
         crest_pogo_tier=crest_pogo_tier,
         needle_strike_tier=needle_strike_tier,
         enemy_pogo_tier=enemy_pogo_tier,
@@ -7080,6 +7137,9 @@ def _satisfies_requirement(
     flea_brew_jump_logic: bool = False,
     sharpdart_logic: bool = True,
     red_tool_stall_tier: int = 0,
+    smart_tool_usage_tier: int = 0,
+    smart_skill_usage_tier: int = 0,
+    voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -7121,6 +7181,9 @@ def _satisfies_requirement(
             flea_brew_jump_logic=flea_brew_jump_logic,
             sharpdart_logic=sharpdart_logic,
             red_tool_stall_tier=red_tool_stall_tier,
+            smart_tool_usage_tier=smart_tool_usage_tier,
+            smart_skill_usage_tier=smart_skill_usage_tier,
+            voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
             crest_pogo_tier=crest_pogo_tier,
             needle_strike_tier=needle_strike_tier,
             enemy_pogo_tier=enemy_pogo_tier,
@@ -7168,6 +7231,9 @@ def make_requirements_rule(
     flea_brew_jump_logic: bool = False,
     sharpdart_logic: bool = True,
     red_tool_stall_tier: int = 0,
+    smart_tool_usage_tier: int = 0,
+    smart_skill_usage_tier: int = 0,
+    voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -7208,6 +7274,9 @@ def make_requirements_rule(
                 flea_brew_jump_logic=flea_brew_jump_logic,
                 sharpdart_logic=sharpdart_logic,
                 red_tool_stall_tier=red_tool_stall_tier,
+                smart_tool_usage_tier=smart_tool_usage_tier,
+                smart_skill_usage_tier=smart_skill_usage_tier,
+                voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
                 crest_pogo_tier=crest_pogo_tier,
                 needle_strike_tier=needle_strike_tier,
                 enemy_pogo_tier=enemy_pogo_tier,
@@ -7261,6 +7330,9 @@ def make_rule(
     flea_brew_jump_logic: bool = False,
     sharpdart_logic: bool = True,
     red_tool_stall_tier: int = 0,
+    smart_tool_usage_tier: int = 0,
+    smart_skill_usage_tier: int = 0,
+    voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -7300,6 +7372,9 @@ def make_rule(
         flea_brew_jump_logic=flea_brew_jump_logic,
         sharpdart_logic=sharpdart_logic,
         red_tool_stall_tier=red_tool_stall_tier,
+        smart_tool_usage_tier=smart_tool_usage_tier,
+        smart_skill_usage_tier=smart_skill_usage_tier,
+        voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
         crest_pogo_tier=crest_pogo_tier,
         needle_strike_tier=needle_strike_tier,
         enemy_pogo_tier=enemy_pogo_tier,
@@ -7560,6 +7635,9 @@ def make_goal_rule(
     flea_brew_jump_logic: bool = False,
     sharpdart_logic: bool = True,
     red_tool_stall_tier: int = 0,
+    smart_tool_usage_tier: int = 0,
+    smart_skill_usage_tier: int = 0,
+    voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -7598,6 +7676,9 @@ def make_goal_rule(
         flea_brew_jump_logic=flea_brew_jump_logic,
         sharpdart_logic=sharpdart_logic,
         red_tool_stall_tier=red_tool_stall_tier,
+        smart_tool_usage_tier=smart_tool_usage_tier,
+        smart_skill_usage_tier=smart_skill_usage_tier,
+        voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
         crest_pogo_tier=crest_pogo_tier,
         needle_strike_tier=needle_strike_tier,
         enemy_pogo_tier=enemy_pogo_tier,
@@ -7799,6 +7880,9 @@ def export_abstract_requirements(
     flea_brew_jump_logic: bool = False,
     sharpdart_logic: bool = True,
     red_tool_stall_tier: int = 0,
+    smart_tool_usage_tier: int = 0,
+    smart_skill_usage_tier: int = 0,
+    voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -7838,6 +7922,9 @@ def export_abstract_requirements(
             flea_brew_jump_logic=flea_brew_jump_logic,
             sharpdart_logic=sharpdart_logic,
             red_tool_stall_tier=red_tool_stall_tier,
+            smart_tool_usage_tier=smart_tool_usage_tier,
+            smart_skill_usage_tier=smart_skill_usage_tier,
+            voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
             crest_pogo_tier=crest_pogo_tier,
             needle_strike_tier=needle_strike_tier,
             enemy_pogo_tier=enemy_pogo_tier,

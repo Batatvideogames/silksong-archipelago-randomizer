@@ -220,6 +220,9 @@ def set_silksong_rules(world) -> None:
     flea_brew_jump_logic = bool(getattr(getattr(world.options, "flea_brew_jump_logic", None), "value", 0))
     sharpdart_logic = bool(getattr(getattr(world.options, "sharpdart_logic", None), "value", 0))
     red_tool_stall_tier = int(world.options.red_tool_stall_logic.value)
+    smart_tool_usage_tier = int(world.options.smart_tool_usage_logic.value)
+    smart_skill_usage_tier = int(world.options.smart_skill_usage_logic.value)
+    voltvessel_water_pogo_tier = int(world.options.voltvessel_water_pogo.value)
     crest_pogo_tier = int(world.options.crest_pogo_logic.value)
     needle_strike_tier = int(world.options.needle_strike_logic.value)
     enemy_pogo_tier = int(world.options.enemy_pogo_logic.value)
@@ -340,6 +343,9 @@ def set_silksong_rules(world) -> None:
                 flea_brew_jump_logic=flea_brew_jump_logic,
                 sharpdart_logic=sharpdart_logic,
                 red_tool_stall_tier=red_tool_stall_tier,
+                smart_tool_usage_tier=smart_tool_usage_tier,
+                smart_skill_usage_tier=smart_skill_usage_tier,
+                voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
                 crest_pogo_tier=crest_pogo_tier,
                 needle_strike_tier=needle_strike_tier,
                 enemy_pogo_tier=enemy_pogo_tier,
@@ -391,6 +397,9 @@ def set_silksong_rules(world) -> None:
                 flea_brew_jump_logic=flea_brew_jump_logic,
                 sharpdart_logic=sharpdart_logic,
                 red_tool_stall_tier=red_tool_stall_tier,
+                smart_tool_usage_tier=smart_tool_usage_tier,
+                smart_skill_usage_tier=smart_skill_usage_tier,
+                voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
                 crest_pogo_tier=crest_pogo_tier,
                 needle_strike_tier=needle_strike_tier,
                 enemy_pogo_tier=enemy_pogo_tier,
@@ -432,6 +441,9 @@ def set_silksong_rules(world) -> None:
                     flea_brew_jump_logic=flea_brew_jump_logic,
                     sharpdart_logic=sharpdart_logic,
                     red_tool_stall_tier=red_tool_stall_tier,
+                    smart_tool_usage_tier=smart_tool_usage_tier,
+                    smart_skill_usage_tier=smart_skill_usage_tier,
+                    voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
                     crest_pogo_tier=crest_pogo_tier,
                     needle_strike_tier=needle_strike_tier,
                     enemy_pogo_tier=enemy_pogo_tier,
@@ -470,6 +482,9 @@ def set_silksong_rules(world) -> None:
                 flea_brew_jump_logic=flea_brew_jump_logic,
                 sharpdart_logic=sharpdart_logic,
                 red_tool_stall_tier=red_tool_stall_tier,
+                smart_tool_usage_tier=smart_tool_usage_tier,
+                smart_skill_usage_tier=smart_skill_usage_tier,
+                voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
                 crest_pogo_tier=crest_pogo_tier,
                 needle_strike_tier=needle_strike_tier,
                 enemy_pogo_tier=enemy_pogo_tier,
@@ -613,6 +628,9 @@ def set_silksong_rules(world) -> None:
                     flea_brew_jump_logic=flea_brew_jump_logic,
                     sharpdart_logic=sharpdart_logic,
                     red_tool_stall_tier=red_tool_stall_tier,
+                    smart_tool_usage_tier=smart_tool_usage_tier,
+                    smart_skill_usage_tier=smart_skill_usage_tier,
+                    voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
                     crest_pogo_tier=crest_pogo_tier,
                     needle_strike_tier=needle_strike_tier,
                     enemy_pogo_tier=enemy_pogo_tier,
@@ -690,6 +708,9 @@ def set_silksong_rules(world) -> None:
         flea_brew_jump_logic=flea_brew_jump_logic,
         sharpdart_logic=sharpdart_logic,
         red_tool_stall_tier=red_tool_stall_tier,
+        smart_tool_usage_tier=smart_tool_usage_tier,
+        smart_skill_usage_tier=smart_skill_usage_tier,
+        voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
         crest_pogo_tier=crest_pogo_tier,
         needle_strike_tier=needle_strike_tier,
         enemy_pogo_tier=enemy_pogo_tier,

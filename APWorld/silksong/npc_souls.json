@@ -385,10 +385,10 @@
     ],
     "item_id": 839010,
     "alternatives": {
-      "Pilgrim's Rest - Tool Pouch": [
+      "Far Fields - Pilgrim's Rest Shop - Mort's Door Tools Pouch": [
         "Room Event: event:mapper/d9d1cfb2-bf89-4b1b-a645-8b425c5e30ec"
       ],
-      "Pilgrim's Rest Shop - Memory Locket": [
+      "Far Fields - Pilgrim's Rest Shop - Mort's Sin Memory Locket": [
         "Room Event: event:mapper/7348fc90-fd71-4444-aef6-734afb7b5984"
       ]
     }
@@ -629,10 +629,10 @@
       "Bone Bottom Shop - Simple Key (Grindle in Act 3)": [
         "Room Event: event:mapper/0f83ac9d-e2ba-4280-b538-9cf2a2612b7a"
       ],
-      "Pilgrim's Rest - Tool Pouch": [
+      "Far Fields - Pilgrim's Rest Shop - Mort's Door Tools Pouch": [
         "Room Event: event:mapper/25b01feb-9972-467c-87b8-d263b5d0c001"
       ],
-      "Pilgrim's Rest Shop - Memory Locket": [
+      "Far Fields - Pilgrim's Rest Shop - Mort's Sin Memory Locket": [
         "Room Event: event:mapper/5d0c984a-77a6-4c1e-8cd5-a0c827bbec78"
       ],
       "Magnetite Dice": [

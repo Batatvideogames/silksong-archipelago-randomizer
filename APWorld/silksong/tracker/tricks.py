@@ -10,8 +10,11 @@ from ..requirements import (
 
 
 TRICKS_ITEM = 'Tracker: Tricks outside your logic'
-DIFFICULTIES = ('None', 'Easy', 'Moderate', 'Difficult')
+DIFFICULTIES = ('None', 'Easy', 'Moderate', 'Difficult', 'CBT')
 TECHNIQUES = {
+    'Smart Tool Usage': 'smart_tool_usage_logic',
+    'Smart Skill Usage': 'smart_skill_usage_logic',
+    'Voltvessel Water Pogo': 'voltvessel_water_pogo',
     'Heal Stall': 'heal_stall_logic',
     'Damage Boost': 'damage_boost_logic',
     'Hazard Respawn': 'hazard_respawn_logic',
@@ -39,10 +42,10 @@ def trick_rules(world, requirements):
             return
         result[name] = (alternatives, f'Outside your logic. Needs {label}. Your setting: {selected}.')
 
-    techniques = technique_requirement_overrides(3, 3, 3, 3, 3, 3, 3, 3, 3)
+    techniques = technique_requirement_overrides(4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4)
     for technique, option in TECHNIQUES.items():
         selected = int(getattr(world.options, option).value)
-        for tier in range(selected + 1, 4):
+        for tier in range(selected + 1, 5):
             name = f'Technique: {technique} {tier}'
             allow(name, techniques[name], f'{DIFFICULTIES[tier]} {technique}', DIFFICULTIES[selected])
 

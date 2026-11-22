@@ -1854,15 +1854,15 @@
     "mapper_kind": "event"
   },
   "event:mapper/76f286d2-3246-4f95-b191-c3d302568186": {
-    "name": "Flea: Pilgrim's Rest",
+    "name": "Far Fields - Pilgrim's Rest Church - Flea",
     "kind": "collectible",
     "locations": [
-      "Flea: Pilgrim's Rest"
+      "Far Fields - Pilgrim's Rest Church - Flea"
     ],
     "mapper_kind": "collectible"
   },
   "event:mapper/155d2d7d-749c-43c7-a626-f90e59b6f78c": {
-    "name": "Far Fields Pilgrim's Rest Church - Door switch",
+    "name": "Far Fields - Pilgrim's Rest Church - Door Switch",
     "kind": "switch",
     "locations": [],
     "mapper_kind": "switch"
@@ -1884,18 +1884,18 @@
     "mapper_kind": "collectible"
   },
   "event:mapper/7348fc90-fd71-4444-aef6-734afb7b5984": {
-    "name": "Pilgrim's Rest Shop - Memory Locket",
+    "name": "Far Fields - Pilgrim's Rest Shop - Mort's Sin Memory Locket",
     "kind": "collectible",
     "locations": [
-      "Pilgrim's Rest Shop - Memory Locket"
+      "Far Fields - Pilgrim's Rest Shop - Mort's Sin Memory Locket"
     ],
     "mapper_kind": "collectible"
   },
   "event:mapper/d9d1cfb2-bf89-4b1b-a645-8b425c5e30ec": {
-    "name": "Pilgrim's Rest - Tool Pouch",
+    "name": "Far Fields - Pilgrim's Rest Shop - Mort's Door Tools Pouch",
     "kind": "collectible",
     "locations": [
-      "Pilgrim's Rest - Tool Pouch"
+      "Far Fields - Pilgrim's Rest Shop - Mort's Door Tools Pouch"
     ],
     "mapper_kind": "collectible"
   },
@@ -2278,17 +2278,11 @@
     "mapper_kind": "collectible"
   },
   "event:mapper/b2660ac1-4cc3-47ba-968c-1de095e0b831": {
-    "name": "Far Fields - Deep Entrance -Bounty Rosary Stash - \"To be paid in full to the Hunter who fells Gurr\"",
+    "name": "Far Fields - Deep Entrance - Rosary Bounty on Gurr",
     "kind": "collectible",
     "locations": [
-      "Far Fields - Deep Entrance -Bounty Rosary Stash - \"To be paid in full to the Hunter who fells Gurr\""
+      "Far Fields - Deep Entrance - Rosary Bounty on Gurr"
     ],
-    "mapper_kind": "collectible"
-  },
-  "event:mapper/b384ac26-6512-4fed-8469-09c8dd82bdba": {
-    "name": "Far Fields Deep Entrance - AP Minor Cache - Rosary Cache: Far Fields #22",
-    "kind": "collectible",
-    "locations": [],
     "mapper_kind": "collectible"
   },
   "event:mapper/8d3d0b9d-6066-438f-b289-32eff5bcb28b": {
@@ -5841,7 +5835,7 @@
     "mapper_kind": "gauntlet"
   },
   "event:mapper/5e014d72-0274-4624-a5a7-058a9b362c3d": {
-    "name": "Cogwork Core East Choral Entrance - Cogwork Core: Flip Switch #3",
+    "name": "Cogwork Core Right Entrance Door Switch",
     "kind": "switch",
     "locations": [],
     "mapper_kind": "switch"
@@ -6318,7 +6312,7 @@
     "mapper_kind": "collectible"
   },
   "event:mapper/bf49ee2d-459a-43ba-a2ff-bdd230d7768a": {
-    "name": "High Halls Small Slide - Second Sentinel Encounter",
+    "name": "High Halls - Second Sentinel Encounter",
     "kind": "event",
     "locations": [],
     "mapper_kind": "event"
@@ -7855,7 +7849,7 @@
     "locations": [],
     "mapper_kind": "switch"
   },
-  "event:mapper/1737b346-9966-4c16-b1f6-3a8ea04879e0": {
+  "event:mapper/1f43b3a8-3c59-4721-8a40-a956ec0ae752": {
     "name": "Broken Elevator - Elevator Bench Lever",
     "kind": "switch",
     "locations": [],
@@ -7886,7 +7880,7 @@
     "mapper_kind": "blockade"
   },
   "event:mapper/5e59bcfe-e29b-44a1-be2f-e5cf160bea3f": {
-    "name": "Underworks Shaft - Not-So-Unneeded Lever",
+    "name": "First Ascent Lever",
     "kind": "switch",
     "locations": [],
     "mapper_kind": "switch"
@@ -8098,7 +8092,7 @@
     "mapper_kind": "logic-point"
   },
   "event:mapper/82e5438a-c4d7-411c-9dca-71bc23d6a2e4": {
-    "name": "Memorium Entrance Tunnel - Second Sentinel Encounter",
+    "name": "Memorium Entrance Tunnel -Second Sentinel Encounter",
     "kind": "event",
     "locations": [],
     "mapper_kind": "event"
@@ -8116,7 +8110,7 @@
     "mapper_kind": "event"
   },
   "event:mapper/338a5fbb-6f58-4a2d-a357-8ec089601ac5": {
-    "name": "Choral Chambers Below Spa - Second Sentinel Encounter",
+    "name": "Choral Chambers - Below Spa Second Sentinel Encounter",
     "kind": "event",
     "locations": [],
     "mapper_kind": "event"
@@ -8949,9 +8943,9 @@
   },
   "event:mapper/a4c2389b-4b91-40d3-8acf-35fdbb070cb8": {
     "name": "Spa block",
-    "kind": "resource",
+    "kind": "blockade",
     "locations": [],
-    "mapper_kind": "resource"
+    "mapper_kind": "blockade"
   },
   "event:mapper/2dd2d662-24ce-4370-b947-e4258ed19eb1": {
     "name": "Breakable wall Spa",
@@ -8967,9 +8961,9 @@
   },
   "event:mapper/295c4124-2a29-4d91-839e-ef621f57f636": {
     "name": "Air current Flea shaft",
-    "kind": "resource",
+    "kind": "switch",
     "locations": [],
-    "mapper_kind": "resource"
+    "mapper_kind": "switch"
   },
   "event:mapper/8f833e99-d882-4c4d-9e3e-a545e51583b0": {
     "name": "Flea Shaft Wall Air current",
@@ -9603,12 +9597,6 @@
     "mapper_kind": "blockade",
     "locations": []
   },
-  "event:mapper/de6ebbf1-40f6-427e-a08c-6579ea19af98": {
-    "name": "Rosary Snipe",
-    "kind": "logic-point",
-    "mapper_kind": "logic-point",
-    "locations": []
-  },
   "event:mapper/202568f2-8eb1-4642-9f87-7c774f20138d": {
     "name": "Sinner's - Bench full up",
     "kind": "logic-point",
@@ -9847,6 +9835,48 @@
     "name": "High Halls - Big Shaft Wall",
     "kind": "blockade",
     "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/301b4408-b99c-4498-97a2-4d760e59c39c": {
+    "name": "Shellwood - CG side room vine Wall",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/46f8a79b-fa4a-4b10-b898-210d29ba0548": {
+    "name": "Shellwood - CG side room vine Wall 2",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/333d4bac-5604-4561-b232-a6b34546798b": {
+    "name": "Shellwood missed lore tablet",
+    "kind": "lore",
+    "mapper_kind": "lore",
+    "locations": []
+  },
+  "event:mapper/093cf9a0-095c-474e-a960-06b090f7cf4e": {
+    "name": "Sinner's - Spike hell end wall",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/6e53ebbe-dbc5-4374-b571-ad49870260f5": {
+    "name": "Sinner's - Bench wall",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/67c890ee-1fca-404a-ac7d-ea508cfffe06": {
+    "name": "Underworks Elevator Left Toll",
+    "kind": "lock",
+    "mapper_kind": "lock",
+    "locations": []
+  },
+  "event:mapper/bd590274-406c-40b4-83a3-128d6e7d9e60": {
+    "name": "Underworks Elevator Right Toll",
+    "kind": "lock",
+    "mapper_kind": "lock",
     "locations": []
   }
 }

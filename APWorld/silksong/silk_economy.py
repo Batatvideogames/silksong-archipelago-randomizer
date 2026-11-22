@@ -33,13 +33,19 @@ def location_overrides(world, overrides):
 def atom_cost(atoms, clause):
     if is_wish_menu(clause):
         return 0
-    counts = {'clawline': 0, 'sharpdart': 0}
+    counts = {'clawline': 0, 'sharpdart': 0, 'silk-soar': 0}
+    skill_cost = 0
     for atom in atoms:
+        if atom.startswith('mapper:smart-skill:'):
+            skill_cost += 4 * int(atom.rsplit(':', 1)[1])
+        elif atom.startswith('mapper:smart-tool:Silkshot ('):
+            skill_cost += int(atom.rsplit(':', 1)[1])
         for name in counts:
             if atom.startswith('mapper:' + name + ':'):
-                counts[name] = max(counts[name], int(atom.rsplit(':', 1)[1]))
-    return (rule_cost(clause) + max(0, counts['clawline'] - 1)
-            + 4 * max(0, counts['sharpdart'] - 1))
+                counts[name] += int(atom.rsplit(':', 1)[1])
+    return (rule_cost(clause) + max(0, counts['clawline'] - int('Ancestral Art: Clawline' in clause.all_of))
+            + 4 * max(0, counts['sharpdart'] - 1)
+            + max(0, counts['silk-soar'] - 1) + skill_cost)
 
 
 def is_wish_menu(rule):

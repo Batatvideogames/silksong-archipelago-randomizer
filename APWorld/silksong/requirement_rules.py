@@ -149,6 +149,9 @@ class AbstractRequirementRule(Rule, game=GAME_NAME):
     flea_brew_jump_logic: bool = False
     sharpdart_logic: bool = True
     red_tool_stall_tier: int = 0
+    smart_tool_usage_tier: int = 0
+    smart_skill_usage_tier: int = 0
+    voltvessel_water_pogo_tier: int = 0
     crest_pogo_tier: int = 0
     needle_strike_tier: int = 0
     enemy_pogo_tier: int = 0
@@ -187,6 +190,9 @@ class AbstractRequirementRule(Rule, game=GAME_NAME):
             self.flea_brew_jump_logic,
             self.sharpdart_logic,
             self.red_tool_stall_tier,
+            self.smart_tool_usage_tier,
+            self.smart_skill_usage_tier,
+            self.voltvessel_water_pogo_tier,
             self.crest_pogo_tier,
             self.needle_strike_tier,
             self.enemy_pogo_tier,
@@ -223,6 +229,9 @@ class AbstractRequirementRule(Rule, game=GAME_NAME):
         flea_brew_jump_logic: bool
         sharpdart_logic: bool
         red_tool_stall_tier: int
+        smart_tool_usage_tier: int
+        smart_skill_usage_tier: int
+        voltvessel_water_pogo_tier: int
         crest_pogo_tier: int
         needle_strike_tier: int
         enemy_pogo_tier: int
@@ -264,6 +273,9 @@ class AbstractRequirementRule(Rule, game=GAME_NAME):
                 flea_brew_jump_logic=self.flea_brew_jump_logic,
                 sharpdart_logic=self.sharpdart_logic,
                 red_tool_stall_tier=self.red_tool_stall_tier,
+                smart_tool_usage_tier=self.smart_tool_usage_tier,
+                smart_skill_usage_tier=self.smart_skill_usage_tier,
+                voltvessel_water_pogo_tier=self.voltvessel_water_pogo_tier,
                 crest_pogo_tier=self.crest_pogo_tier,
                 needle_strike_tier=self.needle_strike_tier,
                 enemy_pogo_tier=self.enemy_pogo_tier,
@@ -568,6 +580,9 @@ class NativeSourceRule(Rule, game=GAME_NAME):
     flea_brew_jump_logic: bool = False
     sharpdart_logic: bool = True
     red_tool_stall_tier: int = 0
+    smart_tool_usage_tier: int = 0
+    smart_skill_usage_tier: int = 0
+    voltvessel_water_pogo_tier: int = 0
     crest_pogo_tier: int = 0
     needle_strike_tier: int = 0
     enemy_pogo_tier: int = 0
@@ -615,6 +630,9 @@ class NativeSourceRule(Rule, game=GAME_NAME):
             flea_brew_jump_logic=self.flea_brew_jump_logic,
             sharpdart_logic=self.sharpdart_logic,
             red_tool_stall_tier=self.red_tool_stall_tier,
+            smart_tool_usage_tier=self.smart_tool_usage_tier,
+            smart_skill_usage_tier=self.smart_skill_usage_tier,
+            voltvessel_water_pogo_tier=self.voltvessel_water_pogo_tier,
             crest_pogo_tier=self.crest_pogo_tier,
             needle_strike_tier=self.needle_strike_tier,
             enemy_pogo_tier=self.enemy_pogo_tier,
@@ -833,6 +851,9 @@ def _compile_named_requirement(
     flea_brew_jump_logic: bool = False,
     sharpdart_logic: bool = True,
     red_tool_stall_tier: int = 0,
+    smart_tool_usage_tier: int = 0,
+    smart_skill_usage_tier: int = 0,
+    voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -877,6 +898,9 @@ def _compile_named_requirement(
             flea_brew_jump_logic=flea_brew_jump_logic,
             sharpdart_logic=sharpdart_logic,
             red_tool_stall_tier=red_tool_stall_tier,
+            smart_tool_usage_tier=smart_tool_usage_tier,
+            smart_skill_usage_tier=smart_skill_usage_tier,
+            voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
             crest_pogo_tier=crest_pogo_tier,
             needle_strike_tier=needle_strike_tier,
             enemy_pogo_tier=enemy_pogo_tier,
@@ -939,6 +963,9 @@ def _compile_requirement(
     flea_brew_jump_logic: bool = False,
     sharpdart_logic: bool = True,
     red_tool_stall_tier: int = 0,
+    smart_tool_usage_tier: int = 0,
+    smart_skill_usage_tier: int = 0,
+    voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -983,6 +1010,9 @@ def _compile_requirement(
             flea_brew_jump_logic=flea_brew_jump_logic,
             sharpdart_logic=sharpdart_logic,
             red_tool_stall_tier=red_tool_stall_tier,
+            smart_tool_usage_tier=smart_tool_usage_tier,
+            smart_skill_usage_tier=smart_skill_usage_tier,
+            voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
             crest_pogo_tier=crest_pogo_tier,
             needle_strike_tier=needle_strike_tier,
             enemy_pogo_tier=enemy_pogo_tier,
@@ -1033,6 +1063,9 @@ def _compile_requirement(
                 flea_brew_jump_logic=flea_brew_jump_logic,
                 sharpdart_logic=sharpdart_logic,
                 red_tool_stall_tier=red_tool_stall_tier,
+                smart_tool_usage_tier=smart_tool_usage_tier,
+                smart_skill_usage_tier=smart_skill_usage_tier,
+                voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
                 crest_pogo_tier=crest_pogo_tier,
                 needle_strike_tier=needle_strike_tier,
                 enemy_pogo_tier=enemy_pogo_tier,
@@ -1143,6 +1176,9 @@ def build_requirements_rule(
     flea_brew_jump_logic: bool = False,
     sharpdart_logic: bool = True,
     red_tool_stall_tier: int = 0,
+    smart_tool_usage_tier: int = 0,
+    smart_skill_usage_tier: int = 0,
+    voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -1178,6 +1214,9 @@ def build_requirements_rule(
         flea_brew_jump_logic=flea_brew_jump_logic,
         sharpdart_logic=sharpdart_logic,
         red_tool_stall_tier=red_tool_stall_tier,
+        smart_tool_usage_tier=smart_tool_usage_tier,
+        smart_skill_usage_tier=smart_skill_usage_tier,
+        voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
         crest_pogo_tier=crest_pogo_tier,
         needle_strike_tier=needle_strike_tier,
         enemy_pogo_tier=enemy_pogo_tier,
@@ -1220,6 +1259,9 @@ def build_requirements_rule(
             flea_brew_jump_logic=flea_brew_jump_logic,
             sharpdart_logic=sharpdart_logic,
             red_tool_stall_tier=red_tool_stall_tier,
+            smart_tool_usage_tier=smart_tool_usage_tier,
+            smart_skill_usage_tier=smart_skill_usage_tier,
+            voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
             crest_pogo_tier=crest_pogo_tier,
             needle_strike_tier=needle_strike_tier,
             enemy_pogo_tier=enemy_pogo_tier,
@@ -1258,6 +1300,9 @@ def build_location_rule(
     flea_brew_jump_logic: bool = False,
     sharpdart_logic: bool = True,
     red_tool_stall_tier: int = 0,
+    smart_tool_usage_tier: int = 0,
+    smart_skill_usage_tier: int = 0,
+    voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -1297,6 +1342,9 @@ def build_location_rule(
         flea_brew_jump_logic=flea_brew_jump_logic,
         sharpdart_logic=sharpdart_logic,
         red_tool_stall_tier=red_tool_stall_tier,
+        smart_tool_usage_tier=smart_tool_usage_tier,
+        smart_skill_usage_tier=smart_skill_usage_tier,
+        voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
         crest_pogo_tier=crest_pogo_tier,
         needle_strike_tier=needle_strike_tier,
         enemy_pogo_tier=enemy_pogo_tier,
@@ -1336,6 +1384,9 @@ def build_goal_rule(
     flea_brew_jump_logic: bool = False,
     sharpdart_logic: bool = True,
     red_tool_stall_tier: int = 0,
+    smart_tool_usage_tier: int = 0,
+    smart_skill_usage_tier: int = 0,
+    voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -1375,6 +1426,9 @@ def build_goal_rule(
         flea_brew_jump_logic=flea_brew_jump_logic,
         sharpdart_logic=sharpdart_logic,
         red_tool_stall_tier=red_tool_stall_tier,
+        smart_tool_usage_tier=smart_tool_usage_tier,
+        smart_skill_usage_tier=smart_skill_usage_tier,
+        voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
         crest_pogo_tier=crest_pogo_tier,
         needle_strike_tier=needle_strike_tier,
         enemy_pogo_tier=enemy_pogo_tier,
@@ -1412,6 +1466,9 @@ def build_native_source_rule(
     flea_brew_jump_logic: bool = False,
     sharpdart_logic: bool = True,
     red_tool_stall_tier: int = 0,
+    smart_tool_usage_tier: int = 0,
+    smart_skill_usage_tier: int = 0,
+    voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -1448,6 +1505,9 @@ def build_native_source_rule(
         flea_brew_jump_logic,
         sharpdart_logic,
         red_tool_stall_tier,
+        smart_tool_usage_tier,
+        smart_skill_usage_tier,
+        voltvessel_water_pogo_tier,
         crest_pogo_tier,
         needle_strike_tier,
         enemy_pogo_tier,

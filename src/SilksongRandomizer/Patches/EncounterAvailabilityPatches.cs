@@ -49,14 +49,16 @@ namespace SilksongRandomizer.Patches
             scene != "Coral_27" || path != "Battle Scene" ||
             ProgressionShufflePatches.StoryCredit("Boss: Great Conchflies", true);
 
-        [HarmonyPatch(typeof(BattleScene), "Awake")]
+        [HarmonyPatch(typeof(BattleScene), "Start")]
         private static class RagingConchflyAvailabilityPatch
         {
             [HarmonyPostfix]
             private static void Postfix(BattleScene __instance)
             {
-                if (!CanStartRagingConchfly(__instance.gameObject.scene.name,
-                    Utils.GetHierarchyPath(__instance.transform))) __instance.gameObject.SetActive(false);
+                if (SaveState.Instance != null && __instance.gameObject.scene.name == "Coral_27" &&
+                    Utils.GetHierarchyPath(__instance.transform) == "Battle Scene" &&
+                    !ArenaSoulGatePatches.Completed(__instance))
+                    __instance.gameObject.AddComponent<RagingConchflyGate>().Configure(__instance);
             }
         }
 

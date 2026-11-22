@@ -577,7 +577,7 @@ namespace SilksongRandomizer.Patches
             [HarmonyPrefix]
             private static bool Prefix(BoolTest __instance)
             {
-                if (!IsCourierAction(__instance, "Has Met?") || !HasShuffledCourierOffers() ||
+                if (!IsCourierAction(__instance, "Has Met?") || SaveState.Instance?.IsRoomBound != true ||
                     __instance.boolVariable.Name != "Any In Progress" || __instance.isTrue?.Name != "IN PROGRESS")
                     return true;
                 __instance.Fsm.Event(__instance.isFalse);

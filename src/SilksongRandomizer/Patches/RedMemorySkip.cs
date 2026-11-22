@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using SetPlayerDataBoolAction = HutongGames.PlayMaker.Actions.SetPlayerDataBool;
 using System.Linq;
+using System.Reflection;
 using System.Reflection.Emit;
 using HarmonyLib;
 using HutongGames.PlayMaker;
@@ -130,20 +131,82 @@ namespace SilksongRandomizer.Patches
             }
         }
 
-        [HarmonyPatch(typeof(AbyssWaterTendrils), "Update")]
+        private static bool HasEverbloomProtection(PlayerData playerData)
+        {
+            return SaveState.Instance == null ? playerData.HasWhiteFlower :
+                playerData.Collectables.GetData("White Flower").Amount > 0;
+        }
+
+        private static bool IsTendrilProtectionRead(FsmStateAction action)
+        {
+            var owner = action.Fsm?.GameObject;
+            return SaveState.Instance != null && owner != null &&
+                owner.scene.name.StartsWith("Abyss_", StringComparison.Ordinal) && action.Fsm.Name == "Control" &&
+                ((owner.name.StartsWith("Abyss Tendrils", StringComparison.Ordinal) && action.State?.Name == "Needolin Wait") ||
+                 (owner.name == "Abyss Tendril Hero Damager" && action.State?.Name == "Hit"));
+        }
+
+        [HarmonyPatch(typeof(GetPlayerDataVariable), nameof(GetPlayerDataVariable.OnEnter))]
+        private static class EverbloomTendrilRead
+        {
+            [HarmonyPrefix]
+            private static bool Prefix(GetPlayerDataVariable __instance)
+            {
+                if (__instance.VariableName?.Value != "HasWhiteFlower" || !IsTendrilProtectionRead(__instance) ||
+                    __instance.StoreValue == null || __instance.StoreValue.IsNone || __instance.StoreValue.RealType != typeof(bool))
+                    return true;
+                __instance.StoreValue.SetValue(HasEverbloomProtection(PlayerData.instance));
+                __instance.Finish();
+                return false;
+            }
+        }
+
+        [HarmonyPatch(typeof(PlayerDataVariableTest), nameof(PlayerDataVariableTest.OnEnter))]
+        private static class EverbloomTendrilDamage
+        {
+            [HarmonyPrefix]
+            private static bool Prefix(PlayerDataVariableTest __instance)
+            {
+                if (__instance.VariableName?.Value != "HasWhiteFlower" || !IsTendrilProtectionRead(__instance) ||
+                    __instance.ExpectedValue == null || __instance.ExpectedValue.IsNone || __instance.ExpectedValue.RealType != typeof(bool))
+                    return true;
+                bool matches = HasEverbloomProtection(PlayerData.instance).Equals(__instance.ExpectedValue.GetValue());
+                __instance.Fsm.Event(matches ? __instance.IsExpectedEvent : __instance.IsNotExpectedEvent);
+                __instance.Finish();
+                return false;
+            }
+        }
+
+        [HarmonyPatch(typeof(SilkAcidRegion), nameof(SilkAcidRegion.IsProtected), MethodType.Getter)]
+        private static class EverbloomSilkProtection
+        {
+            [HarmonyPostfix]
+            private static void Postfix(SilkAcidRegion __instance, PlayerDataTest ___protectCondition, ref bool __result)
+            {
+                if (SaveState.Instance == null || __instance.SizzleType != HeroSilkAcid.SizzleTypes.Void ||
+                    ___protectCondition?.TestGroups?.Length != 1)
+                    return;
+                var tests = ___protectCondition.TestGroups[0].Tests;
+                if (tests?.Length == 1 && tests[0].Type == PlayerDataTest.TestType.Bool &&
+                    tests[0].FieldName == "HasWhiteFlower" && tests[0].BoolValue)
+                    __result = HasEverbloomProtection(PlayerData.instance);
+            }
+        }
+
+        [HarmonyPatch]
         private static class EverbloomTendrilProtection
         {
-            private static bool HasFlower(PlayerData playerData)
+            private static IEnumerable<MethodBase> TargetMethods()
             {
-                return SaveState.Instance == null ? playerData.HasWhiteFlower :
-                    playerData.Collectables.GetData("White Flower").Amount > 0;
+                yield return AccessTools.Method(typeof(AbyssWaterTendrils), "Update");
+                yield return AccessTools.Method(typeof(SilkChunk), nameof(SilkChunk.PlayIdle));
             }
 
             [HarmonyTranspiler]
             private static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions)
             {
                 var getter = AccessTools.PropertyGetter(typeof(PlayerData), nameof(PlayerData.HasWhiteFlower));
-                var replacement = AccessTools.Method(typeof(EverbloomTendrilProtection), nameof(HasFlower));
+                var replacement = AccessTools.Method(typeof(RedMemorySkip), nameof(HasEverbloomProtection));
                 foreach (CodeInstruction instruction in instructions)
                 {
                     if (instruction.Calls(getter))
