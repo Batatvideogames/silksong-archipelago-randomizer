@@ -1480,16 +1480,17 @@ def _atom_alternatives(atom: str) -> tuple[CompiledRoomClause, ...]:
         if direction == 'both':
             return (_part('Directional: Clawline Left', 'Directional: Clawline Right', item_counts=counts),)
         return (_part('Ancestral Art: Clawline', item_counts=counts),)
-    if atom.startswith(('mapper:smart-tool:', 'mapper:smart-skill:', 'mapper:voltvessel-water-pogo:', 'mapper:tool-stall:')):
+    if atom.startswith(('mapper:smart-tool:', 'mapper:smart-skill:', 'mapper:skill-stall:', 'mapper:voltvessel-water-pogo:', 'mapper:tool-stall:')):
         from .tool_usage import ammo_loadouts
         _, kind, name, difficulty, quantity = atom.split(':')
         uses = int(quantity)
         if uses < 1:
             raise ValueError(f'invalid use count: {atom}')
         tier = {'intended': 0, 'easy': 1, 'medium': 2, 'hard': 3, 'cbt': 4}[difficulty]
-        if kind == 'smart-skill':
+        if kind in {'smart-skill', 'skill-stall'}:
+            technique = 'Silk Skill Stall' if kind == 'skill-stall' else 'Smart Skill Usage'
             fragments = max(0, (uses * 4 - 9) * 2)
-            return (_part('Usable Skill: ' + name, *((f'Technique: Smart Skill Usage {tier}',) if tier else ()),
+            return (_part('Usable Skill: ' + name, *((f'Technique: {technique} {tier}',) if tier else ()),
                           item_counts=((SPOOL_FRAGMENT_COUNT_ITEM, fragments),) if fragments else ()),)
         crest = ('Crest: ' + name.title(),) if kind == 'voltvessel-water-pogo' else ()
         tool = 'Voltvessels' if crest else name
@@ -1501,6 +1502,12 @@ def _atom_alternatives(atom: str) -> tuple[CompiledRoomClause, ...]:
                            *(('Usable Shell Satchel',) if satchel else ()),
                            item_counts=counts + ((("Progressive Tool Pouch", pouches),) if pouches else ()))
                      for pouches, satchel in ammo_loadouts(tool, uses))
+    if atom.startswith('mapper:air-bind-stall:'):
+        _, _, difficulty, quantity = atom.split(':')
+        if not quantity.isdecimal() or int(quantity) < 1:
+            raise ValueError(f'invalid bind stall count: {atom}')
+        tier = {'easy': 1, 'medium': 2, 'hard': 3, 'cbt': 4}[difficulty]
+        return (_part(f'Technique: Heal Stall {tier}'),)
     if atom.startswith("mapper:"):
         _, kind, difficulty = atom.split(":")
         if kind.endswith("-direction") and difficulty in {"up", "down", "left", "right", "any", "both"}:
@@ -1580,8 +1587,8 @@ def _atom_alternatives(atom: str) -> tuple[CompiledRoomClause, ...]:
         if kind == "scuttlebrace":
             return (_part("Usable Scuttlebrace", "Swift Step", f"Technique: Scuttlebrace {max(1, tier)}"),)
         if kind == "shaman-scuttler":
-            return (_part("Crest: Shaman", "Usable Scuttlebrace", "Swift Step", "Yellow Vesticrest",
-                          f"Technique: Scuttlebrace {max(1, tier)}"),)
+            return (_part("Crest: Shaman", "Usable Shaman Scuttle Slide", "Swift Step", "Yellow Vesticrest",
+                          f"Technique: Shaman Scuttle Slide {max(1, tier)}"),)
         if kind == "spike-pogo-skip":
             return tuple(_merge(crest, _part(f"Technique: Crest Pogo {max(1, tier)}"))
                          for crest in _ATOM_ALTERNATIVES["macro:spike-pogo"])
@@ -1715,7 +1722,8 @@ def _compile_spec(
     compiled: list[CompiledRoomClause] = []
     for source_clause in requirement.dnf:
         counted_silk = any(atom.startswith(('mapper:clawline:', 'mapper:sharpdart:', 'mapper:silk-soar:',
-                                           'mapper:smart-skill:', 'mapper:smart-tool:Silkshot (')) for atom in source_clause)
+                                           'mapper:smart-skill:', 'mapper:skill-stall:', 'mapper:air-bind-stall:',
+                                           'mapper:smart-tool:Silkshot (', 'mapper:tool-stall:Silkshot (')) for atom in source_clause)
         tool_uses = {}
         tool_atoms = {}
         for atom in source_clause:
@@ -1740,6 +1748,10 @@ def _compile_spec(
                 clause = _merge(clause, part)
             if {"Usable Flea Brew", "Usable Silkspeed Anklets"}.issubset(clause.all_of):
                 clause = _merge(clause, _part("Usable Cindril Loadout"))
+            if any(name.startswith('Technique: Heal Stall ') for name in clause.all_of):
+                if 'Crest: Shaman' in clause.all_of:
+                    continue
+                clause = _merge(clause, _part('Usable Air Bind'))
             equipment = tuple(sorted(name for name in clause.all_of
                                      if name.startswith(("Usable ", "Crest: "))))
             if any(name.startswith("Usable ") for name in equipment) and len(equipment) > 1:

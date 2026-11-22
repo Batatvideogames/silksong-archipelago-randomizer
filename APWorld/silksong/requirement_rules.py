@@ -151,6 +151,8 @@ class AbstractRequirementRule(Rule, game=GAME_NAME):
     red_tool_stall_tier: int = 0
     smart_tool_usage_tier: int = 0
     smart_skill_usage_tier: int = 0
+    silk_skill_stall_tier: int = 0
+    shaman_scuttle_slide_tier: int = 0
     voltvessel_water_pogo_tier: int = 0
     crest_pogo_tier: int = 0
     needle_strike_tier: int = 0
@@ -192,6 +194,8 @@ class AbstractRequirementRule(Rule, game=GAME_NAME):
             self.red_tool_stall_tier,
             self.smart_tool_usage_tier,
             self.smart_skill_usage_tier,
+            self.silk_skill_stall_tier,
+            self.shaman_scuttle_slide_tier,
             self.voltvessel_water_pogo_tier,
             self.crest_pogo_tier,
             self.needle_strike_tier,
@@ -231,6 +235,8 @@ class AbstractRequirementRule(Rule, game=GAME_NAME):
         red_tool_stall_tier: int
         smart_tool_usage_tier: int
         smart_skill_usage_tier: int
+        silk_skill_stall_tier: int
+        shaman_scuttle_slide_tier: int
         voltvessel_water_pogo_tier: int
         crest_pogo_tier: int
         needle_strike_tier: int
@@ -275,6 +281,8 @@ class AbstractRequirementRule(Rule, game=GAME_NAME):
                 red_tool_stall_tier=self.red_tool_stall_tier,
                 smart_tool_usage_tier=self.smart_tool_usage_tier,
                 smart_skill_usage_tier=self.smart_skill_usage_tier,
+                silk_skill_stall_tier=self.silk_skill_stall_tier,
+                shaman_scuttle_slide_tier=self.shaman_scuttle_slide_tier,
                 voltvessel_water_pogo_tier=self.voltvessel_water_pogo_tier,
                 crest_pogo_tier=self.crest_pogo_tier,
                 needle_strike_tier=self.needle_strike_tier,
@@ -582,6 +590,8 @@ class NativeSourceRule(Rule, game=GAME_NAME):
     red_tool_stall_tier: int = 0
     smart_tool_usage_tier: int = 0
     smart_skill_usage_tier: int = 0
+    silk_skill_stall_tier: int = 0
+    shaman_scuttle_slide_tier: int = 0
     voltvessel_water_pogo_tier: int = 0
     crest_pogo_tier: int = 0
     needle_strike_tier: int = 0
@@ -632,6 +642,8 @@ class NativeSourceRule(Rule, game=GAME_NAME):
             red_tool_stall_tier=self.red_tool_stall_tier,
             smart_tool_usage_tier=self.smart_tool_usage_tier,
             smart_skill_usage_tier=self.smart_skill_usage_tier,
+            silk_skill_stall_tier=self.silk_skill_stall_tier,
+            shaman_scuttle_slide_tier=self.shaman_scuttle_slide_tier,
             voltvessel_water_pogo_tier=self.voltvessel_water_pogo_tier,
             crest_pogo_tier=self.crest_pogo_tier,
             needle_strike_tier=self.needle_strike_tier,
@@ -853,6 +865,8 @@ def _compile_named_requirement(
     red_tool_stall_tier: int = 0,
     smart_tool_usage_tier: int = 0,
     smart_skill_usage_tier: int = 0,
+    silk_skill_stall_tier: int = 0,
+    shaman_scuttle_slide_tier: int = 0,
     voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
@@ -900,6 +914,8 @@ def _compile_named_requirement(
             red_tool_stall_tier=red_tool_stall_tier,
             smart_tool_usage_tier=smart_tool_usage_tier,
             smart_skill_usage_tier=smart_skill_usage_tier,
+            silk_skill_stall_tier=silk_skill_stall_tier,
+            shaman_scuttle_slide_tier=shaman_scuttle_slide_tier,
             voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
             crest_pogo_tier=crest_pogo_tier,
             needle_strike_tier=needle_strike_tier,
@@ -965,6 +981,8 @@ def _compile_requirement(
     red_tool_stall_tier: int = 0,
     smart_tool_usage_tier: int = 0,
     smart_skill_usage_tier: int = 0,
+    silk_skill_stall_tier: int = 0,
+    shaman_scuttle_slide_tier: int = 0,
     voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
@@ -1012,6 +1030,8 @@ def _compile_requirement(
             red_tool_stall_tier=red_tool_stall_tier,
             smart_tool_usage_tier=smart_tool_usage_tier,
             smart_skill_usage_tier=smart_skill_usage_tier,
+            silk_skill_stall_tier=silk_skill_stall_tier,
+            shaman_scuttle_slide_tier=shaman_scuttle_slide_tier,
             voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
             crest_pogo_tier=crest_pogo_tier,
             needle_strike_tier=needle_strike_tier,
@@ -1065,6 +1085,8 @@ def _compile_requirement(
                 red_tool_stall_tier=red_tool_stall_tier,
                 smart_tool_usage_tier=smart_tool_usage_tier,
                 smart_skill_usage_tier=smart_skill_usage_tier,
+                silk_skill_stall_tier=silk_skill_stall_tier,
+                shaman_scuttle_slide_tier=shaman_scuttle_slide_tier,
                 voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
                 crest_pogo_tier=crest_pogo_tier,
                 needle_strike_tier=needle_strike_tier,
@@ -1178,6 +1200,8 @@ def build_requirements_rule(
     red_tool_stall_tier: int = 0,
     smart_tool_usage_tier: int = 0,
     smart_skill_usage_tier: int = 0,
+    silk_skill_stall_tier: int = 0,
+    shaman_scuttle_slide_tier: int = 0,
     voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
@@ -1216,6 +1240,8 @@ def build_requirements_rule(
         red_tool_stall_tier=red_tool_stall_tier,
         smart_tool_usage_tier=smart_tool_usage_tier,
         smart_skill_usage_tier=smart_skill_usage_tier,
+        silk_skill_stall_tier=silk_skill_stall_tier,
+        shaman_scuttle_slide_tier=shaman_scuttle_slide_tier,
         voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
         crest_pogo_tier=crest_pogo_tier,
         needle_strike_tier=needle_strike_tier,
@@ -1261,6 +1287,8 @@ def build_requirements_rule(
             red_tool_stall_tier=red_tool_stall_tier,
             smart_tool_usage_tier=smart_tool_usage_tier,
             smart_skill_usage_tier=smart_skill_usage_tier,
+            silk_skill_stall_tier=silk_skill_stall_tier,
+            shaman_scuttle_slide_tier=shaman_scuttle_slide_tier,
             voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
             crest_pogo_tier=crest_pogo_tier,
             needle_strike_tier=needle_strike_tier,
@@ -1302,6 +1330,8 @@ def build_location_rule(
     red_tool_stall_tier: int = 0,
     smart_tool_usage_tier: int = 0,
     smart_skill_usage_tier: int = 0,
+    silk_skill_stall_tier: int = 0,
+    shaman_scuttle_slide_tier: int = 0,
     voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
@@ -1344,6 +1374,8 @@ def build_location_rule(
         red_tool_stall_tier=red_tool_stall_tier,
         smart_tool_usage_tier=smart_tool_usage_tier,
         smart_skill_usage_tier=smart_skill_usage_tier,
+        silk_skill_stall_tier=silk_skill_stall_tier,
+        shaman_scuttle_slide_tier=shaman_scuttle_slide_tier,
         voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
         crest_pogo_tier=crest_pogo_tier,
         needle_strike_tier=needle_strike_tier,
@@ -1386,6 +1418,8 @@ def build_goal_rule(
     red_tool_stall_tier: int = 0,
     smart_tool_usage_tier: int = 0,
     smart_skill_usage_tier: int = 0,
+    silk_skill_stall_tier: int = 0,
+    shaman_scuttle_slide_tier: int = 0,
     voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
@@ -1428,6 +1462,8 @@ def build_goal_rule(
         red_tool_stall_tier=red_tool_stall_tier,
         smart_tool_usage_tier=smart_tool_usage_tier,
         smart_skill_usage_tier=smart_skill_usage_tier,
+        silk_skill_stall_tier=silk_skill_stall_tier,
+        shaman_scuttle_slide_tier=shaman_scuttle_slide_tier,
         voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
         crest_pogo_tier=crest_pogo_tier,
         needle_strike_tier=needle_strike_tier,
@@ -1468,6 +1504,8 @@ def build_native_source_rule(
     red_tool_stall_tier: int = 0,
     smart_tool_usage_tier: int = 0,
     smart_skill_usage_tier: int = 0,
+    silk_skill_stall_tier: int = 0,
+    shaman_scuttle_slide_tier: int = 0,
     voltvessel_water_pogo_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
@@ -1507,6 +1545,8 @@ def build_native_source_rule(
         red_tool_stall_tier,
         smart_tool_usage_tier,
         smart_skill_usage_tier,
+        silk_skill_stall_tier,
+        shaman_scuttle_slide_tier,
         voltvessel_water_pogo_tier,
         crest_pogo_tier,
         needle_strike_tier,

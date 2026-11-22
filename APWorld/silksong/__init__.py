@@ -608,6 +608,8 @@ class SilksongWorld(CachedRuleBuilderWorld):
             red_tool_stall_tier=int(self.options.red_tool_stall_logic.value),
             smart_tool_usage_tier=int(self.options.smart_tool_usage_logic.value),
             smart_skill_usage_tier=int(self.options.smart_skill_usage_logic.value),
+            silk_skill_stall_tier=int(self.options.silk_skill_stall_logic.value),
+            shaman_scuttle_slide_tier=int(self.options.shaman_scuttle_slide_logic.value),
             voltvessel_water_pogo_tier=int(self.options.voltvessel_water_pogo.value),
             crest_pogo_tier=int(self.options.crest_pogo_logic.value),
             needle_strike_tier=int(self.options.needle_strike_logic.value),
@@ -1192,6 +1194,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
         if (
             name == 'Scuttlebrace'
             and not self.is_scuttlebrace_logic_enabled()
+            and not self.options.shaman_scuttle_slide_logic
         ):
             classification = ItemClassification.useful
         if (
@@ -2404,6 +2407,8 @@ class SilksongWorld(CachedRuleBuilderWorld):
             "red_tool_stall_logic": int(self.options.red_tool_stall_logic.value),
             "smart_tool_usage_logic": int(self.options.smart_tool_usage_logic.value),
             "smart_skill_usage_logic": int(self.options.smart_skill_usage_logic.value),
+            "silk_skill_stall_logic": int(self.options.silk_skill_stall_logic.value),
+            "shaman_scuttle_slide_logic": int(self.options.shaman_scuttle_slide_logic.value),
             "voltvessel_water_pogo": int(self.options.voltvessel_water_pogo.value),
             "crest_pogo_logic": int(self.options.crest_pogo_logic.value),
             "needle_strike_logic": int(self.options.needle_strike_logic.value),
@@ -2467,6 +2472,8 @@ class SilksongWorld(CachedRuleBuilderWorld):
                 red_tool_stall_tier=int(self.options.red_tool_stall_logic.value),
                 smart_tool_usage_tier=int(self.options.smart_tool_usage_logic.value),
                 smart_skill_usage_tier=int(self.options.smart_skill_usage_logic.value),
+                silk_skill_stall_tier=int(self.options.silk_skill_stall_logic.value),
+                shaman_scuttle_slide_tier=int(self.options.shaman_scuttle_slide_logic.value),
                 voltvessel_water_pogo_tier=int(self.options.voltvessel_water_pogo.value),
                 crest_pogo_tier=int(self.options.crest_pogo_logic.value),
                 needle_strike_tier=int(self.options.needle_strike_logic.value),

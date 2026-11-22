@@ -1139,6 +1139,28 @@ class SmartSkillUsageLogic(TechniqueDifficulty):
     display_name = "Smart Skill Usage Logic"
 
 
+class SilkSkillStallLogic(TechniqueDifficulty):
+    """
+    Use Silkspear, Thread Storm, Cross Stitch, Rune Rage or Pale Nails
+    to stall in midair. Requires an equippable skill and enough silk.
+
+    None disables these techniques. Higher settings also allow easier stalls.
+    """
+
+    display_name = "Silk Skill Stall Logic"
+
+
+class ShamanScuttleSlideLogic(TechniqueDifficulty):
+    """
+    Use Shaman Scuttle Slides to cross gaps.
+    Requires Shaman, Scuttlebrace, Yellow Vesticrest and full Swift Step.
+
+    None disables this technique. Higher settings also allow easier slides.
+    """
+
+    display_name = "Shaman Scuttle Slide Logic"
+
+
 class VoltvesselWaterPogo(TechniqueDifficulty):
     """
     Pogo on water electrified by Voltvessels to gain height or cross gaps.
@@ -1202,8 +1224,8 @@ class HazardRespawnLogic(TechniqueDifficulty):
 
 class RedToolStallLogic(TechniqueDifficulty):
     """
-    Use Flea Brew, Flintslate, Plasmium Phial or Voltvessels in midair
-    to briefly delay your fall and extend a jump.
+    Use Flea Brew, Flintslate, Plasmium Phial, Voltvessels, Delver's Drill
+    or Silkshot (Original) in midair to delay your fall and extend a jump.
 
     None disables these techniques. Higher settings also allow easier uses.
     """
@@ -1702,6 +1724,8 @@ class SilksongOptions(PerGameCommonOptions):
     flea_brew_jump_logic: FleaBrewJumpLogic
     smart_tool_usage_logic: SmartToolUsageLogic
     smart_skill_usage_logic: SmartSkillUsageLogic
+    silk_skill_stall_logic: SilkSkillStallLogic
+    shaman_scuttle_slide_logic: ShamanScuttleSlideLogic
     voltvessel_water_pogo: VoltvesselWaterPogo
     red_tool_stall_logic: RedToolStallLogic
     drill_crystal_pogo_logic: DrillCrystalPogoLogic
@@ -1838,6 +1862,7 @@ silksong_option_groups = [
         FleaBrewJumpLogic,
         SmartToolUsageLogic,
         SmartSkillUsageLogic,
+        SilkSkillStallLogic,
         VoltvesselWaterPogo,
         RedToolStallLogic,
         DrillCrystalPogoLogic,
@@ -1846,6 +1871,7 @@ silksong_option_groups = [
         NeedleStrikeLogic,
         SharpdartLogic,
         ScuttlebraceLogic,
+        ShamanScuttleSlideLogic,
         HealStallLogic,
         HazardRespawnLogic,
     ], start_collapsed=True),
