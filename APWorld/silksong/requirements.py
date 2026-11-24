@@ -1552,7 +1552,10 @@ BUGS_OF_PHARLOOM_REWARD_LOCATIONS = frozenset((
 for _room in load_room_graph().rooms:
     for _event in _room.events:
         if canonicalize_location_name(_event.label) in BUGS_OF_PHARLOOM_REWARD_LOCATIONS:
-            ROOM_EVENT_REQUIREMENTS[room_event_name(_event.id)] = ()
+            ROOM_EVENT_REQUIREMENTS[room_event_name(_event.id)] = tuple(
+                replace(source, all_of=(*source.all_of, 'Event: Bugs of Pharloom Completed'))
+                for source in ROOM_EVENT_REQUIREMENTS[room_event_name(_event.id)]
+            )
 for _journal_reward in BUGS_OF_PHARLOOM_REWARD_LOCATIONS:
     if _journal_reward in ROOM_CHECK_REQUIREMENTS:
         ROOM_CHECK_REQUIREMENTS[_journal_reward] = tuple(
@@ -5649,6 +5652,9 @@ _ROOM_GRAPH_PRESERVED_LOCAL_GATES: Mapping[
             crest=False,
         ),
     ),
+    'Boss: Shakra': (
+        req("Event: Trail's End Completed", crest=False),
+    ),
     'Needolin': (
         req('Path: Bellhart - Widow', crest=False),
     ),
@@ -6025,6 +6031,9 @@ REQUIREMENT_ROWS: tuple[tuple[str, LocationRequirement], ...] = tuple(
 REQUIREMENTS: Dict[str, tuple[LocationRequirement, ...]] = _compile_requirements(REQUIREMENT_ROWS)
 from .boss_journal import base_requirements as journal_requirements
 REQUIREMENTS.update(journal_requirements(REQUIREMENTS, req))
+from .journal_randomization import base_graph as journal_graph, base_requirements as enemy_journal_requirements
+REQUIREMENTS.update(enemy_journal_requirements())
+ABSTRACT_REQUIREMENTS.update(journal_graph(REQUIREMENTS))
 
 # Locations stay in the pool but cannot hold required progression until their
 # omitted vanilla key, quest, mode or movement condition is represented.
@@ -6054,7 +6063,6 @@ UNVERIFIED_PROGRESSION_LOCATIONS: frozenset[str] = frozenset(
         # but not required progression.
         'Curvesickle',
         # Their minimum room traversal requirements are not represented.
-        'Tool Pouch: Bugs of Pharloom',
         "Beast Shard: Pilgrim's Rest",
         'Beast Shard: Memorium',
         'Beast Shard: Sprintmaster',
@@ -6118,7 +6126,7 @@ if MAPPER_GRAPH_ENABLED:
     JUNK_ONLY_LOCATIONS = frozenset(ALWAYS_JUNK_ONLY_MISSABLE_LOCATIONS & location_data_table.keys())
     LOGIC_UNKNOWN_LOCATIONS = UNVERIFIED_PROGRESSION_LOCATIONS
 
-LOGIC_UNKNOWN_LOCATIONS |= BUGS_OF_PHARLOOM_REWARD_LOCATIONS
+LOGIC_UNKNOWN_LOCATIONS -= BUGS_OF_PHARLOOM_REWARD_LOCATIONS
 
 LOGIC_PASS_A_PROGRESSION_LOCATIONS: frozenset[str] = (
     _LOGIC_PASS_A_PROGRESSION_CANDIDATES - LOGIC_UNKNOWN_LOCATIONS - JUNK_ONLY_LOCATIONS

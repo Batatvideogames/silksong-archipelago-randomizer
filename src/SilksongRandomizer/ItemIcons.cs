@@ -281,6 +281,7 @@ namespace SilksongRandomizer
             { "Diving Bell Key", "Dock Key" },
             { "Simple Key", "Simple Key" },
             { "Silkeater", "Silk Grub" },
+            { "Hornet Statuette", "Fixer Idol" },
         };
 
         private static readonly Dictionary<string, string> Samples =

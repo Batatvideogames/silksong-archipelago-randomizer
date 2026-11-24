@@ -1,4 +1,8 @@
 LOCATION_POSITIONS = (
+    {'name': 'Boss: Garmond and Zaza', 'scene': 'Library_09', 'x': 74.96, 'y': 16.74, 'width': 160, 'height': 106},
+    {'name': 'Journal: Garmond and Zaza', 'scene': 'Library_09', 'x': 74.96, 'y': 16.74, 'width': 160, 'height': 106},
+    {'name': 'Boss: Shakra', 'scene': 'Greymoor_08', 'x': 33.26, 'y': 5.68, 'width': 161, 'height': 38},
+    {'name': 'Journal: Shakra', 'scene': 'Greymoor_08', 'x': 33.26, 'y': 5.68, 'width': 161, 'height': 38},
     {'name': 'Crow bell', 'scene': 'Room_CrowCourt_02', 'x': 19.41, 'y': 44.32, 'width': 70, 'height': 92},
     {'name': 'Journal: Moss Mother', 'scene': 'Weave_03', 'x': 13, 'y': 31.12, 'width': 284, 'height': 35},
     {'name': 'Journal Completion: Moss Mother', 'scene': 'Weave_03', 'x': 13, 'y': 31.12, 'width': 284, 'height': 35},
@@ -949,4 +953,5 @@ LOCATION_POSITIONS = (
     {'name': 'Underworks: Needolin Lore #1', 'scene': 'Library_12b', 'x': 192.49, 'y': 35.28, 'width': 202, 'height': 100},
     {'name': 'Putrified Ducts - thread memory Map Room', 'scene': 'Aqueduct_07', 'x': 24.71, 'y': 28.53, 'width': 41, 'height': 40},
     {'name': 'Putrified Ducts - Camp Thread Memory', 'scene': 'Aqueduct_06', 'x': 127.07, 'y': 9.06, 'width': 150, 'height': 120},
+    {'name': 'hornet statuette', 'scene': 'Bonetown', 'x': 290.82, 'y': 7.37, 'width': 315, 'height': 90},
 )

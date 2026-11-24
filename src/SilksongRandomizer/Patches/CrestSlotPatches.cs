@@ -721,7 +721,8 @@ namespace SilksongRandomizer.Patches
             private static bool Prefix(
                 InventoryToolCrestSlot __instance,
                 ref bool __result,
-                bool ___isSelected)
+                bool ___isSelected,
+                InventoryItemToolManager ___manager)
             {
                 if (!TryGetRandomizedApSlot(
                         __instance,
@@ -736,7 +737,7 @@ namespace SilksongRandomizer.Patches
                     state,
                     slotNames.LocationName);
 
-                if (!___isSelected || hasTool || locationChecked)
+                if (!___isSelected || hasTool || locationChecked || ___manager?.IsHoldingTool == true)
                 {
                     __result = !HasReceivedItem(
                         state,

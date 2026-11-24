@@ -39,7 +39,7 @@ namespace SilksongRandomizer
         {
             var result = new Dictionary<string, MarkerSource>(StringComparer.OrdinalIgnoreCase);
             foreach (var row in Catalogue)
-                foreach (var source in row["sources"].Where(source => source["scene"] != null))
+                foreach (var source in (row["sources"] ?? new JArray()).Where(source => source["scene"] != null))
                     foreach (string prefix in new[] { "Journal: ", "Journal Completion: " })
                     {
                         if (prefix == "Journal Completion: " && ((int)row["kills_required"] <= 1 ||
@@ -52,6 +52,17 @@ namespace SilksongRandomizer
                             DefeatedFlag = typeof(PlayerData).GetField((string)source["defeated_flag"] ?? string.Empty),
                             Persistent = (string)source["persistent"]
                         });
+                    }
+            foreach (var row in Catalogue.Where(row => row["scene_sources"] != null))
+                foreach (var scene in ((JObject)row["scene_sources"]).Properties())
+                    foreach (string prefix in new[] { "Journal: ", "Journal Completion: " })
+                    {
+                        if (prefix == "Journal Completion: " && (int)row["kills_required"] <= 1) continue;
+                        string location = prefix + (string)row["name"];
+                        result[location + "@" + scene.Name] = new MarkerSource {
+                            Location = location, Scene = scene.Name,
+                            Events = new[] { "Journal encounter: " + (string)row["name"] + "@" + scene.Name }
+                        };
                     }
             return result;
         }
@@ -67,20 +78,44 @@ namespace SilksongRandomizer
             if (!MarkerSources.TryGetValue(MarkerLogicName(location, scene), out var source)) return true;
             if (source.Persistent != null)
                 return SceneData.instance == null || !SceneData.instance.PersistentBools.GetValueOrDefault(source.Scene, source.Persistent);
-            if (state?.progressionShuffle?.TryGetBossDefeat(source.Boss, out bool defeated) == true) return !defeated;
+            if (source.Boss != null && state?.progressionShuffle?.TryGetBossDefeat(source.Boss, out bool defeated) == true) return !defeated;
             return source.DefeatedFlag == null || !(bool)source.DefeatedFlag.GetValue(PlayerData.instance);
         }
 
         private static JArray Load()
         {
+            var result = new JArray();
             using (var reader = new StreamReader(typeof(JournalRandomization).Assembly.GetManifestResourceStream(
                 "SilksongRandomizer.BossJournal.json")))
-                return JArray.Parse(reader.ReadToEnd());
+                foreach (var row in JArray.Parse(reader.ReadToEnd())) result.Add(row);
+            foreach (var enemy in EnemySoulState.Catalogue)
+            {
+                var row = (JObject)enemy["journal"].DeepClone();
+                row["name"] = (string)enemy["name"];
+                row["record"] = (string)enemy["record"];
+                result.Add(row);
+            }
+            return result;
         }
 
         internal static bool Enabled => SaveState.Instance?.IsRandomized(ItemType.Journal) == true;
 
+        internal static bool TryGetEnemyCompletion(string record, out string location)
+        {
+            location = null;
+            if (!Enabled || record == null) return false;
+            var enemy = EnemySoulState.Catalogue.FirstOrDefault(row => (string)row["record"] == record);
+            if (enemy == null || (int)enemy["journal"]["kills_required"] <= 1) return false;
+            location = "Journal Completion: " + (string)enemy["name"];
+            return SaveState.Instance.IsLocationInSeed(location);
+        }
+
         internal static bool IsRandomizedRecord(string record) => Enabled && record != null &&
+            LocationsByRecord.TryGetValue(record, out string location) &&
+            (SaveState.Instance.IsLocationInSeed(location) || SaveState.Instance.IsLocationInSeed(
+                "Journal Completion: " + location.Substring("Journal: ".Length)));
+
+        internal static bool IsEntryRandomized(string record) => Enabled && record != null &&
             LocationsByRecord.TryGetValue(record, out string location) && SaveState.Instance.IsLocationInSeed(location);
 
         internal static bool HasEntry(string record) => LocationsByRecord.TryGetValue(record, out string location) &&
@@ -88,7 +123,9 @@ namespace SilksongRandomizer
 
         internal static int VisibleKills(string record, int required, int nativeKills)
         {
-            if (!HasEntry(record)) return 0;
+            string entry = LocationsByRecord[record];
+            bool randomizedEntry = SaveState.Instance.IsLocationInSeed(entry);
+            if (randomizedEntry ? !HasEntry(record) : nativeKills <= 0) return 0;
             string completion = "Journal Completion: " + LocationsByRecord[record].Substring("Journal: ".Length);
             if (required <= 1) return 1;
             if (!SaveState.Instance.IsLocationInSeed(completion)) return Math.Max(1, nativeKills);
@@ -141,7 +178,7 @@ namespace SilksongRandomizer
             yield return new MapCheckPosition("Journal Completion: Moss Mother", "Weave_03", 13f, 31.12f, 284f, 35f, MapMarkerPositionConfidence.ExactUpstream);
             foreach (MapCheckPosition anchor in anchors)
             {
-                foreach (var row in Catalogue)
+                foreach (var row in Catalogue.Where(row => row["sources"] != null))
                 {
                     if (!row["sources"].Any(source => (string)source["boss"] == anchor.LocationName &&
                         (source["scene"] == null || (string)source["scene"] == anchor.SceneName))) continue;
@@ -153,6 +190,9 @@ namespace SilksongRandomizer
                 if (anchor.LocationName == "Wish: Bugs of Pharloom")
                     yield return CopyPosition(JournalLocation, anchor);
             }
+            foreach (var source in MarkerSources.Values.Where(source => source.Boss == null))
+                yield return EnemySoulMapMarkers.Position(source.Location,
+                    source.Location.Substring(source.Location.IndexOf(": ", StringComparison.Ordinal) + 2), source.Scene);
         }
 
         private static MapCheckPosition CopyPosition(string location, MapCheckPosition anchor) =>
@@ -215,15 +255,21 @@ namespace SilksongRandomizer.Patches
                 __state = nativeAwardDepth;
                 nativeAwardDepth++;
                 if (journalRecord == null || !JournalRandomization.IsRandomizedRecord(journalRecord.name)) return;
-                showPopup = false;
+                int kills = GameManager.instance?.playerData?.EnemyJournalKillData.GetKillData(journalRecord.name).Kills ?? 0;
+                if (JournalRandomization.IsEntryRandomized(journalRecord.name) || kills + 1 >= journalRecord.KillsRequired)
+                    showPopup = false;
             }
 
             [HarmonyPostfix]
             private static void Postfix(EnemyJournalRecord journalRecord)
             {
                 var data = GameManager.instance?.playerData?.EnemyJournalKillData;
-                if (journalRecord != null && data != null)
-                    JournalRandomization.ReportKill(journalRecord.name, data.GetKillData(journalRecord.name).Kills, journalRecord.KillsRequired);
+                if (journalRecord == null || data == null) return;
+                int kills = data.GetKillData(journalRecord.name).Kills;
+                JournalRandomization.ReportKill(journalRecord.name, kills, journalRecord.KillsRequired);
+                if (kills > 0 && EnemySoulState.TryGetSpecies(journalRecord, out string species) &&
+                    EnemySoulState.HasJournalCredit(species))
+                    Patches.EnemySoulPatches.ClaimKill(SaveState.Instance, species);
             }
 
             [HarmonyFinalizer]

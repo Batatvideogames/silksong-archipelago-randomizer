@@ -138,7 +138,7 @@ namespace SilksongRandomizer.Patches
                 "UnlockedArboriumTube",
             };
 
-        private static bool TryGetRandomizedUnlock(
+        private static bool TryGetTravelUnlock(
             string playerDataField,
             out ItemType type,
             out bool isUnlocked
@@ -160,7 +160,7 @@ namespace SilksongRandomizer.Patches
             }
 
             SaveState state = SaveState.Instance;
-            if (state == null || !state.IsRandomized(type))
+            if (state == null)
             {
                 return false;
             }
@@ -176,7 +176,7 @@ namespace SilksongRandomizer.Patches
             }
 
             isUnlocked = (bool)randomizerField.GetValue(state);
-            return true;
+            return state.IsRandomized(type) || isUnlocked;
         }
 
         internal static bool ApplyBellwayAccessOption()
@@ -204,7 +204,7 @@ namespace SilksongRandomizer.Patches
             SaveState state = SaveState.Instance;
             if (state == null ||
                 !state.IsRoomBound ||
-                !TryGetRandomizedUnlock(
+                !TryGetTravelUnlock(
                     playerDataField,
                     out ItemType type,
                     out bool isUnlocked
@@ -623,7 +623,7 @@ namespace SilksongRandomizer.Patches
                         StringComparison.Ordinal
                     )
                 ) ||
-                !TryGetRandomizedUnlock(
+                !TryGetTravelUnlock(
                     playerDataField,
                     out ItemType type,
                     out bool apUnlocked
@@ -853,7 +853,7 @@ namespace SilksongRandomizer.Patches
             )
             {
                 if (string.IsNullOrEmpty(___playerDataBool) ||
-                    !TryGetRandomizedUnlock(
+                    !TryGetTravelUnlock(
                         ___playerDataBool,
                         out ItemType _,
                         out bool isUnlocked

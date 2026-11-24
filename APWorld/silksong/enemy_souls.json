@@ -125,7 +125,39 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 16,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "act": 3,
+      "scene_sources": {
+        "abyss_13": [
+          "Journal source: Shadow Creeper 1"
+        ],
+        "abyss_02": [
+          "Journal source: Shadow Creeper 2"
+        ],
+        "abyss_03": [
+          "Journal source: Shadow Creeper 3"
+        ],
+        "abyss_05": [
+          "Journal source: Shadow Creeper 4"
+        ],
+        "abyss_01": [
+          "Journal source: Shadow Creeper 5"
+        ],
+        "abyss_02b": [
+          "Journal source: Shadow Creeper 6"
+        ]
+      }
+    }
   },
   {
     "name": "Shadow Charger",
@@ -207,7 +239,27 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 6,
+      "repeatable_routes": [
+        0,
+        1,
+        2
+      ],
+      "act": 3,
+      "scene_sources": {
+        "abyss_06": [
+          "Journal source: Shadow Charger 1"
+        ],
+        "abyss_05": [
+          "Journal source: Shadow Charger 2"
+        ],
+        "abyss_04": [
+          "Journal source: Shadow Charger 3"
+        ]
+      }
+    }
   },
   {
     "name": "Pharlid",
@@ -453,7 +505,51 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "act": 1,
+      "scene_sources": {
+        "coral_19": [
+          "Journal source: Pharlid 1"
+        ],
+        "coral_19b": [
+          "Journal source: Pharlid 2"
+        ],
+        "coral_02": [
+          "Journal source: Pharlid 3"
+        ],
+        "coral_03": [
+          "Journal source: Pharlid 4"
+        ],
+        "coral_25": [
+          "Journal source: Pharlid 5"
+        ],
+        "cradle_destroyed_challenge_02": [
+          "Journal source: Pharlid 6"
+        ],
+        "wisp_09": [
+          "Journal source: Pharlid 7"
+        ],
+        "library_09": [
+          "Journal source: Pharlid 8"
+        ],
+        "coral_12": [
+          "Journal source: Pharlid 9"
+        ]
+      }
+    }
   },
   {
     "name": "Pharlid Diver",
@@ -557,7 +653,31 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "act": 2,
+      "scene_sources": {
+        "cradle_destroyed_challenge_02": [
+          "Journal source: Pharlid Diver 1"
+        ],
+        "weave_05b": [
+          "Journal source: Pharlid Diver 2"
+        ],
+        "wisp_09": [
+          "Journal source: Pharlid Diver 3"
+        ],
+        "library_09": [
+          "Journal source: Pharlid Diver 4"
+        ]
+      }
+    }
   },
   {
     "name": "Bloatroach",
@@ -635,7 +755,23 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 12,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "act": 2,
+      "scene_sources": {
+        "shadow_02": [
+          "Journal source: Bloatroach 1"
+        ],
+        "shadow_01": [
+          "Journal source: Bloatroach 2"
+        ]
+      }
+    }
   },
   {
     "name": "Gahlia",
@@ -718,7 +854,31 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "act": 1,
+      "scene_sources": {
+        "arborium_05": [
+          "Journal source: Gahlia 1"
+        ],
+        "shellwood_10": [
+          "Journal source: Gahlia 2"
+        ],
+        "shellwood_11": [
+          "Journal source: Gahlia 3"
+        ],
+        "shellwood_01b": [
+          "Journal source: Gahlia 4"
+        ]
+      }
+    }
   },
   {
     "name": "Pollenica",
@@ -784,7 +944,31 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "act": 1,
+      "scene_sources": {
+        "under_27": [
+          "Journal source: Pollenica 1"
+        ],
+        "arborium_05": [
+          "Journal source: Pollenica 2"
+        ],
+        "arborium_03": [
+          "Journal source: Pollenica 3"
+        ],
+        "shellwood_03": [
+          "Journal source: Pollenica 4"
+        ]
+      }
+    }
   },
   {
     "name": "Caranid",
@@ -1260,7 +1444,87 @@
     "events": [
       "Event: Missing Courier Rescued",
       "Room Event: event:mapper/6f548027-ef2e-40aa-80cc-c73ae72a91a3"
-    ]
+    ],
+    "journal": {
+      "kills_required": 25,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "act": 1,
+      "scene_sources": {
+        "aspid_01": [
+          "Journal source: Caranid 1"
+        ],
+        "dock_16": [
+          "Journal source: Caranid 2"
+        ],
+        "dock_02": [
+          "Journal source: Caranid 3"
+        ],
+        "bone_east_09b": [
+          "Journal source: Caranid 4"
+        ],
+        "bone_east_09": [
+          "Journal source: Caranid 5"
+        ],
+        "bone_east_11": [
+          "Journal source: Caranid 6"
+        ],
+        "arborium_02": [
+          "Journal source: Caranid 7"
+        ],
+        "bone_09": [
+          "Journal source: Caranid 8"
+        ],
+        "bone_02": [
+          "Journal source: Caranid 9"
+        ],
+        "bone_16": [
+          "Journal source: Caranid 10"
+        ],
+        "bone_07": [
+          "Journal source: Caranid 11"
+        ],
+        "bone_14": [
+          "Journal source: Caranid 12"
+        ],
+        "bone_03": [
+          "Journal source: Caranid 13"
+        ],
+        "bone_06": [
+          "Journal source: Caranid 14"
+        ],
+        "bone_east_03": [
+          "Journal source: Caranid 15"
+        ],
+        "bone_east_05": [
+          "Journal source: Caranid 16"
+        ],
+        "dock_02b": [
+          "Journal source: Caranid 17"
+        ],
+        "ant_19": [
+          "Journal source: Caranid 18"
+        ]
+      }
+    }
   },
   {
     "name": "Hardbone Hopper",
@@ -1338,7 +1602,27 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0,
+        1,
+        2
+      ],
+      "act": 1,
+      "scene_sources": {
+        "bone_east_03": [
+          "Journal source: Hardbone Hopper 1"
+        ],
+        "bone_east_24": [
+          "Journal source: Hardbone Hopper 2"
+        ],
+        "bone_east_18": [
+          "Journal source: Hardbone Hopper 3"
+        ]
+      }
+    }
   },
   {
     "name": "Hardbone Elder",
@@ -1388,6 +1672,22 @@
     "scope_items": {
       "2": {
         "Silk Soar": "Skill"
+      }
+    },
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "act": 2,
+      "scene_sources": {
+        "bone_east_24": [
+          "Journal source: Hardbone Elder 1"
+        ],
+        "bone_east_18": [
+          "Journal source: Hardbone Elder 2"
+        ]
       }
     }
   },
@@ -1492,7 +1792,31 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 30,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "act": 1,
+      "scene_sources": {
+        "arborium_03": [
+          "Journal source: Mawling 1"
+        ],
+        "weave_03": [
+          "Journal source: Mawling 2"
+        ],
+        "tut_01b": [
+          "Journal source: Mawling 3",
+          "Journal source: Mawling 4",
+          "Journal source: Mawling 5"
+        ]
+      }
+    }
   },
   {
     "name": "Marrowmaw",
@@ -1605,7 +1929,34 @@
     "entrances": [],
     "black_thread_only_rooms": [
       "moss-grotto/moss-grotto-east"
-    ]
+    ],
+    "journal": {
+      "kills_required": 8,
+      "repeatable_routes": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "act": 1,
+      "scene_sources": {
+        "tut_01": [
+          "Journal source: Marrowmaw 1"
+        ],
+        "arborium_04": [
+          "Journal source: Marrowmaw 2"
+        ],
+        "weave_03": [
+          "Journal source: Marrowmaw 3"
+        ],
+        "weave_11": [
+          "Journal source: Marrowmaw 4"
+        ],
+        "tut_01b": [
+          "Journal source: Marrowmaw 5"
+        ]
+      }
+    }
   },
   {
     "name": "Driznit",
@@ -1763,7 +2114,39 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 25,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "act": 1,
+      "scene_sources": {
+        "coral_12": [
+          "Journal source: Driznit 1"
+        ],
+        "coral_03": [
+          "Journal source: Driznit 2"
+        ],
+        "coral_11": [
+          "Journal source: Driznit 3"
+        ],
+        "coral_32": [
+          "Journal source: Driznit 4"
+        ],
+        "arborium_06": [
+          "Journal source: Driznit 5"
+        ],
+        "coral_41": [
+          "Journal source: Driznit 6"
+        ]
+      }
+    }
   },
   {
     "name": "Pokenabbin",
@@ -1907,7 +2290,31 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 16,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "act": 2,
+      "scene_sources": {
+        "coral_24": [
+          "Journal source: Pokenabbin 1"
+        ],
+        "coral_26": [
+          "Journal source: Pokenabbin 2"
+        ],
+        "coral_35b": [
+          "Journal source: Pokenabbin 3"
+        ],
+        "coral_44": [
+          "Journal source: Pokenabbin 4"
+        ]
+      }
+    }
   },
   {
     "name": "Crustcrag",
@@ -1930,7 +2337,19 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 6,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 2,
+      "scene_sources": {
+        "arborium_06": [
+          "Journal source: Crustcrag 1"
+        ]
+      }
+    }
   },
   {
     "name": "Judge",
@@ -2022,7 +2441,27 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1,
+        2
+      ],
+      "act": 1,
+      "scene_sources": {
+        "coral_12": [
+          "Journal source: Judge 1"
+        ],
+        "coral_02": [
+          "Journal source: Judge 2"
+        ],
+        "coral_32": [
+          "Journal source: Judge 3"
+        ]
+      }
+    }
   },
   {
     "name": "Squirrm",
@@ -2069,7 +2508,19 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 4,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 1,
+      "scene_sources": {
+        "coral_36": [
+          "Journal source: Squirrm 1"
+        ]
+      }
+    }
   },
   {
     "name": "Coral Furm",
@@ -2177,7 +2628,31 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "act": 2,
+      "scene_sources": {
+        "coral_41": [
+          "Journal source: Coral Furm 1"
+        ],
+        "coral_38": [
+          "Journal source: Coral Furm 2"
+        ],
+        "coral_23": [
+          "Journal source: Coral Furm 3"
+        ],
+        "coral_24": [
+          "Journal source: Coral Furm 4"
+        ]
+      }
+    }
   },
   {
     "name": "Brushflit",
@@ -2273,7 +2748,39 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "act": 1,
+      "scene_sources": {
+        "bone_east_24": [
+          "Journal source: Brushflit 1"
+        ],
+        "bone_east_15": [
+          "Journal source: Brushflit 2"
+        ],
+        "bone_east_17": [
+          "Journal source: Brushflit 3"
+        ],
+        "bone_east_14b": [
+          "Journal source: Brushflit 4"
+        ],
+        "bone_east_14": [
+          "Journal source: Brushflit 5"
+        ],
+        "bone_east_07": [
+          "Journal source: Brushflit 6"
+        ]
+      }
+    }
   },
   {
     "name": "Flapping Fertid",
@@ -2501,7 +3008,51 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "act": 1,
+      "scene_sources": {
+        "dock_03d": [
+          "Journal source: Flapping Fertid 1"
+        ],
+        "bone_east_24": [
+          "Journal source: Flapping Fertid 2"
+        ],
+        "bone_east_25": [
+          "Journal source: Flapping Fertid 3"
+        ],
+        "bone_east_18b": [
+          "Journal source: Flapping Fertid 4"
+        ],
+        "bone_east_15": [
+          "Journal source: Flapping Fertid 5"
+        ],
+        "bone_east_02b": [
+          "Journal source: Flapping Fertid 6"
+        ],
+        "bone_east_17": [
+          "Journal source: Flapping Fertid 7"
+        ],
+        "bone_east_09b": [
+          "Journal source: Flapping Fertid 8"
+        ],
+        "bone_east_02": [
+          "Journal source: Flapping Fertid 9"
+        ]
+      }
+    }
   },
   {
     "name": "Fertid",
@@ -2925,7 +3476,91 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 25,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "act": 1,
+      "scene_sources": {
+        "dock_03d": [
+          "Journal source: Fertid 1"
+        ],
+        "dock_03b": [
+          "Journal source: Fertid 2"
+        ],
+        "bone_east_24": [
+          "Journal source: Fertid 3"
+        ],
+        "bone_east_26": [
+          "Journal source: Fertid 4"
+        ],
+        "bone_east_18b": [
+          "Journal source: Fertid 5"
+        ],
+        "bone_east_18": [
+          "Journal source: Fertid 6"
+        ],
+        "bone_east_15": [
+          "Journal source: Fertid 7"
+        ],
+        "bone_east_02b": [
+          "Journal source: Fertid 8"
+        ],
+        "bone_east_17b": [
+          "Journal source: Fertid 9"
+        ],
+        "bone_east_17": [
+          "Journal source: Fertid 10"
+        ],
+        "bone_east_09b": [
+          "Journal source: Fertid 11"
+        ],
+        "bone_east_20": [
+          "Journal source: Fertid 12"
+        ],
+        "bone_east_09": [
+          "Journal source: Fertid 13"
+        ],
+        "bone_east_14b": [
+          "Journal source: Fertid 14"
+        ],
+        "bone_east_14": [
+          "Journal source: Fertid 15"
+        ],
+        "bone_east_07": [
+          "Journal source: Fertid 16"
+        ],
+        "bone_east_18c": [
+          "Journal source: Fertid 17"
+        ],
+        "bone_east_02": [
+          "Journal source: Fertid 18"
+        ],
+        "bone_east_16": [
+          "Journal source: Fertid 19"
+        ]
+      }
+    }
   },
   {
     "name": "Gargant Gloom",
@@ -2974,7 +3609,19 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 4,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 3,
+      "scene_sources": {
+        "abyss_02b": [
+          "Journal source: Gargant Gloom 1"
+        ]
+      }
+    }
   },
   {
     "name": "Mitemother",
@@ -3023,7 +3670,19 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 1,
+      "scene_sources": {
+        "greymoor_16": [
+          "Journal source: Mitemother 1"
+        ]
+      }
+    }
   },
   {
     "name": "Drapemite",
@@ -3255,7 +3914,71 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "act": 2,
+      "scene_sources": {
+        "song_18": [
+          "Journal source: Drapemite 1"
+        ],
+        "song_02": [
+          "Journal source: Drapemite 2"
+        ],
+        "song_04": [
+          "Journal source: Drapemite 3"
+        ],
+        "cog_07": [
+          "Journal source: Drapemite 4"
+        ],
+        "under_01": [
+          "Journal source: Drapemite 5"
+        ],
+        "slab_15": [
+          "Journal source: Drapemite 6"
+        ],
+        "slab_13": [
+          "Journal source: Drapemite 7"
+        ],
+        "under_04": [
+          "Journal source: Drapemite 8"
+        ],
+        "under_03c": [
+          "Journal source: Drapemite 9"
+        ],
+        "under_23": [
+          "Journal source: Drapemite 10"
+        ],
+        "library_01": [
+          "Journal source: Drapemite 11"
+        ],
+        "song_09": [
+          "Journal source: Drapemite 12"
+        ],
+        "hang_06_bank": [
+          "Journal source: Drapemite 13"
+        ],
+        "slab_18": [
+          "Journal source: Drapemite 14"
+        ]
+      }
+    }
   },
   {
     "scripted_death": true,
@@ -3278,7 +4001,19 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 3,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 2,
+      "scene_sources": {
+        "arborium_09": [
+          "Journal source: Massive Mossgrub 1"
+        ]
+      }
+    }
   },
   {
     "scripted_death": true,
@@ -3452,7 +4187,41 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "act": 1,
+      "scene_sources": {
+        "arborium_04": [
+          "Journal source: Mossmir 1"
+        ],
+        "arborium_01": [
+          "Journal source: Mossmir 2"
+        ],
+        "tut_01": [
+          "Journal source: Mossmir 3"
+        ],
+        "tut_02": [
+          "Journal source: Mossmir 4"
+        ],
+        "weave_03": [
+          "Journal source: Mossmir 5"
+        ],
+        "tut_01b": [
+          "Journal source: Mossmir 6",
+          "Journal source: Mossmir 7"
+        ]
+      }
+    }
   },
   {
     "name": "Pilgrim Hiker",
@@ -3562,6 +4331,9 @@
               [
                 "state:act-3"
               ]
+            ],
+            "souls": [
+              "Void Mass"
             ]
           }
         ]
@@ -3580,7 +4352,36 @@
     "black_thread_only_rooms": [
       "blasted-steps/lumble-the-lucky",
       "blasted-steps/pre-last-judge-room"
-    ]
+    ],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "act": 1,
+      "scene_sources": {
+        "coral_12": [
+          "Journal source: Pilgrim Hiker 1"
+        ],
+        "coral_03": [
+          "Journal source: Pilgrim Hiker 2"
+        ],
+        "coral_02": [
+          "Journal source: Pilgrim Hiker 3",
+          "Journal source: Pilgrim Hiker 4"
+        ],
+        "coral_33": [
+          "Journal source: Pilgrim Hiker 5"
+        ],
+        "coral_32": [
+          "Journal source: Pilgrim Hiker 6"
+        ]
+      }
+    }
   },
   {
     "name": "Shardillard",
@@ -3700,7 +4501,35 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 3,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "act": 1,
+      "scene_sources": {
+        "greymoor_17": [
+          "Journal source: Shardillard 1"
+        ],
+        "coral_38": [
+          "Journal source: Shardillard 2"
+        ],
+        "bone_06": [
+          "Journal source: Shardillard 3"
+        ],
+        "bone_east_03": [
+          "Journal source: Shardillard 4"
+        ],
+        "bone_east_14": [
+          "Journal source: Shardillard 5"
+        ]
+      }
+    }
   },
   {
     "name": "Puny Penitent",
@@ -3739,7 +4568,23 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 6,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "act": 2,
+      "scene_sources": {
+        "slab_15": [
+          "Journal source: Puny Penitent 1"
+        ],
+        "slab_14": [
+          "Journal source: Puny Penitent 2"
+        ]
+      }
+    }
   },
   {
     "name": "Penitent",
@@ -3796,7 +4641,27 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 8,
+      "repeatable_routes": [
+        0,
+        1,
+        2
+      ],
+      "act": 2,
+      "scene_sources": {
+        "slab_15": [
+          "Journal source: Penitent 1"
+        ],
+        "slab_14": [
+          "Journal source: Penitent 2"
+        ],
+        "slab_05": [
+          "Journal source: Penitent 3"
+        ]
+      }
+    }
   },
   {
     "name": "Mothleaf Lagnia",
@@ -3945,7 +4810,43 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 25,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "act": 2,
+      "scene_sources": {
+        "shadow_15": [
+          "Journal source: Mothleaf Lagnia 1"
+        ],
+        "shadow_22": [
+          "Journal source: Mothleaf Lagnia 2"
+        ],
+        "shadow_27": [
+          "Journal source: Mothleaf Lagnia 3"
+        ],
+        "shadow_11": [
+          "Journal source: Mothleaf Lagnia 4"
+        ],
+        "shadow_14": [
+          "Journal source: Mothleaf Lagnia 5"
+        ],
+        "shadow_25": [
+          "Journal source: Mothleaf Lagnia 6"
+        ],
+        "shadow_26": [
+          "Journal source: Mothleaf Lagnia 7"
+        ]
+      }
+    }
   },
   {
     "name": "Ductsucker",
@@ -4073,7 +4974,27 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 6,
+      "repeatable_routes": [
+        0,
+        1,
+        2
+      ],
+      "act": 2,
+      "scene_sources": {
+        "aqueduct_01": [
+          "Journal source: Ductsucker 1"
+        ],
+        "aqueduct_03": [
+          "Journal source: Ductsucker 2"
+        ],
+        "aqueduct_04": [
+          "Journal source: Ductsucker 3"
+        ]
+      }
+    }
   },
   {
     "scripted_death": true,
@@ -4311,7 +5232,49 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "act": 2,
+      "scene_sources": {
+        "shadow_09": [
+          "Journal source: Miremite 1"
+        ],
+        "shadow_16": [
+          "Journal source: Miremite 2"
+        ],
+        "shadow_02": [
+          "Journal source: Miremite 3"
+        ],
+        "shadow_21": [
+          "Journal source: Miremite 4"
+        ],
+        "shadow_04": [
+          "Journal source: Miremite 5"
+        ],
+        "shadow_05": [
+          "Journal source: Miremite 6"
+        ],
+        "shadow_20": [
+          "Journal source: Miremite 7",
+          "Journal source: Miremite 8"
+        ],
+        "shadow_12": [
+          "Journal source: Miremite 9"
+        ]
+      }
+    }
   },
   {
     "name": "Spit Squit",
@@ -4426,7 +5389,7 @@
               ],
               [
                 "mapper:cling-grip-direction:right",
-                "mapper:heal-stall:easy",
+                "mapper:air-bind-stall:easy:1",
                 "mapper:beast-crest-pogo:easy"
               ],
               [
@@ -4444,6 +5407,10 @@
               [
                 "mapper:cling-grip-direction:right",
                 "mapper:tool-stall:Voltvessels:hard:1"
+              ],
+              [
+                "mapper:cling-grip-direction:right",
+                "mapper:tool-stall:Delver's Drill:medium:1"
               ]
             ]
           },
@@ -4463,7 +5430,27 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0,
+        1,
+        2
+      ],
+      "act": 2,
+      "scene_sources": {
+        "aqueduct_01": [
+          "Journal source: Spit Squit 1"
+        ],
+        "aqueduct_03": [
+          "Journal source: Spit Squit 2"
+        ],
+        "aqueduct_02": [
+          "Journal source: Spit Squit 3"
+        ]
+      }
+    }
   },
   {
     "name": "Lavalug",
@@ -4634,7 +5621,39 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 12,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "act": 1,
+      "scene_sources": {
+        "dock_02b": [
+          "Journal source: Lavalug 1"
+        ],
+        "dock_03": [
+          "Journal source: Lavalug 2"
+        ],
+        "dock_02": [
+          "Journal source: Lavalug 3"
+        ],
+        "dock_04": [
+          "Journal source: Lavalug 4"
+        ],
+        "dock_11": [
+          "Journal source: Lavalug 5"
+        ],
+        "dock_03c": [
+          "Journal source: Lavalug 6"
+        ]
+      }
+    }
   },
   {
     "name": "Lavalarga",
@@ -4695,7 +5714,19 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 8,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 2,
+      "scene_sources": {
+        "dock_11": [
+          "Journal source: Lavalarga 1"
+        ]
+      }
+    }
   },
   {
     "name": "Giant Drapemite",
@@ -4788,7 +5819,35 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 6,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "act": 2,
+      "scene_sources": {
+        "hang_09": [
+          "Journal source: Giant Drapemite 1"
+        ],
+        "hang_10": [
+          "Journal source: Giant Drapemite 2"
+        ],
+        "library_06": [
+          "Journal source: Giant Drapemite 3"
+        ],
+        "ward_06": [
+          "Journal source: Giant Drapemite 4"
+        ],
+        "hang_06_bank": [
+          "Journal source: Giant Drapemite 5"
+        ]
+      }
+    }
   },
   {
     "name": "Skull Scuttler",
@@ -5068,7 +6127,63 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 35,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "act": 1,
+      "scene_sources": {
+        "bone_east_03": [
+          "Journal source: Skull Scuttler 1"
+        ],
+        "arborium_02": [
+          "Journal source: Skull Scuttler 2"
+        ],
+        "abyss_09": [
+          "Journal source: Skull Scuttler 3"
+        ],
+        "bone_01": [
+          "Journal source: Skull Scuttler 4"
+        ],
+        "bone_09": [
+          "Journal source: Skull Scuttler 5"
+        ],
+        "bone_02": [
+          "Journal source: Skull Scuttler 6"
+        ],
+        "bone_16": [
+          "Journal source: Skull Scuttler 7"
+        ],
+        "bone_07": [
+          "Journal source: Skull Scuttler 8"
+        ],
+        "bone_04": [
+          "Journal source: Skull Scuttler 9"
+        ],
+        "bone_14": [
+          "Journal source: Skull Scuttler 10"
+        ],
+        "bone_15": [
+          "Journal source: Skull Scuttler 11"
+        ],
+        "bone_06": [
+          "Journal source: Skull Scuttler 12"
+        ]
+      }
+    }
   },
   {
     "name": "Skull Brute",
@@ -5304,7 +6419,55 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "act": 1,
+      "scene_sources": {
+        "dock_16": [
+          "Journal source: Skull Brute 1"
+        ],
+        "arborium_02": [
+          "Journal source: Skull Brute 2"
+        ],
+        "bone_09": [
+          "Journal source: Skull Brute 3"
+        ],
+        "bone_16": [
+          "Journal source: Skull Brute 4"
+        ],
+        "bone_14": [
+          "Journal source: Skull Brute 5"
+        ],
+        "bone_03": [
+          "Journal source: Skull Brute 6"
+        ],
+        "bone_06": [
+          "Journal source: Skull Brute 7"
+        ],
+        "bone_01": [
+          "Journal source: Skull Brute 8"
+        ],
+        "bone_02": [
+          "Journal source: Skull Brute 9"
+        ],
+        "bone_east_03": [
+          "Journal source: Skull Brute 10"
+        ]
+      }
+    }
   },
   {
     "scripted_death": true,
@@ -5705,7 +6868,78 @@
     "entrances": [],
     "black_thread_only_rooms": [
       "far-fields/far-fields-entrance"
-    ]
+    ],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        14,
+        15,
+        16,
+        17
+      ],
+      "completion_records": [
+        "Hunter Queen"
+      ],
+      "act": 1,
+      "scene_sources": {
+        "bone_east_24": [
+          "Journal source: Skarr Stalker 1"
+        ],
+        "bone_east_26": [
+          "Journal source: Skarr Stalker 2"
+        ],
+        "ant_04_left": [
+          "Journal source: Skarr Stalker 3"
+        ],
+        "bone_east_05": [
+          "Journal source: Skarr Stalker 4",
+          "Journal source: Skarr Stalker 5"
+        ],
+        "bone_east_02": [
+          "Journal source: Skarr Stalker 6"
+        ],
+        "bone_east_02b": [
+          "Journal source: Skarr Stalker 7",
+          "Journal source: Skarr Stalker 8"
+        ],
+        "bone_east_16": [
+          "Journal source: Skarr Stalker 9"
+        ],
+        "bone_east_17": [
+          "Journal source: Skarr Stalker 10",
+          "Journal source: Skarr Stalker 11"
+        ],
+        "memory_ant_queen": [
+          "Journal source: Skarr Stalker 12"
+        ],
+        "ant_04_mid": [
+          "Journal source: Skarr Stalker 13",
+          "Journal source: Skarr Stalker 14"
+        ],
+        "ant_04": [
+          "Journal source: Skarr Stalker 15",
+          "Journal source: Skarr Stalker 16"
+        ],
+        "ant_20": [
+          "Journal source: Skarr Stalker 17"
+        ],
+        "ant_08": [
+          "Journal source: Skarr Stalker 18"
+        ]
+      }
+    }
   },
   {
     "name": "Skarrwing",
@@ -6079,7 +7313,59 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 30,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        13
+      ],
+      "act": 1,
+      "scene_sources": {
+        "ant_03": [
+          "Journal source: Skarrwing 1"
+        ],
+        "bone_east_04": [
+          "Journal source: Skarrwing 2",
+          "Journal source: Skarrwing 3"
+        ],
+        "bone_east_04b": [
+          "Journal source: Skarrwing 4",
+          "Journal source: Skarrwing 5"
+        ],
+        "ant_04_left": [
+          "Journal source: Skarrwing 6",
+          "Journal source: Skarrwing 7"
+        ],
+        "ant_04_mid": [
+          "Journal source: Skarrwing 8"
+        ],
+        "ant_04": [
+          "Journal source: Skarrwing 9",
+          "Journal source: Skarrwing 10"
+        ],
+        "ant_14": [
+          "Journal source: Skarrwing 11",
+          "Journal source: Skarrwing 12"
+        ],
+        "ant_05b": [
+          "Journal source: Skarrwing 13"
+        ],
+        "ant_08": [
+          "Journal source: Skarrwing 14"
+        ]
+      }
+    }
   },
   {
     "name": "Spear Skarr",
@@ -6235,6 +7521,9 @@
               [
                 "state:act-3"
               ]
+            ],
+            "souls": [
+              "Void Mass"
             ]
           },
           {
@@ -6277,6 +7566,9 @@
               [
                 "state:act-3"
               ]
+            ],
+            "souls": [
+              "Void Mass"
             ]
           }
         ]
@@ -6338,6 +7630,9 @@
               [
                 "state:act-3"
               ]
+            ],
+            "souls": [
+              "Void Mass"
             ]
           }
         ]
@@ -6431,6 +7726,68 @@
     "scope_items": {
       "2": {
         "Silk Soar": "Skill"
+      }
+    },
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        13
+      ],
+      "completion_records": [
+        "Hunter Queen"
+      ],
+      "act": 2,
+      "scene_sources": {
+        "bone_east_26": [
+          "Journal source: Spear Skarr 1"
+        ],
+        "memory_ant_queen": [
+          "Journal source: Spear Skarr 2"
+        ],
+        "ant_09": [
+          "Journal source: Spear Skarr 3"
+        ],
+        "bone_08": [
+          "Journal source: Spear Skarr 4"
+        ],
+        "bone_east_04c": [
+          "Journal source: Spear Skarr 5"
+        ],
+        "bone_east_05": [
+          "Journal source: Spear Skarr 6"
+        ],
+        "bone_east_02b": [
+          "Journal source: Spear Skarr 7"
+        ],
+        "bone_east_17": [
+          "Journal source: Spear Skarr 8"
+        ],
+        "bone_east_22": [
+          "Journal source: Spear Skarr 9"
+        ],
+        "ant_04_left": [
+          "Journal source: Spear Skarr 10"
+        ],
+        "ant_04_mid": [
+          "Journal source: Spear Skarr 11",
+          "Journal source: Spear Skarr 12"
+        ],
+        "ant_05b": [
+          "Journal source: Spear Skarr 13"
+        ],
+        "ant_08": [
+          "Journal source: Spear Skarr 14"
+        ]
       }
     }
   },
@@ -6649,7 +8006,42 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 25,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "act": 1,
+      "scene_sources": {
+        "bone_east_04": [
+          "Journal source: Skarrlid 1"
+        ],
+        "ant_04_left": [
+          "Journal source: Skarrlid 2"
+        ],
+        "ant_03": [
+          "Journal source: Skarrlid 3"
+        ],
+        "ant_04": [
+          "Journal source: Skarrlid 4"
+        ],
+        "ant_14": [
+          "Journal source: Skarrlid 5"
+        ],
+        "ant_05b": [
+          "Journal source: Skarrlid 6"
+        ],
+        "ant_08": [
+          "Journal source: Skarrlid 7"
+        ]
+      }
+    }
   },
   {
     "name": "Drapefly",
@@ -6898,7 +8290,57 @@
     ],
     "events": [
       "Room Event: event:mapper/36657c01-a7ca-49db-b968-25cddb4d03fc"
-    ]
+    ],
+    "journal": {
+      "kills_required": 30,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "act": 2,
+      "scene_sources": {
+        "organ_01": [
+          "Journal source: Drapefly 1"
+        ],
+        "song_12": [
+          "Journal source: Drapefly 2"
+        ],
+        "under_01": [
+          "Journal source: Drapefly 3"
+        ],
+        "hang_10": [
+          "Journal source: Drapefly 4"
+        ],
+        "hang_15": [
+          "Journal source: Drapefly 5"
+        ],
+        "slab_04": [
+          "Journal source: Drapefly 6"
+        ],
+        "under_16": [
+          "Journal source: Drapefly 7"
+        ],
+        "ward_02b": [
+          "Journal source: Drapefly 8"
+        ],
+        "song_09": [
+          "Journal source: Drapefly 9",
+          "Journal source: Drapefly 10"
+        ],
+        "hang_06_bank": [
+          "Journal source: Drapefly 11"
+        ]
+      }
+    }
   },
   {
     "name": "Driznarga",
@@ -7065,7 +8507,39 @@
     "entrances": [],
     "black_thread_only_rooms": [
       "blasted-steps/great-conchflies"
-    ]
+    ],
+    "journal": {
+      "kills_required": 14,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "act": 2,
+      "scene_sources": {
+        "arborium_06": [
+          "Journal source: Driznarga 1"
+        ],
+        "coral_23": [
+          "Journal source: Driznarga 2"
+        ],
+        "coral_24": [
+          "Journal source: Driznarga 3"
+        ],
+        "coral_27": [
+          "Journal source: Driznarga 4"
+        ],
+        "coral_41": [
+          "Journal source: Driznarga 5"
+        ],
+        "memory_coral_tower": [
+          "Journal source: Driznarga 6"
+        ]
+      }
+    }
   },
   {
     "name": "Thread Raker",
@@ -7186,7 +8660,26 @@
         "scene": "greymoor_20c",
         "path": "Battle Scene/greymoor_flip_bridge (1)/controls/lever_top"
       }
-    ]
+    ],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 1,
+      "scene_sources": {
+        "greymoor_10": [
+          "Journal source: Thread Raker 1"
+        ],
+        "greymoor_04": [
+          "Journal source: Thread Raker 2",
+          "Journal source: Thread Raker 3"
+        ],
+        "greymoor_20c": [
+          "Journal source: Thread Raker 4"
+        ]
+      }
+    }
   },
   {
     "name": "Silk Snipper",
@@ -7360,7 +8853,34 @@
         "scene": "greymoor_20c",
         "path": "Battle Scene/greymoor_flip_bridge (1)/controls/lever_top"
       }
-    ]
+    ],
+    "journal": {
+      "kills_required": 25,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "act": 1,
+      "scene_sources": {
+        "greymoor_04": [
+          "Journal source: Silk Snipper 1"
+        ],
+        "greymoor_07": [
+          "Journal source: Silk Snipper 2"
+        ],
+        "greymoor_06": [
+          "Journal source: Silk Snipper 3"
+        ],
+        "greymoor_20c": [
+          "Journal source: Silk Snipper 4"
+        ],
+        "greymoor_05": [
+          "Journal source: Silk Snipper 5"
+        ]
+      }
+    }
   },
   {
     "name": "Phacia",
@@ -7528,7 +9048,43 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 25,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "act": 1,
+      "scene_sources": {
+        "under_27": [
+          "Journal source: Phacia 1"
+        ],
+        "arborium_03": [
+          "Journal source: Phacia 2"
+        ],
+        "shellwood_10": [
+          "Journal source: Phacia 3"
+        ],
+        "shellwood_11": [
+          "Journal source: Phacia 4"
+        ],
+        "shellwood_03": [
+          "Journal source: Phacia 5"
+        ],
+        "shellwood_01b": [
+          "Journal source: Phacia 6"
+        ],
+        "shellwood_14": [
+          "Journal source: Phacia 7"
+        ]
+      }
+    }
   },
   {
     "name": "Mite",
@@ -7999,7 +9555,87 @@
     "entrances": [],
     "black_thread_only_rooms": [
       "greymoor/greymoor-lower-halfway-home-path"
-    ]
+    ],
+    "journal": {
+      "kills_required": 30,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "act": 1,
+      "scene_sources": {
+        "greymoor_15b": [
+          "Journal source: Mite 1"
+        ],
+        "greymoor_15": [
+          "Journal source: Mite 2"
+        ],
+        "greymoor_03": [
+          "Journal source: Mite 3"
+        ],
+        "greymoor_16": [
+          "Journal source: Mite 4"
+        ],
+        "greymoor_17": [
+          "Journal source: Mite 5"
+        ],
+        "greymoor_12": [
+          "Journal source: Mite 6"
+        ],
+        "greymoor_11": [
+          "Journal source: Mite 7"
+        ],
+        "greymoor_01": [
+          "Journal source: Mite 8"
+        ],
+        "greymoor_07": [
+          "Journal source: Mite 9"
+        ],
+        "greymoor_06": [
+          "Journal source: Mite 10"
+        ],
+        "dust_04": [
+          "Journal source: Mite 11"
+        ],
+        "dust_03": [
+          "Journal source: Mite 12"
+        ],
+        "dust_02": [
+          "Journal source: Mite 13"
+        ],
+        "room_crowcourt": [
+          "Journal source: Mite 14"
+        ],
+        "greymoor_02": [
+          "Journal source: Mite 15"
+        ],
+        "greymoor_13": [
+          "Journal source: Mite 16"
+        ],
+        "ant_08": [
+          "Journal source: Mite 17"
+        ],
+        "dust_06": [
+          "Journal source: Mite 18"
+        ]
+      }
+    }
   },
   {
     "name": "Fluttermite",
@@ -8272,7 +9908,51 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 25,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "act": 1,
+      "scene_sources": {
+        "greymoor_03": [
+          "Journal source: Fluttermite 1"
+        ],
+        "greymoor_16": [
+          "Journal source: Fluttermite 2"
+        ],
+        "greymoor_17": [
+          "Journal source: Fluttermite 3"
+        ],
+        "greymoor_05": [
+          "Journal source: Fluttermite 4"
+        ],
+        "greymoor_12": [
+          "Journal source: Fluttermite 5"
+        ],
+        "greymoor_11": [
+          "Journal source: Fluttermite 6"
+        ],
+        "greymoor_04": [
+          "Journal source: Fluttermite 7"
+        ],
+        "greymoor_07": [
+          "Journal source: Fluttermite 8"
+        ],
+        "ant_08": [
+          "Journal source: Fluttermite 9"
+        ]
+      }
+    }
   },
   {
     "name": "Choir Bellbearer",
@@ -8421,6 +10101,9 @@
               [
                 "state:act-3"
               ]
+            ],
+            "souls": [
+              "Void Mass"
             ]
           }
         ]
@@ -8580,7 +10263,58 @@
     "entrances": [],
     "events": [
       "Room Event: event:mapper/reviewed:high-halls-forum-gauntlet"
-    ]
+    ],
+    "journal": {
+      "kills_required": 25,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "act": 2,
+      "scene_sources": {
+        "song_11": [
+          "Journal source: Choir Bellbearer 1"
+        ],
+        "song_04": [
+          "Journal source: Choir Bellbearer 2",
+          "Journal source: Choir Bellbearer 3"
+        ],
+        "song_14": [
+          "Journal source: Choir Bellbearer 4"
+        ],
+        "song_15": [
+          "Journal source: Choir Bellbearer 5",
+          "Journal source: Choir Bellbearer 6"
+        ],
+        "song_05": [
+          "Journal source: Choir Bellbearer 7",
+          "Journal source: Choir Bellbearer 8"
+        ],
+        "song_02": [
+          "Journal source: Choir Bellbearer 9",
+          "Journal source: Choir Bellbearer 10"
+        ],
+        "song_20b": [
+          "Journal source: Choir Bellbearer 11"
+        ],
+        "song_20": [
+          "Journal source: Choir Bellbearer 12"
+        ],
+        "hang_04": [
+          "Journal source: Choir Bellbearer 13"
+        ]
+      }
+    }
   },
   {
     "name": "Pilgrim Hornfly",
@@ -8680,6 +10414,9 @@
               [
                 "state:act-3"
               ]
+            ],
+            "souls": [
+              "Void Mass"
             ]
           }
         ]
@@ -8724,7 +10461,37 @@
       "greymoor/greymoor-entry-to-bellhart",
       "shellwood/shellwood-left-side-long-pond-room",
       "shellwood/shellwood-right-side-big-room"
-    ]
+    ],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "act": 1,
+      "scene_sources": {
+        "bone_east_14b": [
+          "Journal source: Pilgrim Hornfly 1"
+        ],
+        "crawl_06": [
+          "Journal source: Pilgrim Hornfly 2"
+        ],
+        "bonegrave": [
+          "Journal source: Pilgrim Hornfly 3"
+        ],
+        "chapel_wanderer": [
+          "Journal source: Pilgrim Hornfly 4"
+        ],
+        "shellwood_04b": [
+          "Journal source: Pilgrim Hornfly 5"
+        ],
+        "shellwood_01": [
+          "Journal source: Pilgrim Hornfly 6"
+        ]
+      }
+    }
   },
   {
     "name": "Choir Flyer",
@@ -9023,7 +10790,54 @@
         ]
       }
     ],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "act": 2,
+      "scene_sources": {
+        "song_14": [
+          "Journal source: Choir Flyer 1"
+        ],
+        "song_11": [
+          "Journal source: Choir Flyer 2"
+        ],
+        "song_12": [
+          "Journal source: Choir Flyer 3"
+        ],
+        "song_04": [
+          "Journal source: Choir Flyer 4"
+        ],
+        "song_09": [
+          "Journal source: Choir Flyer 5",
+          "Journal source: Choir Flyer 6"
+        ],
+        "song_02": [
+          "Journal source: Choir Flyer 7",
+          "Journal source: Choir Flyer 8"
+        ],
+        "song_01": [
+          "Journal source: Choir Flyer 9"
+        ],
+        "song_20": [
+          "Journal source: Choir Flyer 10"
+        ],
+        "song_27": [
+          "Journal source: Choir Flyer 11"
+        ]
+      }
+    }
   },
   {
     "name": "Winged Pilgrim",
@@ -9284,6 +11098,9 @@
               [
                 "state:act-3"
               ]
+            ],
+            "souls": [
+              "Void Mass"
             ]
           }
         ]
@@ -9322,7 +11139,57 @@
       "blasted-steps/lumble-the-lucky",
       "blasted-steps/pre-last-judge-room",
       "greymoor/greymoor-entry-to-bellhart"
-    ]
+    ],
+    "journal": {
+      "kills_required": 25,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "act": 1,
+      "scene_sources": {
+        "bone_07": [
+          "Journal source: Winged Pilgrim 1"
+        ],
+        "crawl_02": [
+          "Journal source: Winged Pilgrim 2"
+        ],
+        "bonegrave": [
+          "Journal source: Winged Pilgrim 3"
+        ],
+        "chapel_wanderer": [
+          "Journal source: Winged Pilgrim 4"
+        ],
+        "bone_04": [
+          "Journal source: Winged Pilgrim 5"
+        ],
+        "bone_18": [
+          "Journal source: Winged Pilgrim 6",
+          "Journal source: Winged Pilgrim 7"
+        ],
+        "bone_east_14": [
+          "Journal source: Winged Pilgrim 8",
+          "Journal source: Winged Pilgrim 9"
+        ],
+        "shellwood_04c": [
+          "Journal source: Winged Pilgrim 10",
+          "Journal source: Winged Pilgrim 11"
+        ],
+        "coral_33": [
+          "Journal source: Winged Pilgrim 12"
+        ],
+        "coral_32": [
+          "Journal source: Winged Pilgrim 13"
+        ]
+      }
+    }
   },
   {
     "name": "Choir Elder",
@@ -9429,7 +11296,31 @@
     "entrances": [],
     "black_thread_only_rooms": [
       "choral-chambers/choral-chambers-below-spa"
-    ]
+    ],
+    "journal": {
+      "kills_required": 6,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "act": 2,
+      "scene_sources": {
+        "song_11": [
+          "Journal source: Choir Elder 1"
+        ],
+        "song_12": [
+          "Journal source: Choir Elder 2"
+        ],
+        "song_02": [
+          "Journal source: Choir Elder 3"
+        ],
+        "song_20": [
+          "Journal source: Choir Elder 4"
+        ]
+      }
+    }
   },
   {
     "name": "Roachcatcher",
@@ -9578,6 +11469,9 @@
               [
                 "state:act-3"
               ]
+            ],
+            "souls": [
+              "Void Mass"
             ]
           }
         ]
@@ -9596,6 +11490,9 @@
               [
                 "state:act-3"
               ]
+            ],
+            "souls": [
+              "Void Mass"
             ]
           }
         ]
@@ -9648,7 +11545,39 @@
     "events": [
       "Event: Missing Brother Rescued",
       "Room Event: event:mapper/0fcbb574-ecbe-403c-a48c-f28ddf2a99fe"
-    ]
+    ],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "act": 1,
+      "scene_sources": {
+        "greymoor_11": [
+          "Journal source: Roachcatcher 1"
+        ],
+        "dust_04": [
+          "Journal source: Roachcatcher 2"
+        ],
+        "dust_02": [
+          "Journal source: Roachcatcher 3"
+        ],
+        "greymoor_04": [
+          "Journal source: Roachcatcher 4"
+        ],
+        "greymoor_12": [
+          "Journal source: Roachcatcher 5",
+          "Journal source: Roachcatcher 6"
+        ],
+        "greymoor_07": [
+          "Journal source: Roachcatcher 7"
+        ]
+      }
+    }
   },
   {
     "name": "Roachfeeder",
@@ -9829,7 +11758,33 @@
     "events": [
       "Event: Missing Brother Rescued",
       "Room Event: event:mapper/0fcbb574-ecbe-403c-a48c-f28ddf2a99fe"
-    ]
+    ],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "act": 1,
+      "scene_sources": {
+        "dust_04": [
+          "Journal source: Roachfeeder 1"
+        ],
+        "dust_03": [
+          "Journal source: Roachfeeder 2"
+        ],
+        "dust_06": [
+          "Journal source: Roachfeeder 3"
+        ],
+        "dust_02": [
+          "Journal source: Roachfeeder 4",
+          "Journal source: Roachfeeder 5"
+        ]
+      }
+    }
   },
   {
     "name": "Smokerock Sifter",
@@ -9993,7 +11948,36 @@
         ]
       }
     ],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        3,
+        5
+      ],
+      "act": 2,
+      "scene_sources": {
+        "dock_03": [
+          "Journal source: Smokerock Sifter 1"
+        ],
+        "dock_08": [
+          "Journal source: Smokerock Sifter 2"
+        ],
+        "room_forge": [
+          "Journal source: Smokerock Sifter 3"
+        ],
+        "dock_02": [
+          "Journal source: Smokerock Sifter 4"
+        ],
+        "dock_03c": [
+          "Journal source: Smokerock Sifter 5"
+        ],
+        "dock_09": [
+          "Journal source: Smokerock Sifter 6"
+        ]
+      }
+    }
   },
   {
     "name": "Wardenfly",
@@ -10200,7 +12184,35 @@
       "Room Event: event:mapper/27d2fcc9-a7a9-47b0-b544-19cc0ff98a1c",
       "Room Event: event:mapper/4ca36e70-22f0-4c8e-bd38-982ed1505247",
       "Room Event: event:mapper/72e2d50d-267c-43a4-8576-1d801b863377"
-    ]
+    ],
+    "journal": {
+      "kills_required": 8,
+      "repeatable_routes": [
+        0,
+        4
+      ],
+      "act": 2,
+      "scene_sources": {
+        "slab_22": [
+          "Journal source: Wardenfly 1"
+        ],
+        "bone_east_04c": [
+          "Journal source: Wardenfly 2"
+        ],
+        "greymoor_05": [
+          "Journal source: Wardenfly 3"
+        ],
+        "shadow_21": [
+          "Journal source: Wardenfly 4"
+        ],
+        "slab_16": [
+          "Journal source: Wardenfly 5"
+        ],
+        "slab_16b": [
+          "Journal source: Wardenfly 6"
+        ]
+      }
+    }
   },
   {
     "name": "Guardfly",
@@ -10314,7 +12326,7 @@
         "act": 2,
         "requires_act": 1,
         "events": [
-          "Combat: The Slab Northwest"
+          "Combat: The Slab Northwest Gauntlet"
         ],
         "souls": [
           "Guardfly",
@@ -10361,7 +12373,37 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "act": 2,
+      "scene_sources": {
+        "slab_03": [
+          "Journal source: Guardfly 1"
+        ],
+        "slab_13": [
+          "Journal source: Guardfly 2"
+        ],
+        "slab_04": [
+          "Journal source: Guardfly 3"
+        ],
+        "slab_16": [
+          "Journal source: Guardfly 4"
+        ],
+        "slab_16b": [
+          "Journal source: Guardfly 5"
+        ],
+        "slab_23": [
+          "Journal source: Guardfly 6"
+        ]
+      }
+    }
   },
   {
     "scripted_death": true,
@@ -10391,7 +12433,7 @@
         "act": 2,
         "requires_act": 1,
         "events": [
-          "Combat: The Slab Northwest"
+          "Combat: The Slab Northwest Gauntlet"
         ],
         "souls": [
           "Guardfly",
@@ -10435,7 +12477,22 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 2,
+      "scene_sources": {
+        "slab_05": [
+          "Journal source: Scabfly 1"
+        ],
+        "slab_23": [
+          "Journal source: Scabfly 2"
+        ]
+      }
+    }
   },
   {
     "name": "Cogwork Choirbug",
@@ -10472,7 +12529,23 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "act": 2,
+      "scene_sources": {
+        "cog_09": [
+          "Journal source: Cogwork Choirbug 1"
+        ],
+        "cog_08": [
+          "Journal source: Cogwork Choirbug 2"
+        ]
+      }
+    }
   },
   {
     "name": "Cogwork Cleanser",
@@ -10501,7 +12574,19 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 12,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 2,
+      "scene_sources": {
+        "cog_08": [
+          "Journal source: Cogwork Cleanser 1"
+        ]
+      }
+    }
   },
   {
     "name": "Cogworker",
@@ -10563,7 +12648,27 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1,
+        2
+      ],
+      "act": 2,
+      "scene_sources": {
+        "song_27": [
+          "Journal source: Cogworker 1"
+        ],
+        "cog_06": [
+          "Journal source: Cogworker 2"
+        ],
+        "song_29": [
+          "Journal source: Cogworker 3"
+        ]
+      }
+    }
   },
   {
     "name": "Cogwork Spine",
@@ -10591,7 +12696,19 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 2,
+      "scene_sources": {
+        "cog_08": [
+          "Journal source: Cogwork Spine 1"
+        ]
+      }
+    }
   },
   {
     "name": "Cogwork Defender",
@@ -10627,7 +12744,23 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 8,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "act": 2,
+      "scene_sources": {
+        "cog_06": [
+          "Journal source: Cogwork Defender 1"
+        ],
+        "cog_08": [
+          "Journal source: Cogwork Defender 2"
+        ]
+      }
+    }
   },
   {
     "name": "Splinter",
@@ -10733,7 +12866,26 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 12,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "act": 1,
+      "scene_sources": {
+        "shellwood_02": [
+          "Journal source: Splinter 1"
+        ],
+        "shellwood_15": [
+          "Journal source: Splinter 2"
+        ],
+        "shellwood_01b": [
+          "Journal source: Splinter 3"
+        ]
+      }
+    }
   },
   {
     "name": "Splinterhorn",
@@ -10799,7 +12951,26 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "act": 1,
+      "scene_sources": {
+        "shellwood_02": [
+          "Journal source: Splinterhorn 1"
+        ],
+        "shellwood_20": [
+          "Journal source: Splinterhorn 2"
+        ],
+        "shellwood_01b": [
+          "Journal source: Splinterhorn 3"
+        ]
+      }
+    }
   },
   {
     "scripted_death": true,
@@ -10879,7 +13050,31 @@
         ]
       }
     ],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 12,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "act": 2,
+      "scene_sources": {
+        "under_19b": [
+          "Journal source: Cogwork Hauler 1"
+        ],
+        "under_13": [
+          "Journal source: Cogwork Hauler 2"
+        ],
+        "under_21": [
+          "Journal source: Cogwork Hauler 3"
+        ],
+        "under_19": [
+          "Journal source: Cogwork Hauler 4"
+        ]
+      }
+    }
   },
   {
     "name": "Underpoke",
@@ -11033,7 +13228,35 @@
         ]
       }
     ],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 25,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "act": 2,
+      "scene_sources": {
+        "under_05": [
+          "Journal source: Underpoke 1"
+        ],
+        "under_18": [
+          "Journal source: Underpoke 2"
+        ],
+        "under_04": [
+          "Journal source: Underpoke 3"
+        ],
+        "library_11b": [
+          "Journal source: Underpoke 4"
+        ],
+        "under_02": [
+          "Journal source: Underpoke 5"
+        ]
+      }
+    }
   },
   {
     "name": "Underworker",
@@ -11119,7 +13342,27 @@
         ]
       }
     ],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1,
+        2
+      ],
+      "act": 2,
+      "scene_sources": {
+        "under_11": [
+          "Journal source: Underworker 1"
+        ],
+        "under_12": [
+          "Journal source: Underworker 2"
+        ],
+        "under_02": [
+          "Journal source: Underworker 3"
+        ]
+      }
+    }
   },
   {
     "name": "Underloft",
@@ -11268,7 +13511,35 @@
         ]
       }
     ],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 25,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "act": 2,
+      "scene_sources": {
+        "under_05": [
+          "Journal source: Underloft 1"
+        ],
+        "under_19b": [
+          "Journal source: Underloft 2"
+        ],
+        "under_12": [
+          "Journal source: Underloft 3"
+        ],
+        "library_11b": [
+          "Journal source: Underloft 4"
+        ],
+        "under_02": [
+          "Journal source: Underloft 5"
+        ]
+      }
+    }
   },
   {
     "scripted_death": true,
@@ -11579,7 +13850,61 @@
     "entrances": [],
     "black_thread_only_rooms": [
       "deep-docks/deep-docks-spire-lower"
-    ]
+    ],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "act": 1,
+      "scene_sources": {
+        "bellway_03": [
+          "Journal source: Vicious Caranid 1"
+        ],
+        "bone_east_09b": [
+          "Journal source: Vicious Caranid 2"
+        ],
+        "bone_east_09": [
+          "Journal source: Vicious Caranid 3"
+        ],
+        "bone_east_11": [
+          "Journal source: Vicious Caranid 4"
+        ],
+        "arborium_02": [
+          "Journal source: Vicious Caranid 5"
+        ],
+        "bone_east_03": [
+          "Journal source: Vicious Caranid 6"
+        ],
+        "dock_02": [
+          "Journal source: Vicious Caranid 7"
+        ],
+        "dock_02b": [
+          "Journal source: Vicious Caranid 8"
+        ],
+        "bone_east_07": [
+          "Journal source: Vicious Caranid 9",
+          "Journal source: Vicious Caranid 10"
+        ],
+        "bone_east_15": [
+          "Journal source: Vicious Caranid 11"
+        ],
+        "ant_19": [
+          "Journal source: Vicious Caranid 12"
+        ]
+      }
+    }
   },
   {
     "scripted_death": true,
@@ -11721,7 +14046,35 @@
         ]
       }
     ],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 25,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "act": 1,
+      "scene_sources": {
+        "ant_19": [
+          "Journal source: Kilik 1"
+        ],
+        "arborium_02": [
+          "Journal source: Kilik 2"
+        ],
+        "bone_10": [
+          "Journal source: Kilik 3"
+        ],
+        "bone_16": [
+          "Journal source: Kilik 4"
+        ],
+        "bone_07": [
+          "Journal source: Kilik 5"
+        ]
+      }
+    }
   },
   {
     "scripted_death": true,
@@ -11911,7 +14264,42 @@
         "scene": "bone_01",
         "path": "Battle Scene/ActiveBeforeBattle/Fake Flyers/Bone Flyer (1)"
       }
-    ]
+    ],
+    "journal": {
+      "kills_required": 30,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "act": 1,
+      "scene_sources": {
+        "arborium_02": [
+          "Journal source: Beastfly 1"
+        ],
+        "bone_01": [
+          "Journal source: Beastfly 2"
+        ],
+        "bone_06": [
+          "Journal source: Beastfly 3"
+        ],
+        "dock_08": [
+          "Journal source: Beastfly 4"
+        ],
+        "bone_east_03": [
+          "Journal source: Beastfly 5"
+        ],
+        "bone_east_15": [
+          "Journal source: Beastfly 6"
+        ],
+        "ant_19": [
+          "Journal source: Beastfly 7"
+        ]
+      }
+    }
   },
   {
     "scripted_death": true,
@@ -12376,7 +14764,88 @@
     "entrances": [],
     "black_thread_only_rooms": [
       "far-fields/far-fields-entrance"
-    ]
+    ],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        19
+      ],
+      "completion_records": [
+        "Hunter Queen"
+      ],
+      "act": 1,
+      "scene_sources": {
+        "bone_east_24": [
+          "Journal source: Skarr Scout 1"
+        ],
+        "bone_east_17b": [
+          "Journal source: Skarr Scout 2"
+        ],
+        "bone_east_09b": [
+          "Journal source: Skarr Scout 3"
+        ],
+        "bone_east_03": [
+          "Journal source: Skarr Scout 4"
+        ],
+        "bone_east_04c": [
+          "Journal source: Skarr Scout 5"
+        ],
+        "bone_east_05": [
+          "Journal source: Skarr Scout 6"
+        ],
+        "bone_east_02": [
+          "Journal source: Skarr Scout 7"
+        ],
+        "bone_east_02b": [
+          "Journal source: Skarr Scout 8",
+          "Journal source: Skarr Scout 9"
+        ],
+        "bone_east_17": [
+          "Journal source: Skarr Scout 10",
+          "Journal source: Skarr Scout 11"
+        ],
+        "bone_east_22": [
+          "Journal source: Skarr Scout 12"
+        ],
+        "memory_ant_queen": [
+          "Journal source: Skarr Scout 13"
+        ],
+        "ant_04_left": [
+          "Journal source: Skarr Scout 14"
+        ],
+        "ant_04_mid": [
+          "Journal source: Skarr Scout 15",
+          "Journal source: Skarr Scout 16"
+        ],
+        "ant_04": [
+          "Journal source: Skarr Scout 17"
+        ],
+        "ant_05b": [
+          "Journal source: Skarr Scout 18",
+          "Journal source: Skarr Scout 19"
+        ],
+        "ant_08": [
+          "Journal source: Skarr Scout 20"
+        ]
+      }
+    }
   },
   {
     "scripted_death": true,
@@ -12549,7 +15018,35 @@
     ],
     "locations": [
       "Wish: Queen's Egg"
-    ]
+    ],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "act": 1,
+      "scene_sources": {
+        "dust_01": [
+          "Journal source: Muckroach 1"
+        ],
+        "dust_12": [
+          "Journal source: Muckroach 2"
+        ],
+        "dust_03": [
+          "Journal source: Muckroach 3"
+        ],
+        "dust_05": [
+          "Journal source: Muckroach 4"
+        ],
+        "dust_11": [
+          "Journal source: Muckroach 5"
+        ]
+      }
+    }
   },
   {
     "scripted_death": true,
@@ -12692,7 +15189,39 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 25,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "act": 1,
+      "scene_sources": {
+        "arborium_04": [
+          "Journal source: Mossgrub 1"
+        ],
+        "arborium_09": [
+          "Journal source: Mossgrub 2"
+        ],
+        "arborium_01": [
+          "Journal source: Mossgrub 3"
+        ],
+        "tut_01b": [
+          "Journal source: Mossgrub 4"
+        ],
+        "tut_02": [
+          "Journal source: Mossgrub 5"
+        ],
+        "weave_03": [
+          "Journal source: Mossgrub 6"
+        ]
+      }
+    }
   },
   {
     "scripted_death": true,
@@ -12771,7 +15300,26 @@
         ]
       }
     ],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 8,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "completion_records": [
+        "Conductor Boss"
+      ],
+      "act": 2,
+      "scene_sources": {
+        "ward_02b": [
+          "Journal source: Dreg Husk 1"
+        ],
+        "ward_02": [
+          "Journal source: Dreg Husk 2"
+        ]
+      }
+    }
   },
   {
     "scripted_death": true,
@@ -12815,7 +15363,22 @@
         ]
       }
     ],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 8,
+      "repeatable_routes": [
+        0
+      ],
+      "completion_records": [
+        "Conductor Boss"
+      ],
+      "act": 2,
+      "scene_sources": {
+        "ward_02": [
+          "Journal source: Dregwheel 1"
+        ]
+      }
+    }
   },
   {
     "name": "Undercrank",
@@ -12902,7 +15465,23 @@
         ]
       }
     ],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 4,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "act": 2,
+      "scene_sources": {
+        "under_19b": [
+          "Journal source: Undercrank 1"
+        ],
+        "under_03": [
+          "Journal source: Undercrank 2"
+        ]
+      }
+    }
   },
   {
     "name": "Aknid",
@@ -13172,7 +15751,59 @@
       "Room Event: event:mapper/147b3142-d488-47cc-965b-7690d46c24dd",
       "Room Event: event:mapper/19b2fc60-2933-4c45-b011-9d179a99cbb2",
       "Room Event: event:mapper/ddbabdd8-bc29-4bc4-8eb2-2186e018aeac"
-    ]
+    ],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "act": 1,
+      "scene_sources": {
+        "mosstown_02": [
+          "Journal source: Aknid 1"
+        ],
+        "bonetown": [
+          "Journal source: Aknid 2"
+        ],
+        "bonegrave": [
+          "Journal source: Aknid 3"
+        ],
+        "aspid_01": [
+          "Journal source: Aknid 4",
+          "Journal source: Aknid 5"
+        ],
+        "mosstown_01": [
+          "Journal source: Aknid 6"
+        ],
+        "bone_11": [
+          "Journal source: Aknid 7"
+        ],
+        "bone_05b": [
+          "Journal source: Aknid 8"
+        ],
+        "bone_01b": [
+          "Journal source: Aknid 9",
+          "Journal source: Aknid 10"
+        ],
+        "crawl_06": [
+          "Journal source: Aknid 11"
+        ],
+        "mosstown_03": [
+          "Journal source: Aknid 12"
+        ]
+      }
+    }
   },
   {
     "name": "Pilgrim Pouncer",
@@ -13541,7 +16172,68 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 35,
+      "repeatable_routes": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        14,
+        15
+      ],
+      "act": 1,
+      "scene_sources": {
+        "bone_07": [
+          "Journal source: Pilgrim Pouncer 1"
+        ],
+        "chapel_wanderer": [
+          "Journal source: Pilgrim Pouncer 2"
+        ],
+        "bonegrave": [
+          "Journal source: Pilgrim Pouncer 3"
+        ],
+        "mosstown_02": [
+          "Journal source: Pilgrim Pouncer 4",
+          "Journal source: Pilgrim Pouncer 5",
+          "Journal source: Pilgrim Pouncer 6"
+        ],
+        "mosstown_01": [
+          "Journal source: Pilgrim Pouncer 7"
+        ],
+        "bone_11": [
+          "Journal source: Pilgrim Pouncer 8",
+          "Journal source: Pilgrim Pouncer 9"
+        ],
+        "bone_04": [
+          "Journal source: Pilgrim Pouncer 10"
+        ],
+        "bone_18": [
+          "Journal source: Pilgrim Pouncer 11",
+          "Journal source: Pilgrim Pouncer 12"
+        ],
+        "bone_14": [
+          "Journal source: Pilgrim Pouncer 13"
+        ],
+        "bone_east_14": [
+          "Journal source: Pilgrim Pouncer 14"
+        ],
+        "greymoor_13": [
+          "Journal source: Pilgrim Pouncer 15"
+        ],
+        "coral_02": [
+          "Journal source: Pilgrim Pouncer 16"
+        ]
+      }
+    }
   },
   {
     "name": "Pilgrim Hulk",
@@ -13682,7 +16374,32 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        4
+      ],
+      "act": 1,
+      "scene_sources": {
+        "bone_east_14b": [
+          "Journal source: Pilgrim Hulk 1"
+        ],
+        "chapel_wanderer": [
+          "Journal source: Pilgrim Hulk 2"
+        ],
+        "dock_08": [
+          "Journal source: Pilgrim Hulk 3"
+        ],
+        "bone_east_10": [
+          "Journal source: Pilgrim Hulk 4"
+        ],
+        "bone_east_14": [
+          "Journal source: Pilgrim Hulk 5"
+        ]
+      }
+    }
   },
   {
     "name": "Pilgrim Groveller",
@@ -13969,7 +16686,58 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 35,
+      "repeatable_routes": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11
+      ],
+      "act": 1,
+      "scene_sources": {
+        "bone_14": [
+          "Journal source: Pilgrim Groveller 1"
+        ],
+        "chapel_wanderer": [
+          "Journal source: Pilgrim Groveller 2"
+        ],
+        "bonegrave": [
+          "Journal source: Pilgrim Groveller 3"
+        ],
+        "mosstown_02": [
+          "Journal source: Pilgrim Groveller 4"
+        ],
+        "mosstown_01": [
+          "Journal source: Pilgrim Groveller 5"
+        ],
+        "bone_11": [
+          "Journal source: Pilgrim Groveller 6"
+        ],
+        "bone_04": [
+          "Journal source: Pilgrim Groveller 7"
+        ],
+        "bone_18": [
+          "Journal source: Pilgrim Groveller 8",
+          "Journal source: Pilgrim Groveller 9"
+        ],
+        "bone_east_14": [
+          "Journal source: Pilgrim Groveller 10"
+        ],
+        "greymoor_13": [
+          "Journal source: Pilgrim Groveller 11"
+        ],
+        "coral_02": [
+          "Journal source: Pilgrim Groveller 12"
+        ]
+      }
+    }
   },
   {
     "name": "Pilgrim Guide",
@@ -14124,7 +16892,35 @@
         "scene": "bone_12",
         "path": "Black Thread States/Normal World/Jail Scene 1/Pilgrim Dummy"
       }
-    ]
+    ],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "act": 1,
+      "scene_sources": {
+        "greymoor_12": [
+          "Journal source: Pilgrim Guide 1"
+        ],
+        "chapel_wanderer": [
+          "Journal source: Pilgrim Guide 2"
+        ],
+        "bonegrave": [
+          "Journal source: Pilgrim Guide 3"
+        ],
+        "bone_12": [
+          "Journal source: Pilgrim Guide 4"
+        ],
+        "greymoor_13": [
+          "Journal source: Pilgrim Guide 5",
+          "Journal source: Pilgrim Guide 6"
+        ]
+      }
+    }
   },
   {
     "name": "Skullwing",
@@ -14180,7 +16976,7 @@
                 "mapper:cling-grip-direction:both",
                 "mapper:clawline:both:1",
                 "mapper:proficient-movement:none",
-                "mapper:heal-stall:hard",
+                "mapper:air-bind-stall:hard:1",
                 "mapper:damage-boost:hard"
               ],
               [
@@ -14215,7 +17011,23 @@
     "black_thread_only_rooms": [],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "act": 2,
+      "scene_sources": {
+        "weave_05b": [
+          "Journal source: Skullwing 1"
+        ],
+        "abyss_09": [
+          "Journal source: Skullwing 2"
+        ]
+      }
+    }
   },
   {
     "name": "Pond Skipper",
@@ -14357,7 +17169,39 @@
     "battles": [],
     "states": [],
     "entrances": [],
-    "scripted_death": true
+    "scripted_death": true,
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "act": 1,
+      "scene_sources": {
+        "arborium_05": [
+          "Journal source: Pond Skipper 1"
+        ],
+        "shellwood_01": [
+          "Journal source: Pond Skipper 2"
+        ],
+        "shellwood_02": [
+          "Journal source: Pond Skipper 3"
+        ],
+        "shellwood_25": [
+          "Journal source: Pond Skipper 4"
+        ],
+        "shellwood_04b": [
+          "Journal source: Pond Skipper 5"
+        ],
+        "shellwood_26": [
+          "Journal source: Pond Skipper 6"
+        ]
+      }
+    }
   },
   {
     "name": "Pondcatcher",
@@ -14417,6 +17261,9 @@
               [
                 "state:act-3"
               ]
+            ],
+            "souls": [
+              "Void Mass"
             ]
           }
         ]
@@ -14463,7 +17310,31 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "act": 1,
+      "scene_sources": {
+        "shellwood_02": [
+          "Journal source: Pondcatcher 1"
+        ],
+        "shellwood_04b": [
+          "Journal source: Pondcatcher 2",
+          "Journal source: Pondcatcher 3"
+        ],
+        "shellwood_01": [
+          "Journal source: Pondcatcher 4",
+          "Journal source: Pondcatcher 5"
+        ]
+      }
+    }
   },
   {
     "name": "Deep Diver",
@@ -14547,6 +17418,25 @@
     "scope_items": {
       "1": {
         "Simple Key (Deep Docks)": "Key"
+      }
+    },
+    "journal": {
+      "kills_required": 5,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "act": 1,
+      "scene_sources": {
+        "dock_03": [
+          "Journal source: Deep Diver 1"
+        ],
+        "dock_02b": [
+          "Journal source: Deep Diver 2"
+        ],
+        "dock_03c": [
+          "Journal source: Deep Diver 3"
+        ]
       }
     }
   },
@@ -14655,6 +17545,26 @@
     "scope_items": {
       "1": {
         "Simple Key (Deep Docks)": "Key"
+      }
+    },
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        1,
+        2
+      ],
+      "act": 1,
+      "scene_sources": {
+        "dock_02": [
+          "Journal source: Flintflame Flyer 1"
+        ],
+        "dock_03": [
+          "Journal source: Flintflame Flyer 2"
+        ],
+        "dock_03c": [
+          "Journal source: Flintflame Flyer 3"
+        ]
       }
     }
   },
@@ -14937,7 +17847,60 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 25,
+      "repeatable_routes": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "act": 1,
+      "scene_sources": {
+        "bone_east_13": [
+          "Journal source: Flintstone Flyer 1"
+        ],
+        "bone_09": [
+          "Journal source: Flintstone Flyer 2"
+        ],
+        "dock_08": [
+          "Journal source: Flintstone Flyer 3"
+        ],
+        "bone_east_01": [
+          "Journal source: Flintstone Flyer 4",
+          "Journal source: Flintstone Flyer 5"
+        ],
+        "room_forge": [
+          "Journal source: Flintstone Flyer 6"
+        ],
+        "dock_04": [
+          "Journal source: Flintstone Flyer 7",
+          "Journal source: Flintstone Flyer 8"
+        ],
+        "dock_06_church": [
+          "Journal source: Flintstone Flyer 9"
+        ],
+        "dock_02": [
+          "Journal source: Flintstone Flyer 10"
+        ],
+        "dock_03": [
+          "Journal source: Flintstone Flyer 11"
+        ],
+        "dock_03c": [
+          "Journal source: Flintstone Flyer 12"
+        ],
+        "dock_09": [
+          "Journal source: Flintstone Flyer 13"
+        ]
+      }
+    }
   },
   {
     "name": "Smelt Shoveller",
@@ -15289,7 +18252,73 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 25,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "act": 1,
+      "scene_sources": {
+        "bone_east_03": [
+          "Journal source: Smelt Shoveller 1"
+        ],
+        "bone_09": [
+          "Journal source: Smelt Shoveller 2",
+          "Journal source: Smelt Shoveller 3"
+        ],
+        "dock_08": [
+          "Journal source: Smelt Shoveller 4"
+        ],
+        "bone_east_01": [
+          "Journal source: Smelt Shoveller 5"
+        ],
+        "dock_05": [
+          "Journal source: Smelt Shoveller 6"
+        ],
+        "bone_east_05": [
+          "Journal source: Smelt Shoveller 7"
+        ],
+        "room_forge": [
+          "Journal source: Smelt Shoveller 8"
+        ],
+        "dock_04": [
+          "Journal source: Smelt Shoveller 9",
+          "Journal source: Smelt Shoveller 10"
+        ],
+        "dock_06_church": [
+          "Journal source: Smelt Shoveller 11"
+        ],
+        "dock_02": [
+          "Journal source: Smelt Shoveller 12"
+        ],
+        "dock_02b": [
+          "Journal source: Smelt Shoveller 13"
+        ],
+        "dock_03": [
+          "Journal source: Smelt Shoveller 14"
+        ],
+        "dock_03c": [
+          "Journal source: Smelt Shoveller 15"
+        ],
+        "dock_09": [
+          "Journal source: Smelt Shoveller 16"
+        ]
+      }
+    }
   },
   {
     "name": "Memoria",
@@ -15336,7 +18365,22 @@
     "entrances": [],
     "black_thread_only_rooms": [
       "memorium/memorium-start-shaft"
-    ]
+    ],
+    "journal": {
+      "kills_required": 2,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 2,
+      "scene_sources": {
+        "arborium_01": [
+          "Journal source: Memoria 1"
+        ],
+        "arborium_07": [
+          "Journal source: Memoria 2"
+        ]
+      }
+    }
   },
   {
     "name": "Winged Furm",
@@ -15406,7 +18450,23 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 12,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "act": 1,
+      "scene_sources": {
+        "belltown_04": [
+          "Journal source: Winged Furm 1"
+        ],
+        "belltown_basement_03": [
+          "Journal source: Winged Furm 2"
+        ]
+      }
+    }
   },
   {
     "name": "Furm",
@@ -15503,7 +18563,27 @@
     "battles": [],
     "states": [],
     "entrances": [],
-    "scripted_death": true
+    "scripted_death": true,
+    "journal": {
+      "kills_required": 25,
+      "repeatable_routes": [
+        0,
+        1,
+        2
+      ],
+      "act": 1,
+      "scene_sources": {
+        "belltown_04": [
+          "Journal source: Furm 1"
+        ],
+        "belltown_basement_03": [
+          "Journal source: Furm 2"
+        ],
+        "wisp_03": [
+          "Journal source: Furm 3"
+        ]
+      }
+    }
   },
   {
     "name": "Skarrgard",
@@ -15584,7 +18664,24 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 2,
+      "repeatable_routes": [],
+      "act": 1,
+      "finite_count": 2,
+      "scene_sources": {
+        "ant_02": [
+          "Journal source: Skarrgard 1"
+        ],
+        "bone_east_25": [
+          "Journal source: Skarrgard 2"
+        ],
+        "ant_08": [
+          "Journal source: Skarrgard 3"
+        ]
+      }
+    }
   },
   {
     "name": "Grom",
@@ -15763,7 +18860,43 @@
     "battles": [],
     "states": [],
     "entrances": [],
-    "scripted_death": true
+    "scripted_death": true,
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "act": 1,
+      "scene_sources": {
+        "crawl_06": [
+          "Journal source: Grom 1"
+        ],
+        "crawl_03b": [
+          "Journal source: Grom 2"
+        ],
+        "crawl_03": [
+          "Journal source: Grom 3"
+        ],
+        "crawl_01": [
+          "Journal source: Grom 4"
+        ],
+        "crawl_07": [
+          "Journal source: Grom 5"
+        ],
+        "crawl_09": [
+          "Journal source: Grom 6"
+        ],
+        "crawl_05": [
+          "Journal source: Grom 7"
+        ]
+      }
+    }
   },
   {
     "scripted_death": true,
@@ -15905,7 +19038,31 @@
       "wormways/wormways-lower-west",
       "wormways/wormways-upper-west",
       "wormways/wormways-weavenest"
-    ]
+    ],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "act": 3,
+      "scene_sources": {
+        "crawl_03": [
+          "Journal source: Plasmid 1"
+        ],
+        "crawl_07": [
+          "Journal source: Plasmid 2"
+        ],
+        "crawl_09": [
+          "Journal source: Plasmid 3"
+        ],
+        "crawl_05": [
+          "Journal source: Plasmid 4"
+        ]
+      }
+    }
   },
   {
     "scripted_death": true,
@@ -15974,7 +19131,23 @@
       "wormways/wormways-middle",
       "wormways/wormways-upper-west",
       "wormways/wormways-weavenest"
-    ]
+    ],
+    "journal": {
+      "kills_required": 6,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "act": 3,
+      "scene_sources": {
+        "crawl_03": [
+          "Journal source: Plasmidas 1"
+        ],
+        "crawl_03b": [
+          "Journal source: Plasmidas 2"
+        ]
+      }
+    }
   },
   {
     "name": "Drapelord",
@@ -16014,7 +19187,19 @@
     ],
     "events": [
       "Room Event: event:mapper/36657c01-a7ca-49db-b968-25cddb4d03fc"
-    ]
+    ],
+    "journal": {
+      "kills_required": 4,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 3,
+      "scene_sources": {
+        "library_09": [
+          "Journal source: Drapelord 1"
+        ]
+      }
+    }
   },
   {
     "name": "Craw",
@@ -16266,7 +19451,42 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 25,
+      "repeatable_routes": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "act": 1,
+      "scene_sources": {
+        "greymoor_02": [
+          "Journal source: Craw 1"
+        ],
+        "greymoor_15b": [
+          "Journal source: Craw 2"
+        ],
+        "room_crowcourt": [
+          "Journal source: Craw 3"
+        ],
+        "greymoor_22": [
+          "Journal source: Craw 4"
+        ],
+        "greymoor_15": [
+          "Journal source: Craw 5"
+        ],
+        "greymoor_03": [
+          "Journal source: Craw 6"
+        ],
+        "greymoor_01": [
+          "Journal source: Craw 7"
+        ]
+      }
+    }
   },
   {
     "name": "Tallcraw",
@@ -16369,7 +19589,26 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "act": 1,
+      "scene_sources": {
+        "greymoor_02": [
+          "Journal source: Tallcraw 1"
+        ],
+        "greymoor_15b": [
+          "Journal source: Tallcraw 2"
+        ],
+        "room_crowcourt": [
+          "Journal source: Tallcraw 3"
+        ]
+      }
+    }
   },
   {
     "name": "Squatcraw",
@@ -16469,7 +19708,26 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "act": 1,
+      "scene_sources": {
+        "greymoor_02": [
+          "Journal source: Squatcraw 1"
+        ],
+        "greymoor_15b": [
+          "Journal source: Squatcraw 2"
+        ],
+        "room_crowcourt": [
+          "Journal source: Squatcraw 3"
+        ]
+      }
+    }
   },
   {
     "name": "Gromling",
@@ -16626,7 +19884,35 @@
     "battles": [],
     "states": [],
     "entrances": [],
-    "scripted_death": true
+    "scripted_death": true,
+    "journal": {
+      "kills_required": 25,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "act": 1,
+      "scene_sources": {
+        "crawl_01": [
+          "Journal source: Gromling 1"
+        ],
+        "crawl_03": [
+          "Journal source: Gromling 2"
+        ],
+        "crawl_07": [
+          "Journal source: Gromling 3"
+        ],
+        "crawl_09": [
+          "Journal source: Gromling 4"
+        ],
+        "crawl_05": [
+          "Journal source: Gromling 5"
+        ]
+      }
+    }
   },
   {
     "name": "Mnemonid",
@@ -16810,7 +20096,37 @@
           "Journal Entry? 2"
         ]
       }
-    ]
+    ],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "act": 2,
+      "scene_sources": {
+        "peak_04": [
+          "Journal source: Mnemonid 1"
+        ],
+        "peak_06": [
+          "Journal source: Mnemonid 2"
+        ],
+        "peak_05c": [
+          "Journal source: Mnemonid 3"
+        ],
+        "peak_05e": [
+          "Journal source: Mnemonid 4"
+        ],
+        "peak_02": [
+          "Journal source: Mnemonid 5",
+          "Journal source: Mnemonid 6"
+        ]
+      }
+    }
   },
   {
     "name": "Mnemonord",
@@ -16858,6 +20174,18 @@
       "2": {
         "Silk Soar": "Skill"
       }
+    },
+    "journal": {
+      "kills_required": 3,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 2,
+      "scene_sources": {
+        "peak_06": [
+          "Journal source: Mnemonord 1"
+        ]
+      }
     }
   },
   {
@@ -16888,7 +20216,19 @@
     "battles": [],
     "states": [],
     "entrances": [],
-    "scripted_death": true
+    "scripted_death": true,
+    "journal": {
+      "kills_required": 12,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 2,
+      "scene_sources": {
+        "shadow_13": [
+          "Journal source: Slubberlug 1"
+        ]
+      }
+    }
   },
   {
     "name": "Dreg Catcher",
@@ -17041,7 +20381,34 @@
         "scene": "greymoor_20c",
         "path": "Battle Scene/greymoor_flip_bridge (1)/controls/lever_top"
       }
-    ]
+    ],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0,
+        4,
+        5
+      ],
+      "act": 1,
+      "scene_sources": {
+        "wisp_03": [
+          "Journal source: Dreg Catcher 1"
+        ],
+        "greymoor_04": [
+          "Journal source: Dreg Catcher 2",
+          "Journal source: Dreg Catcher 3"
+        ],
+        "greymoor_20c": [
+          "Journal source: Dreg Catcher 4"
+        ],
+        "greymoor_03": [
+          "Journal source: Dreg Catcher 5"
+        ],
+        "greymoor_07": [
+          "Journal source: Dreg Catcher 6"
+        ]
+      }
+    }
   },
   {
     "name": "Gloomsac",
@@ -17155,7 +20522,27 @@
         "path": "Gloomfly Cocoon L"
       }
     ],
-    "scripted_death": true
+    "scripted_death": true,
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1,
+        2
+      ],
+      "act": 3,
+      "scene_sources": {
+        "abyss_02": [
+          "Journal source: Gloomsac 1"
+        ],
+        "abyss_13": [
+          "Journal source: Gloomsac 2"
+        ],
+        "abyss_02b": [
+          "Journal source: Gloomsac 3"
+        ]
+      }
+    }
   },
   {
     "name": "Driftlin",
@@ -17341,7 +20728,39 @@
     "battles": [],
     "states": [],
     "entrances": [],
-    "scripted_death": true
+    "scripted_death": true,
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "act": 2,
+      "scene_sources": {
+        "peak_05": [
+          "Journal source: Driftlin 1"
+        ],
+        "peak_01": [
+          "Journal source: Driftlin 2"
+        ],
+        "peak_05d": [
+          "Journal source: Driftlin 3"
+        ],
+        "peak_04c": [
+          "Journal source: Driftlin 4"
+        ],
+        "peak_07": [
+          "Journal source: Driftlin 5"
+        ],
+        "peak_08": [
+          "Journal source: Driftlin 6"
+        ]
+      }
+    }
   },
   {
     "name": "Choir Pouncer",
@@ -17616,7 +21035,60 @@
         ]
       }
     ],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 30,
+      "repeatable_routes": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "act": 2,
+      "scene_sources": {
+        "song_03": [
+          "Journal source: Choir Pouncer 1"
+        ],
+        "song_04": [
+          "Journal source: Choir Pouncer 2"
+        ],
+        "song_12": [
+          "Journal source: Choir Pouncer 3"
+        ],
+        "song_11": [
+          "Journal source: Choir Pouncer 4"
+        ],
+        "song_17": [
+          "Journal source: Choir Pouncer 5"
+        ],
+        "song_09": [
+          "Journal source: Choir Pouncer 6"
+        ],
+        "song_05": [
+          "Journal source: Choir Pouncer 7"
+        ],
+        "song_02": [
+          "Journal source: Choir Pouncer 8",
+          "Journal source: Choir Pouncer 9"
+        ],
+        "song_01": [
+          "Journal source: Choir Pouncer 10"
+        ],
+        "song_20": [
+          "Journal source: Choir Pouncer 11"
+        ],
+        "song_27": [
+          "Journal source: Choir Pouncer 12"
+        ]
+      }
+    }
   },
   {
     "name": "Choir Hornhead",
@@ -17830,7 +21302,43 @@
         ]
       }
     ],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "act": 2,
+      "scene_sources": {
+        "song_11": [
+          "Journal source: Choir Hornhead 1"
+        ],
+        "song_09": [
+          "Journal source: Choir Hornhead 2"
+        ],
+        "song_05": [
+          "Journal source: Choir Hornhead 3",
+          "Journal source: Choir Hornhead 4"
+        ],
+        "song_02": [
+          "Journal source: Choir Hornhead 5",
+          "Journal source: Choir Hornhead 6"
+        ],
+        "song_01": [
+          "Journal source: Choir Hornhead 7"
+        ],
+        "song_27": [
+          "Journal source: Choir Hornhead 8"
+        ]
+      }
+    }
   },
   {
     "name": "Underscrub",
@@ -17877,7 +21385,19 @@
         ]
       }
     ],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 2,
+      "scene_sources": {
+        "under_04": [
+          "Journal source: Underscrub 1"
+        ]
+      }
+    }
   },
   {
     "name": "Pilgrim Bellbearer",
@@ -17956,7 +21476,27 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        1,
+        2
+      ],
+      "act": 1,
+      "scene_sources": {
+        "coral_02": [
+          "Journal source: Pilgrim Bellbearer 1"
+        ],
+        "bonegrave": [
+          "Journal source: Pilgrim Bellbearer 2"
+        ],
+        "greymoor_13": [
+          "Journal source: Pilgrim Bellbearer 3"
+        ]
+      }
+    }
   },
   {
     "name": "Winged Pilgrim Bellbearer",
@@ -18064,7 +21604,33 @@
     "entrances": [],
     "black_thread_only_rooms": [
       "greymoor/greymoor-lower-halfway-home-path"
-    ]
+    ],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "act": 1,
+      "scene_sources": {
+        "crawl_02": [
+          "Journal source: Winged Pilgrim Bellbearer 1"
+        ],
+        "shellwood_04c": [
+          "Journal source: Winged Pilgrim Bellbearer 2",
+          "Journal source: Winged Pilgrim Bellbearer 3"
+        ],
+        "greymoor_13": [
+          "Journal source: Winged Pilgrim Bellbearer 4"
+        ],
+        "coral_12": [
+          "Journal source: Winged Pilgrim Bellbearer 5"
+        ]
+      }
+    }
   },
   {
     "name": "Overgrown Pilgrim",
@@ -18185,7 +21751,33 @@
     "entrances": [],
     "black_thread_only_rooms": [
       "bone-bottom/mosshome-upper"
-    ]
+    ],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "act": 1,
+      "scene_sources": {
+        "crawl_06": [
+          "Journal source: Overgrown Pilgrim 1"
+        ],
+        "bonegrave": [
+          "Journal source: Overgrown Pilgrim 2"
+        ],
+        "mosstown_02": [
+          "Journal source: Overgrown Pilgrim 3"
+        ],
+        "mosstown_01": [
+          "Journal source: Overgrown Pilgrim 4",
+          "Journal source: Overgrown Pilgrim 5"
+        ]
+      }
+    }
   },
   {
     "name": "Undersweep",
@@ -18230,7 +21822,19 @@
         ]
       }
     ],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 2,
+      "scene_sources": {
+        "under_04": [
+          "Journal source: Undersweep 1"
+        ]
+      }
+    }
   },
   {
     "name": "Rhinogrund",
@@ -18261,7 +21865,31 @@
     ],
     "black_thread_only_rooms": [
       "far-fields/far-fields-entrance-west"
-    ]
+    ],
+    "journal": {
+      "kills_required": 2,
+      "repeatable_routes": [],
+      "act": 1,
+      "finite_count": 2,
+      "extra_sources": [
+        {
+          "node": "far-fields/far-fields-pilgrims-rest-church#main-floor",
+          "dnf": [
+            [
+              "event:mapper/1dc4fd10-7059-4b80-afcf-29987a5167a1"
+            ]
+          ]
+        }
+      ],
+      "scene_sources": {
+        "arborium_02": [
+          "Journal source: Rhinogrund 1"
+        ],
+        "bone_east_10_church": [
+          "Journal source: Rhinogrund extra 1"
+        ]
+      }
+    }
   },
   {
     "name": "Roachkeeper",
@@ -18355,7 +21983,23 @@
     "entrances": [],
     "locations": [
       "Simple Key: Roachkeeper"
-    ]
+    ],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "act": 1,
+      "scene_sources": {
+        "dust_05": [
+          "Journal source: Roachkeeper 1"
+        ],
+        "dust_06": [
+          "Journal source: Roachkeeper 2"
+        ]
+      }
+    }
   },
   {
     "name": "Craggler",
@@ -18378,7 +22022,19 @@
     "entrances": [],
     "locations": [
       "Beast Shard: Craggler"
-    ]
+    ],
+    "journal": {
+      "kills_required": 1,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 1,
+      "scene_sources": {
+        "crawl_04": [
+          "Journal source: Craggler 1"
+        ]
+      }
+    }
   },
   {
     "name": "Snitchfly",
@@ -18521,7 +22177,39 @@
         "scene": "coral_42",
         "path": "Rosary Thief Crowd"
       }
-    ]
+    ],
+    "journal": {
+      "kills_required": 4,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "act": 2,
+      "scene_sources": {
+        "slab_07": [
+          "Journal source: Snitchfly 1"
+        ],
+        "bonetown": [
+          "Journal source: Snitchfly 2"
+        ],
+        "bone_east_10": [
+          "Journal source: Snitchfly 3"
+        ],
+        "song_24": [
+          "Journal source: Snitchfly 4"
+        ],
+        "hang_06_bank": [
+          "Journal source: Snitchfly 5"
+        ],
+        "shadow_28": [
+          "Journal source: Snitchfly 6"
+        ]
+      }
+    }
   },
   {
     "name": "Vaultkeeper",
@@ -18565,7 +22253,19 @@
         ]
       }
     ],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 2,
+      "scene_sources": {
+        "library_06": [
+          "Journal source: Vaultkeeper 1"
+        ]
+      }
+    }
   },
   {
     "name": "Scrollreader",
@@ -18590,7 +22290,19 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 2,
+      "scene_sources": {
+        "library_06": [
+          "Journal source: Scrollreader 1"
+        ]
+      }
+    }
   },
   {
     "name": "Wood Wasp",
@@ -18675,7 +22387,26 @@
     "battles": [],
     "states": [],
     "entrances": [],
-    "scripted_death": true
+    "scripted_death": true,
+    "journal": {
+      "kills_required": 12,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "act": 1,
+      "scene_sources": {
+        "shellwood_02": [
+          "Journal source: Wood Wasp 1"
+        ],
+        "shellwood_01": [
+          "Journal source: Wood Wasp 2"
+        ],
+        "shellwood_26": [
+          "Journal source: Wood Wasp 3"
+        ]
+      }
+    }
   },
   {
     "name": "Minister",
@@ -18828,7 +22559,35 @@
     ],
     "events": [
       "Room Event: event:mapper/reviewed:high-halls-forum-gauntlet"
-    ]
+    ],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "act": 2,
+      "scene_sources": {
+        "hang_03": [
+          "Journal source: Minister 1"
+        ],
+        "hang_03_top": [
+          "Journal source: Minister 2"
+        ],
+        "hang_13": [
+          "Journal source: Minister 3"
+        ],
+        "hang_08": [
+          "Journal source: Minister 4"
+        ],
+        "hang_04": [
+          "Journal source: Minister 5",
+          "Journal source: Minister 6"
+        ]
+      }
+    }
   },
   {
     "name": "Cogwork Clapper",
@@ -18856,7 +22615,19 @@
     "entrances": [],
     "locations": [
       "Cogwork Core - Pristine Core"
-    ]
+    ],
+    "journal": {
+      "kills_required": 1,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 2,
+      "scene_sources": {
+        "cog_07": [
+          "Journal source: Cogwork Clapper 1"
+        ]
+      }
+    }
   },
   {
     "name": "Cogwork Crawler",
@@ -18879,7 +22650,19 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 2,
+      "scene_sources": {
+        "cog_08": [
+          "Journal source: Cogwork Crawler 1"
+        ]
+      }
+    }
   },
   {
     "name": "Mortician",
@@ -18946,7 +22729,23 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "act": 2,
+      "scene_sources": {
+        "ward_03": [
+          "Journal source: Mortician 1"
+        ],
+        "ward_09": [
+          "Journal source: Mortician 2"
+        ]
+      }
+    }
   },
   {
     "name": "Envoy",
@@ -19218,7 +23017,52 @@
     "events": [
       "Room Event: event:mapper/reviewed:high-halls-forum-gauntlet",
       "Room Event: event:mapper/reviewed:wandering-merchant-completed"
-    ]
+    ],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "act": 2,
+      "scene_sources": {
+        "song_03": [
+          "Journal source: Envoy 1"
+        ],
+        "song_17": [
+          "Journal source: Envoy 2"
+        ],
+        "song_05": [
+          "Journal source: Envoy 3"
+        ],
+        "song_07": [
+          "Journal source: Envoy 4"
+        ],
+        "song_02": [
+          "Journal source: Envoy 5",
+          "Journal source: Envoy 6"
+        ],
+        "song_01": [
+          "Journal source: Envoy 7"
+        ],
+        "song_20": [
+          "Journal source: Envoy 8"
+        ],
+        "song_27": [
+          "Journal source: Envoy 9"
+        ],
+        "hang_04": [
+          "Journal source: Envoy 10"
+        ]
+      }
+    }
   },
   {
     "name": "Choristor",
@@ -19526,7 +23370,62 @@
     "events": [
       "Room Event: event:mapper/reviewed:high-halls-forum-gauntlet",
       "Room Event: event:mapper/reviewed:wandering-merchant-completed"
-    ]
+    ],
+    "journal": {
+      "kills_required": 25,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "act": 2,
+      "scene_sources": {
+        "slab_01": [
+          "Journal source: Choristor 1"
+        ],
+        "song_04": [
+          "Journal source: Choristor 2",
+          "Journal source: Choristor 3"
+        ],
+        "song_13": [
+          "Journal source: Choristor 4"
+        ],
+        "song_17": [
+          "Journal source: Choristor 5"
+        ],
+        "song_05": [
+          "Journal source: Choristor 6"
+        ],
+        "song_07": [
+          "Journal source: Choristor 7"
+        ],
+        "song_03": [
+          "Journal source: Choristor 8"
+        ],
+        "song_01": [
+          "Journal source: Choristor 9"
+        ],
+        "song_20": [
+          "Journal source: Choristor 10",
+          "Journal source: Choristor 11"
+        ],
+        "song_24": [
+          "Journal source: Choristor 12"
+        ],
+        "hang_04": [
+          "Journal source: Choristor 13"
+        ]
+      }
+    }
   },
   {
     "name": "Maestro",
@@ -19580,7 +23479,22 @@
     "entrances": [],
     "events": [
       "Room Event: event:mapper/reviewed:high-halls-forum-gauntlet"
-    ]
+    ],
+    "journal": {
+      "kills_required": 6,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 2,
+      "scene_sources": {
+        "hang_13": [
+          "Journal source: Maestro 1"
+        ],
+        "hang_04": [
+          "Journal source: Maestro 2"
+        ]
+      }
+    }
   },
   {
     "name": "Reed",
@@ -19722,6 +23636,9 @@
               [
                 "state:act-3"
               ]
+            ],
+            "souls": [
+              "Void Mass"
             ]
           }
         ]
@@ -19806,6 +23723,9 @@
               [
                 "state:act-3"
               ]
+            ],
+            "souls": [
+              "Void Mass"
             ]
           }
         ]
@@ -19888,6 +23808,9 @@
               [
                 "state:act-3"
               ]
+            ],
+            "souls": [
+              "Void Mass"
             ]
           }
         ]
@@ -19955,7 +23878,67 @@
     ],
     "events": [
       "Room Event: event:mapper/reviewed:high-halls-forum-gauntlet"
-    ]
+    ],
+    "journal": {
+      "kills_required": 30,
+      "repeatable_routes": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13
+      ],
+      "act": 2,
+      "scene_sources": {
+        "slab_01": [
+          "Journal source: Reed 1"
+        ],
+        "song_04": [
+          "Journal source: Reed 2"
+        ],
+        "song_08": [
+          "Journal source: Reed 3"
+        ],
+        "song_15": [
+          "Journal source: Reed 4",
+          "Journal source: Reed 5"
+        ],
+        "song_17": [
+          "Journal source: Reed 6",
+          "Journal source: Reed 7"
+        ],
+        "song_05": [
+          "Journal source: Reed 8",
+          "Journal source: Reed 9"
+        ],
+        "song_03": [
+          "Journal source: Reed 10"
+        ],
+        "song_01": [
+          "Journal source: Reed 11"
+        ],
+        "song_20b": [
+          "Journal source: Reed 12"
+        ],
+        "song_20": [
+          "Journal source: Reed 13",
+          "Journal source: Reed 14"
+        ],
+        "song_27": [
+          "Journal source: Reed 15"
+        ],
+        "hang_04": [
+          "Journal source: Reed 16"
+        ]
+      }
+    }
   },
   {
     "name": "Grand Reed",
@@ -20010,7 +23993,23 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 12,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "act": 2,
+      "scene_sources": {
+        "hang_07": [
+          "Journal source: Grand Reed 1"
+        ],
+        "song_25": [
+          "Journal source: Grand Reed 2"
+        ]
+      }
+    }
   },
   {
     "name": "Imoba",
@@ -20042,7 +24041,19 @@
     "battles": [],
     "states": [],
     "entrances": [],
-    "scripted_death": true
+    "scripted_death": true,
+    "journal": {
+      "kills_required": 4,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 3,
+      "scene_sources": {
+        "cradle_destroyed_challenge_01": [
+          "Journal source: Imoba 1"
+        ]
+      }
+    }
   },
   {
     "name": "Hoker",
@@ -20140,7 +24151,25 @@
     "battles": [],
     "states": [],
     "entrances": [],
-    "scripted_death": true
+    "scripted_death": true,
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1,
+        2
+      ],
+      "act": 1,
+      "scene_sources": {
+        "bone_east_14": [
+          "Journal source: Hoker 1"
+        ],
+        "bone_east_14b": [
+          "Journal source: Hoker 2",
+          "Journal source: Hoker 3"
+        ]
+      }
+    }
   },
   {
     "scripted_death": true,
@@ -20198,7 +24227,23 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "act": 1,
+      "scene_sources": {
+        "shellwood_26": [
+          "Journal source: Splinterbark 1"
+        ],
+        "shellwood_18": [
+          "Journal source: Splinterbark 2"
+        ]
+      }
+    }
   },
   {
     "name": "Skrill",
@@ -20236,7 +24281,19 @@
     "battles": [],
     "states": [],
     "entrances": [],
-    "scripted_death": true
+    "scripted_death": true,
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 3,
+      "scene_sources": {
+        "abandoned_town": [
+          "Journal source: Skrill 1"
+        ]
+      }
+    }
   },
   {
     "name": "Barnak",
@@ -20448,7 +24505,7 @@
               ],
               [
                 "mapper:cling-grip-direction:right",
-                "mapper:heal-stall:easy",
+                "mapper:air-bind-stall:easy:1",
                 "mapper:beast-crest-pogo:easy"
               ],
               [
@@ -20466,6 +24523,10 @@
               [
                 "mapper:cling-grip-direction:right",
                 "mapper:tool-stall:Voltvessels:hard:1"
+              ],
+              [
+                "mapper:cling-grip-direction:right",
+                "mapper:tool-stall:Delver's Drill:medium:1"
               ]
             ]
           },
@@ -20496,7 +24557,43 @@
     ],
     "connections": [
       "putrified-ducts/putrified-ducts-path-to-vog#main>top@va"
-    ]
+    ],
+    "journal": {
+      "kills_required": 8,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "act": 2,
+      "scene_sources": {
+        "aqueduct_01": [
+          "Journal source: Barnak 1"
+        ],
+        "aqueduct_04": [
+          "Journal source: Barnak 2"
+        ],
+        "aqueduct_03": [
+          "Journal source: Barnak 3"
+        ],
+        "aqueduct_07": [
+          "Journal source: Barnak 4"
+        ],
+        "aqueduct_06": [
+          "Journal source: Barnak 5"
+        ],
+        "aqueduct_08": [
+          "Journal source: Barnak 6"
+        ],
+        "aqueduct_02": [
+          "Journal source: Barnak 7"
+        ]
+      }
+    }
   },
   {
     "journal_states": [
@@ -20724,7 +24821,47 @@
     ],
     "states": [],
     "entrances": [],
-    "scripted_death": true
+    "scripted_death": true,
+    "journal": {
+      "kills_required": 30,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "act": 2,
+      "scene_sources": {
+        "shadow_05": [
+          "Journal source: Swamp Squit 1"
+        ],
+        "shadow_09": [
+          "Journal source: Swamp Squit 2"
+        ],
+        "shadow_18": [
+          "Journal source: Swamp Squit 3"
+        ],
+        "shadow_04": [
+          "Journal source: Swamp Squit 4"
+        ],
+        "shadow_11": [
+          "Journal source: Swamp Squit 5"
+        ],
+        "shadow_12": [
+          "Journal source: Swamp Squit 6"
+        ],
+        "shadow_04b": [
+          "Journal source: Swamp Squit 7"
+        ],
+        "shadow_20": [
+          "Journal source: Swamp Squit 8"
+        ]
+      }
+    }
   },
   {
     "name": "Cogwork Underfly",
@@ -20759,7 +24896,19 @@
     "battles": [],
     "states": [],
     "entrances": [],
-    "scripted_death": true
+    "scripted_death": true,
+    "journal": {
+      "kills_required": 25,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 2,
+      "scene_sources": {
+        "under_13": [
+          "Journal source: Cogwork Underfly 1"
+        ]
+      }
+    }
   },
   {
     "name": "Servitor Ignim",
@@ -20943,7 +25092,43 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 8,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "act": 2,
+      "scene_sources": {
+        "shadow_weavehome": [
+          "Journal source: Servitor Ignim 1"
+        ],
+        "weave_04": [
+          "Journal source: Servitor Ignim 2"
+        ],
+        "weave_02": [
+          "Journal source: Servitor Ignim 3"
+        ],
+        "weave_03": [
+          "Journal source: Servitor Ignim 4"
+        ],
+        "weave_13": [
+          "Journal source: Servitor Ignim 5"
+        ],
+        "weave_08": [
+          "Journal source: Servitor Ignim 6"
+        ],
+        "bone_east_weavehome": [
+          "Journal source: Servitor Ignim 7"
+        ]
+      }
+    }
   },
   {
     "name": "Servitor Boran",
@@ -20995,7 +25180,23 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 5,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "act": 2,
+      "scene_sources": {
+        "peak_02": [
+          "Journal source: Servitor Boran 1"
+        ],
+        "peak_04d": [
+          "Journal source: Servitor Boran 2"
+        ]
+      }
+    }
   },
   {
     "name": "Conchfly",
@@ -21121,6 +25322,25 @@
       "1": {
         "Clawline": "Skill"
       }
+    },
+    "journal": {
+      "kills_required": 8,
+      "repeatable_routes": [
+        0,
+        2
+      ],
+      "act": 1,
+      "scene_sources": {
+        "coral_38": [
+          "Journal source: Conchfly 1"
+        ],
+        "coral_27": [
+          "Journal source: Conchfly 2"
+        ],
+        "memory_coral_tower": [
+          "Journal source: Conchfly 3"
+        ]
+      }
     }
   },
   {
@@ -21142,7 +25362,19 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 2,
+      "scene_sources": {
+        "library_04": [
+          "Journal source: Lampbearer 1"
+        ]
+      }
+    }
   },
   {
     "name": "Elder Pilgrim",
@@ -21292,7 +25524,32 @@
       "blasted-steps/lumble-the-lucky",
       "greymoor/greymoor-entry-to-bellhart",
       "shellwood/shellwood-right-side-big-room"
-    ]
+    ],
+    "journal": {
+      "kills_required": 5,
+      "repeatable_routes": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "act": 1,
+      "scene_sources": {
+        "bone_18": [
+          "Journal source: Elder Pilgrim 1"
+        ],
+        "bonegrave": [
+          "Journal source: Elder Pilgrim 2",
+          "Journal source: Elder Pilgrim 3"
+        ],
+        "shellwood_01": [
+          "Journal source: Elder Pilgrim 4"
+        ],
+        "coral_33": [
+          "Journal source: Elder Pilgrim 5"
+        ]
+      }
+    }
   },
   {
     "name": "Covetous Pilgrim",
@@ -21346,7 +25603,21 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 2,
+      "repeatable_routes": [],
+      "act": 2,
+      "finite_count": 2,
+      "scene_sources": {
+        "shadow_23": [
+          "Journal source: Covetous Pilgrim 1"
+        ],
+        "bonegrave": [
+          "Journal source: Covetous Pilgrim 2"
+        ]
+      }
+    }
   },
   {
     "name": "Choir Clapper",
@@ -21387,6 +25658,16 @@
             ]
           }
         ]
+      },
+      {
+        "act": 2,
+        "nodes": [
+          "high-halls/high-halls-arena#gauntlet-arena"
+        ],
+        "events": [
+          "Room Event: event:mapper/reviewed:high-halls-forum-gauntlet"
+        ],
+        "native_encounter": "forum"
       }
     ],
     "rooms": [
@@ -21409,7 +25690,32 @@
     ],
     "events": [
       "Room Event: event:mapper/reviewed:high-halls-forum-gauntlet"
-    ]
+    ],
+    "journal": {
+      "kills_required": 3,
+      "repeatable_routes": [],
+      "act": 2,
+      "extra_sources": [
+        {
+          "node": "high-halls/high-halls-arena#gauntlet-arena",
+          "dnf": [
+            [
+              "event:mapper/reviewed:high-halls-forum-gauntlet"
+            ]
+          ]
+        }
+      ],
+      "completion_events": [
+        "Room Event: event:mapper/reviewed:high-halls-forum-gauntlet"
+      ],
+      "scene_sources": {
+        "hang_04": [
+          "Journal source: Choir Clapper 1",
+          "Journal source: Choir Clapper 2",
+          "Journal source: Choir Clapper extra 1"
+        ]
+      }
+    }
   },
   {
     "name": "Surgeon",
@@ -21456,7 +25762,19 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 3,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 3,
+      "scene_sources": {
+        "ward_09": [
+          "Journal source: Surgeon 1"
+        ]
+      }
+    }
   },
   {
     "name": "Vaultborn",
@@ -21491,7 +25809,19 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 2,
+      "scene_sources": {
+        "library_06": [
+          "Journal source: Vaultborn 1"
+        ]
+      }
+    }
   },
   {
     "name": "Stilkin",
@@ -21736,7 +26066,39 @@
         "scene": "shadow_21",
         "path": "Scene Control/Muckmen Control/Muckmen Scene/Swamp Muckman"
       }
-    ]
+    ],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "act": 2,
+      "scene_sources": {
+        "shadow_03": [
+          "Journal source: Stilkin 1"
+        ],
+        "shadow_18": [
+          "Journal source: Stilkin 2"
+        ],
+        "shadow_21": [
+          "Journal source: Stilkin 3"
+        ],
+        "shadow_10": [
+          "Journal source: Stilkin 4"
+        ],
+        "shadow_12": [
+          "Journal source: Stilkin 5"
+        ],
+        "shadow_04b": [
+          "Journal source: Stilkin 6"
+        ]
+      }
+    }
   },
   {
     "name": "Stilkin Trapper",
@@ -21782,7 +26144,19 @@
     ],
     "states": [],
     "entrances": [],
-    "scripted_death": true
+    "scripted_death": true,
+    "journal": {
+      "kills_required": 12,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 2,
+      "scene_sources": {
+        "shadow_18": [
+          "Journal source: Stilkin Trapper 1"
+        ]
+      }
+    }
   },
   {
     "name": "Last Claw",
@@ -21824,7 +26198,22 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 6,
+      "repeatable_routes": [
+        0
+      ],
+      "completion_records": [
+        "Hunter Queen"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "memory_ant_queen": [
+          "Journal source: Last Claw 1"
+        ]
+      }
+    }
   },
   {
     "name": "Tarmite",
@@ -21898,7 +26287,23 @@
     ],
     "events": [
       "Combat: Savage Beastfly (Far Fields)"
-    ]
+    ],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "act": 1,
+      "scene_sources": {
+        "bone_east_lavachallenge": [
+          "Journal source: Tarmite 1"
+        ],
+        "bone_east_14b": [
+          "Journal source: Tarmite 2"
+        ]
+      }
+    }
   },
   {
     "name": "Squatcraw Juror",
@@ -21954,7 +26359,22 @@
       }
     ],
     "entrances": [],
-    "scripted_death": true
+    "scripted_death": true,
+    "journal": {
+      "kills_required": 8,
+      "repeatable_routes": [
+        0
+      ],
+      "completion_records": [
+        "Crawfather"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "room_crowcourt_02": [
+          "Journal source: Squatcraw Juror 1"
+        ]
+      }
+    }
   },
   {
     "name": "Tallcraw Juror",
@@ -22010,7 +26430,22 @@
       }
     ],
     "entrances": [],
-    "scripted_death": true
+    "scripted_death": true,
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0
+      ],
+      "completion_records": [
+        "Crawfather"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "room_crowcourt_02": [
+          "Journal source: Tallcraw Juror 1"
+        ]
+      }
+    }
   },
   {
     "name": "Craw Juror",
@@ -22197,7 +26632,30 @@
       }
     ],
     "entrances": [],
-    "scripted_death": true
+    "scripted_death": true,
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1,
+        2
+      ],
+      "completion_records": [
+        "Crawfather"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "room_crowcourt_02": [
+          "Journal source: Craw Juror 1"
+        ],
+        "greymoor_15b": [
+          "Journal source: Craw Juror 2"
+        ],
+        "greymoor_15": [
+          "Journal source: Craw Juror 3"
+        ]
+      }
+    }
   },
   {
     "name": "Burning Bug",
@@ -22271,7 +26729,26 @@
         "scene": "wisp_07",
         "path": "Wisp Farmers (1)/Farmer Wisp Immolater Variant (1)"
       }
-    ]
+    ],
+    "journal": {
+      "kills_required": 8,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "completion_records": [
+        "Wisp Pyre Effigy"
+      ],
+      "act": 2,
+      "scene_sources": {
+        "wisp_02": [
+          "Journal source: Burning Bug 1"
+        ],
+        "wisp_07": [
+          "Journal source: Burning Bug 2"
+        ]
+      }
+    }
   },
   {
     "name": "Roachserver",
@@ -22322,7 +26799,22 @@
         ]
       }
     ],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0
+      ],
+      "completion_records": [
+        "Roachkeeper Chef"
+      ],
+      "act": 2,
+      "scene_sources": {
+        "dust_chef": [
+          "Journal source: Roachserver 1"
+        ]
+      }
+    }
   },
   {
     "name": "Flintbeetle",
@@ -22349,7 +26841,42 @@
       "Room Event: event:mapper/4a8b0a37-4e8e-493e-83b1-eaafe55c174f",
       "Room Event: event:mapper/fcacceb1-8b08-435b-a080-59894c1189d8",
       "Room Event: event:mapper/reviewed:flintbeetle-two-collected"
-    ]
+    ],
+    "journal": {
+      "kills_required": 3,
+      "repeatable_routes": [],
+      "act": 1,
+      "finite_count": 3,
+      "extra_sources": [
+        {
+          "node": "the-marrow/the-marrow-skull-wall#upper-echelon",
+          "dnf": [
+            [
+              "event:mapper/reviewed:flintbeetle-two-collected"
+            ]
+          ]
+        },
+        {
+          "node": "the-marrow/the-marrow-lower-pogo#lower-mid-right-area",
+          "dnf": [
+            [
+              "event:mapper/4a8b0a37-4e8e-493e-83b1-eaafe55c174f"
+            ]
+          ]
+        }
+      ],
+      "scene_sources": {
+        "bone_01": [
+          "Journal source: Flintbeetle 1"
+        ],
+        "bone_06": [
+          "Journal source: Flintbeetle extra 1"
+        ],
+        "bone_07": [
+          "Journal source: Flintbeetle extra 2"
+        ]
+      }
+    }
   },
   {
     "scripted_death": true,
@@ -22405,7 +26932,23 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 20,
+      "repeatable_routes": [],
+      "completion_records": [
+        "Slab Fly Broodmother"
+      ],
+      "act": 2,
+      "scene_sources": {
+        "slab_16": [
+          "Journal source: Freshfly 1"
+        ],
+        "slab_16b": [
+          "Journal source: Freshfly 2"
+        ]
+      }
+    }
   },
   {
     "name": "Cragglite",
@@ -22442,7 +26985,19 @@
     "rooms": [],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 3,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 2,
+      "scene_sources": {
+        "crawl_04": [
+          "Journal source: Cragglite 1"
+        ]
+      }
+    }
   },
   {
     "name": "Clawmaiden",
@@ -22540,7 +27095,29 @@
     "events": [
       "Room Event: event:mapper/reviewed:high-halls-forum-gauntlet",
       "Room Event: event:mapper/reviewed:choral-spa-gauntlet"
-    ]
+    ],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        2
+      ],
+      "act": 2,
+      "scene_sources": {
+        "hang_14": [
+          "Journal source: Clawmaiden 1"
+        ],
+        "song_04": [
+          "Journal source: Clawmaiden 2"
+        ],
+        "song_17": [
+          "Journal source: Clawmaiden 3"
+        ],
+        "song_25": [
+          "Journal source: Clawmaiden 4"
+        ]
+      }
+    }
   },
   {
     "name": "Shellwood Gnat",
@@ -22823,7 +27400,43 @@
         "scene": "shellwood_25",
         "path": "Shellwood Goomba Flyer"
       }
-    ]
+    ],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "act": 1,
+      "scene_sources": {
+        "shellwood_01": [
+          "Journal source: Shellwood Gnat 1"
+        ],
+        "shellwood_02": [
+          "Journal source: Shellwood Gnat 2"
+        ],
+        "shellwood_25": [
+          "Journal source: Shellwood Gnat 3"
+        ],
+        "mosstown_03": [
+          "Journal source: Shellwood Gnat 4"
+        ],
+        "shellwood_15": [
+          "Journal source: Shellwood Gnat 5"
+        ],
+        "shellwood_04b": [
+          "Journal source: Shellwood Gnat 6"
+        ],
+        "shellwood_26": [
+          "Journal source: Shellwood Gnat 7"
+        ]
+      }
+    }
   },
   {
     "name": "Nuphar",
@@ -23292,7 +27905,42 @@
         ]
       }
     ],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 6,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "completion_records": [
+        "Clover Dancer"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "clover_10": [
+          "Journal source: Nuphar 1"
+        ],
+        "clover_02c": [
+          "Journal source: Nuphar 2"
+        ],
+        "clover_04b": [
+          "Journal source: Nuphar 3"
+        ],
+        "clover_16": [
+          "Journal source: Nuphar 4"
+        ],
+        "clover_21": [
+          "Journal source: Nuphar 5"
+        ],
+        "clover_06": [
+          "Journal source: Nuphar 6"
+        ]
+      }
+    }
   },
   {
     "name": "Leaf Roller",
@@ -23420,7 +28068,34 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "completion_records": [
+        "Clover Dancer"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "clover_02c": [
+          "Journal source: Leaf Roller 1"
+        ],
+        "clover_16": [
+          "Journal source: Leaf Roller 2"
+        ],
+        "clover_05c": [
+          "Journal source: Leaf Roller 3"
+        ],
+        "clover_03": [
+          "Journal source: Leaf Roller 4"
+        ]
+      }
+    }
   },
   {
     "name": "Pendra",
@@ -23578,7 +28253,46 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "completion_records": [
+        "Clover Dancer"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "clover_18": [
+          "Journal source: Pendra 1"
+        ],
+        "clover_04b": [
+          "Journal source: Pendra 2"
+        ],
+        "clover_16": [
+          "Journal source: Pendra 3"
+        ],
+        "clover_01b": [
+          "Journal source: Pendra 4"
+        ],
+        "clover_05c": [
+          "Journal source: Pendra 5"
+        ],
+        "clover_03": [
+          "Journal source: Pendra 6"
+        ],
+        "clover_06": [
+          "Journal source: Pendra 7"
+        ]
+      }
+    }
   },
   {
     "name": "Leaf Glider",
@@ -23731,7 +28445,34 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 12,
+      "repeatable_routes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "completion_records": [
+        "Clover Dancer"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "clover_18": [
+          "Journal source: Leaf Glider 1"
+        ],
+        "clover_02c": [
+          "Journal source: Leaf Glider 2"
+        ],
+        "clover_16": [
+          "Journal source: Leaf Glider 3"
+        ],
+        "clover_06": [
+          "Journal source: Leaf Glider 4"
+        ]
+      }
+    }
   },
   {
     "name": "Verdanir",
@@ -23824,7 +28565,30 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        1,
+        2
+      ],
+      "completion_records": [
+        "Clover Dancer"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "clover_02c": [
+          "Journal source: Verdanir 1"
+        ],
+        "clover_04b": [
+          "Journal source: Verdanir 2"
+        ],
+        "clover_21": [
+          "Journal source: Verdanir 3"
+        ]
+      }
+    }
   },
   {
     "name": "Escalion",
@@ -23900,7 +28664,30 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        1,
+        2
+      ],
+      "completion_records": [
+        "Clover Dancer"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "clover_02c": [
+          "Journal source: Escalion 1"
+        ],
+        "clover_04b": [
+          "Journal source: Escalion 2"
+        ],
+        "clover_21": [
+          "Journal source: Escalion 3"
+        ]
+      }
+    }
   },
   {
     "name": "Kindanir",
@@ -23956,7 +28743,25 @@
       }
     ],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        1
+      ],
+      "completion_records": [
+        "Clover Dancer"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "clover_04b": [
+          "Journal source: Kindanir 1"
+        ],
+        "clover_11": [
+          "Journal source: Kindanir 2"
+        ]
+      }
+    }
   },
   {
     "name": "Cloverstag",
@@ -24017,7 +28822,26 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0,
+        1
+      ],
+      "completion_records": [
+        "Clover Dancer"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "clover_16": [
+          "Journal source: Cloverstag 1"
+        ],
+        "clover_06": [
+          "Journal source: Cloverstag 2"
+        ]
+      }
+    }
   },
   {
     "name": "Pendragor",
@@ -24061,7 +28885,22 @@
     ],
     "battles": [],
     "states": [],
-    "entrances": []
+    "entrances": [],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        0
+      ],
+      "completion_records": [
+        "Clover Dancer"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "clover_18": [
+          "Journal source: Pendragor 1"
+        ]
+      }
+    }
   },
   {
     "name": "Crustcrawler",
@@ -24085,7 +28924,20 @@
     "battles": [],
     "states": [],
     "entrances": [],
-    "memory_scene": "Memory_Coral_Tower"
+    "memory_scene": "Memory_Coral_Tower",
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [],
+      "completion_records": [
+        "Coral King"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "coral_tower_01": [
+          "Journal source: Crustcrawler 1"
+        ]
+      }
+    }
   },
   {
     "name": "Spinebeak Kai",
@@ -24133,7 +28985,20 @@
     "memory_scene": "Memory_Coral_Tower",
     "events": [
       "Room Event: event:mapper/reviewed:khann-memory-heart"
-    ]
+    ],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [],
+      "completion_records": [
+        "Coral King"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "coral_tower_01": [
+          "Journal source: Spinebeak Kai 1"
+        ]
+      }
+    }
   },
   {
     "scripted_death": true,
@@ -24183,7 +29048,20 @@
     "memory_scene": "Memory_Coral_Tower",
     "events": [
       "Room Event: event:mapper/reviewed:khann-memory-heart"
-    ]
+    ],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [],
+      "completion_records": [
+        "Coral King"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "coral_tower_01": [
+          "Journal source: Kai 1"
+        ]
+      }
+    }
   },
   {
     "name": "Steelspine Kai",
@@ -24233,7 +29111,20 @@
     "memory_scene": "Memory_Coral_Tower",
     "events": [
       "Room Event: event:mapper/reviewed:khann-memory-heart"
-    ]
+    ],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [],
+      "completion_records": [
+        "Coral King"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "coral_tower_01": [
+          "Journal source: Steelspine Kai 1"
+        ]
+      }
+    }
   },
   {
     "name": "Yumama",
@@ -24283,7 +29174,20 @@
     "memory_scene": "Memory_Coral_Tower",
     "events": [
       "Room Event: event:mapper/reviewed:khann-memory-heart"
-    ]
+    ],
+    "journal": {
+      "kills_required": 3,
+      "repeatable_routes": [],
+      "completion_records": [
+        "Coral King"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "coral_tower_01": [
+          "Journal source: Yumama 1"
+        ]
+      }
+    }
   },
   {
     "name": "Karak Gor",
@@ -24376,7 +29280,25 @@
     "memory_scene": "Memory_Coral_Tower",
     "events": [
       "Room Event: event:mapper/reviewed:khann-memory-heart"
-    ]
+    ],
+    "journal": {
+      "kills_required": 8,
+      "repeatable_routes": [
+        1
+      ],
+      "completion_records": [
+        "Coral King"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "coral_tower_01": [
+          "Journal source: Karak Gor 1"
+        ],
+        "memory_coral_tower": [
+          "Journal source: Karak Gor 2"
+        ]
+      }
+    }
   },
   {
     "name": "Karaka",
@@ -24504,7 +29426,23 @@
     "memory_scene": "Memory_Coral_Tower",
     "events": [
       "Room Event: event:mapper/reviewed:khann-memory-heart"
-    ]
+    ],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [],
+      "completion_records": [
+        "Coral King"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "coral_tower_01": [
+          "Journal source: Karaka 1"
+        ],
+        "memory_coral_tower": [
+          "Journal source: Karaka 2"
+        ]
+      }
+    }
   },
   {
     "name": "Kakri",
@@ -24632,7 +29570,25 @@
     "memory_scene": "Memory_Coral_Tower",
     "events": [
       "Room Event: event:mapper/reviewed:khann-memory-heart"
-    ]
+    ],
+    "journal": {
+      "kills_required": 10,
+      "repeatable_routes": [
+        1
+      ],
+      "completion_records": [
+        "Coral King"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "coral_tower_01": [
+          "Journal source: Kakri 1"
+        ],
+        "memory_coral_tower": [
+          "Journal source: Kakri 2"
+        ]
+      }
+    }
   },
   {
     "name": "Corrcrust Karaka",
@@ -24680,7 +29636,20 @@
     "memory_scene": "Memory_Coral_Tower",
     "events": [
       "Room Event: event:mapper/reviewed:khann-memory-heart"
-    ]
+    ],
+    "journal": {
+      "kills_required": 6,
+      "repeatable_routes": [],
+      "completion_records": [
+        "Coral King"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "coral_tower_01": [
+          "Journal source: Corrcrust Karaka 1"
+        ]
+      }
+    }
   },
   {
     "name": "Alita",
@@ -24796,7 +29765,25 @@
     "memory_scene": "Memory_Coral_Tower",
     "events": [
       "Room Event: event:mapper/reviewed:khann-memory-heart"
-    ]
+    ],
+    "journal": {
+      "kills_required": 6,
+      "repeatable_routes": [
+        1
+      ],
+      "completion_records": [
+        "Coral King"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "coral_tower_01": [
+          "Journal source: Alita 1"
+        ],
+        "memory_coral_tower": [
+          "Journal source: Alita 2"
+        ]
+      }
+    }
   },
   {
     "name": "Yago",
@@ -24845,7 +29832,20 @@
     "memory_scene": "Memory_Coral_Tower",
     "events": [
       "Room Event: event:mapper/reviewed:khann-memory-heart"
-    ]
+    ],
+    "journal": {
+      "kills_required": 12,
+      "repeatable_routes": [],
+      "completion_records": [
+        "Coral King"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "coral_tower_01": [
+          "Journal source: Yago 1"
+        ]
+      }
+    }
   },
   {
     "name": "Yuma",
@@ -24872,6 +29872,1793 @@
     "memory_scene": "Memory_Coral_Tower",
     "events": [
       "Room Event: event:mapper/reviewed:khann-memory-heart"
+    ],
+    "journal": {
+      "kills_required": 16,
+      "repeatable_routes": [],
+      "completion_records": [
+        "Coral King"
+      ],
+      "act": 3,
+      "scene_sources": {
+        "coral_tower_01": [
+          "Journal source: Yuma 1"
+        ]
+      }
+    }
+  },
+  {
+    "name": "Void Mass",
+    "record": "Black Thread Core",
+    "item_id": 840260,
+    "location_id": 841260,
+    "routes": [
+      {
+        "act": 3,
+        "nodes": [
+          "bone-bottom/mosshome-upper#spire-platforms"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "bone-bottom/mosshome-upper#spire-platforms",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/mosstown_02.bundle:13214"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "the-marrow/the-marrow-lava-intro#left-platforms"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "the-marrow/the-marrow-lava-intro#left-platforms",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/bone_02.bundle:7474"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "the-marrow/the-marrow-map-shop#right-lower-path"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "the-marrow/the-marrow-map-shop#right-lower-path",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/bone_04.bundle:10820"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "the-marrow/the-marrow-lower-pogo#pogo-supreme"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "the-marrow/the-marrow-lower-pogo#pogo-supreme",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/bone_07.bundle:10136"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "the-marrow/the-marrow-lava-docks#elevated-platforms"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "the-marrow/the-marrow-lava-docks#elevated-platforms",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/bone_09.bundle:8382"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "weavenest-atla/weavenest-atla-grotto#mossberry-platform"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "weavenest-atla/weavenest-atla-grotto#mossberry-platform",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/weave_03.bundle:15165"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "deep-docks/deep-docks-spire-lower#top-right-entrance-path"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "deep-docks/deep-docks-spire-lower#top-right-entrance-path",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/bone_east_03.bundle:12597"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "deep-docks/deep-docks-upper-spire#spire"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "deep-docks/deep-docks-upper-spire#spire",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/bone_east_05.bundle:10248"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "deep-docks/deep-docks-lower-west-shaft#top"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "deep-docks/deep-docks-lower-west-shaft#top",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/dock_04.bundle:5734"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "far-fields/far-fields-entrance-west#lower-walkway"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "far-fields/far-fields-entrance-west#lower-walkway",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/bone_east_02b.bundle:11619"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "far-fields/far-fields-fort-upper-passage#check-niche"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "far-fields/far-fields-fort-upper-passage#check-niche",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/bone_east_17.bundle:8384"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "far-fields/far-fields-deep-fort-passage#thorn-thicket-plateau"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "far-fields/far-fields-deep-fort-passage#thorn-thicket-plateau",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/bone_east_26.bundle:8778"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "hunter-s-march/hunters-march-early-pathway-west#upper-left-platforms"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "hunter-s-march/hunters-march-early-pathway-west#upper-left-platforms",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/ant_04_left.bundle:8362"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "hunter-s-march/hunters-march-deep-docks-passage#gauntlet"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "hunter-s-march/hunters-march-deep-docks-passage#gauntlet",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/ant_05b.bundle:4940"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "shellwood/shellwood-big-room-left#yop-left-flying-cocoon-goomba"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "shellwood/shellwood-big-room-left#yop-left-flying-cocoon-goomba",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/shellwood_02.bundle:10406"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "shellwood/shellwood-hidden-bellhart-connection#pollip-spot"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "shellwood/shellwood-hidden-bellhart-connection#pollip-spot",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/shellwood_15.bundle:6148"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "shellwood/shellwood-left-side-long-pond-room#left-lake"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "shellwood/shellwood-left-side-long-pond-room#left-lake",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/shellwood_04b.bundle:9192"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "shellwood/shellwood-sister-splinter-bench#arena"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "shellwood/shellwood-sister-splinter-bench#arena",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/shellwood_01b.bundle:10621"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "shellwood/shellwood-top-room#upper-area"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "shellwood/shellwood-top-room#upper-area",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/shellwood_26.bundle:8039"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "greymoor/greymoor-east-bellshrine-room#stupid-platform"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "greymoor/greymoor-east-bellshrine-room#stupid-platform",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/greymoor_02.bundle:13421"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "greymoor/greymoor-rat-tunnel#top-right-section-center"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "greymoor/greymoor-rat-tunnel#top-right-section-center",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/greymoor_16.bundle:12749"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "greymoor/greymoor-upper-halfway-home-path#upper-platform-section"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "greymoor/greymoor-upper-halfway-home-path#upper-platform-section",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/greymoor_12.bundle:9423"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "greymoor/greymoor-upper-towers-path#main-section"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "greymoor/greymoor-upper-towers-path#main-section",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/greymoor_11.bundle:8086"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "greymoor/greymoor-western-room#lower-section"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "greymoor/greymoor-western-room#lower-section",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/greymoor_07.bundle:12747"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "blasted-steps/blasted-steps-shakra-map-room#middle-third-top"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "blasted-steps/blasted-steps-shakra-map-room#middle-third-top",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/coral_12.bundle:7551"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "blasted-steps/great-conchflies#arena"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "blasted-steps/great-conchflies#arena",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/coral_11.bundle:6233"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "blasted-steps/pre-last-judge-room#mid"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "blasted-steps/pre-last-judge-room#mid",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/coral_32.bundle:13455"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "grand-gate/entrance-to-nyleth#exit"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "grand-gate/entrance-to-nyleth#exit",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/under_27.bundle:11566"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "sinner-s-road/sinner-s-road-muckroach-cages#attic"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "sinner-s-road/sinner-s-road-muckroach-cages#attic",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/dust_03.bundle:11608"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "sinner-s-road/sinner-s-road-styx-room#right"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "sinner-s-road/sinner-s-road-styx-room#right",
+            "dnf": [
+              [
+                "state:act-3",
+                "state:steel-soul-off"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/dust_11.bundle:11550"
+            ]
+          },
+          {
+            "node": "sinner-s-road/sinner-s-road-styx-room#right",
+            "dnf": [
+              [
+                "state:act-3",
+                "state:steel-soul-off"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/dust_11.bundle:11549"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "underworks/underworks-shaft#this-guy"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "underworks/underworks-shaft#this-guy",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/under_02.bundle:12170"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "choral-chambers/choral-chambers-outside-spa#gauntlet"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "choral-chambers/choral-chambers-outside-spa#gauntlet",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/song_04.bundle:11508"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "choral-chambers/choral-chambers-maintenance-tunnel#base"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "choral-chambers/choral-chambers-maintenance-tunnel#base",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/song_15.bundle:5960"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "choral-chambers/corridor-to-high-halls#room"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "choral-chambers/corridor-to-high-halls#room",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/song_17.bundle:8214"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "choral-chambers/choral-chambers-eastern-shaft#section-1"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "choral-chambers/choral-chambers-eastern-shaft#section-1",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/song_05.bundle:11684"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "choral-chambers/choral-chambers-below-ventrica#middle"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "choral-chambers/choral-chambers-below-ventrica#middle",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/song_01.bundle:16596"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "choral-chambers/choral-chambers-east-to-west#left-side"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "choral-chambers/choral-chambers-east-to-west#left-side",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/song_27.bundle:9980"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "high-halls/high-halls-shaft-bottom#bottom-left"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "high-halls/high-halls-shaft-bottom#bottom-left",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/hang_03.bundle:5979"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "high-halls/high-halls-big-slide#top-platform"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "high-halls/high-halls-big-slide#top-platform",
+            "dnf": [
+              [
+                "state:act-3"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/hang_13.bundle:5808"
+            ]
+          }
+        ]
+      },
+      {
+        "act": 3,
+        "nodes": [
+          "bilewater/bilewater-sinner-s-entrance#middle-quarter"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "bilewater/bilewater-sinner-s-entrance#middle-quarter",
+            "dnf": [
+              [
+                "state:act-3",
+                "item:faydown-cloak",
+                "mapper:ledge-grab-direction:right"
+              ],
+              [
+                "state:act-3",
+                "item:faydown-cloak",
+                "mapper:scuttlebrace:none"
+              ],
+              [
+                "state:act-3",
+                "mapper:silk-soar:1"
+              ],
+              [
+                "state:act-3",
+                "mapper:cling-grip-direction:right"
+              ]
+            ],
+            "native_sources": [
+              "scenes_scenes_scenes/shadow_05.bundle:10209"
+            ]
+          }
+        ]
+      }
+    ],
+    "rooms": [
+      "bilewater/bilewater-sinner-s-entrance",
+      "blasted-steps/blasted-steps-shakra-map-room",
+      "blasted-steps/great-conchflies",
+      "blasted-steps/pre-last-judge-room",
+      "bone-bottom/mosshome-upper",
+      "choral-chambers/choral-chambers-below-ventrica",
+      "choral-chambers/choral-chambers-east-to-west",
+      "choral-chambers/choral-chambers-eastern-shaft",
+      "choral-chambers/choral-chambers-maintenance-tunnel",
+      "choral-chambers/choral-chambers-outside-spa",
+      "choral-chambers/corridor-to-high-halls",
+      "deep-docks/deep-docks-lower-west-shaft",
+      "deep-docks/deep-docks-spire-lower",
+      "deep-docks/deep-docks-upper-spire",
+      "far-fields/far-fields-deep-fort-passage",
+      "far-fields/far-fields-entrance-west",
+      "far-fields/far-fields-fort-upper-passage",
+      "grand-gate/entrance-to-nyleth",
+      "greymoor/greymoor-east-bellshrine-room",
+      "greymoor/greymoor-rat-tunnel",
+      "greymoor/greymoor-upper-halfway-home-path",
+      "greymoor/greymoor-upper-towers-path",
+      "greymoor/greymoor-western-room",
+      "high-halls/high-halls-big-slide",
+      "high-halls/high-halls-shaft-bottom",
+      "hunter-s-march/hunters-march-deep-docks-passage",
+      "hunter-s-march/hunters-march-early-pathway-west",
+      "shellwood/shellwood-big-room-left",
+      "shellwood/shellwood-hidden-bellhart-connection",
+      "shellwood/shellwood-left-side-long-pond-room",
+      "shellwood/shellwood-sister-splinter-bench",
+      "shellwood/shellwood-top-room",
+      "sinner-s-road/sinner-s-road-muckroach-cages",
+      "sinner-s-road/sinner-s-road-styx-room",
+      "the-marrow/the-marrow-lava-docks",
+      "the-marrow/the-marrow-lava-intro",
+      "the-marrow/the-marrow-lower-pogo",
+      "the-marrow/the-marrow-map-shop",
+      "underworks/underworks-shaft",
+      "weavenest-atla/weavenest-atla-grotto"
+    ],
+    "battles": [
+      {
+        "scene": "Dust_11",
+        "path": "Steel Soul States/Regular/NPC Control/Act 3 Thread Cores/Battle Scene Act3"
+      }
+    ],
+    "states": [],
+    "entrances": [],
+    "actors": [
+      {
+        "scene": "ant_04_left",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Unspinner/Black_Thread_Core"
+      },
+      {
+        "scene": "ant_05b",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Black_Thread_Core"
+      },
+      {
+        "scene": "bone_02",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Black_Thread_Core"
+      },
+      {
+        "scene": "bone_04",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Black_Thread_Core"
+      },
+      {
+        "scene": "bone_07",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Black_Thread_Core"
+      },
+      {
+        "scene": "bone_09",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Black_Thread_Core"
+      },
+      {
+        "scene": "bone_east_02b",
+        "path": "Enemy States/Black Thread World/Black_Thread_Core"
+      },
+      {
+        "scene": "bone_east_03",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Unspinner/Black_Thread_Core"
+      },
+      {
+        "scene": "bone_east_05",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Black_Thread_Core"
+      },
+      {
+        "scene": "bone_east_17",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Unspinner/Black_Thread_Core"
+      },
+      {
+        "scene": "bone_east_26",
+        "path": "Black_Thread_Core_Citadel"
+      },
+      {
+        "scene": "cog_04",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Unspinner/Black_Thread_Core"
+      },
+      {
+        "scene": "coral_11",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Black_Thread_Core"
+      },
+      {
+        "scene": "coral_12",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Unspinner/Black_Thread_Core"
+      },
+      {
+        "scene": "coral_32",
+        "path": "Black Thread States/Black Thread World/Black_Thread_Core"
+      },
+      {
+        "scene": "dock_04",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Unspinner/Black_Thread_Core"
+      },
+      {
+        "scene": "dust_03",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Unspinner/Black_Thread_Core"
+      },
+      {
+        "scene": "dust_11",
+        "path": "Steel Soul States/Regular/NPC Control/Act 3 Thread Cores/Battle Scene Act3/Wave 1/Black_Thread_Core (1)"
+      },
+      {
+        "scene": "dust_11",
+        "path": "Steel Soul States/Regular/NPC Control/Act 3 Thread Cores/Battle Scene Act3/Wave 1/Black_Thread_Core"
+      },
+      {
+        "scene": "greymoor_02",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Unspinner/Black_Thread_Core"
+      },
+      {
+        "scene": "greymoor_07",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Unspinner/Black_Thread_Core"
+      },
+      {
+        "scene": "greymoor_11",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Unspinner/Black_Thread_Core"
+      },
+      {
+        "scene": "greymoor_12",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Unspinner/Black_Thread_Core"
+      },
+      {
+        "scene": "greymoor_16",
+        "path": "Black Thread States/Black Thread World/Black_Thread_Core"
+      },
+      {
+        "scene": "hang_03",
+        "path": "Black Thread States/Black Thread World/Black_Thread_Core_Citadel"
+      },
+      {
+        "scene": "hang_13",
+        "path": "Black Thread States/Black Thread World/Black_Thread_Core"
+      },
+      {
+        "scene": "library_04",
+        "path": "Black Thread States/Black Thread World/Black_Thread_Core_Citadel (1)"
+      },
+      {
+        "scene": "library_04",
+        "path": "Black Thread States/Black Thread World/Black_Thread_Core_Citadel"
+      },
+      {
+        "scene": "library_06",
+        "path": "Black Thread States/Black Thread World/Black_Thread_Core_Citadel"
+      },
+      {
+        "scene": "mosstown_02",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Black_Thread_Core"
+      },
+      {
+        "scene": "shadow_05",
+        "path": "Black Thread States/Black Thread World/Black_Thread_Core"
+      },
+      {
+        "scene": "shellwood_01b",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Black_Thread_Core"
+      },
+      {
+        "scene": "shellwood_02",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Unspinner/Black_Thread_Core"
+      },
+      {
+        "scene": "shellwood_04b",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Unspinner/Black_Thread_Core"
+      },
+      {
+        "scene": "shellwood_15",
+        "path": "Black Thread States/Black Thread World/Black_Thread_Core"
+      },
+      {
+        "scene": "shellwood_26",
+        "path": "Black Thread States/Black Thread World/Black_Thread_Core"
+      },
+      {
+        "scene": "song_01",
+        "path": "Black Thread States/Black Thread World/Black_Thread_Core_Citadel"
+      },
+      {
+        "scene": "song_04",
+        "path": "Black Thread States/Black Thread World/Black_Thread_Core"
+      },
+      {
+        "scene": "song_05",
+        "path": "Black Thread States/Black Thread World/Black_Thread_Core_Citadel"
+      },
+      {
+        "scene": "song_15",
+        "path": "Black Thread States/Black Thread World/Black_Thread_Core_Citadel"
+      },
+      {
+        "scene": "song_17",
+        "path": "Black Thread States/Black Thread World/Garmond_Fighter_Core/Black_Thread_Core_Citadel"
+      },
+      {
+        "scene": "song_27",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Black_Thread_Core_Citadel"
+      },
+      {
+        "scene": "under_02",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Unspinner/Black_Thread_Core"
+      },
+      {
+        "scene": "under_05",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Unspinner/Black_Thread_Core"
+      },
+      {
+        "scene": "under_18",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Unspinner/Black_Thread_Core"
+      },
+      {
+        "scene": "under_27",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Black_Thread_Core"
+      },
+      {
+        "scene": "weave_03",
+        "path": "Black Thread States Thread Only Variant/Black Thread World/Black_Thread_Core"
+      }
+    ],
+    "journal_credit": true,
+    "scripted_death": true,
+    "journal_states": [
+      {
+        "fsm": "FSM",
+        "states": [
+          "Death Stagger"
+        ]
+      }
+    ],
+    "journal": {
+      "kills_required": 8,
+      "repeatable_routes": [],
+      "act": 3,
+      "append_ids": true,
+      "finite_sources": [
+        "scenes_scenes_scenes/ant_04_left.bundle:8362",
+        "scenes_scenes_scenes/ant_05b.bundle:4940",
+        "scenes_scenes_scenes/bone_02.bundle:7474",
+        "scenes_scenes_scenes/bone_04.bundle:10820",
+        "scenes_scenes_scenes/bone_07.bundle:10136",
+        "scenes_scenes_scenes/bone_09.bundle:8382",
+        "scenes_scenes_scenes/bone_east_02b.bundle:11619",
+        "scenes_scenes_scenes/bone_east_03.bundle:12597",
+        "scenes_scenes_scenes/bone_east_05.bundle:10248",
+        "scenes_scenes_scenes/bone_east_17.bundle:8384",
+        "scenes_scenes_scenes/bone_east_26.bundle:8778",
+        "scenes_scenes_scenes/coral_11.bundle:6233",
+        "scenes_scenes_scenes/coral_12.bundle:7551",
+        "scenes_scenes_scenes/coral_32.bundle:13455",
+        "scenes_scenes_scenes/dock_04.bundle:5734",
+        "scenes_scenes_scenes/dust_03.bundle:11608",
+        "scenes_scenes_scenes/dust_11.bundle:11549",
+        "scenes_scenes_scenes/dust_11.bundle:11550",
+        "scenes_scenes_scenes/greymoor_02.bundle:13421",
+        "scenes_scenes_scenes/greymoor_07.bundle:12747",
+        "scenes_scenes_scenes/greymoor_11.bundle:8086",
+        "scenes_scenes_scenes/greymoor_12.bundle:9423",
+        "scenes_scenes_scenes/greymoor_16.bundle:12749",
+        "scenes_scenes_scenes/hang_03.bundle:5979",
+        "scenes_scenes_scenes/hang_13.bundle:5808",
+        "scenes_scenes_scenes/mosstown_02.bundle:13214",
+        "scenes_scenes_scenes/shadow_05.bundle:10209",
+        "scenes_scenes_scenes/shellwood_01b.bundle:10621",
+        "scenes_scenes_scenes/shellwood_02.bundle:10406",
+        "scenes_scenes_scenes/shellwood_04b.bundle:9192",
+        "scenes_scenes_scenes/shellwood_15.bundle:6148",
+        "scenes_scenes_scenes/shellwood_26.bundle:8039",
+        "scenes_scenes_scenes/song_01.bundle:16596",
+        "scenes_scenes_scenes/song_04.bundle:11508",
+        "scenes_scenes_scenes/song_05.bundle:11684",
+        "scenes_scenes_scenes/song_15.bundle:5960",
+        "scenes_scenes_scenes/song_17.bundle:8214",
+        "scenes_scenes_scenes/song_27.bundle:9980",
+        "scenes_scenes_scenes/under_02.bundle:12170",
+        "scenes_scenes_scenes/under_27.bundle:11566",
+        "scenes_scenes_scenes/weave_03.bundle:15165"
+      ],
+      "scene_sources": {
+        "mosstown_02": [
+          "Journal source: Void Mass 1"
+        ],
+        "bone_02": [
+          "Journal source: Void Mass 2"
+        ],
+        "bone_04": [
+          "Journal source: Void Mass 3"
+        ],
+        "bone_07": [
+          "Journal source: Void Mass 4"
+        ],
+        "bone_09": [
+          "Journal source: Void Mass 5"
+        ],
+        "weave_03": [
+          "Journal source: Void Mass 6"
+        ],
+        "bone_east_03": [
+          "Journal source: Void Mass 7"
+        ],
+        "bone_east_05": [
+          "Journal source: Void Mass 8"
+        ],
+        "dock_04": [
+          "Journal source: Void Mass 9"
+        ],
+        "bone_east_02b": [
+          "Journal source: Void Mass 10"
+        ],
+        "bone_east_17": [
+          "Journal source: Void Mass 11"
+        ],
+        "bone_east_26": [
+          "Journal source: Void Mass 12"
+        ],
+        "ant_04_left": [
+          "Journal source: Void Mass 13"
+        ],
+        "ant_05b": [
+          "Journal source: Void Mass 14"
+        ],
+        "shellwood_02": [
+          "Journal source: Void Mass 15"
+        ],
+        "shellwood_15": [
+          "Journal source: Void Mass 16"
+        ],
+        "shellwood_04b": [
+          "Journal source: Void Mass 17"
+        ],
+        "shellwood_01b": [
+          "Journal source: Void Mass 18"
+        ],
+        "shellwood_26": [
+          "Journal source: Void Mass 19"
+        ],
+        "greymoor_02": [
+          "Journal source: Void Mass 20"
+        ],
+        "greymoor_16": [
+          "Journal source: Void Mass 21"
+        ],
+        "greymoor_12": [
+          "Journal source: Void Mass 22"
+        ],
+        "greymoor_11": [
+          "Journal source: Void Mass 23"
+        ],
+        "greymoor_07": [
+          "Journal source: Void Mass 24"
+        ],
+        "coral_12": [
+          "Journal source: Void Mass 25"
+        ],
+        "coral_11": [
+          "Journal source: Void Mass 26"
+        ],
+        "coral_32": [
+          "Journal source: Void Mass 27"
+        ],
+        "under_27": [
+          "Journal source: Void Mass 28"
+        ],
+        "dust_03": [
+          "Journal source: Void Mass 29"
+        ],
+        "dust_11": [
+          "Journal source: Void Mass 30"
+        ],
+        "under_02": [
+          "Journal source: Void Mass 31"
+        ],
+        "song_04": [
+          "Journal source: Void Mass 32"
+        ],
+        "song_15": [
+          "Journal source: Void Mass 33"
+        ],
+        "song_17": [
+          "Journal source: Void Mass 34"
+        ],
+        "song_05": [
+          "Journal source: Void Mass 35"
+        ],
+        "song_01": [
+          "Journal source: Void Mass 36"
+        ],
+        "song_27": [
+          "Journal source: Void Mass 37"
+        ],
+        "hang_03": [
+          "Journal source: Void Mass 38"
+        ],
+        "hang_13": [
+          "Journal source: Void Mass 39"
+        ],
+        "shadow_05": [
+          "Journal source: Void Mass 40"
+        ]
+      }
+    },
+    "distinct_kills": true,
+    "gates_children": true,
+    "generic_combat": false,
+    "black_thread_only_rooms": [
+      "bilewater/bilewater-sinner-s-entrance",
+      "blasted-steps/blasted-steps-shakra-map-room",
+      "blasted-steps/great-conchflies",
+      "blasted-steps/pre-last-judge-room",
+      "bone-bottom/mosshome-upper",
+      "choral-chambers/choral-chambers-below-ventrica",
+      "choral-chambers/choral-chambers-east-to-west",
+      "choral-chambers/choral-chambers-eastern-shaft",
+      "choral-chambers/choral-chambers-maintenance-tunnel",
+      "choral-chambers/choral-chambers-outside-spa",
+      "choral-chambers/corridor-to-high-halls",
+      "deep-docks/deep-docks-lower-west-shaft",
+      "deep-docks/deep-docks-spire-lower",
+      "deep-docks/deep-docks-upper-spire",
+      "far-fields/far-fields-deep-fort-passage",
+      "far-fields/far-fields-entrance-west",
+      "far-fields/far-fields-fort-upper-passage",
+      "grand-gate/entrance-to-nyleth",
+      "greymoor/greymoor-east-bellshrine-room",
+      "greymoor/greymoor-rat-tunnel",
+      "greymoor/greymoor-upper-halfway-home-path",
+      "greymoor/greymoor-upper-towers-path",
+      "greymoor/greymoor-western-room",
+      "high-halls/high-halls-big-slide",
+      "high-halls/high-halls-shaft-bottom",
+      "hunter-s-march/hunters-march-deep-docks-passage",
+      "hunter-s-march/hunters-march-early-pathway-west",
+      "shellwood/shellwood-big-room-left",
+      "shellwood/shellwood-hidden-bellhart-connection",
+      "shellwood/shellwood-left-side-long-pond-room",
+      "shellwood/shellwood-sister-splinter-bench",
+      "shellwood/shellwood-top-room",
+      "sinner-s-road/sinner-s-road-muckroach-cages",
+      "sinner-s-road/sinner-s-road-styx-room",
+      "the-marrow/the-marrow-lava-docks",
+      "the-marrow/the-marrow-lava-intro",
+      "the-marrow/the-marrow-lower-pogo",
+      "the-marrow/the-marrow-map-shop",
+      "underworks/underworks-shaft",
+      "weavenest-atla/weavenest-atla-grotto"
     ]
+  },
+  {
+    "name": "Garpid",
+    "record": "Centipede Trap",
+    "item_id": 840261,
+    "location_id": 841261,
+    "routes": [
+      {
+        "act": 3,
+        "nodes": [
+          "the-cradle/path-of-pain-silksong#herald-platform"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "the-cradle/path-of-pain-silksong#herald-platform",
+            "dnf": [
+              [
+                "capability:break-silk-blockade"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "rooms": [
+      "the-cradle/path-of-pain-silksong"
+    ],
+    "battles": [],
+    "states": [],
+    "entrances": [],
+    "actors": [
+      {
+        "scene": "cradle_destroyed_challenge_01",
+        "path": "Centipede Trap Control/Centipede Trap"
+      }
+    ],
+    "journal_credit": true,
+    "scripted_death": true,
+    "journal_states": [
+      {
+        "fsm": "Damage Effects",
+        "states": [
+          "Heavy Damage",
+          "Spawn Single"
+        ]
+      }
+    ],
+    "journal": {
+      "kills_required": 30,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 3,
+      "append_ids": true,
+      "scene_sources": {
+        "cradle_destroyed_challenge_01": [
+          "Journal source: Garpid 1"
+        ]
+      }
+    }
+  },
+  {
+    "name": "Huge Flea",
+    "record": "Giant Flea",
+    "item_id": 840262,
+    "location_id": 841262,
+    "routes": [
+      {
+        "act": 1,
+        "nodes": [
+          "memorium/beeg-flea#left"
+        ],
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "memorium/beeg-flea#left",
+            "dnf": [
+              [
+                "item:cling-grip"
+              ],
+              [
+                "mapper:silk-soar:1",
+                "count:progressive-silkheart:1"
+              ],
+              [
+                "mapper:scuttlebrace:easy",
+                "item:clawline",
+                "count:progressive-silkheart:1",
+                "capability:ledge-grab"
+              ],
+              [
+                "mapper:scuttlebrace:easy",
+                "item:clawline",
+                "count:progressive-silkheart:1",
+                "item:faydown-cloak"
+              ],
+              [
+                "mapper:scuttlebrace:easy",
+                "item:clawline",
+                "count:progressive-silkheart:1",
+                "mapper:shaman-crest-pogo:medium"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "rooms": [
+      "memorium/beeg-flea"
+    ],
+    "battles": [],
+    "states": [],
+    "entrances": [],
+    "actors": [
+      {
+        "scene": "arborium_08",
+        "path": "Giant Flea Scene/Giant Flea"
+      },
+      {
+        "scene": "Arborium_08",
+        "path": "Giant Flea Cage"
+      },
+      {
+        "scene": "Greymoor_08_caravan",
+        "path": "Caravan/Fleas/Caravan Giant Flea States"
+      },
+      {
+        "scene": "Aqueduct_05_caravan",
+        "path": "Caravan_States/Fleatopia/Fleas/Caravan Giant Flea States"
+      },
+      {
+        "scene": "Room_Caravan_Interior_Travel",
+        "path": "Caravan Troupe Giant Flea Saved"
+      }
+    ],
+    "journal_credit": true,
+    "scripted_death": true,
+    "journal_states": [
+      {
+        "fsm": "Control",
+        "states": [
+          "Stun"
+        ]
+      }
+    ],
+    "journal": {
+      "kills_required": 1,
+      "repeatable_routes": [
+        0
+      ],
+      "act": 1,
+      "append_ids": true,
+      "scene_sources": {
+        "arborium_08": [
+          "Journal source: Huge Flea 1"
+        ]
+      }
+    },
+    "locations": [
+      "Flea: Memorium - Huge Flea"
+    ]
+  },
+  {
+    "name": "Wisp",
+    "record": "Wisp",
+    "item_id": 840263,
+    "location_id": 841263,
+    "routes": [
+      {
+        "act": 1,
+        "nodes": [
+          "wisp-thicket/eastern-wisp-thicket#middle-section"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "wisp-thicket/eastern-wisp-thicket#middle-section",
+            "dnf": [
+              []
+            ]
+          }
+        ]
+      },
+      {
+        "act": 1,
+        "nodes": [
+          "wisp-thicket/wisp-thicket-shaft#top",
+          "wisp-thicket/wisp-thicket-shaft#low-wisp-platform",
+          "wisp-thicket/wisp-thicket-shaft#middle-wisp-platform"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "wisp-thicket/wisp-thicket-shaft#top",
+            "dnf": [
+              [
+                "mapper:cling-grip-direction:left",
+                "item:faydown-cloak"
+              ],
+              [
+                "mapper:cling-grip-direction:left",
+                "macro:spike-pogo",
+                "mapper:clawline:left:1"
+              ],
+              [
+                "mapper:cling-grip-direction:left",
+                "macro:spike-pogo",
+                "mapper:sharpdart:1"
+              ],
+              [
+                "mapper:cling-grip-direction:left",
+                "macro:spike-pogo",
+                "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "mapper:cling-grip-direction:left",
+                "macro:spike-pogo",
+                "mapper:shaman-crest-pogo:medium"
+              ]
+            ]
+          },
+          {
+            "node": "wisp-thicket/wisp-thicket-shaft#low-wisp-platform",
+            "dnf": [
+              []
+            ]
+          },
+          {
+            "node": "wisp-thicket/wisp-thicket-shaft#middle-wisp-platform",
+            "dnf": [
+              []
+            ]
+          }
+        ]
+      },
+      {
+        "act": 1,
+        "nodes": [
+          "wisp-thicket/wisp-thicket-grounds#main-path"
+        ],
+        "mapper_generated": true,
+        "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+        "mapped_encounters": [
+          {
+            "node": "wisp-thicket/wisp-thicket-grounds#main-path",
+            "dnf": [
+              []
+            ]
+          }
+        ]
+      }
+    ],
+    "rooms": [
+      "wisp-thicket/eastern-wisp-thicket",
+      "wisp-thicket/wisp-thicket-grounds",
+      "wisp-thicket/wisp-thicket-shaft"
+    ],
+    "battles": [],
+    "states": [],
+    "entrances": [],
+    "actors": [
+      {
+        "scene": "wisp_02",
+        "path": "Wisp Farmers/Wisp Flame Lantern (1)"
+      },
+      {
+        "scene": "wisp_02",
+        "path": "Wisp Farmers/Wisp Flame Lantern"
+      },
+      {
+        "scene": "wisp_07",
+        "path": "Wisp Farmers (1)/Wisp Flame Lantern (2)"
+      },
+      {
+        "scene": "wisp_07",
+        "path": "Wisp Farmers (1)/Wisp Flame Lantern (1)"
+      },
+      {
+        "scene": "wisp_08",
+        "path": "Wisp Farmers (1)/Wisp Flame Lantern"
+      },
+      {
+        "scene": "wisp_08",
+        "path": "Wisp Farmers (1)/Wisp Flame Lantern (1)"
+      },
+      {
+        "scene": "wisp_08",
+        "path": "Wisp Farmers (1)/Wisp Flame Lantern (2)"
+      },
+      {
+        "scene": "wisp_02",
+        "path": "Wisp Flame Lantern (1)"
+      },
+      {
+        "scene": "wisp_02",
+        "path": "Wisp Flame Lantern"
+      },
+      {
+        "scene": "wisp_07",
+        "path": "Wisp Flame Lantern (2)"
+      },
+      {
+        "scene": "wisp_07",
+        "path": "Wisp Flame Lantern (1)"
+      },
+      {
+        "scene": "wisp_08",
+        "path": "Wisp Flame Lantern"
+      },
+      {
+        "scene": "wisp_08",
+        "path": "Wisp Flame Lantern (1)"
+      },
+      {
+        "scene": "wisp_08",
+        "path": "Wisp Flame Lantern (2)"
+      }
+    ],
+    "journal_credit": true,
+    "scripted_death": true,
+    "journal_states": [
+      {
+        "fsm": "Control",
+        "states": [
+          "Broken"
+        ]
+      }
+    ],
+    "journal": {
+      "kills_required": 15,
+      "repeatable_routes": [
+        0,
+        1,
+        2
+      ],
+      "completion_records": [
+        "Wisp Pyre Effigy"
+      ],
+      "act": 1,
+      "append_ids": true,
+      "scene_sources": {
+        "wisp_07": [
+          "Journal source: Wisp 1"
+        ],
+        "wisp_08": [
+          "Journal source: Wisp 2"
+        ],
+        "wisp_02": [
+          "Journal source: Wisp 3"
+        ]
+      }
+    },
+    "generic_combat": false,
+    "spawned_actors": [
+      {
+        "scene": "Wisp_02",
+        "path": "Wisp Fireball"
+      },
+      {
+        "scene": "Wisp_03",
+        "path": "Wisp Fireball"
+      },
+      {
+        "scene": "Wisp_04",
+        "path": "Wisp Fireball"
+      },
+      {
+        "scene": "Wisp_05",
+        "path": "Wisp Fireball"
+      },
+      {
+        "scene": "Wisp_06",
+        "path": "Wisp Fireball"
+      },
+      {
+        "scene": "Wisp_07",
+        "path": "Wisp Fireball"
+      },
+      {
+        "scene": "Wisp_08",
+        "path": "Wisp Fireball"
+      },
+      {
+        "scene": "Wisp_09",
+        "path": "Wisp Fireball"
+      }
+    ],
+    "generic_pogo": false
+  },
+  {
+    "name": "Void Tendrils",
+    "record": "Void Tendrils",
+    "journal_only": true,
+    "routes": [],
+    "rooms": [],
+    "journal": {
+      "kills_required": 1,
+      "repeatable_routes": [],
+      "act": 3,
+      "extra_sources": [
+        {
+          "node": "the-abyss/weavenest-absolom#passageways",
+          "dnf": [
+            [
+              "mapper:silk-soar:1"
+            ],
+            [
+              "item:faydown-cloak",
+              "mapper:cling-grip-direction:right"
+            ],
+            [
+              "item:faydown-cloak",
+              "mapper:scuttlebrace:easy"
+            ],
+            [
+              "mapper:cling-grip-direction:left"
+            ]
+          ],
+          "crest": false
+        }
+      ],
+      "append_ids": true,
+      "scene_sources": {
+        "abyss_08": [
+          "Journal source: Void Tendrils extra 1"
+        ]
+      }
+    }
   }
 ]

@@ -5,7 +5,7 @@
     "document_count": 546,
     "aggregate_sha256": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
     "catalogue_sha256": "e62f4e9d33a9f4b3b0abaf5b6d7e20bd718654a78670246ca9cf19b4e86c9eb6",
-    "bindings_sha256": "39c0e0c00cf4afa317c5048365a5e0e60cbb1d357f273902549a691126138850"
+    "bindings_sha256": "8ab1c2a4f4b5a50f86ada936dcb8cdded1e8ee6a502425aed3912e74bda241cd"
   },
   "assumptions": {
     "unresolved_rows_compile": false,
@@ -134,6 +134,7 @@
       "Boss: First Sinner",
       "Boss: Forebrothers Signis & Gron",
       "Boss: Fourth Chorus",
+      "Boss: Garmond and Zaza",
       "Boss: Grand Mother Silk",
       "Boss: Great Conchflies",
       "Boss: Groal the Great",
@@ -151,6 +152,7 @@
       "Boss: Plasmified Zango",
       "Boss: Raging Conchfly",
       "Boss: Second Sentinel",
+      "Boss: Shakra",
       "Boss: Shrine Guardian Seth",
       "Boss: Sister Splinter",
       "Boss: Skarrsinger Karmelita",
@@ -942,6 +944,7 @@
       "Wreath of Purity",
       "Yellow Vesticrest",
       "crown fragment",
+      "hornet statuette",
       "rosaries on grave",
       "rosary spike"
     ],
@@ -159501,6 +159504,33 @@
           "canonical_location": "Flea Caravan - Spool Fragment",
           "canonical_mapping_confidence": "explicit",
           "currently_randomized": true
+        },
+        {
+          "id": "greymoor/greymoor-entry-to-bellhart::reviewed-check:836841",
+          "label": "Boss: Shakra",
+          "node_id": "greymoor/greymoor-entry-to-bellhart#bottom-left-section",
+          "canonical_location": "Boss: Shakra",
+          "canonical_mapping_confidence": "explicit",
+          "currently_randomized": true,
+          "requirement": {
+            "raw": "",
+            "mode": "expression",
+            "dnf": [
+              [
+                "mapper:act-2",
+                "event:mapper/reviewed:caravan-left-greymoor",
+                "combat:boss:shakra"
+              ]
+            ],
+            "annotations": [],
+            "minimum_skip_tier": 0,
+            "unresolved_reasons": []
+          },
+          "notes": "",
+          "source_line": 0,
+          "raw_cells": {},
+          "logic_status": "active",
+          "unresolved_reasons": []
         }
       ],
       "omitted_check_rows": [
@@ -271960,6 +271990,34 @@
             "mode": "expression",
             "dnf": [
               []
+            ],
+            "annotations": [],
+            "minimum_skip_tier": 0,
+            "unresolved_reasons": []
+          },
+          "notes": "",
+          "source_line": 0,
+          "raw_cells": {},
+          "logic_status": "active",
+          "unresolved_reasons": []
+        },
+        {
+          "id": "whispering-vaults/whispering-vaults-jumps::reviewed-check:836840",
+          "label": "Boss: Garmond and Zaza",
+          "node_id": "whispering-vaults/whispering-vaults-jumps#annoying-ass-jump-left",
+          "canonical_location": "Boss: Garmond and Zaza",
+          "canonical_mapping_confidence": "explicit",
+          "currently_randomized": true,
+          "requirement": {
+            "raw": "",
+            "mode": "expression",
+            "dnf": [
+              [
+                "mapper:act-2",
+                "event:mapper/5c93f00c-6c72-4316-b5ff-3e13d2009d7d",
+                "event:mapper/2645668d-11f1-4881-a1bb-bc9ca66ad7ef",
+                "combat:boss:garmond-and-zaza"
+              ]
             ],
             "annotations": [],
             "minimum_skip_tier": 0,
@@ -384796,15 +384854,37 @@
           "canonical_location": "Wish: The Terrible Tyrant",
           "canonical_mapping_confidence": "explicit",
           "currently_randomized": true
+        },
+        {
+          "id": "wish-menus/bone-bottom-wish-wall::mapper-check:3e5b0a0a-725a-464e-9bdf-9060938d8b23:836471",
+          "requirement": {
+            "raw": "complete an icon of hope wish granted",
+            "mode": "expression",
+            "dnf": [
+              [
+                "event:mapper/a6be670f-c4fc-4d49-a536-f616ab274dc9"
+              ]
+            ],
+            "annotations": [],
+            "catalogue_recovered": false,
+            "minimum_skip_tier": 0,
+            "unresolved_reasons": []
+          },
+          "notes": "",
+          "source_line": 0,
+          "raw_cells": {
+            "mapper_id": "3e5b0a0a-725a-464e-9bdf-9060938d8b23"
+          },
+          "logic_status": "active",
+          "unresolved_reasons": [],
+          "label": "hornet statuette",
+          "node_id": "wish-menus/bone-bottom-wish-wall#room",
+          "canonical_location": "hornet statuette",
+          "canonical_mapping_confidence": "explicit",
+          "currently_randomized": true
         }
       ],
-      "omitted_check_rows": [
-        {
-          "mapper_id": "3e5b0a0a-725a-464e-9bdf-9060938d8b23",
-          "label": "hornet statuette",
-          "kind": "collectible"
-        }
-      ]
+      "omitted_check_rows": []
     },
     {
       "id": "wish-menus/bellhart-wish-wall",

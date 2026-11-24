@@ -425,7 +425,7 @@ ITEM_TABLE_SOURCE: tuple[tuple[str, str], ...] = tuple(
     ('Craw Memento', 'Memento'),
     ('Literacy Trap', 'Trap'),
 ) + tuple((name, 'Boss') for location, name in BOSS_CREDIT_BY_LOCATION.items()
-          if location not in {'Boss: Lace (Deep Docks)', 'Boss: Palestag'}) + (
+          if location not in {'Boss: Lace (Deep Docks)', 'Boss: Palestag', 'Boss: Garmond and Zaza', 'Boss: Shakra'}) + (
     ('Soul of Groal the Great', 'BossSoul'),
     ('Soul of Moss Mother', 'BossSoul'),
     ('Soul of Broodmother', 'BossSoul'),
@@ -437,7 +437,8 @@ ITEM_TABLE_SOURCE: tuple[tuple[str, str], ...] = tuple(
 )
 
 from .boss_journal import ITEM_BY_LOCATION as JOURNAL_ITEMS, JOURNAL
-ITEM_TABLE_SOURCE += tuple((name, "Journal") for name in JOURNAL_ITEMS.values())
+_SPARRING_JOURNAL_ITEMS = ("Journal Entry: Garmond and Zaza", "Journal Entry: Shakra")
+ITEM_TABLE_SOURCE += tuple((name, "Journal") for name in JOURNAL_ITEMS.values() if name not in _SPARRING_JOURNAL_ITEMS)
 ITEM_TABLE_SOURCE += tuple((source.item_name, LORE_TABLET_CATEGORY) for source in ADDITIONAL_LORE_TABLET_SOURCES[:1])
 ITEM_TABLE_SOURCE += (("Boss Credit: Lace (Deep Docks)", "Boss"),)
 ITEM_TABLE_SOURCE += tuple((source.item_name, LORE_TABLET_CATEGORY) for source in ADDITIONAL_LORE_TABLET_SOURCES[1:2])
@@ -453,6 +454,14 @@ ITEM_TABLE_SOURCE += tuple((name, 'Bellhome') for name in ('Desk', 'Gleamlights'
 ITEM_TABLE_SOURCE += (("Voltridian", "Materium"), ("Cogheart Piece", "Cogheart"))
 ITEM_TABLE_SOURCE += tuple((name, "QuestCollectible") for name in ('Grass Doll', 'Horn Fragment', 'Crown Fragment', "Broodmother's Eye"))
 ITEM_TABLE_SOURCE += tuple((source.item_name, LORE_TABLET_CATEGORY) for source in ADDITIONAL_LORE_TABLET_SOURCES[2:])
+
+ITEM_TABLE_SOURCE += (("Hornet Statuette", "Resource"),)
+from .journal_randomization import BASE_ENEMY_ITEMS, APPENDED_ENEMY_ITEMS, ITEM_BY_LOCATION as ALL_JOURNAL_ITEMS
+ITEM_TABLE_SOURCE += tuple((name, 'Journal') for name in BASE_ENEMY_ITEMS.values())
+ITEM_TABLE_SOURCE += (("Boss Credit: Garmond and Zaza", "Boss"), ("Boss Credit: Shakra", "Boss"))
+ITEM_TABLE_SOURCE += tuple((name, "Journal") for name in _SPARRING_JOURNAL_ITEMS)
+ITEM_TABLE_SOURCE += tuple((name, 'Journal') for name in APPENDED_ENEMY_ITEMS.values())
+JOURNAL_ITEMS = ALL_JOURNAL_ITEMS
 
 # Rename in place so every established numeric item ID remains unchanged.
 NATIVE_ITEM_NAME_TO_TABLE_NAME: Mapping[str, str] = {
@@ -696,7 +705,7 @@ ITEM_TABLE_SOURCE = tuple(
     if row[1] != LORE_TABLET_CATEGORY or row[0] in LORE_TABLET_ITEM_NAMES
 )
 
-from .enemy_souls import CATALOGUE as ENEMY_SOUL_CATALOGUE, item_name as enemy_soul_name
+from .enemy_souls import SOUL_CATALOGUE as ENEMY_SOUL_CATALOGUE, item_name as enemy_soul_name
 from .boss_souls import CATALOGUE as BOSS_SOUL_CATALOGUE, SETH_SOUL
 item_table.update({npc_soul_name(row["name"]): row["item_id"] for row in NPC_SOUL_CATALOGUE})
 item_table.update({enemy_soul_name(row['name']): row['item_id'] for row in ENEMY_SOUL_CATALOGUE})
@@ -803,7 +812,7 @@ def _classification_for(name: str) -> ItemClassification:
     if name == JOURNAL:
         return ItemClassification.progression
     if ITEM_CATEGORY_BY_NAME[name] == "Journal":
-        return ItemClassification.filler
+        return ItemClassification.progression if name.startswith('Journal Entry: ') else ItemClassification.filler
     if name in PROGRESSION_ITEMS:
         return ItemClassification.progression
     if name in USEFUL_ITEMS:
@@ -1024,7 +1033,7 @@ OBSERVATION_FILLER_COUNTS_BY_CATEGORY: Dict[str, Dict[str, int]] = {
     # Observation checks use ordinary filler rather than boss rewards.
     'Boss': {
         'Rosaries (60)': 20,
-        'Shell Shards (80)': 20,
+        'Shell Shards (80)': len(BOSS_CREDIT_BY_LOCATION) - 20,
     },
     'Quest': dict(QUEST_FILLER_COUNTS),
 }
@@ -1603,6 +1612,7 @@ def build_item_pool_entries(
     shuffle_wish_offers: bool = False,
     starting_silk_soar: bool = False,
     starting_craw_summons: bool = False,
+    journal_locations: frozenset[str] | None = None,
 ) -> tuple[ItemPoolEntry, ...]:
     """Build the unfilled-location pool for the selected category modes."""
     from .act1_scope import get_act_one_excluded_location_names
@@ -1814,10 +1824,12 @@ def build_item_pool_entries(
             entries[index] = ItemPoolEntry(credit, entry.source_category, entry.placement_category)
 
     if category_modes.get("Journal", "vanilla") != "vanilla":
-        from .boss_journal import excluded_locations
-        journal_excluded = excluded_locations(goal_excluded_location_names, 1 if act_one_only else 2 if act_two_only else 3)
+        if journal_locations is None:
+            from .boss_journal import excluded_locations, ITEM_BY_LOCATION
+            journal_locations = frozenset(ITEM_BY_LOCATION) - excluded_locations(
+                goal_excluded_location_names, 1 if act_one_only else 2 if act_two_only else 3)
         entries.extend(ItemPoolEntry(item, "Journal")
-                       for location, item in JOURNAL_ITEMS.items() if location not in journal_excluded)
+                       for location, item in JOURNAL_ITEMS.items() if location in journal_locations)
 
     # Act 2 may keep the otherwise Verdania-only key as an optional bingo
     # collectible without restoring any Verdania locations or requirements.
@@ -1912,7 +1924,7 @@ def build_item_pool_entries(
                    and entry.source_category not in {'Memento', 'Materium', 'Farsight', 'Bellhome', 'MemoryLocket', 'Journal'}]
         if len(indices) < len(soul_pool_entries):
             raise OptionError(
-                f"Boss and NPC Souls need {len(soul_pool_entries)} anywhere filler slots; "
+                f"Soul randomization needs {len(soul_pool_entries)} anywhere filler slots. "
                 f"only {len(indices)} are available. Enable more anywhere cache or resource checks."
             )
         rng = trap_randomizer or Random(0)

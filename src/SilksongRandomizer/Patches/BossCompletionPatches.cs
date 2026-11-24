@@ -48,6 +48,8 @@ namespace SilksongRandomizer.Patches
 
         private static readonly Dictionary<string, (string State, string Action, string Location)> DeathStates =
             new Dictionary<string, (string, string, string)>(StringComparer.Ordinal) {
+            ["Library_09|Black Thread States/Normal World/Scene Control/Garmond Scene/Garmond Fighter|Control"] = ("Death Hit", "RecordJournalKill", "Boss: Garmond and Zaza"),
+            ["Greymoor_08_mapper|Mapper Spar NPC|Attack Enemies"] = ("Defeat Start", "RecordJournalKill", "Boss: Shakra"),
             ["Bone_05_boss|Boss Scene/Bone Beast|Control"] = ("Death Broadcast", "SendEventToRegister", "Boss: Bell Beast"),
             ["Bone_East_08_boss_golem|Boss Scene/song_golem|Control"] = ("Death Start", "RecordJournalKill", "Boss: Fourth Chorus"),
             ["Belltown_Shrine|Black Thread States Thread Only Variant/Normal World/Boss Scene/Spinner Boss|Control"] = ("Final Bind Burst", "RecordJournalKillV2", "Boss: Widow"),

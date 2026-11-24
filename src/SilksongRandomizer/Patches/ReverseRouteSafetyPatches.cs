@@ -9,6 +9,20 @@ namespace SilksongRandomizer.Patches
 {
     internal static class ReverseRouteSafetyPatches
     {
+        [HarmonyPatch(typeof(DeactivateIfPlayerdataTrue), "ForceEvaluate")]
+        private static class ClawlinePlatforms
+        {
+            private static bool Prefix(DeactivateIfPlayerdataTrue __instance)
+            {
+                if (SaveState.Instance?.IsRoomBound != true || __instance.gameObject.scene.name != "Under_18") return true;
+                string path = Utils.GetHierarchyPath(__instance.transform);
+                if (path == "Ability Scene/Burst Deactivate/Lava Plats")
+                    __instance.transform.SetParent(__instance.transform.parent.parent, true);
+                else if (path != "Ability Scene/Lava Plats") return true;
+                return false;
+            }
+        }
+
         [HarmonyPatch(typeof(Trapdoor), "Awake")]
         private static class ClawlineEntryHatch
         {

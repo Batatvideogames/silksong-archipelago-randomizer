@@ -599,7 +599,7 @@ class RosaryCacheRandomization(MinorCacheRandomization):
 
 class ShellShardCacheRandomization(MinorCacheRandomization):
     """
-    Randomizes the 153 Shell Shard Caches in the game.
+    Randomizes the 154 Shell Shard Caches in the game.
 
     These are the Shards found in fossils that must be hit several times.
 
@@ -612,8 +612,7 @@ class ShellShardCacheRandomization(MinorCacheRandomization):
 
 class JournalRandomization(GlobalRandomization):
     """
-    Randomizes the Hunter's Journal and boss journal entries.
-    Entries that need multiple kills have separate completion checks and items.
+    Randomizes the Hunter's Journal and the selected journal entries or completions.
 
     false: keeps the usual journal
     true: mixes journal items into the multiworld
@@ -621,6 +620,32 @@ class JournalRandomization(GlobalRandomization):
 
     display_name = "Journal Randomization"
     default = GlobalRandomization.option_false
+
+
+class JournalScope(Choice):
+    """Which creatures to include when Journal Randomization is enabled."""
+
+    display_name = "Journal Scope"
+    option_bosses = 0
+    option_enemies = 1
+    option_both = 2
+    default = 0
+
+
+class JournalChecks(Choice):
+    """
+    First kills randomizes the entry unlocked by the first kill.
+    Completions randomizes the notes unlocked after the full kill count.
+    Both gives them separate checks and items.
+
+    Creatures that need only one kill have one check in every mode.
+    """
+
+    display_name = "Journal Checks"
+    option_first_kills = 0
+    option_completions = 1
+    option_both = 2
+    default = 2
 
 
 class BossSanity(GlobalRandomization):
@@ -655,7 +680,7 @@ class BossSouls(Toggle):
 class EnemySouls(Toggle):
     """
     Randomize Enemy Souls into the item pool.
-    Enemies do not spawn and their respective gauntlets are not available until their "soul" has been collected. Bosses and boss gauntlets are affected by the boss souls option. Killing an enemy for the first time grants a check.
+    Enemies do not spawn and their respective gauntlets are not available until their "soul" has been collected. Bosses and boss gauntlets are affected by the boss souls option. Killing an enemy for the first time grants a check, shared with its journal entry when that entry is randomized.
     """
     display_name = "Enemy Souls (Beta)"
     visibility = Visibility.none
@@ -1813,6 +1838,8 @@ class SilksongOptions(PerGameCommonOptions):
     enemy_souls: EnemySouls
     boss_sanity: BossSanity
     journal_randomization: JournalRandomization
+    journal_scope: JournalScope
+    journal_checks: JournalChecks
     bell_shrine_sanity: BellShrineSanity
     wish_sanity: QuestSanity
     shuffle_wish_offers: ShuffleWishOffers
@@ -1931,6 +1958,8 @@ silksong_option_groups = [
         PristineCoreRandomization,
         ShellShardCacheRandomization,
         JournalRandomization,
+        JournalScope,
+        JournalChecks,
         BossSanity,
         BellShrineSanity,
         QuestSanity,

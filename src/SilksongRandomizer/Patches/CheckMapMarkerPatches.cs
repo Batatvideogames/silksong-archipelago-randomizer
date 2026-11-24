@@ -1522,6 +1522,12 @@ namespace SilksongRandomizer.Patches
             }
 
             Event currentEvent = Event.current;
+            if (currentEvent != null && currentEvent.type == EventType.ScrollWheel &&
+                tooltipBounds.Contains(currentEvent.mousePosition) && tooltipScrollMaximum > 0f)
+            {
+                tooltipScroll = Mathf.Clamp(tooltipScroll + currentEvent.delta.y * 24f, 0f, tooltipScrollMaximum);
+                currentEvent.Use();
+            }
             if ((currentEvent != null &&
                  currentEvent.type != EventType.Repaint) ||
                 lastTooltipHitTestFrame == Time.frameCount)
@@ -1596,10 +1602,9 @@ namespace SilksongRandomizer.Patches
                 {
                     if (!string.IsNullOrWhiteSpace(extra?.Text))
                     {
-                        string truncatedText = extra.Text.Length > 90 ? extra.Text.Substring(0, 90) + "..." : extra.Text;
                         lines.Add(
                             new LogicTooltipLine(
-                                truncatedText,
+                                extra.Text,
                                 extra.Color
                             )
                         );
@@ -1614,20 +1619,24 @@ namespace SilksongRandomizer.Patches
             GUIStyle labelStyle = new GUIStyle(GUI.skin.label)
             {
                 fontSize = tooltipFontSize,
-                wordWrap = false,
+                wordWrap = true,
             };
             float contentWidth = lines.Max(line =>
                 labelStyle.CalcSize(new GUIContent(line.Text)).x
             );
+            contentWidth = Math.Min((float)Math.Ceiling(contentWidth) + 8f, Math.Min(560f, Screen.width - 30f));
             float boxWidth = contentWidth + 18f;
-            float lineHeight = Math.Max(
-                18f,
-                labelStyle.CalcHeight(
-                    new GUIContent("Ag"),
-                    Math.Max(1f, contentWidth)
-                )
-            );
-            float boxHeight = lineHeight * lines.Count + 10f;
+            float[] heights = lines.Select(line => Math.Max(18f,
+                (float)Math.Ceiling(labelStyle.CalcHeight(new GUIContent(line.Text), Math.Max(1f, contentWidth))) + 2f)).ToArray();
+            float contentHeight = heights.Sum();
+            float viewHeight = Math.Min(contentHeight, Screen.height * .7f);
+            tooltipScrollMaximum = Math.Max(0f, contentHeight - viewHeight);
+            string scrollKey = string.Join("|", lines.Select(line => line.Text));
+            if (scrollKey != tooltipScrollKey) { tooltipScroll = 0f; tooltipScrollKey = scrollKey; }
+            if (Input.GetKeyDown(KeyCode.PageDown)) tooltipScroll += viewHeight * .8f;
+            if (Input.GetKeyDown(KeyCode.PageUp)) tooltipScroll -= viewHeight * .8f;
+            tooltipScroll = Mathf.Clamp(tooltipScroll, 0f, tooltipScrollMaximum);
+            float boxHeight = viewHeight + 10f + (tooltipScrollMaximum > 0f ? 22f : 0f);
             Vector2 size = new Vector2(boxWidth, boxHeight);
             Vector2 guiPointer = new Vector2(
                 drawPointer.x,
@@ -1647,7 +1656,14 @@ namespace SilksongRandomizer.Patches
                 size.x,
                 size.y
             );
+            Color previousColor = GUI.color;
+            GUI.color = new Color(0f, 0f, 0f, .9f);
+            GUI.DrawTexture(rect, Texture2D.whiteTexture);
+            GUI.color = previousColor;
             GUI.Box(rect, GUIContent.none, boxStyle);
+            tooltipBounds = rect;
+            GUI.BeginGroup(new Rect(rect.x + 9f, rect.y + 5f, contentWidth, viewHeight));
+            float lineY = -tooltipScroll;
             for (int index = 0; index < lines.Count; index++)
             {
                 Color textColor = lines[index].Color;
@@ -1657,16 +1673,28 @@ namespace SilksongRandomizer.Patches
                 labelStyle.focused.textColor = textColor;
                 GUI.Label(
                     new Rect(
-                        rect.x + 9f,
-                        rect.y + 5f + index * lineHeight,
+                        0f,
+                        lineY,
                         contentWidth,
-                        lineHeight
+                        heights[index]
                     ),
                     lines[index].Text,
                     labelStyle
                 );
+                lineY += heights[index];
+            }
+            GUI.EndGroup();
+            if (tooltipScrollMaximum > 0f)
+            {
+                labelStyle.normal.textColor = Color.white;
+                GUI.Label(new Rect(rect.x + 9f, rect.yMax - 25f, contentWidth, 22f),
+                    "Scroll or PgUp / PgDn for more", labelStyle);
             }
         }
+
+        private static Rect tooltipBounds;
+        private static float tooltipScroll, tooltipScrollMaximum;
+        private static string tooltipScrollKey;
 
         private static void DrawMapCrosshair(Vector2 pointer)
         {

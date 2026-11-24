@@ -7,6 +7,7 @@ from dataclasses import replace
 from functools import lru_cache
 
 CATALOGUE = tuple(json.loads(pkgutil.get_data(__package__, 'enemy_souls.json')))
+SOUL_CATALOGUE = tuple(row for row in CATALOGUE if not row.get('journal_only'))
 BY_NAME = {row['name']: row for row in CATALOGUE}
 SCOPE_CATEGORIES = frozenset(category for row in CATALOGUE
                              for items in row.get('scope_items', {}).values()
@@ -96,7 +97,7 @@ def enabled_enemies(world):
 
 @lru_cache(maxsize=16)
 def _scoped_enemies(act, anywhere, excluded_items=frozenset()):
-    return tuple(row['name'] for row in CATALOGUE
+    return tuple(row['name'] for row in SOUL_CATALOGUE
                  if any(route['act'] <= act for route in row['routes'])
                  and all(category in anywhere and item not in excluded_items
                          for item, category in row.get('scope_items', {}).get(str(act), {}).items()))
@@ -111,7 +112,7 @@ def required_pool_items(world):
 def validate_slot_data(data):
     names = data.get('enemy_soul_species', [])
     if (not isinstance(names, list) or any(not isinstance(n, str) for n in names)
-            or len(set(names)) != len(names) or any(n not in BY_NAME for n in names)):
+            or len(set(names)) != len(names) or any(n not in BY_NAME or BY_NAME[n].get('journal_only') for n in names)):
         raise ValueError('Unsupported Enemy Souls configuration.')
     if names and not data.get('enemy_souls', False):
         raise ValueError('Enemy Souls setting does not match its species.')
@@ -119,22 +120,31 @@ def validate_slot_data(data):
         raise ValueError('Enemy Souls configuration is missing.')
 
 
-def check_requirements(name, enabled=None):
+def check_requirements(name, enabled=None, route_indices=None, native_source=None):
     from .requirements import req
     enabled = frozenset(BY_NAME if enabled is None else enabled)
     result = []
     for index, route in enumerate(BY_NAME[name]['routes']):
+        if route_indices is not None and index not in route_indices:
+            continue
+        if native_source is not None and not any(native_source in e.get('native_sources', ()) for e in route.get('mapped_encounters', ())):
+            continue
         act = route.get('requires_act', route['act'])
         prefix = (item_name(name), *(('Act: ' + str(act),) if act > 1 else ()),
                   *route.get('events', ()),
                   *(item_name(soul) for soul in route.get('souls', ()) if soul in enabled))
         if 'mapped_encounters' in route or route.get('mapper_generated'):
             result.extend(replace(rule, all_of=tuple(dict.fromkeys((*prefix, *rule.all_of))),
-                                  require_any_crest=True) for rule in _mapped_requirements(name, index, enabled))
+                                  require_any_crest=True) for rule in _mapped_requirements(name, index, enabled, native_source))
         else:
             result.append(req(*prefix, *('Room Node: ' + node for node in route['nodes'])))
-    if name in ACT_3_INTRO_SPECIES:
+    if route_indices is None and name in ACT_3_INTRO_SPECIES:
         result.append(replace(req('Act: 3', ACT_3_INTRO_EVENT), require_any_crest=True))
+    if route_indices is None and native_source is None:
+        from .boss_journal import CATALOGUE as bosses
+        for record in BY_NAME[name].get('journal', {}).get('completion_records', ()):
+            boss = next(row for row in bosses if row['record'] == record)
+            result.append(req('Journal quota: ' + boss['name'], crest=False))
     return tuple(dict.fromkeys(result))
 
 
@@ -149,7 +159,7 @@ def _mapped_route_error(name, index, detail):
 
 
 @lru_cache(maxsize=None)
-def _mapped_requirements(name, index, enabled=None):
+def _mapped_requirements(name, index, enabled=None, native_source=None):
     from .room_graph import load_room_graph, RequirementMode, RequirementSpec
     from .room_graph_logic import _compile_spec
     from .requirements import _compiled_room_clause_requirement
@@ -162,6 +172,8 @@ def _mapped_requirements(name, index, enabled=None):
     rules = []
     rooms = {value.split('#', 1)[0] for value in route['nodes']}
     for encounter in route.get('mapped_encounters', ()):
+        if native_source is not None and native_source not in encounter.get('native_sources', ()):
+            continue
         node = encounter['node']
         if node not in graph.node_by_id or node.split('#', 1)[0] not in rooms:
             raise _mapped_route_error(name, index,
@@ -189,15 +201,33 @@ def _mapped_requirements(name, index, enabled=None):
     return tuple(dict.fromkeys(rules))
 
 
+def shared_journal_species(world):
+    if not world.options.enemy_souls or world.get_category_mode('Journal') == 'vanilla':
+        return frozenset()
+    from .journal_randomization import selected_locations
+    journals = selected_locations(world)
+    return frozenset(name for name in enabled_enemies(world) if 'Journal: ' + name in journals)
+
+
+def shared_pool_entries(world):
+    from .items import ItemPoolEntry
+    shared = shared_journal_species(world)
+    return tuple(ItemPoolEntry(item_name(name), 'EnemySoul') for name in enabled_enemies(world) if name in shared)
+
+
 def add_souls_to_pool(world, entries):
     from .items import ItemPoolEntry
-    entries.extend(ItemPoolEntry(item_name(name), 'EnemySoul') for name in enabled_enemies(world))
+    shared = shared_journal_species(world)
+    entries.extend(ItemPoolEntry(item_name(name), 'EnemySoul') for name in enabled_enemies(world) if name not in shared)
 
 
 def create_locations(world, region):
     from .locations import SilksongLocation
     from .room_graph_logic import native_region_name
+    shared = shared_journal_species(world)
     for name in enabled_enemies(world):
+        if name in shared:
+            continue
         parent = (world.get_region(native_region_name(encounter_name(name)))
                   if encounter_name(name) in world._silksong_native_compiled_requirements else region)
         parent.locations.append(SilksongLocation(world.player, location_name(name), BY_NAME[name]['location_id'], parent))
@@ -207,7 +237,10 @@ def set_rules(world):
     from .native_regions import native_rule_options
     from .requirement_rules import build_requirements_rule
     from .requirements import req
+    shared = shared_journal_species(world)
     for name in enabled_enemies(world):
+        if name in shared:
+            continue
         location = world.multiworld.get_location(location_name(name), world.player)
         rules = ((req(encounter_name(name)),) if encounter_name(name) in world._silksong_native_abstract_names
                  else check_requirements(name, enabled_enemies(world)))
@@ -226,7 +259,7 @@ def pogo_graph(names):
     rooms = []
     for room in graph.rooms:
         souls = tuple('received:' + item_name(name) for name in names
-                      if room.id in BY_NAME[name]['rooms']
+                      if room.id in BY_NAME[name]['rooms'] and BY_NAME[name].get('generic_pogo', True)
                       and room.id not in BY_NAME[name].get('black_thread_only_rooms', ()))
         def update(row):
             spec = row.requirement
@@ -315,9 +348,11 @@ def gate_graph(world, graph):
                     for rule in result[owner])
     for name in names:
         for event in BY_NAME[name].get('events', ()):
-            alternatives = (item_name(name), 'Act: 3') if name == 'Muckroach' and event in STYX_EVENTS else (item_name(name),)
-            result[event] = tuple(replace(rule, all_of=tuple(dict.fromkeys((*rule.all_of, requirement))))
-                                  for rule in result[event] for requirement in alternatives)
+            alternatives = ((item_name(name),),)
+            if name == 'Muckroach' and event in STYX_EVENTS:
+                alternatives += (('Act: 3', *((item_name('Void Mass'),) if 'Void Mass' in names else ())),)
+            result[event] = tuple(replace(rule, all_of=tuple(dict.fromkeys((*rule.all_of, *required))))
+                                  for rule in result[event] for required in alternatives)
     for combat, souls in _boss_summons(names).items():
         result[combat] = tuple(replace(rule, all_of=tuple(dict.fromkeys((*rule.all_of, *souls))))
                                for rule in result[combat])
@@ -404,7 +439,8 @@ def _combat_souls(rule, names, rooms):
     if combat and combat <= COMBAT_BATTLES.keys():
         battles = {COMBAT_BATTLES[token] for token in combat}
         return _battle_souls(names, battles)
-    return tuple(item_name(name) for name in names if rooms.intersection(BY_NAME[name]['rooms']))
+    return tuple(item_name(name) for name in names if BY_NAME[name].get('generic_combat', True)
+                 and rooms.intersection(BY_NAME[name]['rooms']))
 
 
 def _combat_gate(rule, names):
@@ -489,7 +525,10 @@ def export_world(world, slot_data):
     slot_data['enemy_soul_species'] = list(names)
     if not names:
         return
+    shared = shared_journal_species(world)
     for name in names:
+        if name in shared:
+            continue
         rules = ((req(encounter_name(name)),) if encounter_name(name) in world._silksong_native_abstract_names
                  else check_requirements(name, names))
         slot_data['requirements'][location_name(name)] = _export_requirement_group(rules)

@@ -210,7 +210,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
     settings: ClassVar[SilksongSettings]
 
     item_name_to_id = item_table
-    from .enemy_souls import CATALOGUE as _enemy_catalogue
+    from .enemy_souls import SOUL_CATALOGUE as _enemy_catalogue
     location_name_to_id = {**location_table, **{'First Kill: ' + row['name']: row['location_id'] for row in _enemy_catalogue}}
     item_name_groups = item_name_groups
     location_name_groups = location_name_groups
@@ -539,9 +539,9 @@ class SilksongWorld(CachedRuleBuilderWorld):
                    for inventory in (self.options.start_inventory, self.options.start_inventory_from_pool))
 
     def get_goal_excluded_location_names(self) -> frozenset[str]:
-        from .boss_journal import excluded_locations
+        from .journal_randomization import excluded_locations
         excluded = self._get_base_goal_excluded_location_names()
-        return excluded | excluded_locations(excluded, int(self.get_content_scope().removeprefix("act_")))
+        return excluded | excluded_locations(self)
 
     def _get_base_goal_excluded_location_names(self) -> frozenset[str]:
         from .game_modes import excluded_locations
@@ -688,8 +688,6 @@ class SilksongWorld(CachedRuleBuilderWorld):
                 **self._mapper_scope_options(),
             )
         unknown = LOGIC_UNKNOWN_LOCATIONS | self._mapper_option_quarantines
-        if self.is_act_one_content_scope() or self.is_act_two_content_scope():
-            unknown |= BUGS_OF_PHARLOOM_REWARD_LOCATIONS
         from .boss_journal import unknown_locations
         self._resolved_logic_unknown_locations = unknown | unknown_locations(
             unknown, self.get_goal_excluded_location_names(), int(self.get_content_scope().removeprefix("act_")))
@@ -1082,7 +1080,8 @@ class SilksongWorld(CachedRuleBuilderWorld):
     def _soul_pool_entries(self):
         from .boss_souls import pool_entries as boss_entries
         from .npc_souls import pool_entries as npc_entries
-        return (*boss_entries(self), *npc_entries(self))
+        from .enemy_souls import shared_pool_entries as enemy_entries
+        return (*boss_entries(self), *npc_entries(self), *enemy_entries(self))
 
     def resolve_trap_counts(self) -> dict[str, int]:
         if self._resolved_trap_counts is not None:
@@ -1359,6 +1358,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
             )
         )
 
+        from .journal_randomization import selected_locations as journal_locations
         pool_entries = list(build_item_pool_entries(
             starting_crest_item,
             self.resolve_trap_counts(),
@@ -1371,6 +1371,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
             self.is_act_two_content_scope(),
             self.is_start_fully_mapped_enabled(),
             act_one_only=self.is_act_one_content_scope(),
+            journal_locations=journal_locations(self),
 
             retain_green_prince_key=(
                 self.get_goal_key() == ACT_TWO_GOAL_KEY
@@ -2395,6 +2396,8 @@ class SilksongWorld(CachedRuleBuilderWorld):
                 and location.item.name != MEMORY_LOCKET_ITEM
             },
             "shuffle_wish_offers": bool(self.options.shuffle_wish_offers),
+            "journal_scope": int(self.options.journal_scope.value),
+            "journal_checks": int(self.options.journal_checks.value),
             "individual_relic_turn_ins":
                 self.is_individual_relic_turn_ins_enabled(),
             "proficient_combat": self.get_proficient_combat_mode(),

@@ -46,6 +46,8 @@ _UNTAGGED_POST_ACT_ONE_LOCATION_NAMES = frozenset(
         "Beastling Call",
         "Craw Summons",
         "Boss: Broodmother",
+        "Boss: Garmond and Zaza",
+        "Boss: Shakra",
         "Broodmother's Eye",
         "Grass Doll",
         "Boss: Second Sentinel",

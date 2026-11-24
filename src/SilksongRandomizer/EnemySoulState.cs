@@ -11,12 +11,16 @@ namespace SilksongRandomizer
     internal static class EnemySoulState
     {
         internal static readonly JArray Catalogue = Load();
-        internal static readonly string[] Names = Catalogue.Select(row => (string)row["name"]).ToArray();
+        internal static readonly string[] Names = Catalogue.Where(row => (bool?)row["journal_only"] != true)
+            .Select(row => (string)row["name"]).ToArray();
         private static readonly Dictionary<string, string> Records = Catalogue
             .ToDictionary(row => (string)row["record"], row => (string)row["name"], StringComparer.Ordinal);
         private static readonly HashSet<string> ScriptedDeaths = new HashSet<string>(
             Catalogue.Where(row => (bool?)row["scripted_death"] == true).Select(row => (string)row["name"]), StringComparer.Ordinal);
         internal static bool HasScriptedDeath(string species) => ScriptedDeaths.Contains(species);
+        private static readonly HashSet<string> JournalCredits = new HashSet<string>(
+            Catalogue.Where(row => (bool?)row["journal_credit"] == true).Select(row => (string)row["name"]), StringComparer.Ordinal);
+        internal static bool HasJournalCredit(string species) => JournalCredits.Contains(species);
         private static readonly HashSet<string> JournalStates = new HashSet<string>(
             Catalogue.SelectMany(row => (row["journal_states"] ?? new JArray()).SelectMany(gate =>
                 gate["states"].Values<string>().Select(state => (string)row["name"] + "|" + (string)gate["fsm"] + "|" + state))),
@@ -62,10 +66,13 @@ namespace SilksongRandomizer
 
         internal static string LocationName(string name) => "First Kill: " + name;
 
+        internal static string LocationName(string name, SaveState state) =>
+            state?.IsLocationInSeed("Journal: " + name) == true ? "Journal: " + name : LocationName(name);
+
         internal static bool IsFirstKillPending(SaveState state, string name)
         {
             if (!IsEnabled(state, name)) return false;
-            string location = LocationSet.GetCanonicalLocationName(LocationName(name));
+            string location = LocationSet.GetCanonicalLocationName(LocationName(name, state));
             return state.IsLocationInSeed(location) && state.checkedLocations?.Contains(location) != true;
         }
 

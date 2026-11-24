@@ -298,6 +298,23 @@ namespace SilksongRandomizer.Patches
             }
         }
 
+        [HarmonyPatch(typeof(CollectableItemCollect), "DoAction")]
+        private static class HornetStatuetteReward
+        {
+            [HarmonyPrefix]
+            private static bool Prefix(CollectableItemCollect __instance, CollectableItem item)
+            {
+                if (__instance.Fsm?.GameObject?.scene.name != "Bonetown" ||
+                    __instance.Fsm.GameObject.name != "Fixer NPC Standing" ||
+                    __instance.Fsm.Name != "Conversation" || __instance.State?.Name != "Statue Reward" ||
+                    item?.name != "Fixer Idol" ||
+                    !IsActive(SaveState.Instance, "hornet statuette", ItemType.Resource))
+                    return true;
+                GetProxyItem("hornet statuette", ItemType.Resource, true).Get();
+                return false;
+            }
+        }
+
         private static bool IsSethMementoAction(FsmStateAction action)
         {
             return action.Fsm?.GameObject != null &&

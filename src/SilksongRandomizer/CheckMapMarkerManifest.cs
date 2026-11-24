@@ -475,6 +475,7 @@ namespace SilksongRandomizer
             // Bone Bottom Wishwall turn-ins use its bonebottom_quest_board root.
             new MapCheckPosition("Wish: Bone Bottom Repairs", "Bonetown", 287.3506f, 9.782682f, 315f, 90f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Wish: A Lifesaving Bridge", "Bonetown", 287.3506f, 9.782682f, 315f, 90f, MapMarkerPositionConfidence.ExactUpstream),
+            new MapCheckPosition("hornet statuette", "Bonetown", 290.82f, 7.37f, 315f, 90f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Wish: An Icon of Hope", "Bonetown", 287.3506f, 9.782682f, 315f, 90f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Wish: Garb of the Pilgrims", "Bonetown", 287.3506f, 9.782682f, 315f, 90f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Wish: Volatile Flintbeetles", "Bonetown", 287.3506f, 9.782682f, 315f, 90f, MapMarkerPositionConfidence.ExactUpstream),
@@ -561,6 +562,8 @@ namespace SilksongRandomizer
             new MapCheckPosition("Boss: Tormented Trobbio", "Library_13", 77.059998f, 16.299999f, 124f, 56f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Boss: Cogwork Dancers", "Cog_Dancers", 49.789999f, 32.330000f, 80f, 45f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Boss: Second Sentinel", "Hang_17b", 30.220001f, 0.090000f, 55f, 21f, MapMarkerPositionConfidence.ExactUpstream),
+            new MapCheckPosition("Boss: Garmond and Zaza", "Library_09", 74.96f, 16.74f, 160f, 106f, MapMarkerPositionConfidence.ExactUpstream),
+            new MapCheckPosition("Boss: Shakra", "Greymoor_08", 33.26f, 5.68f, 161f, 38f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Boss: Palestag", "Clover_19", 31.100000f, 14.060000f, 100f, 30f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Boss: Clover Dancers", "Clover_01", 119.220001f, 8.160000f, 175f, 22f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Boss: Skarrsinger Karmelita", "Ant_Queen", 28.986334f, 22.675333f, 55f, 34f, MapMarkerPositionConfidence.ExactUpstream),

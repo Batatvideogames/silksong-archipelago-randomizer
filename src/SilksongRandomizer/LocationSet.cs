@@ -1244,6 +1244,8 @@ namespace SilksongRandomizer
             new Location("Memorimum Cogheart Piece", ItemType.Cogheart, null),
             new Location("Boss: Summoned Saviour", ItemType.Boss, null),
             new Location("Boss: Lace (Deep Docks)", ItemType.Boss, null),
+            new Location("Boss: Garmond and Zaza", ItemType.Boss, null),
+            new Location("Boss: Shakra", ItemType.Boss, null),
 
             new Location("Goal", ItemType.Event,
                 Patches.GoalState.IsConfiguredGoalComplete),
@@ -1274,6 +1276,7 @@ namespace SilksongRandomizer
             new Location("Vaultkeeper's Melody", ItemType.Melody, null),
             new Location("Elegy of the Deep", ItemType.Melody, null),
             new Location("Beastling Call", ItemType.Melody, null),
+            new Location("hornet statuette", ItemType.Resource, null),
         })))))))))))
             .Concat(JournalRandomization.Locations()).ToArray();
     }

@@ -224,7 +224,7 @@ namespace SilksongRandomizer
                             ? !NpcSoulState.IsMissing(state, "Seth") : !BossSoulState.IsMissing(state, BossSoulState.SethBoss);
                         name = BossSoulState.SethSoul;
                     }
-                    bool killed = trackKills && state.checkedLocations?.Contains(EnemySoulState.LocationName(title)) == true;
+                    bool killed = trackKills && state.checkedLocations?.Contains(EnemySoulState.LocationName(title, state)) == true;
                     return new ArchipelagoInventoryRow(title, owned ? "Soul received" : "Soul missing", name, !owned) {
                         LocationCompleted = trackKills ? killed : (bool?)null,
                         CompletionText = trackKills ? (killed ? "Killed" : "Not killed") : null

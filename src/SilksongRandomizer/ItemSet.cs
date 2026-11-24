@@ -939,6 +939,7 @@ namespace SilksongRandomizer
             new Item("Bell: Greymoor", ItemType.BellShrine, ItemGrants.GrantBell),
             new Item("Bell: Shellwood", ItemType.BellShrine, ItemGrants.GrantBell),
             new Item("Bell: Bellhart", ItemType.BellShrine, ItemGrants.GrantBell),
+            new Item("Hornet Statuette", ItemType.Resource, () => ItemGrants.GrantCollectable("Fixer Idol"), true),
         }))).ToArray();
 
         private static System.Collections.Generic.IEnumerable<Item> EnemySoulItems() =>

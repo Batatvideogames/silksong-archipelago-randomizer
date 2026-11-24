@@ -631,5 +631,29 @@
       }
     ],
     "kills_required": 1
+  },
+  {
+    "name": "Garmond and Zaza",
+    "record": "Garmond_Zaza",
+    "sources": [
+      {
+        "boss": "Boss: Garmond and Zaza",
+        "events": [],
+        "act": 2
+      }
+    ],
+    "kills_required": 1
+  },
+  {
+    "name": "Shakra",
+    "record": "Shakra",
+    "sources": [
+      {
+        "boss": "Boss: Shakra",
+        "events": [],
+        "act": 2
+      }
+    ],
+    "kills_required": 1
   }
 ]

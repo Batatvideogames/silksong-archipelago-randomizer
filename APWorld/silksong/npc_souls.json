@@ -1382,7 +1382,8 @@
       "Wish: A Lifesaving Bridge",
       "Wish: An Icon of Hope",
       "Wish: Survivor's Camp Supplies",
-      "Wish: Bone Bottom Supplies"
+      "Wish: Bone Bottom Supplies",
+      "hornet statuette"
     ],
     "events": [
       "Room Event: event:mapper/reviewed:bone-bottom-repairs-completed",

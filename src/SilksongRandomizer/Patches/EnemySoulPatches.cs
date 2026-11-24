@@ -24,6 +24,7 @@ namespace SilksongRandomizer.Patches
         private static readonly Dictionary<string, string[]> Battles = BuildRequirements("battles");
         private static readonly Dictionary<string, string[]> Entrances = BuildRequirements("entrances");
         private static readonly Dictionary<string, string[]> Actors = BuildRequirements("actors");
+        private static readonly Dictionary<string, string[]> SpawnedActors = BuildRequirements("spawned_actors");
         private static readonly Dictionary<string, string[]> States = BuildRequirements("states");
         private static readonly Dictionary<string, string> StateBattles = BuildStateBattles();
         private static readonly AccessTools.FieldRef<BattleScene, bool> BattleCompleted =
@@ -60,7 +61,8 @@ namespace SilksongRandomizer.Patches
             {
                 if (__instance.gameObject.scene.name != "Dust_11" || __instance.FsmName != "Control" ||
                     Utils.GetHierarchyPath(__instance.transform) != "Steel Soul States/Regular/NPC Control/Grub Farmer NPC" ||
-                    !EnemySoulState.IsEnabled(SaveState.Instance, "Muckroach")) return;
+                    (!EnemySoulState.IsEnabled(SaveState.Instance, "Muckroach") &&
+                     !EnemySoulState.IsEnabled(SaveState.Instance, "Void Mass"))) return;
                 FsmState state = __instance.Fsm.GetState("Battle Active");
                 if (state == null) return;
                 for (int i = 0; i < state.Actions.Length; i++)
@@ -81,7 +83,8 @@ namespace SilksongRandomizer.Patches
             public override void OnEnter() => OnUpdate();
             public override void OnUpdate()
             {
-                if (EnemySoulState.IsMissing(SaveState.Instance, "Muckroach")) return;
+                if (EnemySoulState.IsMissing(SaveState.Instance,
+                    PlayerData.instance.blackThreadWorld ? "Void Mass" : "Muckroach")) return;
                 move.OnEnter();
                 Finish();
             }
@@ -316,6 +319,27 @@ namespace SilksongRandomizer.Patches
 
         internal static bool IsSceneActor(string key) => Actors.ContainsKey(key) || Entrances.ContainsKey(key);
 
+        [HarmonyPatch(typeof(HutongGames.PlayMaker.Actions.SpawnObjectFromGlobalPool), "OnEnter")]
+        private static class SpawnEnemy
+        {
+            private static void Postfix(HutongGames.PlayMaker.Actions.SpawnObjectFromGlobalPool __instance)
+            {
+                GameObject prefab = __instance.gameObject.Value;
+                GameObject spawned = __instance.storeObject.Value;
+                if (prefab != null && spawned != null && SpawnedActors.TryGetValue(
+                    __instance.Fsm.GameObject.scene.name + "|" + prefab.name, out string[] species) &&
+                    MissingAny(SaveState.Instance, species)) ObjectPool.Recycle(spawned);
+            }
+        }
+
+        [HarmonyPatch(typeof(DeactivateIfPlayerdataFalse), "ForceEvaluate")]
+        private static class EnableConditionalActor
+        {
+            private static bool Prefix(DeactivateIfPlayerdataFalse __instance) =>
+                !IsSceneActor(__instance.gameObject.scene.name + "|" + Utils.GetHierarchyPath(__instance.transform)) ||
+                !Hold(__instance.transform);
+        }
+
         internal static bool CancelGateClose(FsmState state)
         {
             Fsm fsm = state.Fsm;
@@ -528,7 +552,7 @@ namespace SilksongRandomizer.Patches
 
         internal static bool ClaimKill(SaveState state, string species)
         {
-            string location = EnemySoulState.LocationName(species);
+            string location = EnemySoulState.LocationName(species, state);
             if (!EnemySoulState.IsEnabled(state, species) || !state.IsLocationInSeed(location) ||
                 state.checkedLocations.Contains(location)) return false;
             state.CheckLocation(location);
