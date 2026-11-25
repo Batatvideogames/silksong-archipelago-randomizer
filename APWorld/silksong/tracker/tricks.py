@@ -15,6 +15,7 @@ TECHNIQUES = {
     'Smart Tool Usage': 'smart_tool_usage_logic',
     'Smart Skill Usage': 'smart_skill_usage_logic',
     'Silk Skill Stall': 'silk_skill_stall_logic',
+    'Silk Soar Cancel': 'silk_soar_cancel_logic',
     'Shaman Scuttle Slide': 'shaman_scuttle_slide_logic',
     'Voltvessel Water Pogo': 'voltvessel_water_pogo',
     'Heal Stall': 'heal_stall_logic',
@@ -46,7 +47,7 @@ def trick_rules(world, requirements):
             return
         result[name] = (alternatives, f'Outside your logic. Needs {label}. Your setting: {selected}.')
 
-    techniques = technique_requirement_overrides(4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4)
+    techniques = technique_requirement_overrides(4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4)
     for technique, option in TECHNIQUES.items():
         selected = int(getattr(world.options, option).value)
         for tier in range(selected + 1, 5):

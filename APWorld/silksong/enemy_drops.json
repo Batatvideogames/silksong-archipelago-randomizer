@@ -1,5 +1,5 @@
 {
-  "mapper_source": "300be0a1ef7eaaac55865eb75eeefec16f1531cb113666c0b5fff979a209d758",
+  "mapper_source": "9729b83e1c1493bf8db501f73de880113f932516449aef5a42bc935816e2bfa6",
   "scenes": {
     "moss-grotto/moss-grotto-center": "tut_01",
     "moss-grotto/moss-grotto-west": "tut_02",
@@ -4786,7 +4786,7 @@
     },
     "9b4f1e35-2aa5-4322-bf31-65b006ab9969": {
       "name": "Skarr Scout 1",
-      "node": "deep-docks/deep-docks-spire-lower#rosary",
+      "node": "deep-docks/deep-docks-spire-lower#platform",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -7421,79 +7421,79 @@
     },
     "471da1e6-cff9-41fe-8fac-0e279b35453f": {
       "name": "Beastfly 1",
-      "node": "far-fields/far-fields-skull-arena#unassigned",
+      "node": "far-fields/far-fields-skull-arena#arena",
       "drops": "unknown",
       "reset": "unverified"
     },
     "f47b117d-9752-43fe-97bb-d28e6471ab55": {
       "name": "Beastfly 2",
-      "node": "far-fields/far-fields-skull-arena#unassigned",
+      "node": "far-fields/far-fields-skull-arena#arena",
       "drops": "unknown",
       "reset": "unverified"
     },
     "d274910e-e076-4524-a373-ea039d6f2e3d": {
       "name": "Tarmite 1",
-      "node": "far-fields/far-fields-skull-arena#unassigned",
+      "node": "far-fields/far-fields-skull-arena#arena",
       "drops": "unknown",
       "reset": "unverified"
     },
     "9c58e33c-c397-48d5-8c7f-843f9fc83ae9": {
       "name": "Vicious Caranid 1",
-      "node": "far-fields/far-fields-skull-arena#unassigned",
+      "node": "far-fields/far-fields-skull-arena#arena",
       "drops": "unknown",
       "reset": "unverified"
     },
     "e1ff32f8-4946-4103-8adc-1907e0bdf7ca": {
       "name": "Vicious Caranid 2",
-      "node": "far-fields/far-fields-skull-arena#unassigned",
+      "node": "far-fields/far-fields-skull-arena#arena",
       "drops": "unknown",
       "reset": "unverified"
     },
     "494eb7f7-e743-4454-824b-c9f2ef92a884": {
       "name": "Tarmite 2",
-      "node": "far-fields/far-fields-skull-arena#unassigned",
+      "node": "far-fields/far-fields-skull-arena#arena",
       "drops": "unknown",
       "reset": "unverified"
     },
     "4e805cce-f55a-4907-b6bf-9d07446bf775": {
       "name": "Tarmite 3",
-      "node": "far-fields/far-fields-skull-arena#unassigned",
+      "node": "far-fields/far-fields-skull-arena#arena",
       "drops": "unknown",
       "reset": "unverified"
     },
     "2c9568ea-7097-4cf7-99e9-c96afe12346b": {
       "name": "Tarmite 4",
-      "node": "far-fields/far-fields-skull-arena#unassigned",
+      "node": "far-fields/far-fields-skull-arena#dungeon-descent",
       "drops": "unknown",
       "reset": "unverified"
     },
     "da99dd05-b506-4b9e-8330-f8c093b5823d": {
       "name": "Tarmite 5",
-      "node": "far-fields/far-fields-skull-arena#unassigned",
+      "node": "far-fields/far-fields-skull-arena#dungeon-descent",
       "drops": "unknown",
       "reset": "unverified"
     },
     "deea9e30-de9d-4e63-9f54-d8b1028e491c": {
       "name": "Tarmite 6",
-      "node": "far-fields/far-fields-skull-arena#unassigned",
+      "node": "far-fields/far-fields-skull-arena#dungeon-descent",
       "drops": "unknown",
       "reset": "unverified"
     },
     "28651197-767e-4a2c-a8fd-6a8a19e3ab80": {
       "name": "Tarmite 7",
-      "node": "far-fields/far-fields-skull-arena#unassigned",
+      "node": "far-fields/far-fields-skull-arena#dungeon-descent",
       "drops": "unknown",
       "reset": "unverified"
     },
     "74ceddbc-cfe3-41c9-90af-ee2b8e40dfee": {
       "name": "Tarmite 8",
-      "node": "far-fields/far-fields-skull-arena#unassigned",
+      "node": "far-fields/far-fields-skull-arena#dungeon-descent",
       "drops": "unknown",
       "reset": "unverified"
     },
     "f105f4cb-6c59-407a-adab-ab1445760033": {
       "name": "Tarmite 9",
-      "node": "far-fields/far-fields-skull-arena#unassigned",
+      "node": "far-fields/far-fields-skull-arena#entrance",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -8415,7 +8415,7 @@
     },
     "6dd59412-ac8e-4e6c-b5ca-3f7f924a95f8": {
       "name": "Phacia 1",
-      "node": "shellwood/cling-grip-side-room#lower-level",
+      "node": "shellwood/cling-grip-side-room#fucking-rosary-thing",
       "drops": "none",
       "reset": "scene",
       "species": "Phacia",
@@ -8434,7 +8434,7 @@
     },
     "bc9d2ebc-6e12-4846-a7bd-2a04b634be8b": {
       "name": "Phacia 2",
-      "node": "shellwood/cling-grip-side-room#lower-level",
+      "node": "shellwood/cling-grip-side-room#middle-zone",
       "drops": "none",
       "reset": "scene",
       "species": "Phacia",
@@ -8453,7 +8453,7 @@
     },
     "ac4fdc18-f3bd-4600-a081-7c0ac3a880f2": {
       "name": "Gahlia 1",
-      "node": "shellwood/cling-grip-side-room#lower-level",
+      "node": "shellwood/cling-grip-side-room#middle-zone",
       "drops": "none",
       "reset": "scene",
       "species": "Gahlia",
@@ -8472,7 +8472,7 @@
     },
     "d53c1357-910d-4626-b2b1-0923fcdaee38": {
       "name": "Gahlia 2",
-      "node": "shellwood/cling-grip-side-room#lower-level",
+      "node": "shellwood/cling-grip-side-room#middle-zone",
       "drops": "none",
       "reset": "scene",
       "species": "Gahlia",
@@ -8491,7 +8491,7 @@
     },
     "0466939d-8d0d-482a-a4c8-93d5c62d3d0a": {
       "name": "Gahlia 3",
-      "node": "shellwood/cling-grip-side-room#lower-level",
+      "node": "shellwood/cling-grip-side-room#middle-zone",
       "drops": "none",
       "reset": "scene",
       "species": "Gahlia",
@@ -8510,7 +8510,7 @@
     },
     "6fd52810-6e7d-4c71-8d1c-e228c100ea65": {
       "name": "Gahlia 4",
-      "node": "shellwood/cling-grip-side-room#lower-level",
+      "node": "shellwood/cling-grip-side-room#middle-zone",
       "drops": "none",
       "reset": "scene",
       "species": "Gahlia",
@@ -17323,61 +17323,61 @@
     },
     "47ed3910-55f6-4f3e-a2ed-3977f7f25040": {
       "name": "Cogwork Crawler 1",
-      "node": "cogwork-core/cogwork-core-south-main#unassigned",
+      "node": "cogwork-core/cogwork-core-south-main#left-shaft-top-side",
       "drops": "unknown",
       "reset": "unverified"
     },
     "ecb956ce-970c-45bc-97e9-ea6732f1c863": {
       "name": "Cogwork Crawler 2",
-      "node": "cogwork-core/cogwork-core-south-main#unassigned",
+      "node": "cogwork-core/cogwork-core-south-main#left-shaft-bottom-side",
       "drops": "unknown",
       "reset": "unverified"
     },
     "c5db1b73-fa13-489c-a91a-6fa35a26f7cb": {
       "name": "Cogwork Choirbug 1",
-      "node": "cogwork-core/cogwork-core-south-main#unassigned",
+      "node": "cogwork-core/cogwork-core-south-main#left-shaft-bottom-side",
       "drops": "unknown",
       "reset": "unverified"
     },
     "4152710c-5ee8-46a3-b203-07437a092dea": {
       "name": "Cogwork Choirbug 2",
-      "node": "cogwork-core/cogwork-core-south-main#unassigned",
+      "node": "cogwork-core/cogwork-core-south-main#bottom-right",
       "drops": "unknown",
       "reset": "unverified"
     },
     "c1b41748-2306-4d0c-bc5d-a47820fd4bf2": {
       "name": "Cogwork Choirbug 3",
-      "node": "cogwork-core/cogwork-core-south-main#unassigned",
+      "node": "cogwork-core/cogwork-core-south-main#left-shaft-bottom-side",
       "drops": "unknown",
       "reset": "unverified"
     },
     "aad41f99-5552-49cd-a1b7-f1d55a47ff84": {
       "name": "Cogwork Cleanser 1",
-      "node": "cogwork-core/cogwork-core-south-main#unassigned",
+      "node": "cogwork-core/cogwork-core-south-main#left-shaft-bottom-side",
       "drops": "unknown",
       "reset": "unverified"
     },
     "7e00771f-3422-4f65-b3da-b13ee965d769": {
       "name": "Cogwork Choirbug 4",
-      "node": "cogwork-core/cogwork-core-south-main#unassigned",
+      "node": "cogwork-core/cogwork-core-south-main#left-shaft-top-side",
       "drops": "unknown",
       "reset": "unverified"
     },
     "c14e8735-4ad6-4ef6-8e61-122366959a22": {
       "name": "Cogwork Choirbug 5",
-      "node": "cogwork-core/cogwork-core-south-main#unassigned",
+      "node": "cogwork-core/cogwork-core-south-main#left-shaft-top-side",
       "drops": "unknown",
       "reset": "unverified"
     },
     "f9d9b62b-8687-481c-a4f1-b07013dc6367": {
       "name": "Cogwork Cleanser 2",
-      "node": "cogwork-core/cogwork-core-south-main#unassigned",
+      "node": "cogwork-core/cogwork-core-south-main#left-shaft-bottom-side",
       "drops": "unknown",
       "reset": "unverified"
     },
     "cfe6ec48-3b2a-4b1d-a475-9a4a3f08396a": {
       "name": "Void Mass 1",
-      "node": "cogwork-core/cogwork-core-south-main#unassigned",
+      "node": "cogwork-core/cogwork-core-south-main#bottom-right",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -19963,7 +19963,7 @@
     },
     "0c06c997-39a6-4752-83c3-03dde0699a82": {
       "name": "Mothleaf Lagnia 3",
-      "node": "bilewater/bilewater-upper-west-column#upper",
+      "node": "bilewater/bilewater-upper-west-column#ll-wall",
       "drops": "none",
       "reset": "scene",
       "species": "Mothleaf Lagnia",
@@ -20085,13 +20085,13 @@
     },
     "9ea5577b-e120-458f-a888-671e0985bcb9": {
       "name": "Weaver Servitor Broken 1",
-      "node": "bilewater/bilewater-weavenest-murglin#low-hall",
+      "node": "bilewater/bilewater-weavenest-murglin#low-hall-right",
       "drops": "unknown",
       "reset": "unverified"
     },
     "a3f5c9ac-744e-4f9d-a669-4a459cef7ca6": {
       "name": "Servitor Ignim 2",
-      "node": "bilewater/bilewater-weavenest-murglin#low-hall",
+      "node": "bilewater/bilewater-weavenest-murglin#low-hall-left",
       "drops": "shell_shards",
       "reset": "rest",
       "species": "Servitor Ignim",
@@ -20710,13 +20710,13 @@
     },
     "719ee3ce-b91a-4ddd-9092-f7a29e32d8d4": {
       "name": "Phacia 1",
-      "node": "memorium/seed-shooty-memorium#unassigned",
+      "node": "memorium/seed-shooty-memorium#top",
       "drops": "unknown",
       "reset": "unverified"
     },
     "069c7814-6088-4666-8f1d-ac2db64048a6": {
       "name": "Phacia 2",
-      "node": "memorium/seed-shooty-memorium#unassigned",
+      "node": "memorium/seed-shooty-memorium#top",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -20728,37 +20728,37 @@
     },
     "2cf084e8-5687-4990-bec4-d2461b3bd751": {
       "name": "Pollenica 1",
-      "node": "memorium/seed-shooty-memorium#unassigned",
+      "node": "memorium/seed-shooty-memorium#top",
       "drops": "unknown",
       "reset": "unverified"
     },
     "1eca1c30-8ccb-4bd8-90df-ceecfaf19f1e": {
       "name": "Pollenica 2",
-      "node": "memorium/seed-shooty-memorium#unassigned",
+      "node": "memorium/seed-shooty-memorium#top",
       "drops": "unknown",
       "reset": "unverified"
     },
     "97a5a1c6-2465-47e5-976b-d4ec9c1f3a4a": {
       "name": "Pollenica 3",
-      "node": "memorium/seed-shooty-memorium#unassigned",
+      "node": "memorium/seed-shooty-memorium#middle",
       "drops": "unknown",
       "reset": "unverified"
     },
     "660ec4f8-846e-48f1-bc3e-e3c3fcdffcca": {
       "name": "Pollenica 4",
-      "node": "memorium/seed-shooty-memorium#unassigned",
+      "node": "memorium/seed-shooty-memorium#top",
       "drops": "unknown",
       "reset": "unverified"
     },
     "a628be57-0cee-4752-82d0-e472a6306bfb": {
       "name": "Mawling 1",
-      "node": "memorium/seed-shooty-memorium#unassigned",
+      "node": "memorium/seed-shooty-memorium#bottom",
       "drops": "unknown",
       "reset": "unverified"
     },
     "d6a8998c-9b7c-4b57-8f09-356dec63eb1d": {
       "name": "Mawling 2",
-      "node": "memorium/seed-shooty-memorium#unassigned",
+      "node": "memorium/seed-shooty-memorium#middle",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -24722,7 +24722,7 @@
     },
     "e1d1a175-960e-4371-9610-f0da868bcf61": {
       "name": "Driftlin 1",
-      "node": "mount-fay/mount-fay-upper-slope#mask-maker-path",
+      "node": "mount-fay/mount-fay-upper-slope#mask-maker-entrance",
       "drops": "none",
       "reset": "scene",
       "species": "Driftlin",

@@ -103,8 +103,7 @@
     "act": 2,
     "nodes": [
       "cogwork-core/cogwork-core-north-main#lower-entrance",
-      "cogwork-core/cogwork-core-north-main#upper-entrance",
-      "cogwork-core/cogwork-core-north-main#lever-door"
+      "cogwork-core/cogwork-core-north-main#upper-entrance"
     ],
     "exits": [
       "cogwork-core/cogwork-core-north-main@b",
@@ -117,8 +116,7 @@
     "act": 2,
     "nodes": [
       "cogwork-core/cogwork-core-north-main#lower-entrance",
-      "cogwork-core/cogwork-core-north-main#upper-entrance",
-      "cogwork-core/cogwork-core-north-main#lever-door"
+      "cogwork-core/cogwork-core-north-main#upper-entrance"
     ],
     "exits": [
       "cogwork-core/cogwork-core-north-main@b",
@@ -131,8 +129,7 @@
     "act": 2,
     "nodes": [
       "cogwork-core/cogwork-core-north-main#lower-entrance",
-      "cogwork-core/cogwork-core-north-main#upper-entrance",
-      "cogwork-core/cogwork-core-north-main#lever-door"
+      "cogwork-core/cogwork-core-north-main#upper-entrance"
     ],
     "exits": [
       "cogwork-core/cogwork-core-north-main@b",
@@ -186,7 +183,6 @@
     "nodes": [
       "deep-docks/deep-docks-spire-lower#top-left-entrance-path",
       "deep-docks/deep-docks-spire-lower#top-right-entrance-path",
-      "deep-docks/deep-docks-spire-lower#rosary",
       "deep-docks/deep-docks-spire-lower#floor"
     ],
     "exits": [

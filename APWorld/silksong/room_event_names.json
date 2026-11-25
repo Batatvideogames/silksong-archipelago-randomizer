@@ -5797,24 +5797,18 @@
     "mapper_kind": "event"
   },
   "event:mapper/70c104bd-8f85-4a88-93dd-604125ebba5a": {
-    "name": "Cogwork Core Bench & Map - Cogwork Core: Flip Switch #4",
-    "kind": "switch",
-    "locations": [],
-    "mapper_kind": "switch"
-  },
-  "event:mapper/90542115-0320-43e7-a645-30e3f1ce1e57": {
-    "name": "Cogwork Core Bench & Map - Cogwork Core: Flip Switch #5",
-    "kind": "switch",
-    "locations": [],
-    "mapper_kind": "switch"
-  },
-  "event:mapper/539f05ed-d55e-4d26-ba97-de77a282818e": {
     "name": "Cogwork Core - Map Pickup",
     "kind": "collectible",
     "locations": [
       "Cogwork Core - Map Pickup"
     ],
     "mapper_kind": "collectible"
+  },
+  "event:mapper/90542115-0320-43e7-a645-30e3f1ce1e57": {
+    "name": "Cogwork Core: map pressure plate",
+    "kind": "switch",
+    "locations": [],
+    "mapper_kind": "switch"
   },
   "event:mapper/1de52e69-09ab-4b09-9810-16aab72f42da": {
     "name": "Cogwork Core Bench & Map - Cogwork Core: Bench",
@@ -5823,7 +5817,7 @@
     "mapper_kind": "bench"
   },
   "event:mapper/8ad12e59-d813-497e-a5f7-ffae9a9d534e": {
-    "name": "Cogwork Core Breakable Walls - Cogwork Core: Break Wall #5",
+    "name": "Cogwork Core - act 3 gauntlet wall",
     "kind": "blockade",
     "locations": [],
     "mapper_kind": "blockade"
@@ -5869,7 +5863,7 @@
     "mapper_kind": "gauntlet"
   },
   "event:mapper/76511e7d-30d9-4b37-a72c-504523880f95": {
-    "name": "Cogwork Core North Main - Cogwork Core: Flip Switch #7",
+    "name": "Cogwork Core: North switch",
     "kind": "switch",
     "locations": [],
     "mapper_kind": "switch"
@@ -5883,13 +5877,13 @@
     "mapper_kind": "collectible"
   },
   "event:mapper/079deaee-f54c-44fb-83af-350e6b698c5a": {
-    "name": "Cogwork Core Second Sentinel - Cogwork Core: Break Wall #1",
+    "name": "Cogwork Core: sentinel Wall 1",
     "kind": "blockade",
     "locations": [],
     "mapper_kind": "blockade"
   },
   "event:mapper/402af7cd-93f6-4178-a89a-95f502532fda": {
-    "name": "Cogwork Core Second Sentinel - Cogwork Core: Break Wall #2",
+    "name": "Cogwork Core: sentinel Wall 2",
     "kind": "blockade",
     "locations": [],
     "mapper_kind": "blockade"
@@ -5901,13 +5895,13 @@
     "mapper_kind": "event"
   },
   "event:mapper/d8e42525-baa9-4e19-ba21-2a0ac7073de6": {
-    "name": "Cogwork Core South Main - Cogwork Core: Flipped Switch #5",
+    "name": "Cogwork Core: under dancers switch 2",
     "kind": "switch",
     "locations": [],
     "mapper_kind": "switch"
   },
   "event:mapper/1f68a7ef-e00c-42c0-8b1a-ead04e8b2dbc": {
-    "name": "Cogwork Core South Main - Cogwork Core: Flipped Switch #4",
+    "name": "Cogwork Core: under dancers switch 1",
     "kind": "switch",
     "locations": [],
     "mapper_kind": "switch"
@@ -7856,7 +7850,7 @@
     "mapper_kind": "switch"
   },
   "event:mapper/1ce88d6a-9127-4f75-b172-76c6099da92e": {
-    "name": "Underworks Crushing Path - Central Shaft Lever",
+    "name": "Underworks Spinny Walk Room Lever",
     "kind": "switch",
     "locations": [],
     "mapper_kind": "switch"
@@ -7868,7 +7862,7 @@
     "mapper_kind": "blockade"
   },
   "event:mapper/216421d9-0774-47bc-ac76-51f3e4748378": {
-    "name": "Underworks Wisp Thicket Passage - Hell Skip Lever",
+    "name": "Underworks Crusher Hell Skip Lever",
     "kind": "switch",
     "locations": [],
     "mapper_kind": "switch"
@@ -7916,7 +7910,7 @@
     "mapper_kind": "blockade"
   },
   "event:mapper/a68ba937-702d-4a9b-927b-f5158217f145": {
-    "name": "Underworks Shaft - Platform Fall Lever",
+    "name": "Flick This To Say \"I HATE THIS ROOM!\"",
     "kind": "switch",
     "locations": [],
     "mapper_kind": "switch"
@@ -7958,7 +7952,7 @@
     "mapper_kind": "switch"
   },
   "event:mapper/e12902f3-650d-43e4-9ea7-f838fbfe2b8b": {
-    "name": "Underworks Shard Room - Shard Bundle Wall",
+    "name": "Underworks Big Guy's Personal Vault Door",
     "kind": "blockade",
     "locations": [],
     "mapper_kind": "blockade"
@@ -9844,7 +9838,7 @@
     "locations": []
   },
   "event:mapper/46f8a79b-fa4a-4b10-b898-210d29ba0548": {
-    "name": "Shellwood - CG side room vine Wall 2",
+    "name": "Shellwood - CG side room vine Wall 3",
     "kind": "blockade",
     "mapper_kind": "blockade",
     "locations": []
@@ -9877,6 +9871,102 @@
     "name": "Underworks Elevator Right Toll",
     "kind": "lock",
     "mapper_kind": "lock",
+    "locations": []
+  },
+  "event:mapper/5b9060a0-3b7d-4ac3-a74f-3153ef8eb3ff": {
+    "name": "gauntlet blast rock",
+    "kind": "logic-point",
+    "mapper_kind": "logic-point",
+    "locations": []
+  },
+  "event:mapper/d2efda53-fd05-43ec-9684-98bbcc6e90dd": {
+    "name": "Shellwood - CG side room vine Wall 2",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/8114e68f-ad87-45c6-a3fe-055ee4a82be5": {
+    "name": "Shellwood - Vine walls gone",
+    "kind": "logic-point",
+    "mapper_kind": "logic-point",
+    "locations": []
+  },
+  "event:mapper/9e8f7815-e62c-4a0a-9705-89cf0aefbfa2": {
+    "name": "Toll Bench Musketeer Arming Fees - Youngest",
+    "kind": "lock",
+    "mapper_kind": "lock",
+    "locations": []
+  },
+  "event:mapper/ffd97788-fc3c-4247-9e31-0bec6c7b5a82": {
+    "name": "Toll Bench Musketeer Arming Fees - Middle",
+    "kind": "lock",
+    "mapper_kind": "lock",
+    "locations": []
+  },
+  "event:mapper/3175e7e6-2f39-499e-94c7-c98096856f1c": {
+    "name": "Toll Bench Musketeer Arming Fees - Oldest",
+    "kind": "lock",
+    "mapper_kind": "lock",
+    "locations": []
+  },
+  "event:mapper/213aed36-4ef8-4b14-91d5-d6f3e669ffdf": {
+    "name": "Cog dancers - clawline mechanism 1",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/bea53919-190a-4a4d-929c-276f0e5df104": {
+    "name": "Cog dancers - clawline mechanism 2",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/9164599e-0d5c-4445-b2b7-91bbc5ffeeb5": {
+    "name": "breakable wall to locket",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/f54d0736-dadb-4fbc-b47b-1791883aebab": {
+    "name": "Sinner's road - Green Prince freedom",
+    "kind": "event",
+    "mapper_kind": "event",
+    "locations": []
+  },
+  "event:mapper/412e8bc4-44e4-4355-9b11-0c9cbd71fe8d": {
+    "name": "Cog dancers - Green prince meeting",
+    "kind": "event",
+    "mapper_kind": "event",
+    "locations": []
+  },
+  "event:mapper/539f05ed-d55e-4d26-ba97-de77a282818e": {
+    "name": "Cogwork Core: bench switch",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/c4a1f92b-e2a2-466d-8979-7e6672a56bb6": {
+    "name": "Cogwork Core - vapor shaft wall",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/b2f1cb69-d46e-4196-97cf-6b3b000fe05c": {
+    "name": "Cogwork Core - vapor shaft wall 2",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/1973ce72-923f-4aa8-83b8-60709e8a163d": {
+    "name": "Cogwork Core - Wall that gives vision",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/939d041e-4524-41e1-bbd5-dc79928dae6f": {
+    "name": "Cogwork Core - Wall that gives vision 2",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
     "locations": []
   }
 }

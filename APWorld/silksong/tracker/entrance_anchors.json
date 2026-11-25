@@ -2673,7 +2673,7 @@
   "scene": "Song_19_entrance",
   "gate": "right2",
   "x": 1.0,
-  "y": 0.022901
+  "y": 0.037736
  },
  "grand-gate/grand-elevator@tl": {
   "scene": "Under_01",
@@ -3032,8 +3032,8 @@
  "underworks/confession-toll@b": {
   "scene": "Under_08",
   "gate": "bot1",
-  "x": 0.711111,
-  "y": 0.232759
+  "x": 0.506329,
+  "y": 0.053191
  },
  "underworks/underworks-below-confession@l": {
   "scene": "Under_06",
@@ -3057,7 +3057,7 @@
   "scene": "Under_16",
   "gate": "right1",
   "x": 1.0,
-  "y": 0.616667
+  "y": 0.54902
  },
  "underworks/underworks-outside-choral-chambers@l": {
   "scene": "Under_07c",
@@ -3182,8 +3182,8 @@
  "underworks/underworks-shard-room@r": {
   "scene": "Under_03",
   "gate": "right1",
-  "x": 0.75,
-  "y": 0.166667
+  "x": 1.0,
+  "y": 0.2
  },
  "underworks/underworks-wisp-thicket-passage@r": {
   "scene": "Under_23",
@@ -3279,13 +3279,13 @@
   "scene": "Song_20b",
   "gate": "right2",
   "x": 1.0,
-  "y": 0.825
+  "y": 0.815789
  },
  "choral-chambers/rotating-tunnel@rh": {
   "scene": "Song_20b",
   "gate": "right3",
   "x": 1.0,
-  "y": 0.3375
+  "y": 0.302632
  },
  "cogwork-core/cog-dancers@r": {
   "scene": "Cog_Dancers",
@@ -3315,7 +3315,7 @@
   "scene": "Cog_09",
   "gate": "bot1",
   "x": 0.125,
-  "y": 0.023438
+  "y": 0.023077
  },
  "cogwork-core/cogwork-core-architect-s-melody-act-3@r": {
   "scene": "Cog_09_Destroyed",
@@ -3326,8 +3326,8 @@
  "cogwork-core/cogwork-core-bench-map@l": {
   "scene": "Cog_Bench",
   "gate": "left1",
-  "x": 0.011111,
-  "y": 0.225
+  "x": 0.0125,
+  "y": 0.138889
  },
  "cogwork-core/cogwork-core-breakable-walls@l": {
   "scene": "Cog_10_Destroyed",
@@ -3339,13 +3339,13 @@
   "scene": "Cog_06",
   "gate": "left2",
   "x": 0.0,
-  "y": 0.714286
+  "y": 0.428571
  },
  "cogwork-core/cogwork-core-east-silk-spool-gauntlet@l": {
   "scene": "Cog_07",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.344828
+  "y": 0.25974
  },
  "cogwork-core/cogwork-core-main-connection@bl": {
   "scene": "Cog_Pass",
@@ -3362,8 +3362,8 @@
  "cogwork-core/cogwork-core-second-sentinel@b": {
   "scene": "Cog_10",
   "gate": "bot1",
-  "x": 0.43662,
-  "y": 0.516667
+  "x": 0.446154,
+  "y": 0.0
  },
  "cogwork-core/cogwork-core-south-main@br": {
   "scene": "Cog_04",
@@ -3416,7 +3416,7 @@
  "cogwork-core/cogwork-core-west-gauntlet@t": {
   "scene": "Cog_05",
   "gate": "top1",
-  "x": 0.748,
+  "x": 0.688119,
   "y": 0.8
  },
  "whispering-vaults/vaultkeeper-cauldron-entrance@b": {
@@ -4815,37 +4815,37 @@
   "scene": "Coral_35b",
   "gate": "door1",
   "x": 0.538621,
-  "y": 0.93375
+  "y": 0.974348
  },
  "sands-of-karak/sands-of-karak-tall-centre-room@ll": {
   "scene": "Coral_35b",
   "gate": "left3",
   "x": 0.0,
-  "y": 0.029762
+  "y": 0.031056
  },
  "sands-of-karak/sands-of-karak-tall-centre-room@lr": {
   "scene": "Coral_35b",
   "gate": "right2",
   "x": 1.0,
-  "y": 0.047619
+  "y": 0.049689
  },
  "sands-of-karak/sands-of-karak-tall-centre-room@ul": {
   "scene": "Coral_35b",
   "gate": "left2",
   "x": 0.0,
-  "y": 0.64881
+  "y": 0.677019
  },
  "sands-of-karak/sands-of-karak-tall-centre-room@ur": {
   "scene": "Coral_35b",
   "gate": "right1",
   "x": 1.0,
-  "y": 0.64881
+  "y": 0.677019
  },
  "sands-of-karak/sands-of-karak-tall-centre-room@ull": {
   "scene": "Coral_35b",
   "gate": "left4",
   "x": 0.0,
-  "y": 0.119048
+  "y": 0.124224
  },
  "sands-of-karak/sands-of-karak-upper-left-long-room@l": {
   "scene": "Coral_27",
@@ -4888,12 +4888,6 @@
   "gate": "left1",
   "x": 0.107616,
   "y": 0.26087
- },
- "putrified-ducts/fleatopia@l": {
-  "scene": "Aqueduct_05",
-  "gate": "left1",
-  "x": 0.031627,
-  "y": 0.19
  },
  "putrified-ducts/huntress@l": {
   "scene": "Room_Huntress",
@@ -5002,6 +4996,12 @@
   "gate": "right1",
   "x": 0.982759,
   "y": 0.07438
+ },
+ "putrified-ducts/fleatopia@l": {
+  "scene": "Aqueduct_05",
+  "gate": "left1",
+  "x": 0.031627,
+  "y": 0.19
  },
  "the-cradle/act3-connection-to-gms@f": {
   "scene": "Cradle_01_Destroyed",

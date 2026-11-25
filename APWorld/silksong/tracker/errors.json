@@ -6,11 +6,10 @@
   "Wish: Liquid Lacquer"
  ],
  "missing_ents": [
+  "Cogwork Core West Gauntlet - left1 (L)",
   "Far Fields Pilgrim's Rest - right1 (UR)",
   "Far Fields Pilgrim's Rest - right2 (LR)",
   "High Halls Not Implemented Room - left1 (L)",
-  "M1 - Right (R)",
-  "M3 - Right (R)",
   "The Marrow Bellshrine - right (R)",
   "Varga Caravan Room - right1 (R)",
   "Whispering Vaults Totally Not White Palace - bot2 (B2)",
@@ -18,6 +17,13 @@
   "Wisp Thicket Grounds - top1 (T)"
  ],
  "entrance_details": [
+  {
+   "name": "Cogwork Core West Gauntlet - left1 (L)",
+   "room": "Cogwork Core West Gauntlet",
+   "scene": "Cog_05",
+   "id": "cogwork-core/cogwork-core-west-gauntlet@l",
+   "gate": "left1"
+  },
   {
    "name": "Far Fields Pilgrim's Rest - right1 (UR)",
    "room": "Far Fields Pilgrim's Rest",
@@ -38,20 +44,6 @@
    "scene": "Cog_11",
    "id": "high-halls/high-halls-not-implemented-room@l",
    "gate": null
-  },
-  {
-   "name": "M1 - Right (R)",
-   "room": "M1",
-   "scene": "Dust_Maze_01",
-   "id": "the-mist/m1@r",
-   "gate": "right1"
-  },
-  {
-   "name": "M3 - Right (R)",
-   "room": "M3",
-   "scene": "Dust_Maze_03",
-   "id": "the-mist/m3@r",
-   "gate": "right1"
   },
   {
    "name": "The Marrow Bellshrine - right (R)",
@@ -192,21 +184,21 @@
    "Goal"
   ],
   "geometry_objects": {
-   "bench": 62,
-   "blockade": 170,
+   "bench": 65,
+   "blockade": 176,
    "boss": 10,
    "collectible": 86,
-   "enemy": 2472,
-   "event": 172,
+   "enemy": 2540,
+   "event": 174,
    "gauntlet": 28,
-   "lock": 34,
-   "logic-point": 28,
+   "lock": 37,
+   "logic-point": 30,
    "lore": 18,
    "miniboss": 13,
    "resource": 12,
-   "switch": 182,
+   "switch": 184,
    "travel": 4,
-   "unknown": 47
+   "unknown": 29
   },
   "aliases_resolved_elsewhere": [
    {

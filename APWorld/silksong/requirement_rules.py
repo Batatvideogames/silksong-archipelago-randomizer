@@ -154,6 +154,7 @@ class AbstractRequirementRule(Rule, game=GAME_NAME):
     silk_skill_stall_tier: int = 0
     shaman_scuttle_slide_tier: int = 0
     voltvessel_water_pogo_tier: int = 0
+    silk_soar_cancel_tier: int = 0
     crest_pogo_tier: int = 0
     needle_strike_tier: int = 0
     enemy_pogo_tier: int = 0
@@ -197,6 +198,7 @@ class AbstractRequirementRule(Rule, game=GAME_NAME):
             self.silk_skill_stall_tier,
             self.shaman_scuttle_slide_tier,
             self.voltvessel_water_pogo_tier,
+            self.silk_soar_cancel_tier,
             self.crest_pogo_tier,
             self.needle_strike_tier,
             self.enemy_pogo_tier,
@@ -238,6 +240,7 @@ class AbstractRequirementRule(Rule, game=GAME_NAME):
         silk_skill_stall_tier: int
         shaman_scuttle_slide_tier: int
         voltvessel_water_pogo_tier: int
+        silk_soar_cancel_tier: int
         crest_pogo_tier: int
         needle_strike_tier: int
         enemy_pogo_tier: int
@@ -284,6 +287,7 @@ class AbstractRequirementRule(Rule, game=GAME_NAME):
                 silk_skill_stall_tier=self.silk_skill_stall_tier,
                 shaman_scuttle_slide_tier=self.shaman_scuttle_slide_tier,
                 voltvessel_water_pogo_tier=self.voltvessel_water_pogo_tier,
+                silk_soar_cancel_tier=self.silk_soar_cancel_tier,
                 crest_pogo_tier=self.crest_pogo_tier,
                 needle_strike_tier=self.needle_strike_tier,
                 enemy_pogo_tier=self.enemy_pogo_tier,
@@ -593,6 +597,7 @@ class NativeSourceRule(Rule, game=GAME_NAME):
     silk_skill_stall_tier: int = 0
     shaman_scuttle_slide_tier: int = 0
     voltvessel_water_pogo_tier: int = 0
+    silk_soar_cancel_tier: int = 0
     crest_pogo_tier: int = 0
     needle_strike_tier: int = 0
     enemy_pogo_tier: int = 0
@@ -645,6 +650,7 @@ class NativeSourceRule(Rule, game=GAME_NAME):
             silk_skill_stall_tier=self.silk_skill_stall_tier,
             shaman_scuttle_slide_tier=self.shaman_scuttle_slide_tier,
             voltvessel_water_pogo_tier=self.voltvessel_water_pogo_tier,
+            silk_soar_cancel_tier=self.silk_soar_cancel_tier,
             crest_pogo_tier=self.crest_pogo_tier,
             needle_strike_tier=self.needle_strike_tier,
             enemy_pogo_tier=self.enemy_pogo_tier,
@@ -868,6 +874,7 @@ def _compile_named_requirement(
     silk_skill_stall_tier: int = 0,
     shaman_scuttle_slide_tier: int = 0,
     voltvessel_water_pogo_tier: int = 0,
+    silk_soar_cancel_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -917,6 +924,7 @@ def _compile_named_requirement(
             silk_skill_stall_tier=silk_skill_stall_tier,
             shaman_scuttle_slide_tier=shaman_scuttle_slide_tier,
             voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
+            silk_soar_cancel_tier=silk_soar_cancel_tier,
             crest_pogo_tier=crest_pogo_tier,
             needle_strike_tier=needle_strike_tier,
             enemy_pogo_tier=enemy_pogo_tier,
@@ -984,6 +992,7 @@ def _compile_requirement(
     silk_skill_stall_tier: int = 0,
     shaman_scuttle_slide_tier: int = 0,
     voltvessel_water_pogo_tier: int = 0,
+    silk_soar_cancel_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -1033,6 +1042,7 @@ def _compile_requirement(
             silk_skill_stall_tier=silk_skill_stall_tier,
             shaman_scuttle_slide_tier=shaman_scuttle_slide_tier,
             voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
+            silk_soar_cancel_tier=silk_soar_cancel_tier,
             crest_pogo_tier=crest_pogo_tier,
             needle_strike_tier=needle_strike_tier,
             enemy_pogo_tier=enemy_pogo_tier,
@@ -1088,6 +1098,7 @@ def _compile_requirement(
                 silk_skill_stall_tier=silk_skill_stall_tier,
                 shaman_scuttle_slide_tier=shaman_scuttle_slide_tier,
                 voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
+                silk_soar_cancel_tier=silk_soar_cancel_tier,
                 crest_pogo_tier=crest_pogo_tier,
                 needle_strike_tier=needle_strike_tier,
                 enemy_pogo_tier=enemy_pogo_tier,
@@ -1203,6 +1214,7 @@ def build_requirements_rule(
     silk_skill_stall_tier: int = 0,
     shaman_scuttle_slide_tier: int = 0,
     voltvessel_water_pogo_tier: int = 0,
+    silk_soar_cancel_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -1243,6 +1255,7 @@ def build_requirements_rule(
         silk_skill_stall_tier=silk_skill_stall_tier,
         shaman_scuttle_slide_tier=shaman_scuttle_slide_tier,
         voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
+        silk_soar_cancel_tier=silk_soar_cancel_tier,
         crest_pogo_tier=crest_pogo_tier,
         needle_strike_tier=needle_strike_tier,
         enemy_pogo_tier=enemy_pogo_tier,
@@ -1290,6 +1303,7 @@ def build_requirements_rule(
             silk_skill_stall_tier=silk_skill_stall_tier,
             shaman_scuttle_slide_tier=shaman_scuttle_slide_tier,
             voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
+            silk_soar_cancel_tier=silk_soar_cancel_tier,
             crest_pogo_tier=crest_pogo_tier,
             needle_strike_tier=needle_strike_tier,
             enemy_pogo_tier=enemy_pogo_tier,
@@ -1333,6 +1347,7 @@ def build_location_rule(
     silk_skill_stall_tier: int = 0,
     shaman_scuttle_slide_tier: int = 0,
     voltvessel_water_pogo_tier: int = 0,
+    silk_soar_cancel_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -1377,6 +1392,7 @@ def build_location_rule(
         silk_skill_stall_tier=silk_skill_stall_tier,
         shaman_scuttle_slide_tier=shaman_scuttle_slide_tier,
         voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
+        silk_soar_cancel_tier=silk_soar_cancel_tier,
         crest_pogo_tier=crest_pogo_tier,
         needle_strike_tier=needle_strike_tier,
         enemy_pogo_tier=enemy_pogo_tier,
@@ -1421,6 +1437,7 @@ def build_goal_rule(
     silk_skill_stall_tier: int = 0,
     shaman_scuttle_slide_tier: int = 0,
     voltvessel_water_pogo_tier: int = 0,
+    silk_soar_cancel_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -1465,6 +1482,7 @@ def build_goal_rule(
         silk_skill_stall_tier=silk_skill_stall_tier,
         shaman_scuttle_slide_tier=shaman_scuttle_slide_tier,
         voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
+        silk_soar_cancel_tier=silk_soar_cancel_tier,
         crest_pogo_tier=crest_pogo_tier,
         needle_strike_tier=needle_strike_tier,
         enemy_pogo_tier=enemy_pogo_tier,
@@ -1507,6 +1525,7 @@ def build_native_source_rule(
     silk_skill_stall_tier: int = 0,
     shaman_scuttle_slide_tier: int = 0,
     voltvessel_water_pogo_tier: int = 0,
+    silk_soar_cancel_tier: int = 0,
     crest_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
@@ -1548,6 +1567,7 @@ def build_native_source_rule(
         silk_skill_stall_tier,
         shaman_scuttle_slide_tier,
         voltvessel_water_pogo_tier,
+        silk_soar_cancel_tier,
         crest_pogo_tier,
         needle_strike_tier,
         enemy_pogo_tier,

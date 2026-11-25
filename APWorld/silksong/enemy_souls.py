@@ -120,7 +120,7 @@ def validate_slot_data(data):
         raise ValueError('Enemy Souls configuration is missing.')
 
 
-def check_requirements(name, enabled=None, route_indices=None, native_source=None):
+def check_requirements(name, enabled=None, route_indices=None, native_source=None, encounter_indices=None):
     from .requirements import req
     enabled = frozenset(BY_NAME if enabled is None else enabled)
     result = []
@@ -135,7 +135,8 @@ def check_requirements(name, enabled=None, route_indices=None, native_source=Non
                   *(item_name(soul) for soul in route.get('souls', ()) if soul in enabled))
         if 'mapped_encounters' in route or route.get('mapper_generated'):
             result.extend(replace(rule, all_of=tuple(dict.fromkeys((*prefix, *rule.all_of))),
-                                  require_any_crest=True) for rule in _mapped_requirements(name, index, enabled, native_source))
+                                  require_any_crest=True) for rule in _mapped_requirements(
+                                      name, index, enabled, native_source, encounter_indices))
         else:
             result.append(req(*prefix, *('Room Node: ' + node for node in route['nodes'])))
     if route_indices is None and name in ACT_3_INTRO_SPECIES:
@@ -159,7 +160,7 @@ def _mapped_route_error(name, index, detail):
 
 
 @lru_cache(maxsize=None)
-def _mapped_requirements(name, index, enabled=None, native_source=None):
+def _mapped_requirements(name, index, enabled=None, native_source=None, encounter_indices=None):
     from .room_graph import load_room_graph, RequirementMode, RequirementSpec
     from .room_graph_logic import _compile_spec
     from .requirements import _compiled_room_clause_requirement
@@ -171,7 +172,9 @@ def _mapped_requirements(name, index, enabled=None, native_source=None):
             f"Mapper source {route.get('mapper_source')!r} does not match room graph {graph.source_aggregate_sha256!r}.")
     rules = []
     rooms = {value.split('#', 1)[0] for value in route['nodes']}
-    for encounter in route.get('mapped_encounters', ()):
+    for placement, encounter in enumerate(route.get('mapped_encounters', ())):
+        if encounter_indices is not None and placement not in encounter_indices:
+            continue
         if native_source is not None and native_source not in encounter.get('native_sources', ()):
             continue
         node = encounter['node']

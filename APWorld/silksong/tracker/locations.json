@@ -8288,8 +8288,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Chains Center",
-      "x": 163,
-      "y": 534
+      "x": 205,
+      "y": 551
      }
     ]
    },
@@ -8303,8 +8303,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Chains Center",
-      "x": 155,
-      "y": 537
+      "x": 206,
+      "y": 520
      }
     ]
    },
@@ -8318,8 +8318,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Chains Center",
-      "x": 160,
-      "y": 532
+      "x": 180,
+      "y": 517
      }
     ]
    },
@@ -8333,8 +8333,8 @@
     "map_locations": [
      {
       "map": "Deep Docks Chains Center",
-      "x": 151,
-      "y": 534
+      "x": 164,
+      "y": 525
      }
     ]
    },
@@ -9572,8 +9572,8 @@
     "map_locations": [
      {
       "map": "Far Fields Fort Upper Passage",
-      "x": 267,
-      "y": 62
+      "x": 273,
+      "y": 68
      }
     ]
    },
@@ -11351,14 +11351,26 @@
     "map_locations": [
      {
       "map": "Far Fields Skull Arena",
-      "x": 148,
-      "y": 70
+      "x": 145,
+      "y": 61
      }
     ]
    },
    {
-    "name": "Journal: Tarmite",
+    "name": "Journal: Vicious Caranid",
     "sections": [
+     {
+      "name": "Journal: Vicious Caranid"
+     },
+     {
+      "name": "Journal Completion: Vicious Caranid"
+     },
+     {
+      "name": "Journal: Beastfly"
+     },
+     {
+      "name": "Journal Completion: Beastfly"
+     },
      {
       "name": "Journal: Tarmite"
      },
@@ -23393,25 +23405,13 @@
   "name": "Last Judge Arena",
   "children": [
    {
-    "name": "Boss: Last Judge",
-    "sections": [
-     {
-      "name": "Boss: Last Judge"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Last Judge Arena",
-      "x": 341,
-      "y": 0
-     }
-    ]
-   },
-   {
     "name": "Journal: Last Judge",
     "sections": [
      {
       "name": "Journal: Last Judge"
+     },
+     {
+      "name": "Boss: Last Judge"
      }
     ],
     "map_locations": [
@@ -23792,8 +23792,8 @@
     "map_locations": [
      {
       "map": "Grand Gate Maintenance Room",
-      "x": 3,
-      "y": 190
+      "x": 16,
+      "y": 960
      }
     ]
    },
@@ -23807,8 +23807,8 @@
     "map_locations": [
      {
       "map": "Grand Gate Maintenance Room",
-      "x": 139,
-      "y": 6
+      "x": 704,
+      "y": 32
      }
     ]
    }
@@ -23827,8 +23827,8 @@
     "map_locations": [
      {
       "map": "Grand Gate Courtroom",
-      "x": 134,
-      "y": 254
+      "x": 305,
+      "y": 224
      }
     ]
    },
@@ -23842,8 +23842,8 @@
     "map_locations": [
      {
       "map": "Grand Gate Courtroom",
-      "x": 250,
-      "y": 805
+      "x": 610,
+      "y": 1611
      }
     ]
    },
@@ -23857,8 +23857,8 @@
     "map_locations": [
      {
       "map": "Grand Gate Courtroom",
-      "x": 15,
-      "y": 787
+      "x": 8,
+      "y": 1568
      }
     ]
    },
@@ -23872,8 +23872,8 @@
     "map_locations": [
      {
       "map": "Grand Gate Courtroom",
-      "x": 418,
-      "y": 425
+      "x": 1024,
+      "y": 656
      }
     ]
    },
@@ -23887,8 +23887,8 @@
     "map_locations": [
      {
       "map": "Grand Gate Courtroom",
-      "x": 476,
-      "y": 812
+      "x": 1168,
+      "y": 1632
      }
     ]
    }
@@ -25428,8 +25428,8 @@
     "map_locations": [
      {
       "map": "Mist Entrance",
-      "x": 2256,
-      "y": 992
+      "x": 2240,
+      "y": 736
      }
     ]
    },
@@ -25444,7 +25444,7 @@
      {
       "map": "Mist Entrance",
       "x": 0,
-      "y": 992
+      "y": 736
      }
     ]
    }
@@ -25463,8 +25463,23 @@
     "map_locations": [
      {
       "map": "M1",
-      "x": 1279,
+      "x": 680,
       "y": 0
+     }
+    ]
+   },
+   {
+    "name": "M1 - Right (R)",
+    "sections": [
+     {
+      "name": "M1 - Right (R)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M1",
+      "x": 1360,
+      "y": 104
      }
     ]
    },
@@ -25478,8 +25493,8 @@
     "map_locations": [
      {
       "map": "M1",
-      "x": 9,
-      "y": 228
+      "x": 0,
+      "y": 112
      }
     ]
    }
@@ -25498,8 +25513,8 @@
     "map_locations": [
      {
       "map": "M2",
-      "x": 448,
-      "y": 360
+      "x": 768,
+      "y": 0
      }
     ]
    },
@@ -25513,8 +25528,8 @@
     "map_locations": [
      {
       "map": "M2",
-      "x": 1414,
-      "y": 1136
+      "x": 1184,
+      "y": 1008
      }
     ]
    },
@@ -25529,7 +25544,7 @@
      {
       "map": "M2",
       "x": 0,
-      "y": 115
+      "y": 112
      }
     ]
    },
@@ -25543,8 +25558,8 @@
     "map_locations": [
      {
       "map": "M2",
-      "x": 36,
-      "y": 854
+      "x": 0,
+      "y": 768
      }
     ]
    },
@@ -25558,8 +25573,8 @@
     "map_locations": [
      {
       "map": "M2",
-      "x": 1064,
-      "y": 704
+      "x": 1376,
+      "y": 336
      }
     ]
    }
@@ -25578,8 +25593,23 @@
     "map_locations": [
      {
       "map": "M3",
-      "x": 46,
-      "y": 2310
+      "x": 0,
+      "y": 2240
+     }
+    ]
+   },
+   {
+    "name": "M3 - Right (R)",
+    "sections": [
+     {
+      "name": "M3 - Right (R)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "M3",
+      "x": 696,
+      "y": 1056
      }
     ]
    },
@@ -25593,8 +25623,8 @@
     "map_locations": [
      {
       "map": "M3",
-      "x": 630,
-      "y": 9
+      "x": 368,
+      "y": 8
      }
     ]
    },
@@ -25608,8 +25638,8 @@
     "map_locations": [
      {
       "map": "M3",
-      "x": 33,
-      "y": 1338
+      "x": 0,
+      "y": 1360
      }
     ]
    }
@@ -25628,8 +25658,8 @@
     "map_locations": [
      {
       "map": "M4",
-      "x": 1306,
-      "y": 959
+      "x": 1136,
+      "y": 864
      }
     ]
    },
@@ -25644,7 +25674,7 @@
      {
       "map": "M4",
       "x": 1952,
-      "y": 440
+      "y": 0
      }
     ]
    },
@@ -25659,7 +25689,7 @@
      {
       "map": "M4",
       "x": 0,
-      "y": 704
+      "y": 256
      }
     ]
    },
@@ -25674,7 +25704,7 @@
      {
       "map": "M4",
       "x": 720,
-      "y": 440
+      "y": 0
      }
     ]
    },
@@ -25688,8 +25718,8 @@
     "map_locations": [
      {
       "map": "M4",
-      "x": 2360,
-      "y": 880
+      "x": 2352,
+      "y": 432
      }
     ]
    }
@@ -25709,7 +25739,7 @@
      {
       "map": "M5",
       "x": 0,
-      "y": 1024
+      "y": 848
      }
     ]
    },
@@ -25723,8 +25753,8 @@
     "map_locations": [
      {
       "map": "M5",
-      "x": 2104,
-      "y": 304
+      "x": 2096,
+      "y": 128
      }
     ]
    },
@@ -25739,7 +25769,7 @@
      {
       "map": "M5",
       "x": 864,
-      "y": 168
+      "y": 0
      }
     ]
    },
@@ -25754,7 +25784,7 @@
      {
       "map": "M5",
       "x": 1088,
-      "y": 1320
+      "y": 1144
      }
     ]
    },
@@ -25768,8 +25798,8 @@
     "map_locations": [
      {
       "map": "M5",
-      "x": 2104,
-      "y": 1056
+      "x": 2096,
+      "y": 880
      }
     ]
    }
@@ -25789,7 +25819,7 @@
      {
       "map": "M6",
       "x": 0,
-      "y": 544
+      "y": 256
      }
     ]
    },
@@ -25803,8 +25833,8 @@
     "map_locations": [
      {
       "map": "M6",
-      "x": 2104,
-      "y": 560
+      "x": 2096,
+      "y": 272
      }
     ]
    },
@@ -25819,7 +25849,7 @@
      {
       "map": "M6",
       "x": 1056,
-      "y": 280
+      "y": 0
      }
     ]
    }
@@ -25838,8 +25868,8 @@
     "map_locations": [
      {
       "map": "M7",
-      "x": 557,
-      "y": 16
+      "x": 736,
+      "y": 0
      }
     ]
    },
@@ -25853,8 +25883,8 @@
     "map_locations": [
      {
       "map": "M7",
-      "x": 9,
-      "y": 590
+      "x": 0,
+      "y": 896
      }
     ]
    },
@@ -25868,8 +25898,8 @@
     "map_locations": [
      {
       "map": "M7",
-      "x": 606,
-      "y": 1403
+      "x": 736,
+      "y": 2240
      }
     ]
    }
@@ -25888,7 +25918,7 @@
     "map_locations": [
      {
       "map": "M8",
-      "x": 320,
+      "x": 800,
       "y": 0
      }
     ]
@@ -25903,7 +25933,7 @@
     "map_locations": [
      {
       "map": "M8",
-      "x": 968,
+      "x": 1440,
       "y": 656
      }
     ]
@@ -25918,7 +25948,7 @@
     "map_locations": [
      {
       "map": "M8",
-      "x": 968,
+      "x": 1440,
       "y": 1200
      }
     ]
@@ -25933,8 +25963,8 @@
     "map_locations": [
      {
       "map": "M8",
-      "x": 20,
-      "y": 441
+      "x": 136,
+      "y": 464
      }
     ]
    }
@@ -27346,17 +27376,17 @@
   "name": "Confession Toll",
   "children": [
    {
-    "name": "Underworks - Memory Locket",
+    "name": "Underworks Lamp-lit Memory Locket",
     "sections": [
      {
-      "name": "Underworks - Memory Locket"
+      "name": "Underworks Lamp-lit Memory Locket"
      }
     ],
     "map_locations": [
      {
       "map": "Confession Toll",
-      "x": 231,
-      "y": 215
+      "x": 32,
+      "y": 264
      }
     ]
    },
@@ -27370,23 +27400,23 @@
     "map_locations": [
      {
       "map": "Confession Toll",
-      "x": 309,
-      "y": 167
+      "x": 287,
+      "y": 184
      }
     ]
    },
    {
-    "name": "Relic: Psalm Cylinder (Underworks)",
+    "name": "Underworks Sealed Away Psalm Cylinder",
     "sections": [
      {
-      "name": "Relic: Psalm Cylinder (Underworks)"
+      "name": "Underworks Sealed Away Psalm Cylinder"
      }
     ],
     "map_locations": [
      {
       "map": "Confession Toll",
-      "x": 89,
-      "y": 48
+      "x": 72,
+      "y": 66
      }
     ]
    },
@@ -27400,7 +27430,7 @@
     "map_locations": [
      {
       "map": "Confession Toll",
-      "x": 420,
+      "x": 349,
       "y": 0
      }
     ]
@@ -27415,8 +27445,8 @@
     "map_locations": [
      {
       "map": "Confession Toll",
-      "x": 364,
-      "y": 230
+      "x": 254,
+      "y": 282
      }
     ]
    }
@@ -27425,6 +27455,24 @@
  {
   "name": "Underworks Below Confession",
   "children": [
+   {
+    "name": "Journal: Underworker",
+    "sections": [
+     {
+      "name": "Journal: Underworker"
+     },
+     {
+      "name": "Journal Completion: Underworker"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Underworks Below Confession",
+      "x": 492,
+      "y": 76
+     }
+    ]
+   },
    {
     "name": "Underworks Below Confession - left1",
     "sections": [
@@ -27436,7 +27484,7 @@
      {
       "map": "Underworks Below Confession",
       "x": 0,
-      "y": 83
+      "y": 76
      }
     ]
    },
@@ -27450,7 +27498,7 @@
     "map_locations": [
      {
       "map": "Underworks Below Confession",
-      "x": 567,
+      "x": 609,
       "y": 0
      }
     ]
@@ -27465,8 +27513,8 @@
     "map_locations": [
      {
       "map": "Underworks Below Confession",
-      "x": 916,
-      "y": 111
+      "x": 984,
+      "y": 101
      }
     ]
    }
@@ -27485,8 +27533,8 @@
     "map_locations": [
      {
       "map": "Underworks Map Room",
-      "x": 161,
-      "y": 103
+      "x": 261,
+      "y": 140
      }
     ]
    },
@@ -27500,8 +27548,8 @@
     "map_locations": [
      {
       "map": "Underworks Map Room",
-      "x": 219,
-      "y": 235
+      "x": 288,
+      "y": 284
      }
     ]
    },
@@ -27518,8 +27566,8 @@
     "map_locations": [
      {
       "map": "Underworks Map Room",
-      "x": 129,
-      "y": 138
+      "x": 171,
+      "y": 162
      }
     ]
    },
@@ -27533,8 +27581,8 @@
     "map_locations": [
      {
       "map": "Underworks Map Room",
-      "x": 258,
-      "y": 106
+      "x": 343,
+      "y": 146
      }
     ]
    }
@@ -27544,62 +27592,92 @@
   "name": "Underworks Outside Choral Chambers",
   "children": [
    {
-    "name": "Underworks - Rosary Cache #2",
+    "name": "Underworks The Other No-Fly-Zone Rosary String",
     "sections": [
      {
-      "name": "Underworks - Rosary Cache #2"
+      "name": "Underworks The Other No-Fly-Zone Rosary String"
      }
     ],
     "map_locations": [
      {
       "map": "Underworks Outside Choral Chambers",
-      "x": 120,
-      "y": 321
+      "x": 121,
+      "y": 214
      }
     ]
    },
    {
-    "name": "Underworks - Rosary Cache #3",
+    "name": "Underworks No-Fly-Zone Rosary String",
     "sections": [
      {
-      "name": "Underworks - Rosary Cache #3"
+      "name": "Underworks No-Fly-Zone Rosary String"
      }
     ],
     "map_locations": [
      {
       "map": "Underworks Outside Choral Chambers",
-      "x": 104,
-      "y": 322
+      "x": 115,
+      "y": 209
      }
     ]
    },
    {
-    "name": "Underworks - Shell Shard Cache #14",
+    "name": "Underworks Sawblade's Hard Earned Shell Shards",
     "sections": [
      {
-      "name": "Underworks - Shell Shard Cache #14"
+      "name": "Underworks Sawblade's Hard Earned Shell Shards"
      }
     ],
     "map_locations": [
      {
       "map": "Underworks Outside Choral Chambers",
-      "x": 296,
-      "y": 364
+      "x": 295,
+      "y": 268
      }
     ]
    },
    {
-    "name": "Underworks - Frayed Rosary String #1",
+    "name": "Underworks Fan Insured Rosary String",
     "sections": [
      {
-      "name": "Underworks - Frayed Rosary String #1"
+      "name": "Underworks Fan Insured Rosary String"
      }
     ],
     "map_locations": [
      {
       "map": "Underworks Outside Choral Chambers",
-      "x": 475,
-      "y": 178
+      "x": 480,
+      "y": 194
+     }
+    ]
+   },
+   {
+    "name": "Journal: Drapemite",
+    "sections": [
+     {
+      "name": "Journal: Drapemite"
+     },
+     {
+      "name": "Journal Completion: Drapemite"
+     },
+     {
+      "name": "Journal: Drapefly"
+     },
+     {
+      "name": "Journal Completion: Drapefly"
+     },
+     {
+      "name": "Journal: Underscrub"
+     },
+     {
+      "name": "Journal Completion: Underscrub"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Underworks Outside Choral Chambers",
+      "x": 270,
+      "y": 238
      }
     ]
    },
@@ -27770,17 +27848,53 @@
   "name": "Underworks Western Gauntlet",
   "children": [
    {
-    "name": "Underworks - Rosary Cache #1",
+    "name": "Underworks Arena Station Payroll",
     "sections": [
      {
-      "name": "Underworks - Rosary Cache #1"
+      "name": "Underworks Arena Station Payroll"
      }
     ],
     "map_locations": [
      {
       "map": "Underworks Western Gauntlet",
-      "x": 482,
-      "y": 50
+      "x": 495,
+      "y": 43
+     }
+    ]
+   },
+   {
+    "name": "Journal: Underpoke",
+    "sections": [
+     {
+      "name": "Journal: Underpoke"
+     },
+     {
+      "name": "Journal Completion: Underpoke"
+     },
+     {
+      "name": "Journal: Underloft"
+     },
+     {
+      "name": "Journal Completion: Underloft"
+     },
+     {
+      "name": "Journal: Undercrank"
+     },
+     {
+      "name": "Journal Completion: Undercrank"
+     },
+     {
+      "name": "Journal: Undersweep"
+     },
+     {
+      "name": "Journal Completion: Undersweep"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Underworks Western Gauntlet",
+      "x": 270,
+      "y": 85
      }
     ]
    },
@@ -27794,8 +27908,8 @@
     "map_locations": [
      {
       "map": "Underworks Western Gauntlet",
-      "x": 582,
-      "y": 108
+      "x": 540,
+      "y": 114
      }
     ]
    },
@@ -27810,7 +27924,7 @@
      {
       "map": "Underworks Western Gauntlet",
       "x": 0,
-      "y": 60
+      "y": 63
      }
     ]
    }
@@ -27939,17 +28053,17 @@
   "name": "Underworks Crushing Path",
   "children": [
    {
-    "name": "Underworks - Shell Shard Cache #13",
+    "name": "Underworks Funny Snappy Platform Shards",
     "sections": [
      {
-      "name": "Underworks - Shell Shard Cache #13"
+      "name": "Underworks Funny Snappy Platform Shards"
      }
     ],
     "map_locations": [
      {
       "map": "Underworks Crushing Path",
-      "x": 37,
-      "y": 46
+      "x": 50,
+      "y": 63
      }
     ]
    },
@@ -27984,8 +28098,8 @@
     "map_locations": [
      {
       "map": "Underworks Crushing Path",
-      "x": 365,
-      "y": 97
+      "x": 381,
+      "y": 101
      }
     ]
    },
@@ -28000,7 +28114,7 @@
      {
       "map": "Underworks Crushing Path",
       "x": 0,
-      "y": 140
+      "y": 145
      }
     ]
    },
@@ -28014,7 +28128,7 @@
     "map_locations": [
      {
       "map": "Underworks Crushing Path",
-      "x": 358,
+      "x": 374,
       "y": 3
      }
     ]
@@ -28029,8 +28143,8 @@
     "map_locations": [
      {
       "map": "Underworks Crushing Path",
-      "x": 730,
-      "y": 121
+      "x": 762,
+      "y": 126
      }
     ]
    }
@@ -28049,8 +28163,8 @@
     "map_locations": [
      {
       "map": "Underworks Delver's Drill",
-      "x": 464,
-      "y": 151
+      "x": 451,
+      "y": 110
      }
     ]
    },
@@ -28065,7 +28179,7 @@
      {
       "map": "Underworks Delver's Drill",
       "x": 0,
-      "y": 156
+      "y": 114
      }
     ]
    }
@@ -28084,8 +28198,8 @@
     "map_locations": [
      {
       "map": "Underworks Gym",
-      "x": 274,
-      "y": 195
+      "x": 311,
+      "y": 190
      }
     ]
    }
@@ -28095,17 +28209,35 @@
   "name": "Underworks Saw Intro",
   "children": [
    {
-    "name": "Underworks - Shell Shard Cache #12",
+    "name": "Underworks Sawblade Scraps Pile",
     "sections": [
      {
-      "name": "Underworks - Shell Shard Cache #12"
+      "name": "Underworks Sawblade Scraps Pile"
      }
     ],
     "map_locations": [
      {
       "map": "Underworks Saw Intro",
-      "x": 33,
-      "y": 106
+      "x": 62,
+      "y": 114
+     }
+    ]
+   },
+   {
+    "name": "Journal: Underscrub",
+    "sections": [
+     {
+      "name": "Journal: Underscrub"
+     },
+     {
+      "name": "Journal Completion: Underscrub"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Underworks Saw Intro",
+      "x": 301,
+      "y": 101
      }
     ]
    },
@@ -28120,7 +28252,7 @@
      {
       "map": "Underworks Saw Intro",
       "x": 0,
-      "y": 35
+      "y": 57
      }
     ]
    },
@@ -28134,8 +28266,8 @@
     "map_locations": [
      {
       "map": "Underworks Saw Intro",
-      "x": 581,
-      "y": 35
+      "x": 603,
+      "y": 57
      }
     ]
    }
@@ -28157,7 +28289,7 @@
     "map_locations": [
      {
       "map": "Underworks Saw Shaft",
-      "x": 93,
+      "x": 92,
       "y": 209
      }
     ]
@@ -28173,7 +28305,7 @@
      {
       "map": "Underworks Saw Shaft",
       "x": 0,
-      "y": 113
+      "y": 114
      }
     ]
    },
@@ -28188,7 +28320,7 @@
      {
       "map": "Underworks Saw Shaft",
       "x": 0,
-      "y": 386
+      "y": 387
      }
     ]
    },
@@ -28202,7 +28334,7 @@
     "map_locations": [
      {
       "map": "Underworks Saw Shaft",
-      "x": 186,
+      "x": 184,
       "y": 361
      }
     ]
@@ -28213,17 +28345,17 @@
   "name": "Underworks Shard Room",
   "children": [
    {
-    "name": "Underworks - Shard Bundle #1",
+    "name": "Underworks Big Guy's Shard Stache",
     "sections": [
      {
-      "name": "Underworks - Shard Bundle #1"
+      "name": "Underworks Big Guy's Shard Stache"
      }
     ],
     "map_locations": [
      {
       "map": "Underworks Shard Room",
-      "x": 59,
-      "y": 59
+      "x": 29,
+      "y": 119
      }
     ]
    },
@@ -28240,8 +28372,8 @@
     "map_locations": [
      {
       "map": "Underworks Shard Room",
-      "x": 220,
-      "y": 52
+      "x": 190,
+      "y": 79
      }
     ]
    },
@@ -28255,8 +28387,8 @@
     "map_locations": [
      {
       "map": "Underworks Shard Room",
-      "x": 330,
-      "y": 86
+      "x": 381,
+      "y": 127
      }
     ]
    }
@@ -28266,32 +28398,32 @@
   "name": "Underworks Wisp Thicket Passage",
   "children": [
    {
-    "name": "Underworks - Rosary Cache #4",
+    "name": "Underworks Rosary Hidden Behind The Crushers",
     "sections": [
      {
-      "name": "Underworks - Rosary Cache #4"
+      "name": "Underworks Rosary Hidden Behind The Crushers"
      }
     ],
     "map_locations": [
      {
       "map": "Underworks Wisp Thicket Passage",
-      "x": 152,
-      "y": 166
+      "x": 244,
+      "y": 188
      }
     ]
    },
    {
-    "name": "Flea: Underworks - Wisp Thicket Passage",
+    "name": "Underworks Flea Crying In The Crushers",
     "sections": [
      {
-      "name": "Flea: Underworks - Wisp Thicket Passage"
+      "name": "Underworks Flea Crying In The Crushers"
      }
     ],
     "map_locations": [
      {
       "map": "Underworks Wisp Thicket Passage",
-      "x": 24,
-      "y": 35
+      "x": 115,
+      "y": 70
      }
     ]
    },
@@ -28308,8 +28440,8 @@
     "map_locations": [
      {
       "map": "Underworks Wisp Thicket Passage",
-      "x": 451,
-      "y": 103
+      "x": 508,
+      "y": 111
      }
     ]
    },
@@ -28323,8 +28455,8 @@
     "map_locations": [
      {
       "map": "Underworks Wisp Thicket Passage",
-      "x": 903,
-      "y": 65
+      "x": 1016,
+      "y": 69
      }
     ]
    },
@@ -28338,8 +28470,8 @@
     "map_locations": [
      {
       "map": "Underworks Wisp Thicket Passage",
-      "x": 846,
-      "y": 207
+      "x": 952,
+      "y": 222
      }
     ]
    }
@@ -30978,7 +31110,7 @@
      {
       "map": "Rotating Tunnel",
       "x": 159,
-      "y": 254
+      "y": 241
      }
     ]
    },
@@ -31038,7 +31170,7 @@
      {
       "map": "Rotating Tunnel",
       "x": 95,
-      "y": 482
+      "y": 483
      }
     ]
    },
@@ -31618,8 +31750,8 @@
     "map_locations": [
      {
       "map": "Cog Dancers",
-      "x": 318,
-      "y": 67
+      "x": 316,
+      "y": 80
      }
     ]
    },
@@ -31633,8 +31765,8 @@
     "map_locations": [
      {
       "map": "Cog Dancers",
-      "x": 502,
-      "y": 181
+      "x": 498,
+      "y": 216
      }
     ]
    },
@@ -31648,8 +31780,8 @@
     "map_locations": [
      {
       "map": "Cog Dancers",
-      "x": 16,
-      "y": 181
+      "x": 15,
+      "y": 216
      }
     ]
    },
@@ -31663,8 +31795,8 @@
     "map_locations": [
      {
       "map": "Cog Dancers",
-      "x": 204,
-      "y": 237
+      "x": 203,
+      "y": 282
      }
     ]
    },
@@ -31678,8 +31810,8 @@
     "map_locations": [
      {
       "map": "Cog Dancers",
-      "x": 307,
-      "y": 237
+      "x": 304,
+      "y": 282
      }
     ]
    },
@@ -31693,8 +31825,8 @@
     "map_locations": [
      {
       "map": "Cog Dancers",
-      "x": 277,
-      "y": 206
+      "x": 259,
+      "y": 243
      }
     ]
    },
@@ -31708,8 +31840,8 @@
     "map_locations": [
      {
       "map": "Cog Dancers",
-      "x": 474,
-      "y": 81
+      "x": 470,
+      "y": 97
      }
     ]
    },
@@ -31743,8 +31875,8 @@
     "map_locations": [
      {
       "map": "Cogwork Core Architect's Melody",
-      "x": 1315,
-      "y": 316
+      "x": 1181,
+      "y": 1151
      }
     ]
    },
@@ -31762,7 +31894,7 @@
      {
       "map": "Cogwork Core Architect's Melody",
       "x": 1152,
-      "y": 1024
+      "y": 1040
      }
     ]
    },
@@ -31777,7 +31909,7 @@
      {
       "map": "Cogwork Core Architect's Melody",
       "x": 288,
-      "y": 2000
+      "y": 2032
      }
     ]
    }
@@ -31796,8 +31928,8 @@
     "map_locations": [
      {
       "map": "Cogwork Core Architect's Melody (Act 3)",
-      "x": 457,
-      "y": 545
+      "x": 1152,
+      "y": 1376
      }
     ]
    },
@@ -31811,7 +31943,7 @@
     "map_locations": [
      {
       "map": "Cogwork Core Architect's Melody (Act 3)",
-      "x": 111,
+      "x": 280,
       "y": 0
      }
     ]
@@ -31831,8 +31963,8 @@
     "map_locations": [
      {
       "map": "Cogwork Core Bench & Map",
-      "x": 1680,
-      "y": 701
+      "x": 840,
+      "y": 418
      }
     ]
    },
@@ -31846,8 +31978,8 @@
     "map_locations": [
      {
       "map": "Cogwork Core Bench & Map",
-      "x": 32,
-      "y": 1984
+      "x": 16,
+      "y": 992
      }
     ]
    }
@@ -31856,6 +31988,48 @@
  {
   "name": "Cogwork Core Breakable Walls",
   "children": [
+   {
+    "name": "Journal: Drapemite",
+    "sections": [
+     {
+      "name": "Journal: Drapemite"
+     },
+     {
+      "name": "Journal Completion: Drapemite"
+     },
+     {
+      "name": "Journal: Underpoke"
+     },
+     {
+      "name": "Journal Completion: Underpoke"
+     },
+     {
+      "name": "Journal: Underworker"
+     },
+     {
+      "name": "Journal Completion: Underworker"
+     },
+     {
+      "name": "Journal: Underloft"
+     },
+     {
+      "name": "Journal Completion: Underloft"
+     },
+     {
+      "name": "Journal: Undercrank"
+     },
+     {
+      "name": "Journal Completion: Undercrank"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Cogwork Core Breakable Walls",
+      "x": 92,
+      "y": 593
+     }
+    ]
+   },
    {
     "name": "Cogwork Core Breakable Walls - bot1 (B)",
     "sections": [
@@ -31910,8 +32084,8 @@
     "map_locations": [
      {
       "map": "Cogwork Core East Choral Entrance",
-      "x": 287,
-      "y": 79
+      "x": 286,
+      "y": 66
      }
     ]
    },
@@ -31925,8 +32099,8 @@
     "map_locations": [
      {
       "map": "Cogwork Core East Choral Entrance",
-      "x": 570,
-      "y": 45
+      "x": 568,
+      "y": 76
      }
     ]
    },
@@ -31941,7 +32115,7 @@
      {
       "map": "Cogwork Core East Choral Entrance",
       "x": 0,
-      "y": 45
+      "y": 76
      }
     ]
    }
@@ -31960,8 +32134,8 @@
     "map_locations": [
      {
       "map": "Cogwork Core East Silk Spool & Gauntlet",
-      "x": 596,
-      "y": 333
+      "x": 1337,
+      "y": 1130
      }
     ]
    },
@@ -31975,8 +32149,8 @@
     "map_locations": [
      {
       "map": "Cogwork Core East Silk Spool & Gauntlet",
-      "x": 240,
-      "y": 53
+      "x": 448,
+      "y": 153
      }
     ]
    },
@@ -31990,14 +32164,20 @@
       "name": "Journal Completion: Drapemite"
      },
      {
+      "name": "Journal: Cogworker"
+     },
+     {
+      "name": "Journal Completion: Cogworker"
+     },
+     {
       "name": "Journal: Cogwork Clapper"
      }
     ],
     "map_locations": [
      {
       "map": "Cogwork Core East Silk Spool & Gauntlet",
-      "x": 321,
-      "y": 205
+      "x": 720,
+      "y": 616
      }
     ]
    },
@@ -32012,7 +32192,7 @@
      {
       "map": "Cogwork Core East Silk Spool & Gauntlet",
       "x": 0,
-      "y": 269
+      "y": 912
      }
     ]
    }
@@ -32143,8 +32323,8 @@
     "map_locations": [
      {
       "map": "Cogwork Core Second Sentinel",
-      "x": 39,
-      "y": 49
+      "x": 30,
+      "y": 97
      }
     ]
    },
@@ -32158,8 +32338,8 @@
     "map_locations": [
      {
       "map": "Cogwork Core Second Sentinel",
-      "x": 180,
-      "y": 93
+      "x": 184,
+      "y": 184
      }
     ]
    }
@@ -32168,6 +32348,42 @@
  {
   "name": "Cogwork Core South Main",
   "children": [
+   {
+    "name": "Journal: Cogwork Choirbug",
+    "sections": [
+     {
+      "name": "Journal: Cogwork Choirbug"
+     },
+     {
+      "name": "Journal Completion: Cogwork Choirbug"
+     },
+     {
+      "name": "Journal: Cogwork Cleanser"
+     },
+     {
+      "name": "Journal Completion: Cogwork Cleanser"
+     },
+     {
+      "name": "Journal: Cogwork Crawler"
+     },
+     {
+      "name": "Journal Completion: Cogwork Crawler"
+     },
+     {
+      "name": "Journal: Void Mass"
+     },
+     {
+      "name": "Journal Completion: Void Mass"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Cogwork Core South Main",
+      "x": 228,
+      "y": 476
+     }
+    ]
+   },
    {
     "name": "Cogwork Core South Main - right3",
     "sections": [
@@ -32178,8 +32394,8 @@
     "map_locations": [
      {
       "map": "Cogwork Core South Main",
-      "x": 429,
-      "y": 942
+      "x": 457,
+      "y": 907
      }
     ]
    },
@@ -32194,7 +32410,7 @@
      {
       "map": "Cogwork Core South Main",
       "x": 0,
-      "y": 454
+      "y": 437
      }
     ]
    },
@@ -32208,8 +32424,8 @@
     "map_locations": [
      {
       "map": "Cogwork Core South Main",
-      "x": 33,
-      "y": 80
+      "x": 35,
+      "y": 77
      }
     ]
    },
@@ -32223,8 +32439,8 @@
     "map_locations": [
      {
       "map": "Cogwork Core South Main",
-      "x": 395,
-      "y": 80
+      "x": 421,
+      "y": 77
      }
     ]
    },
@@ -32238,8 +32454,8 @@
     "map_locations": [
      {
       "map": "Cogwork Core South Main",
-      "x": 429,
-      "y": 336
+      "x": 457,
+      "y": 323
      }
     ]
    },
@@ -32253,7 +32469,7 @@
     "map_locations": [
      {
       "map": "Cogwork Core South Main",
-      "x": 175,
+      "x": 187,
       "y": 0
      }
     ]
@@ -32268,7 +32484,7 @@
     "map_locations": [
      {
       "map": "Cogwork Core South Main",
-      "x": 253,
+      "x": 269,
       "y": 0
      }
     ]
@@ -32279,6 +32495,48 @@
   "name": "Cogwork Core West Gauntlet",
   "children": [
    {
+    "name": "Journal: Cogwork Choirbug",
+    "sections": [
+     {
+      "name": "Journal: Cogwork Choirbug"
+     },
+     {
+      "name": "Journal Completion: Cogwork Choirbug"
+     },
+     {
+      "name": "Journal: Cogwork Cleanser"
+     },
+     {
+      "name": "Journal Completion: Cogwork Cleanser"
+     },
+     {
+      "name": "Journal: Cogworker"
+     },
+     {
+      "name": "Journal Completion: Cogworker"
+     },
+     {
+      "name": "Journal: Cogwork Spine"
+     },
+     {
+      "name": "Journal Completion: Cogwork Spine"
+     },
+     {
+      "name": "Journal: Cogwork Defender"
+     },
+     {
+      "name": "Journal Completion: Cogwork Defender"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Cogwork Core West Gauntlet",
+      "x": 808,
+      "y": 400
+     }
+    ]
+   },
+   {
     "name": "Cogwork Core West Gauntlet - right2",
     "sections": [
      {
@@ -32288,23 +32546,8 @@
     "map_locations": [
      {
       "map": "Cogwork Core West Gauntlet",
-      "x": 722,
-      "y": 272
-     }
-    ]
-   },
-   {
-    "name": "Cogwork Core West Gauntlet - left1 (L)",
-    "sections": [
-     {
-      "name": "Cogwork Core West Gauntlet - left1 (L)"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Cogwork Core West Gauntlet",
-      "x": 129,
-      "y": 41
+      "x": 1616,
+      "y": 624
      }
     ]
    },
@@ -32318,8 +32561,8 @@
     "map_locations": [
      {
       "map": "Cogwork Core West Gauntlet",
-      "x": 540,
-      "y": 69
+      "x": 1112,
+      "y": 160
      }
     ]
    }
@@ -37333,10 +37576,10 @@
   "name": "Bilewater Upper West Column",
   "children": [
    {
-    "name": "Bilewater - Rosary Cache #3",
+    "name": "Bilewater - Rosaries Above The Moths And Thorns",
     "sections": [
      {
-      "name": "Bilewater - Rosary Cache #3"
+      "name": "Bilewater - Rosaries Above The Moths And Thorns"
      }
     ],
     "map_locations": [
@@ -37401,10 +37644,10 @@
   "name": "Bilewater Vertical Sac Pogo Room",
   "children": [
    {
-    "name": "Bilewater - Rosary Cache #4",
+    "name": "Bilewater - Some Venue Fee Rosaries For the Waterfall",
     "sections": [
      {
-      "name": "Bilewater - Rosary Cache #4"
+      "name": "Bilewater - Some Venue Fee Rosaries For the Waterfall"
      }
     ],
     "map_locations": [
@@ -37416,10 +37659,10 @@
     ]
    },
    {
-    "name": "Bilewater - Rosary Cache #5",
+    "name": "Bilewater - More Venue Fee Rosaries For the Waterfall",
     "sections": [
      {
-      "name": "Bilewater - Rosary Cache #5"
+      "name": "Bilewater - More Venue Fee Rosaries For the Waterfall"
      }
     ],
     "map_locations": [
@@ -37427,6 +37670,24 @@
       "map": "Bilewater Vertical Sac Pogo Room",
       "x": 287,
       "y": 50
+     }
+    ]
+   },
+   {
+    "name": "Journal: Swamp Squit",
+    "sections": [
+     {
+      "name": "Journal: Swamp Squit"
+     },
+     {
+      "name": "Journal Completion: Swamp Squit"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Bilewater Vertical Sac Pogo Room",
+      "x": 254,
+      "y": 305
      }
     ]
    },
@@ -43515,7 +43776,7 @@
      {
       "map": "Sands of Karak Tall Centre Room",
       "x": 92,
-      "y": 533
+      "y": 511
      }
     ]
    },
@@ -43530,7 +43791,7 @@
      {
       "map": "Sands of Karak Tall Centre Room",
       "x": 99,
-      "y": 70
+      "y": 26
      }
     ]
    },
@@ -43545,7 +43806,7 @@
      {
       "map": "Sands of Karak Tall Centre Room",
       "x": 0,
-      "y": 1035
+      "y": 990
      }
     ]
    },
@@ -43560,7 +43821,7 @@
      {
       "map": "Sands of Karak Tall Centre Room",
       "x": 95,
-      "y": 1067
+      "y": 1022
      }
     ]
    },
@@ -43575,7 +43836,7 @@
      {
       "map": "Sands of Karak Tall Centre Room",
       "x": 184,
-      "y": 1016
+      "y": 971
      }
     ]
    },
@@ -43590,7 +43851,7 @@
      {
       "map": "Sands of Karak Tall Centre Room",
       "x": 0,
-      "y": 374
+      "y": 330
      }
     ]
    },
@@ -43605,7 +43866,7 @@
      {
       "map": "Sands of Karak Tall Centre Room",
       "x": 0,
-      "y": 584
+      "y": 539
      }
     ]
    },
@@ -43620,7 +43881,7 @@
      {
       "map": "Sands of Karak Tall Centre Room",
       "x": 184,
-      "y": 374
+      "y": 330
      }
     ]
    },
@@ -43635,7 +43896,7 @@
      {
       "map": "Sands of Karak Tall Centre Room",
       "x": 0,
-      "y": 939
+      "y": 895
      }
     ]
    }
@@ -44077,245 +44338,6 @@
       "map": "Coral Tower Memory",
       "x": 346,
       "y": 2220
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Fleatopia",
-  "children": [
-   {
-    "name": "Putrified Ducts - Craftmetal",
-    "sections": [
-     {
-      "name": "Putrified Ducts - Craftmetal"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Fleatopia",
-      "x": 2082,
-      "y": 525
-     }
-    ]
-   },
-   {
-    "name": "Putrified Ducts - Shell Shard Cache #11",
-    "sections": [
-     {
-      "name": "Putrified Ducts - Shell Shard Cache #11"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Fleatopia",
-      "x": 1590,
-      "y": 389
-     }
-    ]
-   },
-   {
-    "name": "Putrified Ducts - Shell Shard Cache #10",
-    "sections": [
-     {
-      "name": "Putrified Ducts - Shell Shard Cache #10"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Fleatopia",
-      "x": 1644,
-      "y": 380
-     }
-    ]
-   },
-   {
-    "name": "Putrified Ducts - Shell Shard Cache #9",
-    "sections": [
-     {
-      "name": "Putrified Ducts - Shell Shard Cache #9"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Fleatopia",
-      "x": 1615,
-      "y": 381
-     }
-    ]
-   },
-   {
-    "name": "Putrified Ducts - Shell Shard Cache #8",
-    "sections": [
-     {
-      "name": "Putrified Ducts - Shell Shard Cache #8"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Fleatopia",
-      "x": 1321,
-      "y": 416
-     }
-    ]
-   },
-   {
-    "name": "Putrified Ducts - White Lake Weaver Sign",
-    "sections": [
-     {
-      "name": "Putrified Ducts - White Lake Weaver Sign"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Fleatopia",
-      "x": 1138,
-      "y": 566
-     }
-    ]
-   },
-   {
-    "name": "Ecstasy of the End - Pale Oil",
-    "sections": [
-     {
-      "name": "Ecstasy of the End - Pale Oil"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Fleatopia",
-      "x": 630,
-      "y": 558
-     }
-    ]
-   },
-   {
-    "name": "Guardian's Memento",
-    "sections": [
-     {
-      "name": "Guardian's Memento"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Fleatopia",
-      "x": 664,
-      "y": 566
-     }
-    ]
-   },
-   {
-    "name": "Egg of Flealia",
-    "sections": [
-     {
-      "name": "Egg of Flealia"
-     },
-     {
-      "name": "Wish: Fleatopia Supplies"
-     },
-     {
-      "name": "Fleatopia - Tool Pouch"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Fleatopia",
-      "x": 781,
-      "y": 572
-     }
-    ]
-   },
-   {
-    "name": "Wish: Passing of the Age",
-    "sections": [
-     {
-      "name": "Wish: Passing of the Age"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Fleatopia",
-      "x": 1513,
-      "y": 96
-     }
-    ]
-   },
-   {
-    "name": "Fleatopia - left1",
-    "sections": [
-     {
-      "name": "Fleatopia - left1"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Fleatopia",
-      "x": 66,
-      "y": 514
-     }
-    ]
-   },
-   {
-    "name": "Herald Tablet",
-    "sections": [
-     {
-      "name": "Turn-in: Wish: Bone Bottom Repairs"
-     },
-     {
-      "name": "Turn-in: Wish: A Lifesaving Bridge"
-     },
-     {
-      "name": "Turn-in: Wish: An Icon of Hope"
-     },
-     {
-      "name": "Turn-in: Wish: Garb of the Pilgrims"
-     },
-     {
-      "name": "Turn-in: Wish: Volatile Flintbeetles"
-     },
-     {
-      "name": "Turn-in: Volatile Flintbeetles - Memory Locket"
-     },
-     {
-      "name": "Turn-in: Wish: The Terrible Tyrant"
-     },
-     {
-      "name": "Turn-in: Wish: Restoration of Bellhart"
-     },
-     {
-      "name": "Turn-in: Wish: Bellhart's Glory"
-     },
-     {
-      "name": "Turn-in: Wish: Hero's Call"
-     },
-     {
-      "name": "Turn-in: Wish: Silver Bells"
-     },
-     {
-      "name": "Turn-in: Savage Beastfly - Mask Shard"
-     },
-     {
-      "name": "Turn-in: The Hidden Hunter - Mask Shard"
-     },
-     {
-      "name": "Turn-in: Wish: Fine Pins"
-     },
-     {
-      "name": "Turn-in: Wish: Cloaks of the Choir"
-     },
-     {
-      "name": "Turn-in: Wish: Building Up Songclave"
-     },
-     {
-      "name": "Turn-in: Wish: Strengthening Songclave"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Fleatopia",
-      "x": 1513,
-      "y": 96
      }
     ]
    }
@@ -45201,6 +45223,245 @@
       "map": "Putrified Ducts Tall Room",
       "x": 180,
       "y": 710
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Fleatopia",
+  "children": [
+   {
+    "name": "Putrified Ducts - Craftmetal",
+    "sections": [
+     {
+      "name": "Putrified Ducts - Craftmetal"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Fleatopia",
+      "x": 2082,
+      "y": 525
+     }
+    ]
+   },
+   {
+    "name": "Putrified Ducts - Shell Shard Cache #11",
+    "sections": [
+     {
+      "name": "Putrified Ducts - Shell Shard Cache #11"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Fleatopia",
+      "x": 1590,
+      "y": 389
+     }
+    ]
+   },
+   {
+    "name": "Putrified Ducts - Shell Shard Cache #10",
+    "sections": [
+     {
+      "name": "Putrified Ducts - Shell Shard Cache #10"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Fleatopia",
+      "x": 1644,
+      "y": 380
+     }
+    ]
+   },
+   {
+    "name": "Putrified Ducts - Shell Shard Cache #9",
+    "sections": [
+     {
+      "name": "Putrified Ducts - Shell Shard Cache #9"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Fleatopia",
+      "x": 1615,
+      "y": 381
+     }
+    ]
+   },
+   {
+    "name": "Putrified Ducts - Shell Shard Cache #8",
+    "sections": [
+     {
+      "name": "Putrified Ducts - Shell Shard Cache #8"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Fleatopia",
+      "x": 1321,
+      "y": 416
+     }
+    ]
+   },
+   {
+    "name": "Putrified Ducts - White Lake Weaver Sign",
+    "sections": [
+     {
+      "name": "Putrified Ducts - White Lake Weaver Sign"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Fleatopia",
+      "x": 1138,
+      "y": 566
+     }
+    ]
+   },
+   {
+    "name": "Ecstasy of the End - Pale Oil",
+    "sections": [
+     {
+      "name": "Ecstasy of the End - Pale Oil"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Fleatopia",
+      "x": 630,
+      "y": 558
+     }
+    ]
+   },
+   {
+    "name": "Guardian's Memento",
+    "sections": [
+     {
+      "name": "Guardian's Memento"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Fleatopia",
+      "x": 664,
+      "y": 566
+     }
+    ]
+   },
+   {
+    "name": "Egg of Flealia",
+    "sections": [
+     {
+      "name": "Egg of Flealia"
+     },
+     {
+      "name": "Wish: Fleatopia Supplies"
+     },
+     {
+      "name": "Fleatopia - Tool Pouch"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Fleatopia",
+      "x": 781,
+      "y": 572
+     }
+    ]
+   },
+   {
+    "name": "Wish: Passing of the Age",
+    "sections": [
+     {
+      "name": "Wish: Passing of the Age"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Fleatopia",
+      "x": 1513,
+      "y": 96
+     }
+    ]
+   },
+   {
+    "name": "Fleatopia - left1",
+    "sections": [
+     {
+      "name": "Fleatopia - left1"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Fleatopia",
+      "x": 66,
+      "y": 514
+     }
+    ]
+   },
+   {
+    "name": "Herald Tablet",
+    "sections": [
+     {
+      "name": "Turn-in: Wish: Bone Bottom Repairs"
+     },
+     {
+      "name": "Turn-in: Wish: A Lifesaving Bridge"
+     },
+     {
+      "name": "Turn-in: Wish: An Icon of Hope"
+     },
+     {
+      "name": "Turn-in: Wish: Garb of the Pilgrims"
+     },
+     {
+      "name": "Turn-in: Wish: Volatile Flintbeetles"
+     },
+     {
+      "name": "Turn-in: Volatile Flintbeetles - Memory Locket"
+     },
+     {
+      "name": "Turn-in: Wish: The Terrible Tyrant"
+     },
+     {
+      "name": "Turn-in: Wish: Restoration of Bellhart"
+     },
+     {
+      "name": "Turn-in: Wish: Bellhart's Glory"
+     },
+     {
+      "name": "Turn-in: Wish: Hero's Call"
+     },
+     {
+      "name": "Turn-in: Wish: Silver Bells"
+     },
+     {
+      "name": "Turn-in: Savage Beastfly - Mask Shard"
+     },
+     {
+      "name": "Turn-in: The Hidden Hunter - Mask Shard"
+     },
+     {
+      "name": "Turn-in: Wish: Fine Pins"
+     },
+     {
+      "name": "Turn-in: Wish: Cloaks of the Choir"
+     },
+     {
+      "name": "Turn-in: Wish: Building Up Songclave"
+     },
+     {
+      "name": "Turn-in: Wish: Strengthening Songclave"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Fleatopia",
+      "x": 1513,
+      "y": 96
      }
     ]
    }

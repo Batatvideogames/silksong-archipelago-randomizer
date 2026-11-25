@@ -1452,9 +1452,15 @@ def _atom_alternatives(atom: str) -> tuple[CompiledRoomClause, ...]:
     if atom == 'mapper:elite-ball-knowledge:none':
         return (_part('Option: Elite Ball Knowledge'),)
     if atom.startswith(('mapper:damage-boost:', 'mapper:enemy-damage-boost:')):
-        difficulty = atom.rsplit(':', 1)[-1]
+        parts = atom.split(':')
+        counted = parts[1] == 'damage-boost' and len(parts) == 4
+        difficulty = parts[2] if counted else parts[-1]
         tier = {'none': 1, 'easy': 1, 'medium': 2, 'hard': 3, 'cbt': 4}[difficulty]
-        return (_part(f'Technique: Damage Boost {tier}'),)
+        damage = int(parts[3]) if counted else 1
+        if damage < 1:
+            raise ValueError(f'invalid damage boost count: {atom}')
+        shards = max(0, damage - 4) * 4
+        return (_part(f'Technique: Damage Boost {tier}', item_counts=(("Mask Shard", shards),) if shards else ()),)
     if atom.startswith("combat:"):
         return (_part(combat_requirement_name(atom.removeprefix("combat:"))),)
     if atom == "mapper:act-2":
@@ -1502,6 +1508,11 @@ def _atom_alternatives(atom: str) -> tuple[CompiledRoomClause, ...]:
                            *(('Usable Shell Satchel',) if satchel else ()),
                            item_counts=counts + ((("Progressive Tool Pouch", pouches),) if pouches else ()))
                      for pouches, satchel in ammo_loadouts(tool, uses))
+    if atom.startswith('mapper:silk-soar-cancel:'):
+        _, _, difficulty, quantity = atom.split(':')
+        tier = {'easy': 1, 'medium': 2, 'hard': 3, 'cbt': 4}[difficulty]
+        return tuple(_merge(rule, _part(f'Technique: Silk Soar Cancel {tier}'))
+                     for rule in _atom_alternatives('mapper:silk-soar:' + quantity))
     if atom.startswith('mapper:air-bind-stall:'):
         _, _, difficulty, quantity = atom.split(':')
         if not quantity.isdecimal() or int(quantity) < 1:
@@ -1526,12 +1537,13 @@ def _atom_alternatives(atom: str) -> tuple[CompiledRoomClause, ...]:
             return _atom_alternatives(base)
         if kind == "attack" and difficulty in {"up", "down", "left", "right", "any", "either", "both"}:
             return (_part(),)
-        if kind.endswith("-crest-attack") and difficulty in {"up", "down", "left", "right"}:
+        if kind.endswith("-crest-attack") and difficulty in {"up", "down", "left", "right", "all"}:
             return (_part("Crest: " + kind.removesuffix("-crest-attack").title()),)
         if kind == 'longclaw' and difficulty in {'up', 'down', 'left', 'right'}:
-            return (_part('Usable Longclaw'),)
+            return (_part('Usable Longclaw', 'Technique: Smart Tool Usage 1'),)
         if kind.endswith('-crest-longclaw') and difficulty in {'up', 'down', 'left', 'right'}:
-            return (_part('Crest: ' + kind.removesuffix('-crest-longclaw').title(), 'Usable Longclaw'),)
+            return (_part('Crest: ' + kind.removesuffix('-crest-longclaw').title(), 'Usable Longclaw',
+                          'Technique: Smart Tool Usage 1'),)
         if kind == "clawline":
             casts = int(difficulty)
             if not 1 <= casts <= 18:
@@ -1722,6 +1734,7 @@ def _compile_spec(
     compiled: list[CompiledRoomClause] = []
     for source_clause in requirement.dnf:
         counted_silk = any(atom.startswith(('mapper:clawline:', 'mapper:sharpdart:', 'mapper:silk-soar:',
+                                           'mapper:silk-soar-cancel:',
                                            'mapper:smart-skill:', 'mapper:skill-stall:', 'mapper:air-bind-stall:',
                                            'mapper:smart-tool:Silkshot (', 'mapper:tool-stall:Silkshot (')) for atom in source_clause)
         tool_uses = {}

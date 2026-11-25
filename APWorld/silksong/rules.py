@@ -225,6 +225,7 @@ def set_silksong_rules(world) -> None:
     silk_skill_stall_tier = int(world.options.silk_skill_stall_logic.value)
     shaman_scuttle_slide_tier = int(world.options.shaman_scuttle_slide_logic.value)
     voltvessel_water_pogo_tier = int(world.options.voltvessel_water_pogo.value)
+    silk_soar_cancel_tier = int(world.options.silk_soar_cancel_logic.value)
     crest_pogo_tier = int(world.options.crest_pogo_logic.value)
     needle_strike_tier = int(world.options.needle_strike_logic.value)
     enemy_pogo_tier = int(world.options.enemy_pogo_logic.value)
@@ -350,6 +351,7 @@ def set_silksong_rules(world) -> None:
                 silk_skill_stall_tier=silk_skill_stall_tier,
                 shaman_scuttle_slide_tier=shaman_scuttle_slide_tier,
                 voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
+                silk_soar_cancel_tier=silk_soar_cancel_tier,
                 crest_pogo_tier=crest_pogo_tier,
                 needle_strike_tier=needle_strike_tier,
                 enemy_pogo_tier=enemy_pogo_tier,
@@ -406,6 +408,7 @@ def set_silksong_rules(world) -> None:
                 silk_skill_stall_tier=silk_skill_stall_tier,
                 shaman_scuttle_slide_tier=shaman_scuttle_slide_tier,
                 voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
+                silk_soar_cancel_tier=silk_soar_cancel_tier,
                 crest_pogo_tier=crest_pogo_tier,
                 needle_strike_tier=needle_strike_tier,
                 enemy_pogo_tier=enemy_pogo_tier,
@@ -452,6 +455,7 @@ def set_silksong_rules(world) -> None:
                     silk_skill_stall_tier=silk_skill_stall_tier,
                     shaman_scuttle_slide_tier=shaman_scuttle_slide_tier,
                     voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
+                    silk_soar_cancel_tier=silk_soar_cancel_tier,
                     crest_pogo_tier=crest_pogo_tier,
                     needle_strike_tier=needle_strike_tier,
                     enemy_pogo_tier=enemy_pogo_tier,
@@ -495,6 +499,7 @@ def set_silksong_rules(world) -> None:
                 silk_skill_stall_tier=silk_skill_stall_tier,
                 shaman_scuttle_slide_tier=shaman_scuttle_slide_tier,
                 voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
+                silk_soar_cancel_tier=silk_soar_cancel_tier,
                 crest_pogo_tier=crest_pogo_tier,
                 needle_strike_tier=needle_strike_tier,
                 enemy_pogo_tier=enemy_pogo_tier,
@@ -643,6 +648,7 @@ def set_silksong_rules(world) -> None:
                     silk_skill_stall_tier=silk_skill_stall_tier,
                     shaman_scuttle_slide_tier=shaman_scuttle_slide_tier,
                     voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
+                    silk_soar_cancel_tier=silk_soar_cancel_tier,
                     crest_pogo_tier=crest_pogo_tier,
                     needle_strike_tier=needle_strike_tier,
                     enemy_pogo_tier=enemy_pogo_tier,
@@ -725,6 +731,7 @@ def set_silksong_rules(world) -> None:
         silk_skill_stall_tier=silk_skill_stall_tier,
         shaman_scuttle_slide_tier=shaman_scuttle_slide_tier,
         voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
+        silk_soar_cancel_tier=silk_soar_cancel_tier,
         crest_pogo_tier=crest_pogo_tier,
         needle_strike_tier=needle_strike_tier,
         enemy_pogo_tier=enemy_pogo_tier,

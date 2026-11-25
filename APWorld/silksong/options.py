@@ -1175,6 +1175,16 @@ class SilkSkillStallLogic(TechniqueDifficulty):
     display_name = "Silk Skill Stall Logic"
 
 
+class SilkSoarCancelLogic(TechniqueDifficulty):
+    """
+    Cancel Silk Soar early to adjust your movement.
+
+    None disables these routes. Higher settings also allow easier cancels.
+    """
+
+    display_name = "Silk Soar Cancel Logic"
+
+
 class ShamanScuttleSlideLogic(TechniqueDifficulty):
     """
     Use Shaman Scuttle Slides to cross gaps.
@@ -1750,6 +1760,7 @@ class SilksongOptions(PerGameCommonOptions):
     smart_tool_usage_logic: SmartToolUsageLogic
     smart_skill_usage_logic: SmartSkillUsageLogic
     silk_skill_stall_logic: SilkSkillStallLogic
+    silk_soar_cancel_logic: SilkSoarCancelLogic
     shaman_scuttle_slide_logic: ShamanScuttleSlideLogic
     voltvessel_water_pogo: VoltvesselWaterPogo
     red_tool_stall_logic: RedToolStallLogic
@@ -1890,6 +1901,7 @@ silksong_option_groups = [
         SmartToolUsageLogic,
         SmartSkillUsageLogic,
         SilkSkillStallLogic,
+        SilkSoarCancelLogic,
         VoltvesselWaterPogo,
         RedToolStallLogic,
         DrillCrystalPogoLogic,

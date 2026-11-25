@@ -1466,14 +1466,14 @@
  {
   "name": "Grand Gate Maintenance Room",
   "img": "01-geometry/e8683201-42d5-41c1-960e-a638e9412fe0.webp",
-  "location_size": 19,
-  "location_border_thickness": 3
+  "location_size": 96,
+  "location_border_thickness": 16
  },
  {
   "name": "Grand Gate Courtroom",
   "img": "01-geometry/205b19ef-859b-41a8-b288-2bbc789e5423.webp",
-  "location_size": 19,
-  "location_border_thickness": 3
+  "location_size": 48,
+  "location_border_thickness": 8
  },
  {
   "name": "Grand Elevator",
@@ -1592,8 +1592,8 @@
  {
   "name": "M1",
   "img": "01-geometry/2a803188-fb25-4c11-a5ba-218113940229.webp",
-  "location_size": 48,
-  "location_border_thickness": 8
+  "location_size": 24,
+  "location_border_thickness": 4
  },
  {
   "name": "M2",
@@ -1628,8 +1628,8 @@
  {
   "name": "M7",
   "img": "01-geometry/91a59160-2df0-4b1e-a562-c0731a235407.webp",
-  "location_size": 48,
-  "location_border_thickness": 8
+  "location_size": 96,
+  "location_border_thickness": 16
  },
  {
   "name": "M8",
@@ -1742,20 +1742,20 @@
  {
   "name": "Confession Toll",
   "img": "01-geometry/b0206180-8fb3-4e19-8f81-a68b322b8307.webp",
-  "location_size": 15,
-  "location_border_thickness": 2
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Underworks Below Confession",
   "img": "01-geometry/e24fbed4-19c7-4d78-b0ce-6ecb43f249be.webp",
-  "location_size": 20,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
   "name": "Underworks Map Room",
   "img": "01-geometry/2614ab6d-01de-44bc-bfb2-c622197e4c32.webp",
-  "location_size": 13,
-  "location_border_thickness": 2
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Underworks Outside Choral Chambers",
@@ -1772,7 +1772,7 @@
  {
   "name": "Underworks Western Gauntlet",
   "img": "01-geometry/4bbfde76-c0b4-4507-9997-f6c06900e8e6.webp",
-  "location_size": 18,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
@@ -1784,14 +1784,14 @@
  {
   "name": "Underworks Crushing Path",
   "img": "01-geometry/f51049d4-3b6e-48ce-8eba-d029a2e75741.webp",
-  "location_size": 18,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
   "name": "Underworks Delver's Drill",
   "img": "01-geometry/5cec439a-ac65-4d73-8769-0d37e3e80442.webp",
-  "location_size": 26,
-  "location_border_thickness": 4
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Underworks Gym",
@@ -1802,8 +1802,8 @@
  {
   "name": "Underworks Saw Intro",
   "img": "01-geometry/fb94774a-79f4-4e3c-ac2f-1254be20430a.webp",
-  "location_size": 11,
-  "location_border_thickness": 1
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Underworks Saw Shaft",
@@ -1814,14 +1814,14 @@
  {
   "name": "Underworks Shard Room",
   "img": "01-geometry/b43b39ac-35c0-4311-9812-cd6ef24b24c9.webp",
-  "location_size": 10,
-  "location_border_thickness": 1
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Underworks Wisp Thicket Passage",
   "img": "01-geometry/866ffb82-cff1-430a-bb33-3de4e3e76f9f.webp",
-  "location_size": 17,
-  "location_border_thickness": 2
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "High Halls Entrance",
@@ -2030,8 +2030,8 @@
  {
   "name": "Cog Dancers",
   "img": "01-geometry/03fecc52-6713-4999-b9eb-5b0c2610a67e.webp",
-  "location_size": 16,
-  "location_border_thickness": 2
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Cogwork Core Architect's Melody",
@@ -2042,14 +2042,14 @@
  {
   "name": "Cogwork Core Architect's Melody (Act 3)",
   "img": "01-geometry/d25ad294-9eee-4b47-9cc0-17a7f56248fa.webp",
-  "location_size": 19,
-  "location_border_thickness": 3
+  "location_size": 48,
+  "location_border_thickness": 8
  },
  {
   "name": "Cogwork Core Bench & Map",
   "img": "01-geometry/214220b9-8ee1-4650-8d08-8245a6d8993b.webp",
-  "location_size": 192,
-  "location_border_thickness": 32
+  "location_size": 96,
+  "location_border_thickness": 16
  },
  {
   "name": "Cogwork Core Breakable Walls",
@@ -2060,14 +2060,14 @@
  {
   "name": "Cogwork Core East Choral Entrance",
   "img": "01-geometry/65d49423-8b8a-43a5-87cb-e530f9213213.webp",
-  "location_size": 11,
-  "location_border_thickness": 1
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Cogwork Core East Silk Spool & Gauntlet",
   "img": "01-geometry/cbf31989-81d0-4643-9d0b-07a5ea65dad1.webp",
-  "location_size": 14,
-  "location_border_thickness": 2
+  "location_size": 48,
+  "location_border_thickness": 8
  },
  {
   "name": "Cogwork Core Main Connection",
@@ -2084,8 +2084,8 @@
  {
   "name": "Cogwork Core Second Sentinel",
   "img": "01-geometry/8e1543e1-dc3a-4695-ad33-3efcf4f36518.webp",
-  "location_size": 9,
-  "location_border_thickness": 1
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Cogwork Core South Main",
@@ -2096,8 +2096,8 @@
  {
   "name": "Cogwork Core West Gauntlet",
   "img": "01-geometry/0023bd8c-8516-4e5f-aed6-3931d34dde19.webp",
-  "location_size": 20,
-  "location_border_thickness": 3
+  "location_size": 48,
+  "location_border_thickness": 8
  },
  {
   "name": "Vaultkeeper Cauldron Entrance",
@@ -2964,12 +2964,6 @@
   "location_border_thickness": 3
  },
  {
-  "name": "Fleatopia",
-  "img": "01-geometry/0a17580d-f70f-4d97-a439-1701aca67723.webp",
-  "location_size": 19,
-  "location_border_thickness": 3
- },
- {
   "name": "Huntress",
   "img": "01-geometry/4f58cf78-e891-4789-a610-2e2ead12f321.webp",
   "location_size": 192,
@@ -3020,6 +3014,12 @@
  {
   "name": "Putrified Ducts Tall Room",
   "img": "01-geometry/c96cf740-a8a6-463f-9220-bb593e121e47.webp",
+  "location_size": 19,
+  "location_border_thickness": 3
+ },
+ {
+  "name": "Fleatopia",
+  "img": "01-geometry/0a17580d-f70f-4d97-a439-1701aca67723.webp",
   "location_size": 19,
   "location_border_thickness": 3
  },

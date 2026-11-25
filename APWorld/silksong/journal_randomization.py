@@ -90,6 +90,15 @@ def enemy_graph(names=()):
             sources.append(owner)
             if index in row['repeatable_routes']:
                 repeatable.append(req(owner, crest=False))
+            elif str(index) in row.get('repeatable_encounters', {}):
+                repeat_owner = f'Journal repeatable source: {name} {index + 1}'
+                rules = enemy_souls.check_requirements(name, names, (index,),
+                    encounter_indices=tuple(row['repeatable_encounters'][str(index)]))
+                if name not in names:
+                    rules = tuple(replace(rule, all_of=tuple(n for n in rule.all_of
+                                                           if n != enemy_souls.item_name(name))) for rule in rules)
+                graph[repeat_owner] = rules
+                repeatable.append(req(repeat_owner, crest=False))
         for index, source in enumerate(row.get('extra_sources', ())):
             owner = f'Journal source: {name} extra {index + 1}'
             spec = RequirementSpec('', RequirementMode.EXPRESSION,
@@ -100,6 +109,8 @@ def enemy_graph(names=()):
                 graph[owner] = tuple(replace(rule, all_of=(*rule.all_of, enemy_souls.item_name(name)))
                                      for rule in graph[owner])
             sources.append(owner)
+            if index in row.get('repeatable_extra_sources', ()):
+                repeatable.append(req(owner, crest=False))
         graph[encounter(name)] = tuple(req(source, crest=False) for source in sources)
         if name in enemy_souls.ACT_3_INTRO_SPECIES:
             graph[encounter(name)] += (req('Act: 3', enemy_souls.ACT_3_INTRO_EVENT),)
