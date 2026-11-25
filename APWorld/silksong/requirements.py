@@ -1733,6 +1733,7 @@ COLORED_TOOL_LOADOUTS: Mapping[
     'Usable Plasmium Phial': (('Tool: Plasmium Phial', RED_TOOL_SLOT),),
     'Usable Silkspeed Anklets': (('Tool: Silkspeed Anklets', YELLOW_TOOL_SLOT),),
     'Usable Longclaw': (('Tool: Longclaw', BLUE_TOOL_SLOT),),
+    'Usable Pin Badge': (('Tool: Pin Badge', BLUE_TOOL_SLOT),),
     'Usable Weavelight': (('Tool: Weavelight', BLUE_TOOL_SLOT),),
     'Usable Drill Crystal Pogo Loadout': (
         ("Tool: Delver's Drill", RED_TOOL_SLOT),

@@ -2442,6 +2442,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
             "faster_dialogue": self.is_faster_dialogue_enabled(),
             "faster_silkheart_animation":
                 bool(self.options.faster_silkheart_animation.value),
+            "death_link": bool(self.options.death_link.value),
             "silk_link": self.is_silk_link_enabled(),
             "rosary_link": self.is_rosary_link_enabled(),
             "shell_shard_link": self.is_shell_shard_link_enabled(),

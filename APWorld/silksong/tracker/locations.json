@@ -26198,8 +26198,8 @@
     "map_locations": [
      {
       "map": "Underworks Clawline Room",
-      "x": 149,
-      "y": 225
+      "x": 167,
+      "y": 265
      }
     ]
    },
@@ -26213,26 +26213,68 @@
     "map_locations": [
      {
       "map": "Underworks Clawline Room",
-      "x": 193,
-      "y": 96
+      "x": 216,
+      "y": 131
      }
     ]
    },
    {
-    "name": "Journal: Underpoke",
+    "name": "Journal: Cogwork Hauler",
     "sections": [
+     {
+      "name": "Journal: Cogwork Hauler"
+     },
+     {
+      "name": "Journal Completion: Cogwork Hauler"
+     },
      {
       "name": "Journal: Underpoke"
      },
      {
       "name": "Journal Completion: Underpoke"
+     },
+     {
+      "name": "Journal: Underloft"
+     },
+     {
+      "name": "Journal Completion: Underloft"
+     },
+     {
+      "name": "Journal: Undercrank"
+     },
+     {
+      "name": "Journal Completion: Undercrank"
+     },
+     {
+      "name": "Journal: Underscrub"
+     },
+     {
+      "name": "Journal Completion: Underscrub"
+     },
+     {
+      "name": "Journal: Undersweep"
+     },
+     {
+      "name": "Journal Completion: Undersweep"
+     },
+     {
+      "name": "Journal: Cogwork Underfly"
+     },
+     {
+      "name": "Journal Completion: Cogwork Underfly"
+     },
+     {
+      "name": "Journal: Void Mass"
+     },
+     {
+      "name": "Journal Completion: Void Mass"
      }
     ],
     "map_locations": [
      {
       "map": "Underworks Clawline Room",
-      "x": 452,
-      "y": 153
+      "x": 495,
+      "y": 165
      }
     ]
    },
@@ -26246,8 +26288,8 @@
     "map_locations": [
      {
       "map": "Underworks Clawline Room",
-      "x": 724,
-      "y": 9
+      "x": 813,
+      "y": 41
      }
     ]
    },
@@ -26262,7 +26304,7 @@
      {
       "map": "Underworks Clawline Room",
       "x": 0,
-      "y": 196
+      "y": 234
      }
     ]
    },
@@ -26276,8 +26318,8 @@
     "map_locations": [
      {
       "map": "Underworks Clawline Room",
-      "x": 820,
-      "y": 214
+      "x": 921,
+      "y": 253
      }
     ]
    },
@@ -26291,8 +26333,8 @@
     "map_locations": [
      {
       "map": "Underworks Clawline Room",
-      "x": 152,
-      "y": 0
+      "x": 171,
+      "y": 28
      }
     ]
    }

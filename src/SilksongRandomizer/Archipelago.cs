@@ -275,6 +275,7 @@ namespace SilksongRandomizer
                         StringComparer.OrdinalIgnoreCase
                     )
                 );
+        public bool DeathLink { get; private set; }
         public bool KnockbackLink { get; private set; }
         public bool SilkLink { get; private set; }
         public bool RosaryLink { get; private set; }
@@ -755,6 +756,8 @@ namespace SilksongRandomizer
                 );
                 CrestSlotItemFlags =
                     GetCrestSlotItemFlags(successful);
+                DeathLink = successful.SlotData.ContainsKey("death_link") &&
+                    GetBooleanSlotData(successful, "death_link");
                 KnockbackLink = successful.SlotData.ContainsKey("knockback_link") &&
                     GetBooleanSlotData(successful, "knockback_link");
                 SilkLink = GetBooleanSlotData(
@@ -1023,6 +1026,7 @@ namespace SilksongRandomizer
 
             if (!string.IsNullOrEmpty(ContentScope)) saveState.contentScope = ContentScope;
             saveState.fasterSilkheartAnimation = FasterSilkheartAnimation;
+            RandomizerPlugin.Instance?.RestoreDeathLinkSetting(saveState, DeathLink);
 
             foreach (HintData hint in GetOfficialHintsForCurrentSlot())
             {
@@ -1128,6 +1132,8 @@ namespace SilksongRandomizer
                     ArchipelagoClientState.ClientPlaying
                 );
                 Resynchronize();
+                if (SaveState.Instance == null)
+                    RandomizerPlugin.Instance?.RestoreDeathLinkSetting(null, DeathLink);
                 if (!ApplyDeathLinkSettings())
                 {
                     throw new InvalidOperationException(
@@ -3311,6 +3317,7 @@ namespace SilksongRandomizer
                         StringComparer.OrdinalIgnoreCase
                     )
                 );
+            DeathLink = false;
             KnockbackLink = false;
             SilkLink = false;
             RosaryLink = false;

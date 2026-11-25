@@ -43,6 +43,8 @@ def atom_cost(atoms, clause):
             skill_cost += int(atom.rsplit(':', 1)[1])
         elif atom.startswith('mapper:air-bind-stall:'):
             bind_uses += int(atom.rsplit(':', 1)[1])
+        elif atom.startswith('mapper:heal-stall:') or (atom.startswith('mapper:') and '-crest-heal-stall:' in atom):
+            bind_uses += 1
         elif atom.startswith('mapper:silk-soar-cancel:'):
             counts['silk-soar'] += int(atom.rsplit(':', 1)[1])
         for name in counts:

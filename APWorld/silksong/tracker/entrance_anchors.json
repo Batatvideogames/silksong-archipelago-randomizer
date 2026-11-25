@@ -2871,13 +2871,13 @@
   "scene": "Under_18",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.36
+  "y": 0.288462
  },
  "underworks/underworks-clawline-room@tl": {
   "scene": "Under_18",
   "gate": "top1",
-  "x": 0.16875,
-  "y": 1.0
+  "x": 0.173077,
+  "y": 0.913462
  },
  "underworks/underworks-craftmetal-corridor@r": {
   "scene": "Under_19b",

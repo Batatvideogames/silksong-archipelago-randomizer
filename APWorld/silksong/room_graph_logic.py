@@ -1508,6 +1508,11 @@ def _atom_alternatives(atom: str) -> tuple[CompiledRoomClause, ...]:
                            *(('Usable Shell Satchel',) if satchel else ()),
                            item_counts=counts + ((("Progressive Tool Pouch", pouches),) if pouches else ()))
                      for pouches, satchel in ammo_loadouts(tool, uses))
+    if atom.startswith('mapper:fast-needle-strike:'):
+        _, _, crest, difficulty = atom.split(':')
+        base = 'needle-strike-stall' if crest == 'none' else crest + '-crest-needle-strike'
+        return tuple(_merge(rule, _part('Usable Pin Badge'))
+                     for rule in _atom_alternatives('mapper:' + base + ':' + difficulty))
     if atom.startswith('mapper:silk-soar-cancel:'):
         _, _, difficulty, quantity = atom.split(':')
         tier = {'easy': 1, 'medium': 2, 'hard': 3, 'cbt': 4}[difficulty]
@@ -1725,6 +1730,7 @@ def _compile_spec(
     requirement: RequirementSpec,
     *prefix: str,
     silk_costs: bool = False,
+    continuous: bool = False,
 ) -> tuple[CompiledRoomClause, ...]:
     if requirement.mode is RequirementMode.UNRESOLVED:
         return ()
@@ -1733,7 +1739,7 @@ def _compile_spec(
 
     compiled: list[CompiledRoomClause] = []
     for source_clause in requirement.dnf:
-        counted_silk = any(atom.startswith(('mapper:clawline:', 'mapper:sharpdart:', 'mapper:silk-soar:',
+        counted_silk = continuous or any(atom.startswith(('mapper:clawline:', 'mapper:sharpdart:', 'mapper:silk-soar:',
                                            'mapper:silk-soar-cancel:',
                                            'mapper:smart-skill:', 'mapper:skill-stall:', 'mapper:air-bind-stall:',
                                            'mapper:smart-tool:Silkshot (', 'mapper:tool-stall:Silkshot (')) for atom in source_clause)
@@ -1753,12 +1759,14 @@ def _compile_spec(
                                          item_counts=((("Progressive Tool Pouch", pouches),) if pouches else ()))
                                    for pouches, satchel in ammo_loadouts(tool, uses)))
         products: Iterable[tuple[CompiledRoomClause, ...]] = product(
-            *(_atom_alternatives(atom) for atom in source_clause), *stock
+            *(_atom_alternatives(atom) for atom in dict.fromkeys(source_clause)), *stock
         ) if source_clause else ((),)
         for product_parts in products:
             clause = _part(*prefix)
             for part in product_parts:
                 clause = _merge(clause, part)
+            if continuous and sum(name.startswith('Crest: ') for name in clause.all_of) > 1:
+                continue
             if {"Usable Flea Brew", "Usable Silkspeed Anklets"}.issubset(clause.all_of):
                 clause = _merge(clause, _part("Usable Cindril Loadout"))
             if any(name.startswith('Technique: Heal Stall ') for name in clause.all_of):
@@ -1958,6 +1966,36 @@ def compile_transition_requirements(transition, *, include_source=True, silk_cos
     return compiled.requirements if include_source else compiled.exit_requirements
 
 
+def _continuous_connection_specs(graph):
+    connections = {edge.id: edge for room in graph.authoritative_rooms for edge in room.connections}
+    result = {}
+    for ids in graph.assumptions.get('continuous_connections', ()):
+        if len(ids) < 2 or len(set(ids)) != len(ids) or any(key not in connections or key in result for key in ids):
+            raise ValueError('invalid continuous crossing')
+        chain = [connections[key] for key in ids]
+        intermediate = {edge.target_node_id for edge in chain[:-1]}
+        if len(intermediate) != len(chain) - 1 or chain[0].source_node_id in intermediate or chain[-1].target_node_id in intermediate:
+            raise ValueError('continuous crossing cannot loop')
+        for first, second in zip(chain, chain[1:]):
+            if first.target_node_id != second.source_node_id:
+                raise ValueError('continuous crossing must be connected')
+        for room in graph.authoritative_rooms:
+            if any(edge.id not in ids and (edge.source_node_id in intermediate or edge.target_node_id in intermediate) for edge in room.connections):
+                raise ValueError('continuous crossing has another connection')
+            if any(port.source_node_id in intermediate for port in room.transitions):
+                raise ValueError('continuous crossing has another entrance')
+            if any(row.node_id in intermediate for row in (*room.events, *room.checks)):
+                raise ValueError('continuous crossing has an intermediate stop')
+        if intermediate.intersection(graph.assumptions.get('starting_nodes', ())) or any(row['node_id'] in intermediate for row in graph.assumptions.get('story_arrivals', ())):
+            raise ValueError('continuous crossing cannot contain a starting node')
+        dnf = ((),)
+        for edge in chain:
+            parts = edge.requirement.dnf if edge.is_compilable else ()
+            dnf = tuple(left + right for left, right in product(dnf, parts))
+            result[edge.id] = (chain[0].source_node_id, replace(edge.requirement, dnf=dnf))
+    return result
+
+
 def compile_room_graph(graph=None, *, node_seeds=None, legacy_rules=None, transition_targets=None, silk_costs=False) -> CompiledRoomGraph:
     graph = load_room_graph() if graph is None else graph
     mapper = graph.assumptions.get("mapper_schema") == 3
@@ -1977,6 +2015,7 @@ def compile_room_graph(graph=None, *, node_seeds=None, legacy_rules=None, transi
     location_nodes = _EXISTING_LOCATION_NODE_BINDINGS if legacy_rules else {}
     location_clauses = _EXISTING_LOCATION_CLAUSE_BINDINGS if legacy_rules else {}
     authoritative_rooms = graph.authoritative_rooms
+    continuous_specs = _continuous_connection_specs(graph)
     authoritative_node_ids = frozenset(
         node.id for room in authoritative_rooms for node in room.nodes
     )
@@ -2040,10 +2079,12 @@ def compile_room_graph(graph=None, *, node_seeds=None, legacy_rules=None, transi
                 connection_overrides.get(connection.id)
             )
             if connection_requirements is None:
+                source_node, requirement = continuous_specs.get(connection.id, (connection.source_node_id, connection.requirement))
                 connection_requirements = _compile_spec(
-                    connection.requirement,
-                    room_node_name(connection.source_node_id),
+                    requirement,
+                    room_node_name(source_node),
                     silk_costs=silk_costs,
+                    continuous=connection.id in continuous_specs,
                 )
             else:
                 connection_requirements = tuple(

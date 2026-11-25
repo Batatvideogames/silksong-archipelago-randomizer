@@ -1527,6 +1527,17 @@ class FasterSilkheartAnimation(Toggle):
     default = 0
 
 
+class DeathLink(Toggle):
+    """
+    Share deaths with other DeathLink players.
+
+    You can change this in the mod's DeathLink settings during a run.
+    """
+
+    display_name = "Death Link"
+    default = 0
+
+
 class SilkLink(Toggle):
     """
     Share only the base Spool's current Silk with other enabled Silksong players.
@@ -1856,6 +1867,7 @@ class SilksongOptions(PerGameCommonOptions):
     shuffle_wish_offers: ShuffleWishOffers
     wish_plando: WishPlando
     individual_relic_turn_ins: IndividualRelicTurnIns
+    death_link: DeathLink
     silk_link: SilkLink
     rosary_link: RosaryLink
     shell_shard_link: ShellShardLink
@@ -2007,6 +2019,7 @@ silksong_option_groups = [
         EntranceRandomizationScope,
     ], start_collapsed=True),
     OptionGroup("Link Options", [
+        DeathLink,
         SilkLink,
         RosaryLink,
         ShellShardLink,

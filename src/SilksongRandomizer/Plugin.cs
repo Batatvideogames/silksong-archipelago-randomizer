@@ -295,11 +295,26 @@ namespace SilksongRandomizer
                         : deathLinkCocoon.Value == "Cocoonless"
                             ? "Received deaths leave your cocoon and Rosaries untouched."
                             : "Received deaths keep an existing cocoon and Rosaries, or create a cocoon."));
-            deathLinkEnabled.SettingChanged += (_, __) => deathLinkSettingsChanged = true;
+            deathLinkEnabled.SettingChanged += (_, __) =>
+            {
+                SaveState state = SaveState.Instance;
+                if (state != null) state.deathLinkEnabled = deathLinkEnabled.Value;
+                deathLinkSettingsChanged = true;
+            };
             deathLinkCocoon.SettingChanged += (_, __) => deathLinkSettingsChanged = true;
         }
 
         internal bool DeathLinkEnabled => deathLinkEnabled?.Value == true;
+
+        internal void RestoreDeathLinkSetting(SaveState state, bool enabled)
+        {
+            if (state != null)
+            {
+                state.deathLinkEnabled ??= enabled;
+                enabled = state.deathLinkEnabled.Value;
+            }
+            if (deathLinkEnabled != null) deathLinkEnabled.Value = enabled;
+        }
 
         internal string DeathLinkCocoon => deathLinkCocoon?.Value == "Vanilla"
             ? Archipelago.DeathLinkCocoonVanilla

@@ -188,17 +188,17 @@
    "blockade": 176,
    "boss": 10,
    "collectible": 86,
-   "enemy": 2540,
+   "enemy": 2557,
    "event": 174,
    "gauntlet": 28,
    "lock": 37,
    "logic-point": 30,
    "lore": 18,
    "miniboss": 13,
-   "resource": 12,
+   "resource": 13,
    "switch": 184,
    "travel": 4,
-   "unknown": 29
+   "unknown": 28
   },
   "aliases_resolved_elsewhere": [
    {

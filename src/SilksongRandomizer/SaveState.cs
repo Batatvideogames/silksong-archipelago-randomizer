@@ -233,6 +233,7 @@ namespace SilksongRandomizer
         public string npcSoulsJson = "[]";
         public string enemySoulsJson = "[]";
         public bool alphabetMode;
+        public bool? deathLinkEnabled;
         public bool knockbackLink;
         public bool silkLink;
         // Retains upgraded-capacity Silk across a live network reconnect only.
@@ -966,6 +967,7 @@ namespace SilksongRandomizer
             npcSoulsJson = archipelago.NpcSoulsJson;
             enemySoulsJson = archipelago.EnemySoulsJson;
             alphabetMode = archipelago.AlphabetMode;
+            deathLinkEnabled ??= archipelago.DeathLink;
             knockbackLink = archipelago.KnockbackLink;
             silkLink = archipelago.SilkLink;
             rosaryLink = archipelago.RosaryLink;
