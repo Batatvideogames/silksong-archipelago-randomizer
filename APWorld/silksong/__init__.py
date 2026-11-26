@@ -2358,6 +2358,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
         slot_data = {
             **self.options.as_dict("accessibility", "start_inventory", "start_inventory_from_pool", "exclude_locations"),
             "world_version": WORLD_VERSION,
+            "tool_refill_cost": self.options.tool_refill_cost.current_key,
             "game_mode": self.options.game_mode.current_key,
             "steel_soul_sites": list(self._steel_soul_sites),
             "native_source_mask": self._native_source_mask(),

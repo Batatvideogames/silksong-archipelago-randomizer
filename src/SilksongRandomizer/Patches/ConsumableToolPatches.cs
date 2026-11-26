@@ -1,6 +1,5 @@
 using System;
 using System.Collections;
-using HarmonyLib;
 
 namespace SilksongRandomizer.Patches
 {
@@ -103,11 +102,7 @@ namespace SilksongRandomizer.Patches
                 savedData.AmountLeft = storageAmount;
                 tool.SavedData = savedData;
 
-                // The unlock matches native behavior. Flea Brew owns a finite
-                // liquid reserve and an intentional empty-bottle state.
-                // Neither is an AP-specific refill mechanic. In particular,
-                // do not override ToolItemStatesLiquid.HasInfiniteRefills:
-                // doing so makes every later bench refill free forever.
+                // Bench refills follow the seed's tool refill cost setting.
                 tool.RefillRefills(false);
 
                 AttackToolBinding? binding =
@@ -178,28 +173,6 @@ namespace SilksongRandomizer.Patches
 
                 yield return null;
             }
-        }
-
-        [HarmonyPatch(typeof(ToolItemManager), nameof(ToolItemManager.TryReplenishTools))]
-        private static class ConsumableTool_InfiniteRefillsPatch
-        {
-            private static void Prefix()
-            {
-                SaveState state = SaveState.Instance;
-                if (state == null)
-                {
-                    return;
-                }
-
-                RefillInfinite(FleaBrewToolName);
-                RefillInfinite(PlasmiumPhialToolName);
-            }
-        }
-
-        private static void RefillInfinite(string toolName)
-        {
-            ToolItemStatesLiquid tool = ToolItemManager.GetToolByName(toolName) as ToolItemStatesLiquid;
-            tool?.RefillRefills(false);
         }
     }
 }

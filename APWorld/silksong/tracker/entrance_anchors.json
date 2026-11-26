@@ -2859,13 +2859,13 @@
   "scene": "Under_19c",
   "gate": "left2",
   "x": 0.0,
-  "y": 0.234375
+  "y": 0.183333
  },
  "underworks/underworks-clawline-entrance@b": {
   "scene": "Under_19c",
   "gate": "bot1",
-  "x": 0.5,
-  "y": 0.0
+  "x": 0.524094,
+  "y": 0.028999
  },
  "underworks/underworks-clawline-room@l": {
   "scene": "Under_18",
@@ -3020,8 +3020,8 @@
  "underworks/underworks-ventrica@r": {
   "scene": "Under_22",
   "gate": "right1",
-  "x": 1.0,
-  "y": 0.25
+  "x": 0.944534,
+  "y": 0.344002
  },
  "underworks/broken-elevator@l": {
   "scene": "Under_01b",
@@ -3881,7 +3881,7 @@
   "x": 0.253333,
   "y": 0.560976
  },
- "bilewater/bilewater-bullshit-bench@ur": {
+ "bilewater/bilewater-fake-bench@ur": {
   "scene": "Shadow_15",
   "gate": "right1",
   "x": 1.0,

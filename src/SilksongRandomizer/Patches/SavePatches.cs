@@ -78,6 +78,7 @@ namespace SilksongRandomizer.Patches
             }
             if (loadedState.deathLinkEnabled.HasValue)
                 RandomizerPlugin.Instance.RestoreDeathLinkSetting(loadedState, loadedState.deathLinkEnabled.Value);
+            RandomizerPlugin.Instance.RestoreKnockbackLinkSetting(loadedState, loadedState.knockbackLink);
             MossMotherWarpSafety.ReconcileSavedDefeat();
             ShakraStockPersistencePatches.ReconcileShakraStock(
                 loadedState,

@@ -1779,9 +1779,11 @@ COLORED_TOOL_ACTIVATION_ITEMS: Mapping[str, tuple[str, ...]] = (
 )
 
 def _build_route_loadout_requirements(randomized_crest_slots_enabled: bool):
+    from .journal_randomization import enemy_graph
     names = {name for table in (COMPILED_ROOM_GRAPH.node_requirements,
                                COMPILED_ROOM_GRAPH.event_requirements,
-                               COMPILED_ROOM_GRAPH.check_requirements)
+                               COMPILED_ROOM_GRAPH.check_requirements,
+                               enemy_graph())
              for clauses in table.values() for clause in clauses for name in clause.all_of
              if name.startswith("Loadout: ")}
     result = {}
@@ -3141,8 +3143,8 @@ STARTING_LOCATION_BONE_BOTTOM = 'bone_bottom'
 ADDITIONAL_START_NODES = {
     'bellhart': 'bellhart/belltown#lower-area',
     'songclave': 'choral-chambers/bellshrine-enclave#room',
-    'wormways': 'wormways/wormways-laboratory#room',
-    'pilgrims_rest': 'far-fields/far-fields-pilgrims-rest-shop#room',
+    'wormways': 'wormways/wormways-laboratory#zyolotl-lab',
+    'pilgrims_rest': 'far-fields/far-fields-pilgrims-rest-shop#mort-is-in-the-shop',
     'deep_docks': 'deep-docks/deep-docks-bench-shaft#room',
     'shellwood': 'shellwood/shellwood-bellshrine#room',
     'blasted_steps': 'blasted-steps/blasted-steps-bellway#room',

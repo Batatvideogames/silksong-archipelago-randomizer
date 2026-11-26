@@ -1,7 +1,6 @@
 {
  "coverage_source": "map_logic.json",
  "missing_locs": [
-  "Far Fields - Map Purchase",
   "Wish: Balm for the Wounded",
   "Wish: Liquid Lacquer"
  ],
@@ -11,6 +10,7 @@
   "Far Fields Pilgrim's Rest - right2 (LR)",
   "High Halls Not Implemented Room - left1 (L)",
   "The Marrow Bellshrine - right (R)",
+  "Underworks Ventrica - door_tubeEnter (V)",
   "Varga Caravan Room - right1 (R)",
   "Whispering Vaults Totally Not White Palace - bot2 (B2)",
   "Whispering Vaults Totally Not White Palace - bot3 (B3)",
@@ -51,6 +51,13 @@
    "scene": "Bellshrine",
    "id": "the-marrow/the-marrow-bellshrine@r",
    "gate": null
+  },
+  {
+   "name": "Underworks Ventrica - door_tubeEnter (V)",
+   "room": "Underworks Ventrica",
+   "scene": "Under_22",
+   "id": "underworks/underworks-ventrica@v",
+   "gate": "door_tubeEnter"
   },
   {
    "name": "Varga Caravan Room - right1 (R)",
@@ -96,20 +103,6 @@
  ],
  "image_mismatches": [],
  "rejected_positions": [
-  {
-   "name": "Far Fields - Map Purchase",
-   "scene": "Bone_East_21",
-   "room": "Far Fields Map Shop",
-   "reason": "coordinate frames differ",
-   "source_dimensions": [
-    28,
-    20
-   ],
-   "map_dimensions": [
-    28,
-    14
-   ]
-  },
   {
    "name": "Wish: Balm for the Wounded",
    "scene": "Ward_09",
@@ -185,7 +178,7 @@
   ],
   "geometry_objects": {
    "bench": 65,
-   "blockade": 176,
+   "blockade": 177,
    "boss": 10,
    "collectible": 86,
    "enemy": 2557,
@@ -196,9 +189,10 @@
    "lore": 18,
    "miniboss": 13,
    "resource": 13,
+   "spawn": 1,
    "switch": 184,
    "travel": 4,
-   "unknown": 28
+   "unknown": 27
   },
   "aliases_resolved_elsewhere": [
    {

@@ -3,6 +3,7 @@ using SilksongRandomizer.AlphabetMode;
 using System;
 using System.Collections.Generic;
 using System.Text;
+using TeamCherry.Localization;
 using TMProOld;
 using UnityEngine;
 
@@ -13,6 +14,16 @@ namespace SilksongRandomizer.Patches
         private const string NativeSimpleKeyName = "Simple Key";
         private const string NativeQuillName = "Quill";
         private const string MapItemPrefix = "Map: ";
+
+        [HarmonyPatch(typeof(CollectableItemStates), nameof(CollectableItemStates.GetDescription))]
+        private static class SlabKeyDescriptionPatch
+        {
+            private static void Postfix(CollectableItemStates __instance, ref string __result)
+            {
+                if (SaveState.Instance?.IsRoomBound == true && __instance.name == "Slab Key" && __result == "!!/!!")
+                    __result = Language.Get("INV_DESC_SLAB_KEYRING", "UI");
+            }
+        }
 
         private static readonly string[] SimpleKeyItemNames =
         {

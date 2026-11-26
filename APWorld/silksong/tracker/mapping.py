@@ -984,7 +984,7 @@ tracker_map_groups = [
 	("Bilewater", [
 		("Bilewater Arena Shack", "Bilewater Arena Shack"),
 		("Bilewater Bellway", "Bilewater Bellway"),
-		("Bilewater Bullshit Bench", "Bilewater Bullshit Bench"),
+		("Bilewater Fake Bench", "Bilewater Fake Bench"),
 		("Bilewater Citadel Exit", "Bilewater Citadel Exit"),
 		("Bilewater East Bench", "Bilewater East Bench"),
 		("Bilewater East Column", "Bilewater East Column"),

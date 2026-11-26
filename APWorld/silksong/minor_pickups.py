@@ -81,7 +81,7 @@ SCRIPTED_MINOR_REWARDS: dict[str, str] = {
     **WISH_CURRENCY_REWARDS,
     'Loddie - Heavy Rosary Necklace': 'Heavy Rosary Necklace',
     'Swift rosary necklace': 'Rosary Necklace',
-    'hornet statuette': 'Hornet Statuette',
+    'Hornet Statuette': 'Hornet Statuette',
 }
 
 

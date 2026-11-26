@@ -647,7 +647,7 @@ namespace SilksongRandomizer
                 BindRandomization = GetRequiredStringSlotData(successful, "bind_randomization");
                 if (BindRandomization != "vanilla" && BindRandomization != "shared" && BindRandomization != "per_crest")
                     throw new InvalidOperationException("Unsupported Bind Randomization setting.");
-                ScuttlebraceLogic = GetIntegerSlotData(successful, "scuttlebrace_logic", 0, 3) > 0;
+                ScuttlebraceLogic = GetIntegerSlotData(successful, "scuttlebrace_logic", 0, 4) > 0;
                 StartWithMaps = GetBooleanSlotData(
                     successful,
                     "start_with_maps"
@@ -1027,6 +1027,7 @@ namespace SilksongRandomizer
             if (!string.IsNullOrEmpty(ContentScope)) saveState.contentScope = ContentScope;
             saveState.fasterSilkheartAnimation = FasterSilkheartAnimation;
             RandomizerPlugin.Instance?.RestoreDeathLinkSetting(saveState, DeathLink);
+            RandomizerPlugin.Instance?.RestoreKnockbackLinkSetting(saveState, KnockbackLink);
 
             foreach (HintData hint in GetOfficialHintsForCurrentSlot())
             {
@@ -1090,6 +1091,14 @@ namespace SilksongRandomizer
                 plugin?.DeathLinkCocoon ?? DeathLinkCocoonProtected);
         }
 
+        internal void ApplyKnockbackLinkSettings()
+        {
+            ArchipelagoSession currentSession = session;
+            if (!IsCurrentReadySession(currentSession)) return;
+            KnockbackLinkManager.Configure(currentSession, SlotName,
+                RandomizerPlugin.Instance?.KnockbackLinkEnabled == true);
+        }
+
         public bool CompleteConnectionSync()
         {
             ProcessPendingLinkReset();
@@ -1133,14 +1142,17 @@ namespace SilksongRandomizer
                 );
                 Resynchronize();
                 if (SaveState.Instance == null)
+                {
                     RandomizerPlugin.Instance?.RestoreDeathLinkSetting(null, DeathLink);
+                    RandomizerPlugin.Instance?.RestoreKnockbackLinkSetting(null, KnockbackLink);
+                }
                 if (!ApplyDeathLinkSettings())
                 {
                     throw new InvalidOperationException(
                         "DeathLink could not be initialized."
                     );
                 }
-                KnockbackLinkManager.Configure(connectedSession, SlotName, KnockbackLink);
+                ApplyKnockbackLinkSettings();
                 if (!SilkLinkManager.Configure(
                         connectedSession,
                         SilkLink
@@ -2363,14 +2375,18 @@ namespace SilksongRandomizer
                 new Dictionary<string, object>(
                     StringComparer.Ordinal
                 );
-            payload["scuttlebrace_logic"] = GetIntegerSlotData(login, "scuttlebrace_logic", 0, 3) > 0;
+            payload["scuttlebrace_logic"] = GetIntegerSlotData(login, "scuttlebrace_logic", 0, 4) > 0;
+            string refillCost = GetRequiredStringSlotData(login, "tool_refill_cost");
+            if (refillCost != "normal" && refillCost != "free" && refillCost != "free_only_for_enabled_skips")
+                throw new FormatException("Unsupported tool refill cost setting.");
+            payload["tool_refill_cost"] = refillCost;
             if (login.SlotData.ContainsKey("map_tricks"))
                 payload["tricks"] = GetRequiredObjectSlotData(login, "map_tricks");
             JObject compressedPayload = login.SlotData.ContainsKey("logic_base")
                 ? BundledMapLogic.Restore(
                     GetRequiredStringSlotData(login, "logic_base"),
                     GetRequiredObjectSlotData(login, "logic_overrides"),
-                    GetIntegerSlotData(login, "scuttlebrace_logic", 0, 3) > 0,
+                    GetIntegerSlotData(login, "scuttlebrace_logic", 0, 4) > 0,
                     GetRequiredStringSlotData(login, "entrance_randomization") == "coupled"
                         ? GetRequiredStringSlotData(login, "entrance_randomization_scope") : null,
                     login.SlotData.ContainsKey("entrance_pairs")

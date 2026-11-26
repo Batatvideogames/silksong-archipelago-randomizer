@@ -1730,10 +1730,10 @@
     "mapper_kind": "event"
   },
   "event:mapper/afb46f9e-38c4-41ad-8c1e-bf0170a699f7": {
-    "name": "Far Fields - Shell Shard Cache #1",
+    "name": "Far Fields - Entrance - Memorial Shard Statue",
     "kind": "collectible",
     "locations": [
-      "Far Fields - Shell Shard Cache #1"
+      "Far Fields - Entrance - Memorial Shard Statue"
     ],
     "mapper_kind": "collectible"
   },
@@ -1754,10 +1754,10 @@
     "mapper_kind": "collectible"
   },
   "event:mapper/39060ce2-f239-4bfa-895f-dead9e6a72ef": {
-    "name": "Far Fields Lower Fort Last Rosaries Stipend - Queen's Final Support",
+    "name": "Far Fields - Lower Fort - Last Rosaries Stipend",
     "kind": "collectible",
     "locations": [
-      "Far Fields Lower Fort Last Rosaries Stipend - Queen's Final Support"
+      "Far Fields - Lower Fort - Last Rosaries Stipend"
     ],
     "mapper_kind": "collectible"
   },
@@ -1816,10 +1816,10 @@
     "mapper_kind": "collectible"
   },
   "event:mapper/42c3a53f-be69-4360-b9c2-d97eb15f65e2": {
-    "name": "Far Fields - Rosary Cache #1",
+    "name": "Far Fields Wind Shaft - Rosary Stowaway",
     "kind": "collectible",
     "locations": [
-      "Far Fields - Rosary Cache #1"
+      "Far Fields Wind Shaft - Rosary Stowaway"
     ],
     "mapper_kind": "collectible"
   },
@@ -2106,34 +2106,34 @@
     "mapper_kind": "blockade"
   },
   "event:mapper/4e368ab4-5270-4e60-846a-5bf26de02e3d": {
-    "name": "Far Fields - Rosary String",
+    "name": "Far Fields - Skull Room - Fallen Rosary String",
     "kind": "collectible",
     "locations": [
-      "Far Fields - Rosary String"
+      "Far Fields - Skull Room - Fallen Rosary String"
     ],
     "mapper_kind": "collectible"
   },
   "event:mapper/1a4afecc-97f7-4f1b-aebb-96365952cba0": {
-    "name": "Relic: Bone Scroll (Far Fields)",
+    "name": "Far Fields - Skull Room - Relic Bone Scroll",
     "kind": "collectible",
     "locations": [
-      "Relic: Bone Scroll (Far Fields)"
+      "Far Fields - Skull Room - Relic Bone Scroll"
     ],
     "mapper_kind": "collectible"
   },
   "event:mapper/fa157486-2ab3-47f5-ba18-7472d7c3b416": {
-    "name": "Far Fields - Rosary Cache #5",
+    "name": "Far Fields - Skull Room - Pilgrim Alcove Rosary 1",
     "kind": "collectible",
     "locations": [
-      "Far Fields - Rosary Cache #5"
+      "Far Fields - Skull Room - Pilgrim Alcove Rosary 1"
     ],
     "mapper_kind": "collectible"
   },
   "event:mapper/6e7f3a4a-1d53-4030-a8d8-1296436e67b4": {
-    "name": "Far Fields - Rosary Cache #6",
+    "name": "Far Fields - Skull Room - Pilgrim Alcove Rosary 2",
     "kind": "collectible",
     "locations": [
-      "Far Fields - Rosary Cache #6"
+      "Far Fields - Skull Room - Pilgrim Alcove Rosary 2"
     ],
     "mapper_kind": "collectible"
   },
@@ -2196,16 +2196,16 @@
     "mapper_kind": "event"
   },
   "event:mapper/4569d53f-f69a-47be-a1ac-46736e1da290": {
-    "name": "Far Fields - Shell Shard Cache #8",
+    "name": "Far Fields - Skull Arena - Shell Shard Cache",
     "kind": "collectible",
     "locations": [],
     "mapper_kind": "collectible"
   },
   "event:mapper/c9aa76d7-d547-4ebf-a38d-9db81e7cd644": {
-    "name": "Far Fields (Skull Cave) - Mask Shard",
+    "name": "Far Fields - Skull Arena - Mask Shard",
     "kind": "collectible",
     "locations": [
-      "Far Fields (Skull Cave) - Mask Shard"
+      "Far Fields - Skull Arena - Mask Shard"
     ],
     "mapper_kind": "collectible"
   },
@@ -5067,18 +5067,18 @@
     "mapper_kind": "event"
   },
   "event:mapper/2aefa858-0b94-4d5d-af26-e3b6737a9a52": {
-    "name": "Sinner's Road - Left Shards In the Hall of the Spike Swingers",
+    "name": "Sinner's Road - Left Shards Below Mist Entrance",
     "kind": "collectible",
     "locations": [
-      "Sinner's Road - Left Shards In the Hall of the Spike Swingers"
+      "Sinner's Road - Left Shards Below Mist Entrance"
     ],
     "mapper_kind": "collectible"
   },
   "event:mapper/0a762857-5444-4a97-aaec-38b634caa605": {
-    "name": "Sinner's Road - Right Shards In the Hall of the Spike Swingers",
+    "name": "Sinner's Road - Right Shards Below Mist Entrance",
     "kind": "collectible",
     "locations": [
-      "Sinner's Road - Right Shards In the Hall of the Spike Swingers"
+      "Sinner's Road - Right Shards Below Mist Entrance"
     ],
     "mapper_kind": "collectible"
   },
@@ -6405,7 +6405,7 @@
     "locations": [],
     "mapper_kind": "event"
   },
-  "event:mapper/c0d859fb-423f-46b1-983c-b35e3062e940": {
+  "event:mapper/dba54708-30cd-432c-83e4-57ef87c32bf0": {
     "name": "Bilewater Bullshit Bench - Bilewater Bullshit Bench Exit Wall",
     "kind": "blockade",
     "locations": [],
@@ -9016,7 +9016,9 @@
   "event:mapper/fce7967e-04f6-4927-8567-330fa7d056fd": {
     "name": "Over dining - Great Gourmand's necklace",
     "kind": "collectible",
-    "locations": [],
+    "locations": [
+      "Over dining - Great Gourmand's necklace"
+    ],
     "mapper_kind": "collectible"
   },
   "event:mapper/reviewed:bellhome-cylinders-returned": {
@@ -9965,6 +9967,12 @@
   },
   "event:mapper/939d041e-4524-41e1-bbd5-dc79928dae6f": {
     "name": "Cogwork Core - Wall that gives vision 2",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/3ba43783-bdbf-46f4-b8f8-4ab1aaf27575": {
+    "name": "Fake Bench collapser",
     "kind": "blockade",
     "mapper_kind": "blockade",
     "locations": []

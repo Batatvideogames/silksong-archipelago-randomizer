@@ -1,5 +1,5 @@
 {
-  "mapper_source": "29508617f29f844bb54ca8a9eec4cf9f1198180c02962c3303230135c7267239",
+  "mapper_source": "9f0778d28d50a0eb58c26ecdf60e43e31b0e32d342ffefa3c38dec2b8370fcc4",
   "scenes": {
     "moss-grotto/moss-grotto-center": "tut_01",
     "moss-grotto/moss-grotto-west": "tut_02",
@@ -385,7 +385,7 @@
     "high-halls/high-halls-not-implemented-room": "cog_11",
     "bilewater/bilewater-arena-shack": "shadow_bilehaven_room",
     "bilewater/bilewater-bellway": "bellway_shadow",
-    "bilewater/bilewater-bullshit-bench": "shadow_15",
+    "bilewater/bilewater-fake-bench": "shadow_15",
     "bilewater/bilewater-citadel-exit": "shadow_22",
     "bilewater/bilewater-east-bench": "shadow_08",
     "bilewater/bilewater-east-column": "shadow_09",
@@ -7143,7 +7143,7 @@
     },
     "dafffa26-f1ce-4de0-af38-4d5e70c30da9": {
       "name": "Hoker 1",
-      "node": "far-fields/far-fields-skull-room-west#main-floor",
+      "node": "far-fields/far-fields-skull-room-west#main-floor-platform",
       "drops": "shell_shards",
       "reset": "scene",
       "species": "Hoker",
@@ -15340,7 +15340,7 @@
     },
     "306584b3-f631-4faf-a7d3-9fc049f67db4": {
       "name": "Sturgis, the Roachkeeper",
-      "node": "sinner-s-road/sinner-s-road-north-hall#left-area",
+      "node": "sinner-s-road/sinner-s-road-north-hall#left-area-upper",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -18351,7 +18351,7 @@
     },
     "8934a0ad-c416-48bc-98e6-b3ddc7b9cb5d": {
       "name": "Mothleaf Lagnia 1",
-      "node": "bilewater/bilewater-bullshit-bench#fall",
+      "node": "bilewater/bilewater-fake-bench#fall",
       "drops": "none",
       "reset": "scene",
       "species": "Mothleaf Lagnia",
@@ -18370,7 +18370,7 @@
     },
     "6bc42176-4f5f-4117-af78-e7bc5e83709a": {
       "name": "Mothleaf Lagnia 2",
-      "node": "bilewater/bilewater-bullshit-bench#fall",
+      "node": "bilewater/bilewater-fake-bench#fall",
       "drops": "none",
       "reset": "scene",
       "species": "Mothleaf Lagnia",
@@ -18389,7 +18389,7 @@
     },
     "9bcb2ca8-f5ae-4960-aead-b92fb46df6b1": {
       "name": "Mothleaf Lagnia 3",
-      "node": "bilewater/bilewater-bullshit-bench#fall",
+      "node": "bilewater/bilewater-fake-bench#fall",
       "drops": "none",
       "reset": "scene",
       "species": "Mothleaf Lagnia",
@@ -19667,7 +19667,7 @@
     },
     "9847d206-98f8-454e-b5a2-a13978124b24": {
       "name": "Bloatroach 1",
-      "node": "bilewater/bilewater-upper-bloatroach-tower#middle-left",
+      "node": "bilewater/bilewater-upper-bloatroach-tower#upper-left",
       "drops": "shell_shards",
       "reset": "rest",
       "species": "Bloatroach",
@@ -19705,7 +19705,7 @@
     },
     "1bf1b193-b3de-4126-ae42-8d9f3e6e98c8": {
       "name": "Bloatroach 3",
-      "node": "bilewater/bilewater-upper-bloatroach-tower#middle-right",
+      "node": "bilewater/bilewater-upper-bloatroach-tower#middle-left",
       "drops": "shell_shards",
       "reset": "rest",
       "species": "Bloatroach",
@@ -20344,7 +20344,7 @@
     },
     "6bc02678-b197-4012-8370-47dc466db1ff": {
       "name": "Huge Flea 1",
-      "node": "memorium/beeg-flea#unassigned",
+      "node": "memorium/beeg-flea#upper",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -26693,7 +26693,7 @@
       "drops": "shell_shards",
       "reset": "scene",
       "name": "Hoker 3",
-      "node": "far-fields/far-fields-skull-room-west#main-floor",
+      "node": "far-fields/far-fields-skull-room-west#bone-bridge-silo",
       "native_source": "scenes_scenes_scenes/bone_east_14.bundle:11058",
       "species": "Hoker",
       "routes": [

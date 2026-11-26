@@ -219,7 +219,7 @@ namespace SilksongRandomizer
             GameManager gm = GameManager.SilentInstance;
             HeroController hero = HeroController.instance;
             PlayerData pd = PlayerData.instance;
-            return SaveState.Instance?.knockbackLink == true && gm != null && hero != null && pd != null &&
+            return SaveState.Instance?.knockbackLinkEnabled == true && gm != null && hero != null && pd != null &&
                 hero.cState != null && gm.GameState == GlobalEnums.GameState.PLAYING && gm.IsGameplayScene() &&
                 !gm.isPaused && !gm.IsLoadingSceneTransition && !gm.IsInSceneTransition && !gm.RespawningHero &&
                 !TransitionPoint.IsTransitionBlocked && !BossSceneController.IsTransitioning &&
@@ -240,7 +240,7 @@ namespace SilksongRandomizer
                     RecoilVectorField == null || hero?.cState == null || !hero.cState.recoilFrozen ||
                     Now - lastSent < Cooldown)
                     return;
-                if (SaveState.Instance?.knockbackLink != true)
+                if (SaveState.Instance?.knockbackLinkEnabled != true)
                 {
                     Diagnostic("save-disabled", "did not send recoil because the loaded save has KnockbackLink disabled.");
                     return;

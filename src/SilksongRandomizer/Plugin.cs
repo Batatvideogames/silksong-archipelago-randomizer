@@ -82,6 +82,8 @@ namespace SilksongRandomizer
         private ConfigEntry<bool> deathLinkEnabled;
         private ConfigEntry<string> deathLinkCocoon;
         private volatile bool deathLinkSettingsChanged;
+        private ConfigEntry<bool> knockbackLinkEnabled;
+        private volatile bool knockbackLinkSettingsChanged;
         private string connectionStatus = string.Empty;
         private GUIStyle faqLinkStyle;
         private ArchipelagoWindowTab selectedWindowTab =
@@ -174,6 +176,7 @@ namespace SilksongRandomizer
             LoadSavedConnectionDetails();
             LoadClientDisplaySettings();
             LoadDeathLinkSettings();
+            LoadKnockbackLinkSettings();
             RouteLocationOverlay.Initialize(Config);
             SaveFolderManager.Initialize(Config);
             DeathLinkManager.Initialize(QueueConnectionStatus);
@@ -302,6 +305,31 @@ namespace SilksongRandomizer
                 deathLinkSettingsChanged = true;
             };
             deathLinkCocoon.SettingChanged += (_, __) => deathLinkSettingsChanged = true;
+        }
+
+        private void LoadKnockbackLinkSettings()
+        {
+            knockbackLinkEnabled = Config.Bind("Knockback Link", "Enabled", false,
+                ModMenuOptions.Describe("Knockback Link", "Knockback Link",
+                    "Share knockback with other Knockback Link players. Changes apply while connected."));
+            knockbackLinkEnabled.SettingChanged += (_, __) =>
+            {
+                SaveState state = SaveState.Instance;
+                if (state != null) state.knockbackLinkEnabled = knockbackLinkEnabled.Value;
+                knockbackLinkSettingsChanged = true;
+            };
+        }
+
+        internal bool KnockbackLinkEnabled => knockbackLinkEnabled?.Value == true;
+
+        internal void RestoreKnockbackLinkSetting(SaveState state, bool enabled)
+        {
+            if (state != null)
+            {
+                state.knockbackLinkEnabled ??= enabled;
+                enabled = state.knockbackLinkEnabled.Value;
+            }
+            if (knockbackLinkEnabled != null) knockbackLinkEnabled.Value = enabled;
         }
 
         internal bool DeathLinkEnabled => deathLinkEnabled?.Value == true;
@@ -826,6 +854,11 @@ namespace SilksongRandomizer
             {
                 deathLinkSettingsChanged = false;
                 Archipelago.Instance?.ApplyDeathLinkSettings();
+            }
+            if (knockbackLinkSettingsChanged)
+            {
+                knockbackLinkSettingsChanged = false;
+                Archipelago.Instance?.ApplyKnockbackLinkSettings();
             }
             if (mapMarkerSettingsChanged)
             {

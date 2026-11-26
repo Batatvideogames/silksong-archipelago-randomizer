@@ -42,6 +42,8 @@ namespace SilksongRandomizer
 
         private sealed class LogicPayload
         {
+            [JsonProperty("tool_refill_cost")]
+            internal string ToolRefillCost { get; set; } = "normal";
             [JsonProperty("tricks")]
             internal TrickRules Tricks { get; set; }
             [JsonProperty("skips")]
@@ -161,10 +163,12 @@ namespace SilksongRandomizer
             internal readonly LogicRequirement[] EvaluationRules;
             internal readonly Dictionary<string, int[]> AbstractDependents, ItemDependents;
             internal readonly TrickRules Tricks;
+            internal readonly string ToolRefillCost;
 
             internal ParsedPayload(LogicPayload payload)
             {
                 Tricks = payload?.Tricks;
+                ToolRefillCost = payload?.ToolRefillCost ?? "normal";
                 Requirements = CanonicalizeLocationKeys(
                     payload?.Requirements
                 );
@@ -687,23 +691,41 @@ namespace SilksongRandomizer
             out LogicRequirement group
         )
         {
-            if (payload.AbstractRequirements.TryGetValue(name, out group))
-            {
-                return true;
-            }
-            string canonicalLocationName =
-                LocationSet.GetCanonicalLocationName(name);
-            return !string.IsNullOrWhiteSpace(canonicalLocationName) &&
-                   payload.Requirements.TryGetValue(
-                       canonicalLocationName,
-                       out group
-                   );
+            return payload.AbstractRequirements.TryGetValue(name, out group);
         }
 
 
         internal static void PreparePayload(SaveState state)
         {
             GetPayload(state);
+        }
+
+        internal static bool HasFreeToolRefill(SaveState state, string nativeToolName)
+        {
+            if (state?.IsRoomBound != true) return false;
+            var payload = GetPayload(state);
+            if (payload?.ToolRefillCost == "free") return true;
+            if (payload?.ToolRefillCost != "free_only_for_enabled_skips") return false;
+
+            bool Enabled(string name) => payload.AbstractRequirements.TryGetValue(name, out var rule) &&
+                !rule.LogicUnknown && GetAlternatives(rule).Any();
+            if (Enabled("Technique: Smart Tool Usage 1")) return true;
+            string tool = ItemSet.GetCanonicalItemName("Tool: " + nativeToolName);
+            switch (tool)
+            {
+                case "Flea Brew":
+                    return Enabled("Option: Flea Brew Jump Logic") || Enabled("Technique: Flea Brew Stall 1");
+                case "Voltvessels":
+                    return Enabled("Technique: Voltvessel Water Pogo 1") || Enabled("Technique: Voltvessels Stall 1");
+                case "Delver's Drill":
+                    return Enabled("Technique: Drill Crystal Pogo 1") || Enabled("Technique: Delver's Drill Stall 1");
+                case "Flintslate":
+                case "Plasmium Phial":
+                case "Silkshot (Original)":
+                    return Enabled("Technique: " + tool + " Stall 1");
+                default:
+                    return false;
+            }
         }
 
         private static ParsedPayload GetPayload(SaveState state)
@@ -1224,8 +1246,8 @@ namespace SilksongRandomizer
                     case "bone_bottom": yield return "Room Node: bone-bottom/bone-bottom-bellway#room"; break;
                     case "bellhart": yield return "Room Node: bellhart/belltown#lower-area"; break;
                     case "songclave": yield return "Room Node: choral-chambers/bellshrine-enclave#room"; break;
-                    case "wormways": yield return "Room Node: wormways/wormways-laboratory#room"; break;
-                    case "pilgrims_rest": yield return "Room Node: far-fields/far-fields-pilgrims-rest-shop#room"; break;
+                    case "wormways": yield return "Room Node: wormways/wormways-laboratory#zyolotl-lab"; break;
+                    case "pilgrims_rest": yield return "Room Node: far-fields/far-fields-pilgrims-rest-shop#mort-is-in-the-shop"; break;
                     case "deep_docks": yield return "Room Node: deep-docks/deep-docks-bench-shaft#room"; break;
                     case "shellwood": yield return "Room Node: shellwood/shellwood-bellshrine#room"; break;
                     case "blasted_steps": yield return "Room Node: blasted-steps/blasted-steps-bellway#room"; break;

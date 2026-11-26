@@ -1427,6 +1427,19 @@ class PurchasePriceRandomization(Choice):
     default = option_vanilla
 
 
+class ToolRefillCost(Choice):
+    """
+    Choose whether tool refills at benches cost Shell Shards.
+    Free only for enabled skips covers tools used by your enabled trick settings.
+    """
+
+    display_name = "Tool Refill Cost"
+    option_normal = 0
+    option_free = 1
+    option_free_only_for_enabled_skips = 2
+    default = option_normal
+
+
 class NormalShopPrices(PurchasePriceRandomization):
     """
     Randomize prices for ShopItem purchases other than maps and pins.
@@ -1791,6 +1804,7 @@ class SilksongOptions(PerGameCommonOptions):
     bellway_access: BellwayAccess
     enemy_rosary_multiplier: EnemyRosaryMultiplier
     enemy_shard_multiplier: EnemyShardMultiplier
+    tool_refill_cost: ToolRefillCost
     normal_shop_prices: NormalShopPrices
     bellway_prices: BellwayPrices
     ventrica_prices: VentricaPrices
@@ -2003,6 +2017,7 @@ silksong_option_groups = [
         SplitDashAndSprint,
     ], start_collapsed=True),
     OptionGroup("Costsanity", [
+        ToolRefillCost,
         NormalShopPrices,
         BellwayPrices,
         VentricaPrices,

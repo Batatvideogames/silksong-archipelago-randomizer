@@ -1658,7 +1658,7 @@
  {
   "name": "Underworks Clawline Entrance",
   "img": "01-geometry/5c5108c9-3384-4b90-8f5b-d013eccd8559.webp",
-  "location_size": 20,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
@@ -1670,7 +1670,7 @@
  {
   "name": "Underworks Craftmetal Corridor",
   "img": "01-geometry/24de5596-0d92-4c8a-85e1-5ce31b375e4d.webp",
-  "location_size": 23,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
@@ -1730,8 +1730,8 @@
  {
   "name": "Underworks Ventrica",
   "img": "01-geometry/14d786f1-cd3e-43e0-87b6-5a086bc80e46.webp",
-  "location_size": 25,
-  "location_border_thickness": 4
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Broken Elevator",
@@ -2352,7 +2352,7 @@
   "location_border_thickness": 3
  },
  {
-  "name": "Bilewater Bullshit Bench",
+  "name": "Bilewater Fake Bench",
   "img": "01-geometry/67c4c84d-798c-443b-8da7-42ae3f37de2b.webp",
   "location_size": 19,
   "location_border_thickness": 3

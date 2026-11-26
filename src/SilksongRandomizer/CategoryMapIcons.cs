@@ -39,6 +39,7 @@ namespace SilksongRandomizer
                     result[Canonical(entry.LocationName)] = "Shell Shards";
             }
             foreach (string name in BeastShardSourceManifest.LocationNames) result[Canonical(name)] = "Shell Shards";
+            result[Canonical("Hornet Statuette")] = "Shell Shards";
             result[Canonical(MinorPickupManifest.LoddieNecklace)] = "Rosaries";
             result[Canonical(MinorPickupManifest.SwiftNecklace)] = "Rosaries";
             return result;

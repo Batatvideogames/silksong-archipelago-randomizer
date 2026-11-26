@@ -56,10 +56,16 @@ namespace SilksongRandomizer
             }
         }
 
-        internal static MapCheckPosition Position(string location, string species, string scene) =>
-            species == "Swamp Squit" && string.Equals(scene, "Shadow_04b", StringComparison.OrdinalIgnoreCase)
-                ? new MapCheckPosition(location, scene, 164.89f, 58.33f, 185f, 74f, MapMarkerPositionConfidence.ExactUpstream)
-                : new MapCheckPosition(location, scene, .5f, .5f, 1f, 1f, MapMarkerPositionConfidence.RoomCenter);
+        internal static MapCheckPosition Position(string location, string species, string scene)
+        {
+            if (species == "Swamp Squit" && string.Equals(scene, "Shadow_04b", StringComparison.OrdinalIgnoreCase))
+                return new MapCheckPosition(location, scene, 164.89f, 58.33f, 185f, 74f, MapMarkerPositionConfidence.ExactUpstream);
+            if (species == "Marrowmaw" && string.Equals(scene, "Tut_01", StringComparison.OrdinalIgnoreCase))
+                return new MapCheckPosition(location, scene, 101.233429f, 17.286209f, 120f, 120f, MapMarkerPositionConfidence.ExactUpstream);
+            if (species == "Conchfly" && string.Equals(scene, "Coral_38", StringComparison.OrdinalIgnoreCase))
+                return new MapCheckPosition(location, scene, 75.06f, 69.42f, 131f, 95f, MapMarkerPositionConfidence.ExactUpstream);
+            return new MapCheckPosition(location, scene, .5f, .5f, 1f, 1f, MapMarkerPositionConfidence.RoomCenter);
+        }
 
         internal static string LogicName(string location, string scene)
         {

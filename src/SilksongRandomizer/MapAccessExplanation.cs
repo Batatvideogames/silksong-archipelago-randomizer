@@ -77,7 +77,6 @@ namespace SilksongRandomizer
                 foreach (var rule in GetAlternatives(group))
                 {
                     var expanded = Rule(rule, owner, depth + 1);
-                    if (remaining < 0 && !string.IsNullOrEmpty(owner)) return Frontier(owner);
                     routes.AddRange(expanded);
                 }
                 var best = Best(routes);
@@ -102,7 +101,7 @@ namespace SilksongRandomizer
                 new List<AccessRoute>() : Need(name, Label(name),
                     name.StartsWith("Room Node: ", StringComparison.Ordinal) || name.StartsWith("Path: ", StringComparison.Ordinal) ? "Reach" :
                     name.StartsWith("Room Event: ", StringComparison.Ordinal) ? "Complete" :
-                    name.StartsWith("Boss: ", StringComparison.Ordinal) ? "Defeat" :
+                    name.StartsWith("Boss: ", StringComparison.Ordinal) || name.StartsWith("Journal encounter: ", StringComparison.Ordinal) ? "Defeat" :
                     name.StartsWith("Combat: ", StringComparison.Ordinal) ? "Combat" : "Need", 8);
 
             private List<AccessRoute> Named(string name, int depth)
@@ -216,6 +215,14 @@ namespace SilksongRandomizer
             foreach (var room in BundledMapLogic.RoomGeometry["rooms"])
                 foreach (var node in room["nodes"])
                     result["Room Node: " + (string)node["id"]] = (string)room["name"] + " / " + (string)node["name"];
+            foreach (var enemy in EnemySoulState.Catalogue)
+                foreach (var room in BundledMapLogic.RoomGeometry["rooms"])
+                {
+                    string scene = ((string)room["in_game_id"] ?? "").ToLowerInvariant();
+                    if (enemy["journal"]?["scene_sources"]?[scene] != null)
+                        result["Journal encounter: " + (string)enemy["name"] + "@" + scene] =
+                            (string)enemy["name"] + " in " + (string)room["name"];
+                }
             return result;
         });
 

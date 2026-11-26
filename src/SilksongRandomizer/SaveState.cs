@@ -235,6 +235,7 @@ namespace SilksongRandomizer
         public bool alphabetMode;
         public bool? deathLinkEnabled;
         public bool knockbackLink;
+        public bool? knockbackLinkEnabled;
         public bool silkLink;
         // Retains upgraded-capacity Silk across a live network reconnect only.
         // The game clears current Silk on a full save load, so this runtime
@@ -969,6 +970,7 @@ namespace SilksongRandomizer
             alphabetMode = archipelago.AlphabetMode;
             deathLinkEnabled ??= archipelago.DeathLink;
             knockbackLink = archipelago.KnockbackLink;
+            knockbackLinkEnabled ??= archipelago.KnockbackLink;
             silkLink = archipelago.SilkLink;
             rosaryLink = archipelago.RosaryLink;
             shellShardLink = archipelago.ShellShardLink;

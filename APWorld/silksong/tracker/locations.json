@@ -9197,17 +9197,17 @@
   "name": "Far Fields Entrance West",
   "children": [
    {
-    "name": "Far Fields - Shell Shard Cache #1",
+    "name": "Far Fields - Entrance - Memorial Shard Statue",
     "sections": [
      {
-      "name": "Far Fields - Shell Shard Cache #1"
+      "name": "Far Fields - Entrance - Memorial Shard Statue"
      }
     ],
     "map_locations": [
      {
       "map": "Far Fields Entrance West",
-      "x": 904,
-      "y": 101
+      "x": 909,
+      "y": 99
      }
     ]
    },
@@ -9334,8 +9334,8 @@
     "map_locations": [
      {
       "map": "Far Fields Fort Lower Passage",
-      "x": 83,
-      "y": 73
+      "x": 87,
+      "y": 70
      }
     ]
    },
@@ -9355,10 +9355,10 @@
     ]
    },
    {
-    "name": "Far Fields Lower Fort Last Rosaries Stipend - Queen's Final Support",
+    "name": "Far Fields - Lower Fort - Last Rosaries Stipend",
     "sections": [
      {
-      "name": "Far Fields Lower Fort Last Rosaries Stipend - Queen's Final Support"
+      "name": "Far Fields - Lower Fort - Last Rosaries Stipend"
      }
     ],
     "map_locations": [
@@ -9682,10 +9682,10 @@
   "name": "Far Fields Wind Shaft",
   "children": [
    {
-    "name": "Far Fields - Rosary Cache #1",
+    "name": "Far Fields Wind Shaft - Rosary Stowaway",
     "sections": [
      {
-      "name": "Far Fields - Rosary Cache #1"
+      "name": "Far Fields Wind Shaft - Rosary Stowaway"
      }
     ],
     "map_locations": [
@@ -10721,6 +10721,21 @@
   "name": "Far Fields Map Shop",
   "children": [
    {
+    "name": "Far Fields - Map Purchase",
+    "sections": [
+     {
+      "name": "Far Fields - Map Purchase"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Far Fields Map Shop",
+      "x": 130,
+      "y": 59
+     }
+    ]
+   },
+   {
     "name": "Far Fields Map Shop - left1",
     "sections": [
      {
@@ -11014,10 +11029,10 @@
   "name": "Far Fields Skull Room West",
   "children": [
    {
-    "name": "Far Fields - Rosary String",
+    "name": "Far Fields - Skull Room - Fallen Rosary String",
     "sections": [
      {
-      "name": "Far Fields - Rosary String"
+      "name": "Far Fields - Skull Room - Fallen Rosary String"
      }
     ],
     "map_locations": [
@@ -11029,10 +11044,10 @@
     ]
    },
    {
-    "name": "Relic: Bone Scroll (Far Fields)",
+    "name": "Far Fields - Skull Room - Relic Bone Scroll",
     "sections": [
      {
-      "name": "Relic: Bone Scroll (Far Fields)"
+      "name": "Far Fields - Skull Room - Relic Bone Scroll"
      }
     ],
     "map_locations": [
@@ -11044,10 +11059,10 @@
     ]
    },
    {
-    "name": "Far Fields - Rosary Cache #5",
+    "name": "Far Fields - Skull Room - Pilgrim Alcove Rosary 1",
     "sections": [
      {
-      "name": "Far Fields - Rosary Cache #5"
+      "name": "Far Fields - Skull Room - Pilgrim Alcove Rosary 1"
      }
     ],
     "map_locations": [
@@ -11059,10 +11074,10 @@
     ]
    },
    {
-    "name": "Far Fields - Rosary Cache #6",
+    "name": "Far Fields - Skull Room - Pilgrim Alcove Rosary 2",
     "sections": [
      {
-      "name": "Far Fields - Rosary Cache #6"
+      "name": "Far Fields - Skull Room - Pilgrim Alcove Rosary 2"
      }
     ],
     "map_locations": [
@@ -11342,10 +11357,10 @@
   "name": "Far Fields Skull Arena",
   "children": [
    {
-    "name": "Far Fields (Skull Cave) - Mask Shard",
+    "name": "Far Fields - Skull Arena - Mask Shard",
     "sections": [
      {
-      "name": "Far Fields (Skull Cave) - Mask Shard"
+      "name": "Far Fields - Skull Arena - Mask Shard"
      }
     ],
     "map_locations": [
@@ -24816,10 +24831,10 @@
   "name": "Sinner's Road North Hall",
   "children": [
    {
-    "name": "Sinner's Road - Left Shards In the Hall of the Spike Swingers",
+    "name": "Sinner's Road - Left Shards Below Mist Entrance",
     "sections": [
      {
-      "name": "Sinner's Road - Left Shards In the Hall of the Spike Swingers"
+      "name": "Sinner's Road - Left Shards Below Mist Entrance"
      }
     ],
     "map_locations": [
@@ -24831,10 +24846,10 @@
     ]
    },
    {
-    "name": "Sinner's Road - Right Shards In the Hall of the Spike Swingers",
+    "name": "Sinner's Road - Right Shards Below Mist Entrance",
     "sections": [
      {
-      "name": "Sinner's Road - Right Shards In the Hall of the Spike Swingers"
+      "name": "Sinner's Road - Right Shards Below Mist Entrance"
      }
     ],
     "map_locations": [
@@ -24846,10 +24861,10 @@
     ]
    },
    {
-    "name": "Sinner's Road - That Chest In the Halls of the Spike Swingers That's RIGHT THERE",
+    "name": "Sinner's Road - That Rosary Chest in the Halls of the Spike Swingers that's RIGHT THERE",
     "sections": [
      {
-      "name": "Sinner's Road - That Chest In the Halls of the Spike Swingers That's RIGHT THERE"
+      "name": "Sinner's Road - That Rosary Chest in the Halls of the Spike Swingers that's RIGHT THERE"
      }
     ],
     "map_locations": [
@@ -26148,8 +26163,8 @@
     "map_locations": [
      {
       "map": "Underworks Clawline Entrance",
-      "x": 61,
-      "y": 172
+      "x": 50,
+      "y": 158
      }
     ]
    },
@@ -26164,7 +26179,7 @@
      {
       "map": "Underworks Clawline Entrance",
       "x": 0,
-      "y": 338
+      "y": 311
      }
     ]
    },
@@ -26178,8 +26193,8 @@
     "map_locations": [
      {
       "map": "Underworks Clawline Entrance",
-      "x": 116,
-      "y": 442
+      "x": 99,
+      "y": 369
      }
     ]
    }
@@ -26353,8 +26368,8 @@
     "map_locations": [
      {
       "map": "Underworks Craftmetal Corridor",
-      "x": 40,
-      "y": 108
+      "x": 42,
+      "y": 88
      }
     ]
    },
@@ -26383,8 +26398,8 @@
     "map_locations": [
      {
       "map": "Underworks Craftmetal Corridor",
-      "x": 408,
-      "y": 85
+      "x": 428,
+      "y": 70
      }
     ]
    },
@@ -26398,8 +26413,8 @@
     "map_locations": [
      {
       "map": "Underworks Craftmetal Corridor",
-      "x": 816,
-      "y": 93
+      "x": 857,
+      "y": 76
      }
     ]
    }
@@ -27342,8 +27357,8 @@
     "map_locations": [
      {
       "map": "Underworks Ventrica",
-      "x": 196,
-      "y": 150
+      "x": 121,
+      "y": 88
      }
     ]
    },
@@ -27357,23 +27372,8 @@
     "map_locations": [
      {
       "map": "Underworks Ventrica",
-      "x": 241,
-      "y": 129
-     }
-    ]
-   },
-   {
-    "name": "Underworks Ventrica - door_tubeEnter (V)",
-    "sections": [
-     {
-      "name": "Underworks Ventrica - door_tubeEnter (V)"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Underworks Ventrica",
-      "x": 196,
-      "y": 136
+      "x": 234,
+      "y": 83
      }
     ]
    }
@@ -35938,7 +35938,7 @@
   ]
  },
  {
-  "name": "Bilewater Bullshit Bench",
+  "name": "Bilewater Fake Bench",
   "children": [
    {
     "name": "Journal: Mothleaf Lagnia",
@@ -35952,22 +35952,22 @@
     ],
     "map_locations": [
      {
-      "map": "Bilewater Bullshit Bench",
+      "map": "Bilewater Fake Bench",
       "x": 174,
       "y": 209
      }
     ]
    },
    {
-    "name": "Bilewater Bullshit Bench - lower right (LR)",
+    "name": "Bilewater Fake Bench - lower right (LR)",
     "sections": [
      {
-      "name": "Bilewater Bullshit Bench - lower right (LR)"
+      "name": "Bilewater Fake Bench - lower right (LR)"
      }
     ],
     "map_locations": [
      {
-      "map": "Bilewater Bullshit Bench",
+      "map": "Bilewater Fake Bench",
       "x": 349,
       "y": 361
      }
@@ -35982,7 +35982,7 @@
     ],
     "map_locations": [
      {
-      "map": "Bilewater Bullshit Bench",
+      "map": "Bilewater Fake Bench",
       "x": 349,
       "y": 120
      }
@@ -38285,8 +38285,8 @@
     "map_locations": [
      {
       "map": "BEEG flea",
-      "x": 162,
-      "y": 131
+      "x": 147,
+      "y": 103
      }
     ]
    },

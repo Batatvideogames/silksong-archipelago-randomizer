@@ -192,7 +192,7 @@
     "group": "left"
   },
   {
-    "id": "bilewater/bilewater-bullshit-bench@ur",
+    "id": "bilewater/bilewater-fake-bench@ur",
     "name": "Bilewater Bullshit Bench - right1",
     "scene": "Shadow_15",
     "gate": "right1",
@@ -595,7 +595,7 @@
     "scene": "Shadow_01",
     "gate": "left1",
     "direction": "left",
-    "vanilla": "bilewater/bilewater-bullshit-bench@ur",
+    "vanilla": "bilewater/bilewater-fake-bench@ur",
     "target_scene": "Shadow_15",
     "target_gate": "right1",
     "is_door": false,

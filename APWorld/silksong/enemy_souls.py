@@ -455,6 +455,7 @@ def _combat_gate(rule, names):
 
 
 def _apply_pogo_changes(name, rules, removed, added):
+    from .requirements import _combine_room_graph_gate
     result = []
     matched = set()
     for rule in rules:
@@ -463,8 +464,11 @@ def _apply_pogo_changes(name, rules, removed, added):
             if (set(old.all_of).issubset(rule.all_of) and set(old.item_counts).issubset(rule.item_counts)
                     and replace(old, all_of=rule.all_of, item_counts=rule.item_counts) == rule):
                 for new in added:
-                    if replace(new, all_of=tuple(n for n in new.all_of if not n.startswith("Silk Cost: ")), item_counts=old.item_counts) == old:
-                        replacements.append(replace(rule, all_of=tuple(dict.fromkeys((*rule.all_of, *new.all_of))), item_counts=tuple(dict.fromkeys((*rule.item_counts, *new.item_counts)))))
+                    if set(old.all_of).issubset(new.all_of) and set(old.item_counts).issubset(new.item_counts):
+                        extra = replace(rule,
+                            all_of=tuple(n for n in rule.all_of if n not in old.all_of),
+                            item_counts=tuple(c for c in rule.item_counts if c not in old.item_counts))
+                        replacements.append(_combine_room_graph_gate(new, extra))
                         matched.add(old)
         result.extend(replacements or (rule,))
     unresolved = [old for old in removed if old not in matched and any(
