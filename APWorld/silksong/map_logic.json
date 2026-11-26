@@ -232681,7 +232681,14 @@
           {
             "all_of": [
               "Room Node: the-abyss/abyss-cocoon#room",
-              "Cling Grip",
+              "Directional: Cling Grip Left",
+              "Combat: Lost Lace"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: the-abyss/abyss-cocoon#room",
+              "Directional: Cling Grip Right",
               "Combat: Lost Lace"
             ]
           },

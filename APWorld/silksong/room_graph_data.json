@@ -5,7 +5,7 @@
     "document_count": 546,
     "aggregate_sha256": "a1c5b3fd40de791be687e7447f91ea47822af4c1ddacde909d678457cf130f59",
     "catalogue_sha256": "8c5e5e672cd37b267dd6392ee4d8434f3bbaacdcfd9cdd0e8022df3cece7fe99",
-    "bindings_sha256": "dc3a9ad75c8fbb8c00e83dec9277cfb82d1a2e5aaa247b843eb08c621317c7da"
+    "bindings_sha256": "f8df24b37f363b6c0f9e4cbecf861616da9a273b3a5ce3f6998e4375f5d2ebda"
   },
   "assumptions": {
     "unresolved_rows_compile": false,
@@ -396637,7 +396637,7 @@
             "mode": "expression",
             "dnf": [
               [
-                "item:cling-grip",
+                "mapper:cling-grip-direction:any",
                 "combat:boss:lost-lace"
               ],
               [
@@ -396645,7 +396645,7 @@
                 "combat:boss:lost-lace"
               ],
               [
-                "item:silk-soar",
+                "mapper:silk-soar:1",
                 "combat:boss:lost-lace"
               ]
             ],

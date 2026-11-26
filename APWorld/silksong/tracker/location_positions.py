@@ -953,5 +953,5 @@ LOCATION_POSITIONS = (
     {'name': 'Underworks: Needolin Lore #1', 'scene': 'Library_12b', 'x': 192.49, 'y': 35.28, 'width': 202, 'height': 100},
     {'name': 'Putrified Ducts - thread memory Map Room', 'scene': 'Aqueduct_07', 'x': 24.71, 'y': 28.53, 'width': 41, 'height': 40},
     {'name': 'Putrified Ducts - Camp Thread Memory', 'scene': 'Aqueduct_06', 'x': 127.07, 'y': 9.06, 'width': 150, 'height': 120},
-    {'name': 'hornet statuette', 'scene': 'Bonetown', 'x': 290.82, 'y': 7.37, 'width': 315, 'height': 90},
+    {'name': 'Hornet Statuette', 'scene': 'Bonetown', 'x': 290.82, 'y': 7.37, 'width': 315, 'height': 90},
 )

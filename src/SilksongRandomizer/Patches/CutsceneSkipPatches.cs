@@ -153,7 +153,8 @@ namespace SilksongRandomizer.Patches
             while (nativeRoutine.MoveNext())
             {
                 if (chainSequence.IsPlaying &&
-                    chainSequence.CanSkipCurrent)
+                    chainSequence.CanSkipCurrent &&
+                    GameManager.SilentInstance?.inputHandler?.SkipMode == SkipPromptMode.SKIP_PROMPT)
                 {
                     IEnumerator skipRoutine = openingSequence.Skip();
                     while (skipRoutine.MoveNext())
