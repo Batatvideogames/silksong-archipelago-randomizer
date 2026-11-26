@@ -1,5 +1,5 @@
 {
-  "mapper_source": "9f0778d28d50a0eb58c26ecdf60e43e31b0e32d342ffefa3c38dec2b8370fcc4",
+  "mapper_source": "a1c5b3fd40de791be687e7447f91ea47822af4c1ddacde909d678457cf130f59",
   "scenes": {
     "moss-grotto/moss-grotto-center": "tut_01",
     "moss-grotto/moss-grotto-west": "tut_02",
@@ -22638,7 +22638,7 @@
     },
     "b2e786d3-e282-415f-a9e3-39ed004d177a": {
       "name": "Guardfly 2",
-      "node": "the-slab/slab-cell#fall1",
+      "node": "the-slab/slab-cell#flea2",
       "drops": "both",
       "reset": "rest",
       "species": "Guardfly",

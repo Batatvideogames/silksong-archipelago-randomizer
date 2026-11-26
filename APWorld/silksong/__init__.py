@@ -210,8 +210,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
     settings: ClassVar[SilksongSettings]
 
     item_name_to_id = item_table
-    from .enemy_souls import SOUL_CATALOGUE as _enemy_catalogue
-    location_name_to_id = {**location_table, **{'First Kill: ' + row['name']: row['location_id'] for row in _enemy_catalogue}}
+    location_name_to_id = location_table
     item_name_groups = item_name_groups
     location_name_groups = location_name_groups
 
@@ -751,6 +750,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
         starting_crest = self.resolve_starting_crest()
         category_modes = self.get_category_modes()
         goal_key = self.get_goal_key()
+        from .journal_randomization import selected_locations
         opening_pool = build_item_pool_entries(
             STARTING_CREST_ITEM_BY_KEY[starting_crest],
             self.resolve_trap_counts(),
@@ -761,6 +761,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
             individual_relic_turn_ins=(
                 self.is_individual_relic_turn_ins_enabled()
             ),
+            journal_locations=selected_locations(self),
             act_two_only=self.is_act_two_content_scope(),
             start_fully_mapped=self.is_start_fully_mapped_enabled(),
             act_one_only=self.is_act_one_content_scope(),
@@ -1081,13 +1082,14 @@ class SilksongWorld(CachedRuleBuilderWorld):
     def _soul_pool_entries(self):
         from .boss_souls import pool_entries as boss_entries
         from .npc_souls import pool_entries as npc_entries
-        from .enemy_souls import shared_pool_entries as enemy_entries
+        from .enemy_souls import pool_entries as enemy_entries
         return (*boss_entries(self), *npc_entries(self), *enemy_entries(self))
 
     def resolve_trap_counts(self) -> dict[str, int]:
         if self._resolved_trap_counts is not None:
             return dict(self._resolved_trap_counts)
 
+        from .journal_randomization import selected_locations
         percentage = int(self.options.trap_percentage.value)
         trap_capacity = get_dynamic_trap_capacity(
             self.get_category_modes(),
@@ -1099,6 +1101,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
             self.is_act_two_content_scope(),
             self.is_start_fully_mapped_enabled(),
             act_one_only=self.is_act_one_content_scope(),
+            journal_locations=selected_locations(self),
 
             retain_green_prince_key=(
                 self.get_goal_key() == ACT_TWO_GOAL_KEY
@@ -1406,9 +1409,6 @@ class SilksongWorld(CachedRuleBuilderWorld):
             starting_craw_summons=self.starts_with_craw_summons(),
         ))
 
-        from .enemy_souls import add_souls_to_pool as add_enemy_souls
-        add_enemy_souls(self, pool_entries)
-
         location_lane_counts = Counter(
             getattr(
                 location,
@@ -1622,7 +1622,6 @@ class SilksongWorld(CachedRuleBuilderWorld):
             self.multiworld,
         )
         self.multiworld.regions += [menu, pharloom, logic_unknown]
-        from .enemy_souls import create_locations as create_enemy_locations
         if not self.options.diving_bell_key_randomization.value:
             vanilla_key = SilksongLocation(self.player, "Vanilla Diving Bell Key", None, menu)
             vanilla_key.show_in_spoiler = False
@@ -1630,7 +1629,6 @@ class SilksongWorld(CachedRuleBuilderWorld):
             menu.locations.append(vanilla_key)
 
         native_regions = create_native_logic_region_map(self)
-        create_enemy_locations(self, pharloom)
         abstract_names = self._silksong_native_region_names
         self._silksong_native_location_anchors = {}
         self._silksong_native_assumed_source_locations = set()
@@ -1891,8 +1889,6 @@ class SilksongWorld(CachedRuleBuilderWorld):
     def set_rules(self) -> None:
         self._active_crest_slot_locations = get_active_crest_slot_locations(self)
         set_silksong_rules(self)
-        from .enemy_souls import set_rules as set_enemy_rules
-        set_enemy_rules(self)
         self._configure_tracker_map()
 
     def _configure_tracker_map(self) -> None:

@@ -335,7 +335,7 @@ namespace SilksongRandomizer
             scale = 1f;
             if (string.IsNullOrWhiteSpace(itemName)) return fallback;
 
-            Sprite soulIcon = JournalRandomization.GetIcon(Normalize(itemName)) ?? NpcSoulIcons.GetIcon(Normalize(itemName)) ??
+            Sprite soulIcon = NpcSoulIcons.GetIcon(Normalize(itemName)) ??
                 EnemySoulState.GetIcon(Normalize(itemName)) ?? GetBossJournalIcon(itemName);
             if (soulIcon != null) return AdjustScale(soulIcon, 1f, out scale);
 

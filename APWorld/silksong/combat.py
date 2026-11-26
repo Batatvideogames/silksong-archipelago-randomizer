@@ -1,5 +1,5 @@
 from __future__ import annotations
-from .combat_logic_data import BOSSES, GAUNTLETS
+from .combat_logic_data import BOSSES, GAUNTLETS, ENEMIES
 
 MASK_SHARD_ITEMS = ('Mask Shard',)
 
@@ -20,6 +20,7 @@ TIERS = ('low', 'mid', 'high')
 _PROFILES = {}
 _PROFILES.update(BOSSES)
 _PROFILES.update(GAUNTLETS)
+_PROFILES.update(ENEMIES)
 
 def profiles():
     return _PROFILES

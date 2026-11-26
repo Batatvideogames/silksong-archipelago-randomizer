@@ -2967,13 +2967,13 @@
   "scene": "Under_19",
   "gate": "top1",
   "x": 0.882353,
-  "y": 0.979167
+  "y": 0.973684
  },
  "underworks/underworks-lava-flow-corridor@l": {
   "scene": "Under_19",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.666667
+  "y": 0.578947
  },
  "underworks/underworks-lever-spike-corridor@l": {
   "scene": "Under_11",

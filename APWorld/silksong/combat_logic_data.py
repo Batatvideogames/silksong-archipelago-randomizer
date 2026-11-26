@@ -1,3 +1,13 @@
+ENEMIES = {
+    "enemy:grom": {
+        "name": "Grom",
+        "needle": 2,
+        "dps": "high",
+        "movement": "Dash",
+        "masks": 0
+    }
+}
+
 BOSSES = {
     "boss:bell-beast": {
         "name": "Bell Beast",

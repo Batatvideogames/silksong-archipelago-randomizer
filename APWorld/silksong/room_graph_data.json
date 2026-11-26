@@ -3,9 +3,9 @@
   "source": {
     "name": "mapper-json",
     "document_count": 546,
-    "aggregate_sha256": "9f0778d28d50a0eb58c26ecdf60e43e31b0e32d342ffefa3c38dec2b8370fcc4",
-    "catalogue_sha256": "b9b0a8697805c7d483b4dd4c03e9d730aba9c183f5f7d94075271232d916a683",
-    "bindings_sha256": "508cc86b9254f46f12f6de1fbaddbb34f1e557cbb47be48cf6059d8c54225eb3"
+    "aggregate_sha256": "a1c5b3fd40de791be687e7447f91ea47822af4c1ddacde909d678457cf130f59",
+    "catalogue_sha256": "8c5e5e672cd37b267dd6392ee4d8434f3bbaacdcfd9cdd0e8022df3cece7fe99",
+    "bindings_sha256": "dc3a9ad75c8fbb8c00e83dec9277cfb82d1a2e5aaa247b843eb08c621317c7da"
   },
   "assumptions": {
     "unresolved_rows_compile": false,
@@ -5162,6 +5162,7 @@
             "mode": "expression",
             "dnf": [
               [
+                "capability:free",
                 "combat:boss:moss-mother-ruined-chapel"
               ]
             ],
@@ -5214,6 +5215,7 @@
             "mode": "expression",
             "dnf": [
               [
+                "capability:free",
                 "combat:boss:moss-mother-ruined-chapel"
               ]
             ],
@@ -33196,7 +33198,7 @@
       "area_id": "weavenest-atla",
       "name": "Weavenest Atla Teleporter",
       "source_file": "weavenest-atla/weavenest-atla-teleporter.json",
-      "source_sha256": "f7d93181d2d113479092ebff6da8184529fa5e49eb5c0d05352ac816fb2183c4",
+      "source_sha256": "bfb4188efea1a192cafa55aaf1e4d71df1cf5c3f0540743c7d9f97ec27cea0b7",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -33471,20 +33473,44 @@
           "target_node_id": "weavenest-atla/weavenest-atla-teleporter#upper-telepad"
         },
         {
-          "id": "weavenest-atla/weavenest-atla-teleporter#lower-telepad>upper-shaft@sm",
+          "id": "weavenest-atla/weavenest-atla-teleporter#lower-shaft>upper-shaft@sm",
           "requirement": {
-            "raw": "cling grip right OR silk soar OR ( faydown cloak AND easy scuttlebrace )",
+            "raw": "cling grip either OR silk soar OR ( easy scuttlebrace AND (medium beast bind stall OR medium shaman pogo OR (easy [shaman,reaper,beast,architect] pogo AND medium pogo off servitor ignim)) )",
             "mode": "expression",
             "dnf": [
               [
-                "mapper:cling-grip-direction:right"
+                "mapper:cling-grip-direction:any"
               ],
               [
                 "mapper:silk-soar:1"
               ],
               [
-                "item:faydown-cloak",
-                "mapper:scuttlebrace:easy"
+                "mapper:scuttlebrace:easy",
+                "mapper:beast-crest-heal-stall:medium"
+              ],
+              [
+                "mapper:scuttlebrace:easy",
+                "mapper:shaman-crest-pogo:medium"
+              ],
+              [
+                "mapper:scuttlebrace:easy",
+                "mapper:shaman-crest-pogo:easy",
+                "mapper:enemy-type-pogo:Weaver Servitor:medium"
+              ],
+              [
+                "mapper:scuttlebrace:easy",
+                "mapper:reaper-crest-pogo:easy",
+                "mapper:enemy-type-pogo:Weaver Servitor:medium"
+              ],
+              [
+                "mapper:scuttlebrace:easy",
+                "mapper:beast-crest-pogo:easy",
+                "mapper:enemy-type-pogo:Weaver Servitor:medium"
+              ],
+              [
+                "mapper:scuttlebrace:easy",
+                "mapper:architect-crest-pogo:easy",
+                "mapper:enemy-type-pogo:Weaver Servitor:medium"
               ]
             ],
             "annotations": [],
@@ -33501,11 +33527,11 @@
           "unresolved_reasons": [],
           "alias": "SM",
           "name": "shaft middle",
-          "source_node_id": "weavenest-atla/weavenest-atla-teleporter#lower-telepad",
+          "source_node_id": "weavenest-atla/weavenest-atla-teleporter#lower-shaft",
           "target_node_id": "weavenest-atla/weavenest-atla-teleporter#upper-shaft"
         },
         {
-          "id": "weavenest-atla/weavenest-atla-teleporter#upper-shaft>lower-telepad@sm",
+          "id": "weavenest-atla/weavenest-atla-teleporter#upper-shaft>lower-shaft@sm",
           "requirement": {
             "raw": "none (falling)",
             "mode": "expression",
@@ -33527,7 +33553,7 @@
           "alias": "SM",
           "name": "shaft middle",
           "source_node_id": "weavenest-atla/weavenest-atla-teleporter#upper-shaft",
-          "target_node_id": "weavenest-atla/weavenest-atla-teleporter#lower-telepad"
+          "target_node_id": "weavenest-atla/weavenest-atla-teleporter#lower-shaft"
         },
         {
           "id": "weavenest-atla/weavenest-atla-teleporter#lower-telepad>lower-shaft@sb",
@@ -35841,7 +35867,7 @@
       "area_id": "weavenest-atla",
       "name": "Weavenest Atla Lore",
       "source_file": "weavenest-atla/weavenest-atla-lore.json",
-      "source_sha256": "236e0fc7c1fc04a2e126449989fa7621fbce439a8ed2d0ddc1cf0e49f7e8b4f8",
+      "source_sha256": "4bb59b823d6dbbd09e89e2bebe4436be76c2d56e4899196e5aa4360623964dde",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -35938,7 +35964,7 @@
         {
           "id": "weavenest-atla/weavenest-atla-lore#ground-floor>right-exit-area@cl",
           "requirement": {
-            "raw": "break wall right \nAND ( \nspike pogo \nOR dash right\nOR drifters \nOR faydown\nOR cling grip right\nOR clawline right\nOR sharpdart \nOR easy scuttlebrace\n)",
+            "raw": "break wall right \nAND ( \nspike pogo \nOR dash right\nOR drifters \nOR faydown\nOR cling grip either\nOR clawline right\nOR sharpdart \nOR easy scuttlebrace\n)",
             "mode": "expression",
             "dnf": [
               [
@@ -35959,7 +35985,7 @@
               ],
               [
                 "mapper:attack:right",
-                "mapper:cling-grip-direction:right"
+                "mapper:cling-grip-direction:any"
               ],
               [
                 "mapper:attack:right",
@@ -35994,7 +36020,7 @@
         {
           "id": "weavenest-atla/weavenest-atla-lore#right-exit-area>ground-floor@cl",
           "requirement": {
-            "raw": "break wall left \nAND ( easy scuttlebrace OR ( cling grip left AND ( spike pogo OR run OR dash left OR drifter's cloak OR faydown cloak OR clawline left OR sharpdart OR flea brew ) ) )",
+            "raw": "break wall left \nAND ( easy scuttlebrace OR ( cling grip left AND ( spike pogo OR run OR dash left OR drifter's cloak OR faydown cloak OR clawline left OR sharpdart OR flea brew OR (cling grip right AND proficient movement) ) ) OR (cling grip right AND (faydown OR easy shaman pogo)))\n",
             "mode": "expression",
             "dnf": [
               [
@@ -36040,6 +36066,22 @@
                 "mapper:attack:left",
                 "mapper:cling-grip-direction:left",
                 "mapper:flea-brew-jump:none"
+              ],
+              [
+                "mapper:attack:left",
+                "mapper:cling-grip-direction:left",
+                "mapper:cling-grip-direction:right",
+                "mapper:proficient-movement:none"
+              ],
+              [
+                "mapper:attack:left",
+                "mapper:cling-grip-direction:right",
+                "item:faydown-cloak"
+              ],
+              [
+                "mapper:attack:left",
+                "mapper:cling-grip-direction:right",
+                "mapper:shaman-crest-pogo:easy"
               ]
             ],
             "annotations": [],
@@ -36062,7 +36104,7 @@
         {
           "id": "weavenest-atla/weavenest-atla-lore#ground-floor>left-exit-area@v1",
           "requirement": {
-            "raw": "ledge grab either\nOR cling grip either\nOR faydown cloak\nOR silk soar",
+            "raw": "ledge grab either\nOR cling grip either\nOR faydown cloak\nOR silk soar OR easy [hunter,wanderer,reaper,beast,architect,witch,shaman] pogo (background object)",
             "mode": "expression",
             "dnf": [
               [
@@ -36076,6 +36118,27 @@
               ],
               [
                 "mapper:silk-soar:1"
+              ],
+              [
+                "mapper:hunter-crest-pogo:easy"
+              ],
+              [
+                "mapper:wanderer-crest-pogo:easy"
+              ],
+              [
+                "mapper:reaper-crest-pogo:easy"
+              ],
+              [
+                "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "mapper:architect-crest-pogo:easy"
+              ],
+              [
+                "mapper:witch-crest-pogo:easy"
+              ],
+              [
+                "mapper:shaman-crest-pogo:easy"
               ]
             ],
             "annotations": [],
@@ -36123,7 +36186,7 @@
         {
           "id": "weavenest-atla/weavenest-atla-lore#left-exit-area>upper-platform@v2",
           "requirement": {
-            "raw": "ledge grab both\nOR cling grip right\nOR ( ledge grab right AND easy pogo off servitor ignim AND ( medium [shaman, wanderer, reaper, architect] pogo (single chance, bench respawn) ) )\nOR ( proficient movement AND ledge grab right AND cling grip left (frame perfect?) )\nOR faydown cloak \nOR silk soar",
+            "raw": "ledge grab both\nOR cling grip right\nOR ( ledge grab right AND easy pogo off servitor ignim AND ( medium [shaman, wanderer, reaper, architect] pogo (single chance, bench respawn) ) )\nOR ( proficient movement AND cling grip left (frame perfect?) )\nOR faydown cloak \nOR silk soar",
             "mode": "expression",
             "dnf": [
               [
@@ -36154,7 +36217,6 @@
               ],
               [
                 "mapper:proficient-movement:none",
-                "mapper:ledge-grab-direction:right",
                 "mapper:cling-grip-direction:left"
               ],
               [
@@ -71614,7 +71676,7 @@
       "area_id": "far-fields",
       "name": "Far Fields Entrance East",
       "source_file": "far-fields/far-fields-entrance.json",
-      "source_sha256": "c1656db660f8cdc20db0daac65057eb6cda51059f3a52d872ba8044c18cc2cdb",
+      "source_sha256": "96822ec83ab9a1282758761b03d59276d20cdb792b8e47087959bdcb8428a692",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -71647,7 +71709,7 @@
         {
           "id": "far-fields/far-fields-entrance@c",
           "requirement": {
-            "raw": "silk soar OR faydown cloak OR cling grip left OR (cling grip right AND ledge grab left) OR easy scuttlebrace",
+            "raw": "silk soar OR faydown cloak OR cling grip left OR (cling grip right AND ((Elite Ball Knowledge AND ledge grab left) OR ((proficient movement AND medium shaman pogo) OR (Elite Ball Knowledge AND Dash Right)))) OR easy scuttlebrace",
             "mode": "expression",
             "dnf": [
               [
@@ -71661,7 +71723,18 @@
               ],
               [
                 "mapper:cling-grip-direction:right",
+                "mapper:elite-ball-knowledge:none",
                 "mapper:ledge-grab-direction:left"
+              ],
+              [
+                "mapper:cling-grip-direction:right",
+                "mapper:proficient-movement:none",
+                "mapper:shaman-crest-pogo:medium"
+              ],
+              [
+                "mapper:cling-grip-direction:right",
+                "mapper:elite-ball-knowledge:none",
+                "mapper:dash-direction:right"
               ],
               [
                 "mapper:scuttlebrace:easy"
@@ -72378,7 +72451,7 @@
       "area_id": "far-fields",
       "name": "Far Fields Entrance West",
       "source_file": "far-fields/far-fields-entrance-west.json",
-      "source_sha256": "d8f6b22e87965af3ba989400d8bf12f8d3cc17da692c42adca89dbd66cf1f079",
+      "source_sha256": "553f11b360eb2b2a51c0f3944c61dd9ba0c1aebf9d72749270bc14bd55e510ee",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -72415,6 +72488,12 @@
         {
           "id": "far-fields/far-fields-entrance-west#alcove-statue",
           "name": "alcove statue",
+          "notes": "",
+          "declared": true
+        },
+        {
+          "id": "far-fields/far-fields-entrance-west#exit-to-lower-fort",
+          "name": "exit to lower fort",
           "notes": "",
           "declared": true
         }
@@ -72535,7 +72614,7 @@
           "unresolved_reasons": [],
           "alias": "C",
           "name": "top3",
-          "source_node_id": "far-fields/far-fields-entrance-west#upper-left-platforms",
+          "source_node_id": "far-fields/far-fields-entrance-west#exit-to-lower-fort",
           "target": {
             "raw": "far-fields/far-fields-fort-lower-passage@f",
             "room_id": "far-fields/far-fields-fort-lower-passage",
@@ -73256,6 +73335,109 @@
           "name": "alcove shard statue",
           "source_node_id": "far-fields/far-fields-entrance-west#alcove-statue",
           "target_node_id": "far-fields/far-fields-entrance-west#check-alcove"
+        },
+        {
+          "id": "far-fields/far-fields-entrance-west#upper-left-platforms>exit-to-lower-fort@lfp",
+          "requirement": {
+            "raw": "ledge grab right\nOR faydown cloak\nOR cling grip left\nOR (cling grip right AND (easy beast pogo OR architect slash right OR flea brew))\nOR (elite ball knowledge AND dash either AND (easy beast pogo OR medium [flea brew, plasmium] stall OR medium reaper needle strike OR clawline right OR sharpdart))\nOR easy beast needle strike",
+            "mode": "expression",
+            "dnf": [
+              [
+                "mapper:ledge-grab-direction:right"
+              ],
+              [
+                "item:faydown-cloak"
+              ],
+              [
+                "mapper:cling-grip-direction:left"
+              ],
+              [
+                "mapper:cling-grip-direction:right",
+                "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "mapper:cling-grip-direction:right",
+                "mapper:architect-crest-attack:right"
+              ],
+              [
+                "mapper:cling-grip-direction:right",
+                "mapper:flea-brew-jump:none"
+              ],
+              [
+                "mapper:elite-ball-knowledge:none",
+                "mapper:dash-direction:any",
+                "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "mapper:elite-ball-knowledge:none",
+                "mapper:dash-direction:any",
+                "mapper:tool-stall:Flea Brew:medium:1"
+              ],
+              [
+                "mapper:elite-ball-knowledge:none",
+                "mapper:dash-direction:any",
+                "mapper:tool-stall:Plasmium Phial:medium:1"
+              ],
+              [
+                "mapper:elite-ball-knowledge:none",
+                "mapper:dash-direction:any",
+                "mapper:reaper-crest-needle-strike:medium"
+              ],
+              [
+                "mapper:elite-ball-knowledge:none",
+                "mapper:dash-direction:any",
+                "mapper:clawline:right:1"
+              ],
+              [
+                "mapper:elite-ball-knowledge:none",
+                "mapper:dash-direction:any",
+                "mapper:sharpdart:1"
+              ],
+              [
+                "mapper:beast-crest-needle-strike:easy"
+              ]
+            ],
+            "annotations": [],
+            "catalogue_recovered": false,
+            "minimum_skip_tier": 0,
+            "unresolved_reasons": []
+          },
+          "notes": "",
+          "source_line": 0,
+          "raw_cells": {
+            "mapper_id": "07370867-4f07-4891-be55-681d30724523"
+          },
+          "logic_status": "active",
+          "unresolved_reasons": [],
+          "alias": "LFP",
+          "name": "lower fort path",
+          "source_node_id": "far-fields/far-fields-entrance-west#upper-left-platforms",
+          "target_node_id": "far-fields/far-fields-entrance-west#exit-to-lower-fort"
+        },
+        {
+          "id": "far-fields/far-fields-entrance-west#exit-to-lower-fort>upper-left-platforms@lfp",
+          "requirement": {
+            "raw": "none (falling)",
+            "mode": "expression",
+            "dnf": [
+              []
+            ],
+            "annotations": [],
+            "catalogue_recovered": false,
+            "minimum_skip_tier": 0,
+            "unresolved_reasons": []
+          },
+          "notes": "",
+          "source_line": 0,
+          "raw_cells": {
+            "mapper_id": "b7e5517e-f43e-43e0-b10a-7816646442fb"
+          },
+          "logic_status": "active",
+          "unresolved_reasons": [],
+          "alias": "LFP",
+          "name": "lower fort path",
+          "source_node_id": "far-fields/far-fields-entrance-west#exit-to-lower-fort",
+          "target_node_id": "far-fields/far-fields-entrance-west#upper-left-platforms"
         }
       ],
       "events": [
@@ -73703,7 +73885,7 @@
       "area_id": "far-fields",
       "name": "Far Fields Fort Lower Passage",
       "source_file": "far-fields/far-fields-fort-lower-passage.json",
-      "source_sha256": "22a9aca0c6cc437a6dd577ce62d06441505cc939e0162c977a1e17ab3c6fda4f",
+      "source_sha256": "206f13c576c375f25c795782a3788ce542d6362c4d56fcce6db5c40290d9c877",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -76572,7 +76754,7 @@
       "area_id": "far-fields",
       "name": "Far Fields Wind Shaft",
       "source_file": "far-fields/far-fields-wind-shaft.json",
-      "source_sha256": "4df0d959f308bcb96baea823de79b1767842d0540557626432d87ff4203ec8fb",
+      "source_sha256": "ae9bbcc2be6c877eade69796b0c1cf09d554aefb5be8b750a6729cf273a02fdf",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -79056,7 +79238,7 @@
       "area_id": "far-fields",
       "name": "Far Fields Upper Shaft",
       "source_file": "far-fields/far-fields-upper-shaft.json",
-      "source_sha256": "6108bd8226d1783edce1c201d5b6fc761b2afff3b4ca946abe54ad15acbb27e0",
+      "source_sha256": "27e02c77b2c1196dee63ef20159ed773509517170c314924b4305bc067ddd630",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -80212,7 +80394,7 @@
       "area_id": "far-fields",
       "name": "Far Fields Pilgrim's Rest",
       "source_file": "far-fields/far-fields-pilgrims-rest.json",
-      "source_sha256": "8f15203a12f68c7bb6bb0b2e7a6164cc3fb73af08fcd90ed6e8c4ee2cbc3017c",
+      "source_sha256": "de47302c9522ded0507b95f4b726c098c1dd94303fa807abc627dc57a6f0db9c",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -80965,7 +81147,7 @@
       "area_id": "far-fields",
       "name": "Far Fields Pilgrim's Rest Church",
       "source_file": "far-fields/far-fields-pilgrims-rest-church.json",
-      "source_sha256": "13bf78cdd0af5a009520c1eda80055b533b7c39d6837022b844dcd21a00eeb49",
+      "source_sha256": "d6fbc086e9f0384797af389525d186ddda37c5e99da3ca155bbe440762e52344",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -81632,7 +81814,7 @@
       "area_id": "far-fields",
       "name": "Far Fields Chorus",
       "source_file": "far-fields/far-fields-chorus.json",
-      "source_sha256": "1f0ea3200adf1439d3243cf8f85f24e9b1313a01d0ea3be82768a1e610a60cb7",
+      "source_sha256": "21f4a1fd4722bf5c06330918ba2ed68797a187f368b3426666ae0081b566a1b9",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -82586,24 +82768,24 @@
           "id": "far-fields/far-fields-chorus#bone-bridge>upper-left-alcove@rbs",
           "requirement": {
             "raw": "easy curveclaw use",
-            "mode": "expression",
-            "dnf": [
-              [
-                "mapper:smart-tool:Curveclaw:easy:1"
-              ]
-            ],
+            "mode": "unresolved",
+            "dnf": [],
             "annotations": [],
             "catalogue_recovered": false,
             "minimum_skip_tier": 0,
-            "unresolved_reasons": []
+            "unresolved_reasons": [
+              "mapper TODO requires review"
+            ]
           },
-          "notes": "",
+          "notes": "threefold pin also works",
           "source_line": 0,
           "raw_cells": {
             "mapper_id": "f8cc37be-ac1d-4eec-8b4d-6a50054e1415"
           },
-          "logic_status": "active",
-          "unresolved_reasons": [],
+          "logic_status": "unresolved",
+          "unresolved_reasons": [
+            "mapper TODO requires review"
+          ],
           "alias": "RBS",
           "name": "rites beads snipe",
           "source_node_id": "far-fields/far-fields-chorus#bone-bridge",
@@ -82668,8 +82850,8 @@
             "mode": "expression",
             "dnf": [
               [
-                "event:mapper/88ab2f59-9e0c-41a1-ab62-d18f910e4f88",
-                "combat:boss:fourth-chorus"
+                "combat:boss:fourth-chorus",
+                "event:mapper/88ab2f59-9e0c-41a1-ab62-d18f910e4f88"
               ]
             ],
             "annotations": [],
@@ -82811,8 +82993,8 @@
             "mode": "expression",
             "dnf": [
               [
-                "event:mapper/88ab2f59-9e0c-41a1-ab62-d18f910e4f88",
-                "combat:boss:fourth-chorus"
+                "combat:boss:fourth-chorus",
+                "event:mapper/88ab2f59-9e0c-41a1-ab62-d18f910e4f88"
               ]
             ],
             "annotations": [],
@@ -82847,7 +83029,7 @@
       "area_id": "far-fields",
       "name": "Far Fields Pinstress Attic",
       "source_file": "far-fields/far-fields-pinstress-attic.json",
-      "source_sha256": "ade94f3ca5ecb3793d803362c6e2e0da1192b718ca389684234cd07c82922549",
+      "source_sha256": "eb8a6751e162b1e7c6cab8dbfb337edca8dcd02ec0a04d2f527686a8c4741d04",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -83732,7 +83914,7 @@
       "area_id": "far-fields",
       "name": "Far Fields Pinstress Room",
       "source_file": "far-fields/far-fields-pinstress-room.json",
-      "source_sha256": "1a9550e92adb19d93d4226cc724f2b74e49e8d2f3af62dd1096c43713872c540",
+      "source_sha256": "316de75dcdf3ebf9cb62a658446c1868ba0b2c74a002c513319297d18ccdc31a",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -85831,7 +86013,7 @@
       "area_id": "far-fields",
       "name": "Far Fields Pinstress Mask Shard",
       "source_file": "far-fields/far-fields-pinstress-mask-shard.json",
-      "source_sha256": "39ac42b1ed433cb8d819a53fc8424575404b4275ebb3342fa9f9f85b6e9f8f08",
+      "source_sha256": "fb32cfc3e6b7e9176d5d4ba41394391ab99893178bafd7118dec9b0d170c7998",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -87209,7 +87391,7 @@
       "area_id": "far-fields",
       "name": "Far Fields Bellway",
       "source_file": "far-fields/far-fields-bellway.json",
-      "source_sha256": "84b8eeaed79998b62be04a70a3b4f7e027e2c19c86c90a060e8445bb070da10c",
+      "source_sha256": "1b133e6144745b4eb13d074599b3f2ee81ad0e3fd3983947757e296a507771dd",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -89592,7 +89774,7 @@
       "area_id": "far-fields",
       "name": "Far Fields Skull Room West",
       "source_file": "far-fields/far-fields-skull-room-west.json",
-      "source_sha256": "f2e457181a48bfcc890a8b24793dcb4f15686127957d9242e95ec537478cbf84",
+      "source_sha256": "7a8736de967e3262c2749b1715ab2b73f41d478bc54661212c7505736919c028",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -91295,7 +91477,7 @@
       "area_id": "far-fields",
       "name": "Far Fields Skull Room East",
       "source_file": "far-fields/far-fields-skull-room-east.json",
-      "source_sha256": "94dbcfc066f7e67c6720c94571ac68b38982fa89175f171351b0851415078b81",
+      "source_sha256": "c31fa6d10353adc3cfe9b7b3a9f62d8585bc661e1687017ff5bb7b918a710170",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -93287,7 +93469,7 @@
       "area_id": "far-fields",
       "name": "Far Fields Skull Arena",
       "source_file": "far-fields/far-fields-skull-arena.json",
-      "source_sha256": "1e6564229b573df7a7b17c7e0d41096a486ec3287666bde970d4b5b4009870dc",
+      "source_sha256": "54b64b7f7f7aaa2d15695142da58fe01fdd63c6a5bc22608ee3a550266be2c33",
       "geometry_act_independent": true,
       "notes": "modeled this area as:\nentrance <-> crossing <-> check alcove <-> crossing -> arena -> mask alcove -> entrance \nthe arena to mask shard connections are one-way so the full requirement chain is enforced",
       "nodes": [
@@ -94720,7 +94902,7 @@
       "area_id": "far-fields",
       "name": "Far Fields Deep Entrance",
       "source_file": "far-fields/far-fields-deep-entrance.json",
-      "source_sha256": "bc61768ee64f9e44e3432e982488a8eead05219c9a6131b79c5aa4edff95f90d",
+      "source_sha256": "7126b7343e5e713ea8bed206f64e0464a1f6f45c41f44869fba09efd88bc12c7",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -97490,7 +97672,7 @@
       "area_id": "far-fields",
       "name": "Far Fields Deep Lower East",
       "source_file": "far-fields/far-fields-deep-lower-east.json",
-      "source_sha256": "c645d0ea3b50732344816c6226e9c96d7008c8b8055228d5659b6e23ae59337e",
+      "source_sha256": "ad659cc8345c0783dd35be57850e42d7e5fb167e7bc31303d53b08cf5b0e3a96",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -98845,7 +99027,7 @@
       "area_id": "far-fields",
       "name": "Far Fields Deep Lower West",
       "source_file": "far-fields/far-fields-deep-lower-west.json",
-      "source_sha256": "d19b9886820a46cd0ff9ae7f5acd3d0a6c3ef8736d26886e9479a6a4f1671403",
+      "source_sha256": "646532dd9db68fdc64b0781abb4df94135d8deef718e16c8aafcfaa14b58e98a",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -99706,7 +99888,7 @@
       "area_id": "far-fields",
       "name": "Far Fields Deep Fort Passage",
       "source_file": "far-fields/far-fields-deep-fort-passage.json",
-      "source_sha256": "e479c5ee946a33dc84ddbdb392c4236f3bcaf8080d1188e8cb5694a2d7b8b3d8",
+      "source_sha256": "e39351ceccb9a5e2cb62c1154b6784b58c5f5b652bd56d34b876064a5c828fea",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -100706,7 +100888,7 @@
       "area_id": "far-fields",
       "name": "Far Fields Deep Fort",
       "source_file": "far-fields/far-fields-deep-fort.json",
-      "source_sha256": "396d87147d3273685d5f96e0a2d6ee125726a50f83184118a2f44523da5c2815",
+      "source_sha256": "8a28eb6c3c304357dd72b67bda88c01d97d198b75162585e808f773c1b13254f",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -101101,7 +101283,7 @@
       "area_id": "far-fields",
       "name": "Memory Karmelita",
       "source_file": "far-fields/memory-karmelita.json",
-      "source_sha256": "f5eca3064577497daa3d301497c36bb6ec22c715b83f5e95fab3053ada454e3f",
+      "source_sha256": "7bd4f09a72f001eccda8be00cfe0d2a7851735be1fa546ecba8950c1f34a8b53",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -101520,7 +101702,7 @@
       "area_id": "far-fields",
       "name": "Sprintmaster Cave",
       "source_file": "far-fields/sprintmaster-cave.json",
-      "source_sha256": "fce48ef0d3e73a03da238cc20a0d55450b7ea767dba1ec1cb0012733bd4f1432",
+      "source_sha256": "6d9bf1f61f92f4fb62a52d5b6574351ab83700f2da0d57f9bc23b1e6bed80845",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -102269,7 +102451,7 @@
       "area_id": "hunter-s-march",
       "name": "Hunter's March Entrance",
       "source_file": "hunter-s-march/hunters-march-entrance.json",
-      "source_sha256": "ffc46e57e4384dbbdfeacfb4a235a14bd1f6927e96128d01e936d0d0de1e3a45",
+      "source_sha256": "5a5b7bb721d82bda2c33a8532872923d5cdbfd8775200ed0bfe5fa0efce58709",
       "geometry_act_independent": true,
       "notes": "removed 'checks alcove' subroom to account for using tools from bottom",
       "nodes": [
@@ -102393,7 +102575,7 @@
             "minimum_skip_tier": 0,
             "unresolved_reasons": []
           },
-          "notes": "test\n\nthe gate doesn't appear until the Skarrgard spots you, so nothing is required to go this way\n\nMaybe this is changed by enemy souls idk",
+          "notes": "test\n\nthe gate doesn't appear until the Skarrgard spots you, so nothing is required to go this way\n\nNeeds testing, maybe enemy souls changes this",
           "source_line": 0,
           "raw_cells": {
             "mapper_id": "9ae96377-920e-444d-8858-4c170569da7e"
@@ -102460,7 +102642,7 @@
             "minimum_skip_tier": 0,
             "unresolved_reasons": []
           },
-          "notes": "MARKED AS ??? ON TRACKER",
+          "notes": "hoping that these are labeled the correct way around",
           "source_line": 0,
           "raw_cells": {
             "mapper_id": "ad9b9b2f-dd02-4c3b-9f5e-1bbb2ed731e8"
@@ -102537,7 +102719,7 @@
             "minimum_skip_tier": 0,
             "unresolved_reasons": []
           },
-          "notes": "MARKED AS ??? ON TRACKER",
+          "notes": "",
           "source_line": 0,
           "raw_cells": {
             "mapper_id": "98aa1bf4-f3d4-480b-acb0-0e59a1550e3e"
@@ -102629,7 +102811,7 @@
             "minimum_skip_tier": 0,
             "unresolved_reasons": []
           },
-          "notes": "MARKED AS ??? ON TRACKER",
+          "notes": "hoping that these are labeled the correct way around",
           "source_line": 0,
           "raw_cells": {
             "mapper_id": "ad9b9b2f-dd02-4c3b-9f5e-1bbb2ed731e8"
@@ -102708,7 +102890,7 @@
             "minimum_skip_tier": 0,
             "unresolved_reasons": []
           },
-          "notes": "MARKED AS ??? ON TRACKER",
+          "notes": "",
           "source_line": 0,
           "raw_cells": {
             "mapper_id": "98aa1bf4-f3d4-480b-acb0-0e59a1550e3e"
@@ -136336,8 +136518,7 @@
             "mode": "expression",
             "dnf": [
               [
-                "event:mapper/39241b77-802d-4249-859e-8f9b8a9a48e7",
-                "event:mapper/reviewed:silver-bells-accepted"
+                "event:mapper/39241b77-802d-4249-859e-8f9b8a9a48e7"
               ]
             ],
             "annotations": [],
@@ -136363,8 +136544,7 @@
             "mode": "expression",
             "dnf": [
               [
-                "event:mapper/39241b77-802d-4249-859e-8f9b8a9a48e7",
-                "event:mapper/reviewed:silver-bells-accepted"
+                "event:mapper/39241b77-802d-4249-859e-8f9b8a9a48e7"
               ]
             ],
             "annotations": [],
@@ -136390,8 +136570,7 @@
             "mode": "expression",
             "dnf": [
               [
-                "event:mapper/39241b77-802d-4249-859e-8f9b8a9a48e7",
-                "event:mapper/reviewed:silver-bells-accepted"
+                "event:mapper/39241b77-802d-4249-859e-8f9b8a9a48e7"
               ]
             ],
             "annotations": [],
@@ -136417,8 +136596,7 @@
             "mode": "expression",
             "dnf": [
               [
-                "event:mapper/39241b77-802d-4249-859e-8f9b8a9a48e7",
-                "event:mapper/reviewed:silver-bells-accepted"
+                "event:mapper/39241b77-802d-4249-859e-8f9b8a9a48e7"
               ]
             ],
             "annotations": [],
@@ -136444,8 +136622,7 @@
             "mode": "expression",
             "dnf": [
               [
-                "event:mapper/39241b77-802d-4249-859e-8f9b8a9a48e7",
-                "event:mapper/reviewed:silver-bells-accepted"
+                "event:mapper/39241b77-802d-4249-859e-8f9b8a9a48e7"
               ]
             ],
             "annotations": [],
@@ -136471,8 +136648,7 @@
             "mode": "expression",
             "dnf": [
               [
-                "event:mapper/39241b77-802d-4249-859e-8f9b8a9a48e7",
-                "event:mapper/reviewed:silver-bells-accepted"
+                "event:mapper/39241b77-802d-4249-859e-8f9b8a9a48e7"
               ]
             ],
             "annotations": [],
@@ -136498,8 +136674,7 @@
             "mode": "expression",
             "dnf": [
               [
-                "event:mapper/39241b77-802d-4249-859e-8f9b8a9a48e7",
-                "event:mapper/reviewed:silver-bells-accepted"
+                "event:mapper/39241b77-802d-4249-859e-8f9b8a9a48e7"
               ]
             ],
             "annotations": [],
@@ -138363,7 +138538,7 @@
       "area_id": "bellhart",
       "name": "Belltown",
       "source_file": "bellhart/belltown.json",
-      "source_sha256": "8cdd6222c68abf8c3a81108453d885362b69f9880b4b9ea929d26488fe8bd67b",
+      "source_sha256": "896f3e3d944d959fb113aee899295e8913b14c9aecec110ff561ac8dd8828bcf",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -138852,7 +139027,7 @@
         {
           "id": "event:mapper/d85ceaa1-6ce6-483f-8f82-cb6b72ad15ff",
           "requirement": {
-            "raw": "prereq THE My Missing Courier Wish Granted\nAND Spend 800 Rosaries",
+            "raw": "prereq THE My Missing Courier Wish Granted\nAND Spend 880 Rosaries",
             "mode": "expression",
             "dnf": [
               [
@@ -140317,7 +140492,7 @@
         {
           "id": "bellhart/belltown::mapper-check:d85ceaa1-6ce6-483f-8f82-cb6b72ad15ff:835532",
           "requirement": {
-            "raw": "prereq THE My Missing Courier Wish Granted\nAND Spend 800 Rosaries",
+            "raw": "prereq THE My Missing Courier Wish Granted\nAND Spend 880 Rosaries",
             "mode": "expression",
             "dnf": [
               [
@@ -142878,6 +143053,7 @@
             "mode": "expression",
             "dnf": [
               [
+                "capability:free",
                 "combat:boss:widow"
               ]
             ],
@@ -142962,6 +143138,7 @@
             "mode": "expression",
             "dnf": [
               [
+                "capability:free",
                 "combat:boss:widow"
               ]
             ],
@@ -153626,7 +153803,7 @@
       "area_id": "greymoor",
       "name": "Greymoor Eastern Tower",
       "source_file": "greymoor/greymoor-eastern-tower.json",
-      "source_sha256": "4630118d2603464632b194a0ee45b8dbc9fdf57cfa5e1107cb9c447189f392cd",
+      "source_sha256": "9ee60293050dddb0578fc0cfb8e45cb5a949796bdb07c064581ebe46a44a57d2",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -153958,7 +154135,7 @@
         {
           "id": "greymoor/greymoor-eastern-tower#middle-section>upper-section@s2",
           "requirement": {
-            "raw": "silk soar OR (drifters cloak  AND (activate lower airstream OR (faydown cloak AND (ledge grab right OR cling grip right OR easy scuttlebrace))) AND activate middle airstream)",
+            "raw": "silk soar OR (drifters cloak  AND (activate lower airstream OR (faydown cloak AND (ledge grab right OR cling grip either OR easy scuttlebrace))) AND activate middle airstream) OR (faydown cloak AND (cling grip left OR easy scuttlebrace) AND progressive swift step 1 AND (clawline right x 1 OR sharpdart x 1))",
             "mode": "expression",
             "dnf": [
               [
@@ -153978,7 +154155,7 @@
               [
                 "item:drifters-cloak",
                 "item:faydown-cloak",
-                "mapper:cling-grip-direction:right",
+                "mapper:cling-grip-direction:any",
                 "event:mapper/bbfb8f61-4a2a-4c4f-977a-4d15230bbbab"
               ],
               [
@@ -153986,6 +154163,30 @@
                 "item:faydown-cloak",
                 "mapper:scuttlebrace:easy",
                 "event:mapper/bbfb8f61-4a2a-4c4f-977a-4d15230bbbab"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:cling-grip-direction:left",
+                "macro:progressive-swift-step-first",
+                "mapper:clawline:right:1"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:cling-grip-direction:left",
+                "macro:progressive-swift-step-first",
+                "mapper:sharpdart:1"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:scuttlebrace:easy",
+                "macro:progressive-swift-step-first",
+                "mapper:clawline:right:1"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:scuttlebrace:easy",
+                "macro:progressive-swift-step-first",
+                "mapper:sharpdart:1"
               ]
             ],
             "annotations": [],
@@ -155019,7 +155220,7 @@
       "area_id": "greymoor",
       "name": "Greymoor Lower Halfway Home Path",
       "source_file": "greymoor/greymoor-lower-halfway-home-path.json",
-      "source_sha256": "29ccb7a883185f7bd98235697d1853b6b03416c42255f2de005f9358438f23bf",
+      "source_sha256": "b73af666c3124f7e0e0c00e4ac0e0e61f25e0a48c67d6bf6963581b5b3efe45b",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -155337,7 +155538,7 @@
         {
           "id": "greymoor/greymoor-lower-halfway-home-path#right-section>center-section@wg2",
           "requirement": {
-            "raw": "((Act 1 OR Act 2) AND (progressive swift step 1 left OR clawline left x 1 OR faydown cloak OR drifters cloak OR sharpdart x 1 OR easy beast pogo OR flea brew OR easy architect needle strike OR (cling grip left AND (easy [hunter, reaper, witch, architect, shaman] pogo OR swim)))) OR (ACT 3 AND ((cling grip left AND (clawline left x 1 OR sharpdart x 1 OR progressive swift step 2 left OR (drifters cloak AND (progressive swift step 1 left OR flea brew)))) OR (faydown cloak AND (clawline left x 1 OR sharpdart x 1 OR progressive swift step 1 left OR (ledge grab left AND drifters cloak))) OR (silk soar AND ((Clawline left x 2 AND ledge grab left)  OR (clawline left x 1 AND (progressive swift step 2 left OR drifters cloak)))))) OR medium [hunter, wanderer] voltwater pogo x 2",
+            "raw": "((Act 1 OR Act 2) AND (progressive swift step 1 left OR clawline left x 1 OR faydown cloak OR drifters cloak OR sharpdart x 1 OR easy beast pogo OR flea brew OR easy architect needle strike OR (cling grip left AND (easy [hunter, reaper, witch, architect, shaman] pogo OR swim)))) OR (ACT 3 AND ((cling grip left AND (clawline left x 1 OR sharpdart x 1 OR progressive swift step 2 left OR (easy [hunter, wanderer, reaper, beast, architect, witch, shaman] pogo) OR (drifters cloak AND (progressive swift step 1 left OR flea brew)))) OR (faydown cloak AND (clawline left x 1 OR sharpdart x 1 OR progressive swift step 1 left OR (ledge grab left AND drifters cloak))) OR (silk soar AND ((Clawline left x 2 AND ledge grab left)  OR (clawline left x 1 AND (progressive swift step 2 left OR drifters cloak)))))) OR medium [hunter, wanderer] voltwater pogo x 2",
             "mode": "expression",
             "dnf": [
               [
@@ -155478,6 +155679,41 @@
                 "state:act-3",
                 "mapper:cling-grip-direction:left",
                 "mapper:dash-direction:left"
+              ],
+              [
+                "state:act-3",
+                "mapper:cling-grip-direction:left",
+                "mapper:hunter-crest-pogo:easy"
+              ],
+              [
+                "state:act-3",
+                "mapper:cling-grip-direction:left",
+                "mapper:wanderer-crest-pogo:easy"
+              ],
+              [
+                "state:act-3",
+                "mapper:cling-grip-direction:left",
+                "mapper:reaper-crest-pogo:easy"
+              ],
+              [
+                "state:act-3",
+                "mapper:cling-grip-direction:left",
+                "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "state:act-3",
+                "mapper:cling-grip-direction:left",
+                "mapper:architect-crest-pogo:easy"
+              ],
+              [
+                "state:act-3",
+                "mapper:cling-grip-direction:left",
+                "mapper:witch-crest-pogo:easy"
+              ],
+              [
+                "state:act-3",
+                "mapper:cling-grip-direction:left",
+                "mapper:shaman-crest-pogo:easy"
               ],
               [
                 "state:act-3",
@@ -155542,7 +155778,7 @@
             "minimum_skip_tier": 0,
             "unresolved_reasons": []
           },
-          "notes": "Voltvessel water pogo crusade was here 17/11",
+          "notes": "Voltvessel water pogo crusade was here 17/11\n==========\nadded a new pogo route using the courier enviroment things\n- Isssma 25/11",
           "source_line": 0,
           "raw_cells": {
             "mapper_id": "a3471476-ffa5-479a-8dc9-70d5778d28f8"
@@ -155557,43 +155793,123 @@
         {
           "id": "greymoor/greymoor-lower-halfway-home-path#center-section>right-section@wg2",
           "requirement": {
-            "raw": "swim OR clawline right x 1 OR sharpdart x 1 OR drifters cloak OR faydown cloak OR ((ACT 1 OR ACT 2) AND (progressive swift step 1 right OR ((easy hunter pogo OR cling grip left) AND ledge grab right) OR easy [beast, architect] pogo OR easy voltvessels stall x 1)) OR (ACT 3 AND (progressive swift step 2 right OR (progressive swift step 1 right AND (easy [beast, architect] pogo OR (easy hunter pogo AND ledge grab right)))))\n\n",
-            "mode": "unresolved",
-            "dnf": [],
-            "annotations": [],
-            "catalogue_recovered": false,
-            "minimum_skip_tier": 0,
-            "unresolved_reasons": [
-              "mapper TODO requires review"
-            ]
-          },
-          "notes": "I think in ACT 3 this is always free? There are 2 convinient courier-swag-like objects to pogo\n~Hutyrix 17/11\n============\nHad a look, act 3 doesnt make it 3 but them objects may add new routes which werent written down already\n- Pyxl 23/11",
-          "source_line": 0,
-          "raw_cells": {
-            "mapper_id": "2d15884d-fc2d-45c0-9e7b-863a87cf374c"
-          },
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "mapper TODO requires review"
-          ],
-          "alias": "WG2",
-          "name": "water gap 2",
-          "source_node_id": "greymoor/greymoor-lower-halfway-home-path#center-section",
-          "target_node_id": "greymoor/greymoor-lower-halfway-home-path#right-section"
-        },
-        {
-          "id": "greymoor/greymoor-lower-halfway-home-path#down-and-under>right-section@g2",
-          "requirement": {
-            "raw": "swim OR (clawline right x 1 AND (faydown cloak AND progressive swift step 2 right AND ledge grab right))",
+            "raw": "swim OR clawline right x 1 OR sharpdart x 1 OR drifters cloak OR faydown cloak OR ((ACT 1 OR ACT 2) AND (progressive swift step 1 right OR ((easy hunter pogo OR cling grip left) AND ledge grab right) OR easy [beast, architect] pogo OR (easy shaman pogo) OR easy voltvessels stall x 1)) OR (ACT 3 AND (progressive swift step 2 right OR (progressive swift step 1 right AND (easy [beast, architect] pogo OR (easy hunter pogo AND ledge grab right))) OR ((easy [hunter, architect, beast] pogo OR medium shaman pogo OR (easy reaper pogo AND ledge grab right)))))\n\n",
             "mode": "expression",
             "dnf": [
               [
                 "capability:swim"
               ],
               [
-                "mapper:clawline:right:1",
-                "item:faydown-cloak",
-                "mapper:dash-direction:right",
+                "mapper:clawline:right:1"
+              ],
+              [
+                "mapper:sharpdart:1"
+              ],
+              [
+                "item:drifters-cloak"
+              ],
+              [
+                "item:faydown-cloak"
+              ],
+              [
+                "state:act-1",
+                "mapper:sprint-direction:right"
+              ],
+              [
+                "state:act-1",
+                "mapper:hunter-crest-pogo:easy",
+                "mapper:ledge-grab-direction:right"
+              ],
+              [
+                "state:act-1",
+                "mapper:cling-grip-direction:left",
+                "mapper:ledge-grab-direction:right"
+              ],
+              [
+                "state:act-1",
+                "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "state:act-1",
+                "mapper:architect-crest-pogo:easy"
+              ],
+              [
+                "state:act-1",
+                "mapper:shaman-crest-pogo:easy"
+              ],
+              [
+                "state:act-1",
+                "mapper:tool-stall:Voltvessels:easy:1"
+              ],
+              [
+                "mapper:act-2",
+                "mapper:sprint-direction:right"
+              ],
+              [
+                "mapper:act-2",
+                "mapper:hunter-crest-pogo:easy",
+                "mapper:ledge-grab-direction:right"
+              ],
+              [
+                "mapper:act-2",
+                "mapper:cling-grip-direction:left",
+                "mapper:ledge-grab-direction:right"
+              ],
+              [
+                "mapper:act-2",
+                "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "mapper:act-2",
+                "mapper:architect-crest-pogo:easy"
+              ],
+              [
+                "mapper:act-2",
+                "mapper:shaman-crest-pogo:easy"
+              ],
+              [
+                "mapper:act-2",
+                "mapper:tool-stall:Voltvessels:easy:1"
+              ],
+              [
+                "state:act-3",
+                "mapper:dash-direction:right"
+              ],
+              [
+                "state:act-3",
+                "mapper:sprint-direction:right",
+                "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "state:act-3",
+                "mapper:sprint-direction:right",
+                "mapper:architect-crest-pogo:easy"
+              ],
+              [
+                "state:act-3",
+                "mapper:sprint-direction:right",
+                "mapper:hunter-crest-pogo:easy",
+                "mapper:ledge-grab-direction:right"
+              ],
+              [
+                "state:act-3",
+                "mapper:hunter-crest-pogo:easy"
+              ],
+              [
+                "state:act-3",
+                "mapper:architect-crest-pogo:easy"
+              ],
+              [
+                "state:act-3",
+                "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "state:act-3",
+                "mapper:shaman-crest-pogo:medium"
+              ],
+              [
+                "state:act-3",
+                "mapper:reaper-crest-pogo:easy",
                 "mapper:ledge-grab-direction:right"
               ]
             ],
@@ -155602,7 +155918,147 @@
             "minimum_skip_tier": 0,
             "unresolved_reasons": []
           },
-          "notes": "Revisit and add ACt 3 specific requirements",
+          "notes": "I think in ACT 3 this is always free? There are 2 convinient courier-swag-like objects to pogo\n~Hutyrix 17/11\n============\nHad a look, act 3 doesnt make it 3 but them objects may add new routes which werent written down already\n- Pyxl 23/11\n============\nAfter some testing i added the crest pogo inside their own block at the end of act 3, in the act 2 block it also allows shaman pogo to clear the platform   \n- Isssma 25/11",
+          "source_line": 0,
+          "raw_cells": {
+            "mapper_id": "2d15884d-fc2d-45c0-9e7b-863a87cf374c"
+          },
+          "logic_status": "active",
+          "unresolved_reasons": [],
+          "alias": "WG2",
+          "name": "water gap 2",
+          "source_node_id": "greymoor/greymoor-lower-halfway-home-path#center-section",
+          "target_node_id": "greymoor/greymoor-lower-halfway-home-path#right-section"
+        },
+        {
+          "id": "greymoor/greymoor-lower-halfway-home-path#down-and-under>right-section@g2",
+          "requirement": {
+            "raw": "swim OR ((normal world spawn AND ((clawline right x 1 AND (faydown cloak AND progressive swift step 2 right AND ledge grab right)))) OR (ACT 3 AND ((faydown cloak AND (clawline right x 2 OR sharpdart x 2 OR ((drifters cloak OR progressive swift step 2 right OR easy [hunter, reaper, wanderer, beast, architect, shaman] pogo) AND (clawline left x 1 OR sharpdart x 1)))))))",
+            "mode": "expression",
+            "dnf": [
+              [
+                "capability:swim"
+              ],
+              [
+                "capability:free",
+                "mapper:clawline:right:1",
+                "item:faydown-cloak",
+                "mapper:dash-direction:right",
+                "mapper:ledge-grab-direction:right"
+              ],
+              [
+                "state:act-3",
+                "item:faydown-cloak",
+                "mapper:clawline:right:2"
+              ],
+              [
+                "state:act-3",
+                "item:faydown-cloak",
+                "mapper:sharpdart:2"
+              ],
+              [
+                "state:act-3",
+                "item:faydown-cloak",
+                "item:drifters-cloak",
+                "mapper:clawline:left:1"
+              ],
+              [
+                "state:act-3",
+                "item:faydown-cloak",
+                "item:drifters-cloak",
+                "mapper:sharpdart:1"
+              ],
+              [
+                "state:act-3",
+                "item:faydown-cloak",
+                "mapper:dash-direction:right",
+                "mapper:clawline:left:1"
+              ],
+              [
+                "state:act-3",
+                "item:faydown-cloak",
+                "mapper:dash-direction:right",
+                "mapper:sharpdart:1"
+              ],
+              [
+                "state:act-3",
+                "item:faydown-cloak",
+                "mapper:hunter-crest-pogo:easy",
+                "mapper:clawline:left:1"
+              ],
+              [
+                "state:act-3",
+                "item:faydown-cloak",
+                "mapper:hunter-crest-pogo:easy",
+                "mapper:sharpdart:1"
+              ],
+              [
+                "state:act-3",
+                "item:faydown-cloak",
+                "mapper:reaper-crest-pogo:easy",
+                "mapper:clawline:left:1"
+              ],
+              [
+                "state:act-3",
+                "item:faydown-cloak",
+                "mapper:reaper-crest-pogo:easy",
+                "mapper:sharpdart:1"
+              ],
+              [
+                "state:act-3",
+                "item:faydown-cloak",
+                "mapper:wanderer-crest-pogo:easy",
+                "mapper:clawline:left:1"
+              ],
+              [
+                "state:act-3",
+                "item:faydown-cloak",
+                "mapper:wanderer-crest-pogo:easy",
+                "mapper:sharpdart:1"
+              ],
+              [
+                "state:act-3",
+                "item:faydown-cloak",
+                "mapper:beast-crest-pogo:easy",
+                "mapper:clawline:left:1"
+              ],
+              [
+                "state:act-3",
+                "item:faydown-cloak",
+                "mapper:beast-crest-pogo:easy",
+                "mapper:sharpdart:1"
+              ],
+              [
+                "state:act-3",
+                "item:faydown-cloak",
+                "mapper:architect-crest-pogo:easy",
+                "mapper:clawline:left:1"
+              ],
+              [
+                "state:act-3",
+                "item:faydown-cloak",
+                "mapper:architect-crest-pogo:easy",
+                "mapper:sharpdart:1"
+              ],
+              [
+                "state:act-3",
+                "item:faydown-cloak",
+                "mapper:shaman-crest-pogo:easy",
+                "mapper:clawline:left:1"
+              ],
+              [
+                "state:act-3",
+                "item:faydown-cloak",
+                "mapper:shaman-crest-pogo:easy",
+                "mapper:sharpdart:1"
+              ]
+            ],
+            "annotations": [],
+            "catalogue_recovered": false,
+            "minimum_skip_tier": 0,
+            "unresolved_reasons": []
+          },
+          "notes": "",
           "source_line": 0,
           "raw_cells": {
             "mapper_id": "64005264-2594-4f32-93c1-bec48036796b"
@@ -155617,23 +156073,158 @@
         {
           "id": "greymoor/greymoor-lower-halfway-home-path#right-section>down-and-under@g2",
           "requirement": {
-            "raw": "swim OR (clawline left x 1 AND (ledge grab left OR faydown cloak OR cling grip left)) ",
+            "raw": "swim OR ((normal world spawn AND ((clawline left x 1 AND (ledge grab left OR faydown cloak OR cling grip left)) OR (ACT 3 AND ((clawline left x 1 AND faydown cloak) OR (clawline left x 1 AND (ledge grab left OR cling grip left) AND (easy [hunter, wanderer, beast,architect, witch, shaman] pogo OR progressive swift step 1 OR drifters cloak OR sharpdart x 1)))))))",
             "mode": "expression",
             "dnf": [
               [
                 "capability:swim"
               ],
               [
+                "capability:free",
                 "mapper:clawline:left:1",
                 "mapper:ledge-grab-direction:left"
               ],
               [
+                "capability:free",
                 "mapper:clawline:left:1",
                 "item:faydown-cloak"
               ],
               [
+                "capability:free",
                 "mapper:clawline:left:1",
                 "mapper:cling-grip-direction:left"
+              ],
+              [
+                "capability:free",
+                "state:act-3",
+                "mapper:clawline:left:1",
+                "item:faydown-cloak"
+              ],
+              [
+                "capability:free",
+                "state:act-3",
+                "mapper:clawline:left:1",
+                "mapper:ledge-grab-direction:left",
+                "mapper:hunter-crest-pogo:easy"
+              ],
+              [
+                "capability:free",
+                "state:act-3",
+                "mapper:clawline:left:1",
+                "mapper:ledge-grab-direction:left",
+                "mapper:wanderer-crest-pogo:easy"
+              ],
+              [
+                "capability:free",
+                "state:act-3",
+                "mapper:clawline:left:1",
+                "mapper:ledge-grab-direction:left",
+                "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "capability:free",
+                "state:act-3",
+                "mapper:clawline:left:1",
+                "mapper:ledge-grab-direction:left",
+                "mapper:architect-crest-pogo:easy"
+              ],
+              [
+                "capability:free",
+                "state:act-3",
+                "mapper:clawline:left:1",
+                "mapper:ledge-grab-direction:left",
+                "mapper:witch-crest-pogo:easy"
+              ],
+              [
+                "capability:free",
+                "state:act-3",
+                "mapper:clawline:left:1",
+                "mapper:ledge-grab-direction:left",
+                "mapper:shaman-crest-pogo:easy"
+              ],
+              [
+                "capability:free",
+                "state:act-3",
+                "mapper:clawline:left:1",
+                "mapper:ledge-grab-direction:left",
+                "macro:progressive-swift-step-first"
+              ],
+              [
+                "capability:free",
+                "state:act-3",
+                "mapper:clawline:left:1",
+                "mapper:ledge-grab-direction:left",
+                "item:drifters-cloak"
+              ],
+              [
+                "capability:free",
+                "state:act-3",
+                "mapper:clawline:left:1",
+                "mapper:ledge-grab-direction:left",
+                "mapper:sharpdart:1"
+              ],
+              [
+                "capability:free",
+                "state:act-3",
+                "mapper:clawline:left:1",
+                "mapper:cling-grip-direction:left",
+                "mapper:hunter-crest-pogo:easy"
+              ],
+              [
+                "capability:free",
+                "state:act-3",
+                "mapper:clawline:left:1",
+                "mapper:cling-grip-direction:left",
+                "mapper:wanderer-crest-pogo:easy"
+              ],
+              [
+                "capability:free",
+                "state:act-3",
+                "mapper:clawline:left:1",
+                "mapper:cling-grip-direction:left",
+                "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "capability:free",
+                "state:act-3",
+                "mapper:clawline:left:1",
+                "mapper:cling-grip-direction:left",
+                "mapper:architect-crest-pogo:easy"
+              ],
+              [
+                "capability:free",
+                "state:act-3",
+                "mapper:clawline:left:1",
+                "mapper:cling-grip-direction:left",
+                "mapper:witch-crest-pogo:easy"
+              ],
+              [
+                "capability:free",
+                "state:act-3",
+                "mapper:clawline:left:1",
+                "mapper:cling-grip-direction:left",
+                "mapper:shaman-crest-pogo:easy"
+              ],
+              [
+                "capability:free",
+                "state:act-3",
+                "mapper:clawline:left:1",
+                "mapper:cling-grip-direction:left",
+                "macro:progressive-swift-step-first"
+              ],
+              [
+                "capability:free",
+                "state:act-3",
+                "mapper:clawline:left:1",
+                "mapper:cling-grip-direction:left",
+                "item:drifters-cloak"
+              ],
+              [
+                "capability:free",
+                "state:act-3",
+                "mapper:clawline:left:1",
+                "mapper:cling-grip-direction:left",
+                "mapper:sharpdart:1"
               ]
             ],
             "annotations": [],
@@ -155641,7 +156232,7 @@
             "minimum_skip_tier": 0,
             "unresolved_reasons": []
           },
-          "notes": "Revisit and add ACt 3 specific requirements",
+          "notes": "",
           "source_line": 0,
           "raw_cells": {
             "mapper_id": "32e8cf6f-6bfc-486a-9543-692f7fcba1a7"
@@ -156379,7 +156970,7 @@
       "area_id": "greymoor",
       "name": "Greymoor Western Tower",
       "source_file": "greymoor/greymoor-western-tower.json",
-      "source_sha256": "9ea53acf3b3743130da2c5f20f7ff6e3564a9df36d8117c59ccbe2ae4bf53778",
+      "source_sha256": "c6948d3a081b0478fda765ed1a3240b80c63aa829ffb028455b1ef659fdc7251",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -156671,13 +157262,9 @@
         {
           "id": "greymoor/greymoor-western-tower@t",
           "requirement": {
-            "raw": "(prereq Faydown Cloak IN FayForn AND silk soar) OR (faydown cloak AND (silk soar OR cling grip left))",
+            "raw": "(faydown cloak AND (silk soar OR cling grip left))",
             "mode": "expression",
             "dnf": [
-              [
-                "event:mapper/c26299ac-978e-440b-8051-b262287c2397",
-                "mapper:silk-soar:1"
-              ],
               [
                 "item:faydown-cloak",
                 "mapper:silk-soar:1"
@@ -162860,7 +163447,7 @@
       "area_id": "greymoor",
       "name": "Greymoor Halfway Home Exterior",
       "source_file": "greymoor/greymoor-halfway-home-exterior.json",
-      "source_sha256": "77826abe1c46b9aba190ea313f7f553ac351730b8c5afbabf32ebe5c81cc0181",
+      "source_sha256": "4f0140d3eb84f70a516bd549168f202ecf8aa1161ecccc6e3f7c28d756c7e6c2",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -163958,7 +164545,7 @@
         {
           "id": "greymoor/greymoor-halfway-home-exterior#tower-platform>upper-right-section@g1",
           "requirement": {
-            "raw": "silksoar OR ((ACT 1 OR ACT 2) AND (ledge grab right OR easy [hunter, reaper, beast, shaman] pogo OR flea brew OR progressive swift step 1 right OR clawline right x 1 OR sharpdart x 1 OR faydown cloak OR drifters cloak  OR architect needle right)) OR (ACT 3 AND (clawline right x 2 OR (clawline right x 1 AND (faydown cloak OR progressive swift step 2 right OR easy [beast, architect] pogo OR drifters cloak)) OR (faydown cloak AND (sharpdart x 1 OR drifters cloak OR (progressive swift step 2 right AND easy [beast, architect] pogo))) OR (sharpdart x 1 AND (progressive swift step 2 right OR drifters cloak))))",
+            "raw": "silksoar OR ((ACT 1 OR ACT 2) AND (ledge grab right OR easy [hunter, reaper, beast, shaman] pogo OR flea brew OR progressive swift step 1 right OR clawline right x 1 OR sharpdart x 1 OR faydown cloak OR drifters cloak  OR architect needle right OR ledge grab left)) OR (ACT 3 AND (clawline right x 2 OR (clawline right x 1 AND (faydown cloak OR progressive swift step 2 right OR easy [beast, architect] pogo OR drifters cloak)) OR (faydown cloak AND (sharpdart x 1 OR drifters cloak OR (progressive swift step 2 right AND easy [beast, architect] pogo))) OR (sharpdart x 1 AND (progressive swift step 2 right OR drifters cloak))))",
             "mode": "expression",
             "dnf": [
               [
@@ -164013,6 +164600,10 @@
                 "mapper:architect-crest-attack:right"
               ],
               [
+                "state:act-1",
+                "mapper:ledge-grab-direction:left"
+              ],
+              [
                 "mapper:act-2",
                 "mapper:ledge-grab-direction:right"
               ],
@@ -164059,6 +164650,10 @@
               [
                 "mapper:act-2",
                 "mapper:architect-crest-attack:right"
+              ],
+              [
+                "mapper:act-2",
+                "mapper:ledge-grab-direction:left"
               ],
               [
                 "state:act-3",
@@ -171272,7 +171867,7 @@
       "area_id": "greymoor",
       "name": "Greymoor Upper Towers Path",
       "source_file": "greymoor/greymoor-upper-towers-path.json",
-      "source_sha256": "98c7793b7970b61fa513ee86d7ef75772eff6f476b9b8baf885d0d649e6ff0e1",
+      "source_sha256": "042fead411ede1883205836133bf71a0f45f855c7bb218c5d7213216c19d9b2f",
       "geometry_act_independent": true,
       "notes": "if you see Geo Small Persistent (1), ignore it, it doesnt exist, its a lie, kill it on sight even ",
       "nodes": [
@@ -171363,7 +171958,7 @@
         {
           "id": "greymoor/greymoor-upper-towers-path#main-section>upper-corridor@s1",
           "requirement": {
-            "raw": "silk soar OR cling grip left OR medium scuttlebrace OR (faydown cloak AND hard pogo off Roachcatcher)",
+            "raw": "silk soar OR cling grip left OR medium scuttlebrace OR (faydown cloak AND (hard pogo off Roachcatcher OR (cling grip right AND easy [wanderer, reaper, shaman] pogo)))",
             "mode": "expression",
             "dnf": [
               [
@@ -171378,6 +171973,21 @@
               [
                 "item:faydown-cloak",
                 "mapper:enemy-type-pogo:Roachfeeder Short:hard"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:cling-grip-direction:right",
+                "mapper:wanderer-crest-pogo:easy"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:cling-grip-direction:right",
+                "mapper:reaper-crest-pogo:easy"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:cling-grip-direction:right",
+                "mapper:shaman-crest-pogo:easy"
               ]
             ],
             "annotations": [],
@@ -178952,7 +179562,7 @@
       "area_id": "wisp-thicket",
       "name": "Wisp Thicket Grounds",
       "source_file": "wisp-thicket/wisp-thicket-grounds.json",
-      "source_sha256": "02a19d11b55660849b25ecd3860de14fabf577f12a669bedcae808a7e6a5e224",
+      "source_sha256": "5886b5019adc9fc725be37cdb32ddca6e2a9be2fe7a249c5be24f9a14423d4fd",
       "geometry_act_independent": true,
       "notes": "\n",
       "nodes": [
@@ -179080,7 +179690,7 @@
         {
           "id": "wisp-thicket/wisp-thicket-grounds#main-path>the-fire-tower@wc",
           "requirement": {
-            "raw": "silk soar OR ((cling grip right  OR (faydown cloak AND ledge grab left)) AND (cling grip left OR (faydown cloak AND easy [hunter, wanderer, beast, architect, witch, shaman] pogo)))",
+            "raw": "silk soar OR ((cling grip right  OR (faydown cloak AND (ledge grab left OR cling grip left))) AND (cling grip left OR (faydown cloak AND easy [hunter, wanderer, beast, architect, witch, shaman] pogo)))",
             "mode": "expression",
             "dnf": [
               [
@@ -179158,6 +179768,47 @@
               [
                 "item:faydown-cloak",
                 "mapper:ledge-grab-direction:left",
+                "item:faydown-cloak",
+                "mapper:shaman-crest-pogo:easy"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:cling-grip-direction:left",
+                "mapper:cling-grip-direction:left"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:cling-grip-direction:left",
+                "item:faydown-cloak",
+                "mapper:hunter-crest-pogo:easy"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:cling-grip-direction:left",
+                "item:faydown-cloak",
+                "mapper:wanderer-crest-pogo:easy"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:cling-grip-direction:left",
+                "item:faydown-cloak",
+                "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:cling-grip-direction:left",
+                "item:faydown-cloak",
+                "mapper:architect-crest-pogo:easy"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:cling-grip-direction:left",
+                "item:faydown-cloak",
+                "mapper:witch-crest-pogo:easy"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:cling-grip-direction:left",
                 "item:faydown-cloak",
                 "mapper:shaman-crest-pogo:easy"
               ]
@@ -179732,7 +180383,7 @@
       "area_id": "wisp-thicket",
       "name": "Wisp Thicket Secret Path",
       "source_file": "wisp-thicket/wisp-thicket-secret-path.json",
-      "source_sha256": "f72cc3de1b63cc48f9cf9d5a1e44319f2599afd75420a48f236d6981c34048ec",
+      "source_sha256": "5560abb85a477e0a2169bb3a76666068cb35adbf428f7424fc4bcc1d23da0818",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -179823,7 +180474,7 @@
         {
           "id": "wisp-thicket/wisp-thicket-secret-path#bottom>top@v",
           "requirement": {
-            "raw": "cling grip both AND (spike pogo OR (faydown cloak AND (clawline left x 1 OR sharpdart x 1 OR (progressive swift step 2 left AND drifters cloak))) OR (clawline left x 1 AND progressive swift step 2 left AND (drifters cloak OR progressive swift step 2 right OR clawline right x 1)))",
+            "raw": "(cling grip both AND (spike pogo OR (faydown cloak AND (clawline left x 1 OR sharpdart x 1 OR (progressive swift step 2 left AND drifters cloak))) OR (clawline left x 1 AND progressive swift step 2 left AND (drifters cloak OR progressive swift step 2 right OR clawline right x 1)))) OR (cling grip left AND spike pogo AND faydown cloak AND proficient movement)",
             "mode": "expression",
             "dnf": [
               [
@@ -179863,6 +180514,12 @@
                 "mapper:clawline:left:1",
                 "mapper:dash-direction:left",
                 "mapper:clawline:right:1"
+              ],
+              [
+                "mapper:cling-grip-direction:left",
+                "macro:spike-pogo",
+                "item:faydown-cloak",
+                "mapper:proficient-movement:none"
               ]
             ],
             "annotations": [],
@@ -179938,7 +180595,7 @@
         {
           "id": "wisp-thicket/wisp-thicket-secret-path#bottom>behind-hidden-wall@w",
           "requirement": {
-            "raw": "(break wall left) AND (cling grip both AND (spike pogo OR (faydown cloak AND (clawline left x 1 OR sharpdart x 1 OR (progressive swift step 2 left AND drifters cloak))) OR (clawline left x 1 AND progressive swift step 2 left)))",
+            "raw": "(break wall left) AND ((cling grip both AND (spike pogo OR (faydown cloak AND (clawline left x 1 OR sharpdart x 1 OR (progressive swift step 2 left AND drifters cloak))) OR (clawline left x 1 AND progressive swift step 2 left))) OR (cling grip left AND cling grip left AND spike pogo AND proficient movement))",
             "mode": "expression",
             "dnf": [
               [
@@ -179970,6 +180627,13 @@
                 "mapper:cling-grip-direction:both",
                 "mapper:clawline:left:1",
                 "mapper:dash-direction:left"
+              ],
+              [
+                "mapper:attack:left",
+                "mapper:cling-grip-direction:left",
+                "mapper:cling-grip-direction:left",
+                "macro:spike-pogo",
+                "mapper:proficient-movement:none"
               ]
             ],
             "annotations": [],
@@ -196890,7 +197554,7 @@
       "area_id": "blasted-steps",
       "name": "Blasted Steps Thin Long Vertical",
       "source_file": "blasted-steps/blasted-steps-thin-long-vertical.json",
-      "source_sha256": "7c7da13270d8147645f02895bc104dd152044b4174a5136ca818fe0b6a2c3cc5",
+      "source_sha256": "dac793c5a11b3dcb16562fa15cfc1236522b8ca000298ecf5679e607092b2683",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -197173,7 +197837,7 @@
         {
           "id": "blasted-steps/blasted-steps-thin-long-vertical#bottom-third-upper-half>middle-third-lower-half@bml",
           "requirement": {
-            "raw": "Cling Grip both OR (easy Scuttlebrace AND (clawline right OR Faydown  OR Sharpdart)) OR silk soar OR (cling grip left AND (easy scuttlebrace OR faydown))",
+            "raw": "Cling Grip both OR (easy Scuttlebrace AND (clawline right OR Faydown  OR Sharpdart)) OR silk soar OR (cling grip left AND (easy scuttlebrace OR faydown))\nOR (faydown AND cling grip right)",
             "mode": "expression",
             "dnf": [
               [
@@ -197201,6 +197865,10 @@
               [
                 "mapper:cling-grip-direction:left",
                 "item:faydown-cloak"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:cling-grip-direction:right"
               ]
             ],
             "annotations": [],
@@ -197248,7 +197916,7 @@
         {
           "id": "blasted-steps/blasted-steps-thin-long-vertical#middle-third-lower-half>middle-third-upper-half@mlu",
           "requirement": {
-            "raw": "Cling Grip left OR (Easy Scuttlebrace AND (easy shaman pogo OR hard air bind stall OR easy [rune rage,flea brew] stall OR faydown OR (cling grip right AND (clawline left OR sharpdart OR drifters)))) OR Silk Soar",
+            "raw": "Cling Grip left OR (Easy Scuttlebrace AND (easy shaman pogo OR hard air bind stall OR easy [rune rage,flea brew] stall OR faydown OR (cling grip right AND (clawline left OR sharpdart OR drifters)))) OR Silk Soar\nOR (cling grip right AND faydown)",
             "mode": "expression",
             "dnf": [
               [
@@ -197291,6 +197959,10 @@
               ],
               [
                 "mapper:silk-soar:1"
+              ],
+              [
+                "mapper:cling-grip-direction:right",
+                "item:faydown-cloak"
               ]
             ],
             "annotations": [],
@@ -209251,7 +209923,7 @@
       "area_id": "grand-gate",
       "name": "Grand Elevator",
       "source_file": "grand-gate/grand-elevator.json",
-      "source_sha256": "5cb7300c913f0f9825ed50d823e18e247d0b871d8c0dd169a2c602552c35f9f4",
+      "source_sha256": "ab1ac4503f630317462874b2e37ea2f400b928504bf4431065064129c76e7a91",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -209276,6 +209948,12 @@
         {
           "id": "grand-gate/grand-elevator#nyleth-shaft",
           "name": "Nyleth shaft",
+          "notes": "",
+          "declared": true
+        },
+        {
+          "id": "grand-gate/grand-elevator#walls-thingy",
+          "name": "walls ",
           "notes": "",
           "declared": true
         }
@@ -209704,6 +210382,98 @@
           "name": "shaft <>",
           "source_node_id": "grand-gate/grand-elevator#top",
           "target_node_id": "grand-gate/grand-elevator#nyleth-shaft"
+        },
+        {
+          "id": "grand-gate/grand-elevator#top>walls-thingy@wa",
+          "requirement": {
+            "raw": "activate Grand Gate - Elevator lever AND attack left",
+            "mode": "expression",
+            "dnf": [
+              [
+                "event:mapper/d0fba2cb-04e5-47c6-bb3d-941a028f4c8a",
+                "mapper:attack:left"
+              ]
+            ],
+            "annotations": [],
+            "catalogue_recovered": false,
+            "minimum_skip_tier": 0,
+            "unresolved_reasons": []
+          },
+          "notes": "",
+          "source_line": 0,
+          "raw_cells": {
+            "mapper_id": "354398f3-914e-452d-b698-0e794e67b7f3"
+          },
+          "logic_status": "active",
+          "unresolved_reasons": [],
+          "alias": "WA",
+          "name": "Top to wall",
+          "source_node_id": "grand-gate/grand-elevator#top",
+          "target_node_id": "grand-gate/grand-elevator#walls-thingy"
+        },
+        {
+          "id": "grand-gate/grand-elevator#crash-site>walls-thingy@wb",
+          "requirement": {
+            "raw": "attack left AND silk soar",
+            "mode": "expression",
+            "dnf": [
+              [
+                "mapper:attack:left",
+                "mapper:silk-soar:1"
+              ]
+            ],
+            "annotations": [],
+            "catalogue_recovered": false,
+            "minimum_skip_tier": 0,
+            "unresolved_reasons": []
+          },
+          "notes": "",
+          "source_line": 0,
+          "raw_cells": {
+            "mapper_id": "5c15a86f-c651-4933-b51e-b713d78b2d1c"
+          },
+          "logic_status": "active",
+          "unresolved_reasons": [],
+          "alias": "WB",
+          "name": "Crash to wall",
+          "source_node_id": "grand-gate/grand-elevator#crash-site",
+          "target_node_id": "grand-gate/grand-elevator#walls-thingy"
+        },
+        {
+          "id": "grand-gate/grand-elevator#nyleth-shaft>walls-thingy@wc",
+          "requirement": {
+            "raw": "attack right AND (cling grip either OR easy scuttlebrace OR silk soar)",
+            "mode": "expression",
+            "dnf": [
+              [
+                "mapper:attack:right",
+                "mapper:cling-grip-direction:any"
+              ],
+              [
+                "mapper:attack:right",
+                "mapper:scuttlebrace:easy"
+              ],
+              [
+                "mapper:attack:right",
+                "mapper:silk-soar:1"
+              ]
+            ],
+            "annotations": [],
+            "catalogue_recovered": false,
+            "minimum_skip_tier": 0,
+            "unresolved_reasons": []
+          },
+          "notes": "",
+          "source_line": 0,
+          "raw_cells": {
+            "mapper_id": "b17062c9-925e-46b0-b7c5-3666acdd5870"
+          },
+          "logic_status": "active",
+          "unresolved_reasons": [],
+          "alias": "WC",
+          "name": "nyleth to wall",
+          "source_node_id": "grand-gate/grand-elevator#nyleth-shaft",
+          "target_node_id": "grand-gate/grand-elevator#walls-thingy"
         }
       ],
       "events": [
@@ -209757,7 +210527,7 @@
           "unresolved_reasons": [],
           "label": "Grand Gate - Elevator Wall",
           "kind": "blockade",
-          "node_id": "grand-gate/grand-elevator#crash-site"
+          "node_id": "grand-gate/grand-elevator#walls-thingy"
         },
         {
           "id": "event:mapper/7f4cad23-15ed-4c0b-8b2f-4f7a2410a4f2",
@@ -209783,7 +210553,7 @@
           "unresolved_reasons": [],
           "label": "Grand Gate - Elevator Vine Wall",
           "kind": "blockade",
-          "node_id": "grand-gate/grand-elevator#crash-site"
+          "node_id": "grand-gate/grand-elevator#walls-thingy"
         }
       ],
       "checks": [],
@@ -232074,19 +232844,19 @@
       "area_id": "underworks",
       "name": "Underworks Craftmetal Corridor",
       "source_file": "underworks/underworks-craftmetal-corridor.json",
-      "source_sha256": "b5d1e33ae70dafaa3987bce9e008ff7f0d3ea789c069469916cff922d0c007a5",
+      "source_sha256": "ea6fa9af9cc25cb8bb5f8d2a65d74ed1c62af2feaab45f3babceb81d0189470c",
       "geometry_act_independent": true,
-      "notes": "",
+      "notes": "Rest in peace Rebel's original subroom names, very on point descriptions of this room. - Cry",
       "nodes": [
         {
-          "id": "underworks/underworks-craftmetal-corridor#fuckass-jump-left",
-          "name": "Fuckass Jump Left",
+          "id": "underworks/underworks-craftmetal-corridor#australian-bug-goes-to-the-store",
+          "name": "Australian Bug Goes to Store",
           "notes": "",
           "declared": true
         },
         {
-          "id": "underworks/underworks-craftmetal-corridor#fuckass-jump-right",
-          "name": "Fuckass Jump Right",
+          "id": "underworks/underworks-craftmetal-corridor#7-years-worth-the-wait",
+          "name": "7 Years Worth the Wait",
           "notes": "",
           "declared": true
         }
@@ -232114,7 +232884,7 @@
           "unresolved_reasons": [],
           "alias": "R",
           "name": "right1",
-          "source_node_id": "underworks/underworks-craftmetal-corridor#fuckass-jump-right",
+          "source_node_id": "underworks/underworks-craftmetal-corridor#7-years-worth-the-wait",
           "target": {
             "raw": "underworks/underworks-clawline-entrance@bl",
             "room_id": "underworks/underworks-clawline-entrance",
@@ -232126,9 +232896,9 @@
       ],
       "connections": [
         {
-          "id": "underworks/underworks-craftmetal-corridor#fuckass-jump-left>fuckass-jump-right@j",
+          "id": "underworks/underworks-craftmetal-corridor#australian-bug-goes-to-the-store>7-years-worth-the-wait@j",
           "requirement": {
-            "raw": "Ledge Grab Right \nOR Clawline Right \nOR Sharp Dart \nOR Cling Grip Right \nOR Scuttlebrace \nOR Sprint \nOR Dash Right \nOR Faydown Cloak \nOR Drifter's Cloak \nOR Easy [Hunter, Shaman, Architect, Beast, Reaper] Pogo\nOR Easy [Witch, Beast, Wanderer, Architect] Needle Strike\nOR Easy Naked Pogo\nOR Architect Slash Right\nOR Flea Brew",
+            "raw": "Ledge Grab Right \nOR Clawline Right \nOR Sharp Dart \nOR Cling Grip Either\nOR Scuttlebrace \nOR Sprint \nOR Dash Right \nOR Faydown Cloak \nOR Drifter's Cloak \nOR Easy [Hunter, Shaman, Architect, Beast, Reaper] Pogo\nOR Easy [Beast, Wanderer, Architect] Needle Strike\nOR Easy Naked Pogo\nOR Architect Slash Right\nOR Flea Brew\nOR Easy [Voltvessels, Plasmium, Flintslate] Stall\nOR Easy [Cross Stitch, Pale Nails, Thread Storm, Rune Rage] Stall\nOR Medium Silkspear Stall",
             "mode": "expression",
             "dnf": [
               [
@@ -232141,7 +232911,7 @@
                 "mapper:sharpdart:1"
               ],
               [
-                "mapper:cling-grip-direction:right"
+                "mapper:cling-grip-direction:any"
               ],
               [
                 "mapper:scuttlebrace:none"
@@ -232174,9 +232944,6 @@
                 "mapper:reaper-crest-pogo:easy"
               ],
               [
-                "mapper:witch-crest-needle-strike:easy"
-              ],
-              [
                 "mapper:beast-crest-needle-strike:easy"
               ],
               [
@@ -232190,6 +232957,30 @@
               ],
               [
                 "mapper:flea-brew-jump:none"
+              ],
+              [
+                "mapper:tool-stall:Voltvessels:easy:1"
+              ],
+              [
+                "mapper:tool-stall:Plasmium Phial:easy:1"
+              ],
+              [
+                "mapper:tool-stall:Flintslate:easy:1"
+              ],
+              [
+                "mapper:skill-stall:Cross Stitch:easy:1"
+              ],
+              [
+                "mapper:skill-stall:Pale Nails:easy:1"
+              ],
+              [
+                "mapper:skill-stall:Thread Storm:easy:1"
+              ],
+              [
+                "mapper:skill-stall:Rune Rage:easy:1"
+              ],
+              [
+                "mapper:skill-stall:Silkspear:medium:1"
               ]
             ],
             "annotations": [
@@ -232208,11 +232999,11 @@
           "unresolved_reasons": [],
           "alias": "J",
           "name": "Jump",
-          "source_node_id": "underworks/underworks-craftmetal-corridor#fuckass-jump-left",
-          "target_node_id": "underworks/underworks-craftmetal-corridor#fuckass-jump-right"
+          "source_node_id": "underworks/underworks-craftmetal-corridor#australian-bug-goes-to-the-store",
+          "target_node_id": "underworks/underworks-craftmetal-corridor#7-years-worth-the-wait"
         },
         {
-          "id": "underworks/underworks-craftmetal-corridor#fuckass-jump-right>fuckass-jump-left@j",
+          "id": "underworks/underworks-craftmetal-corridor#7-years-worth-the-wait>australian-bug-goes-to-the-store@j",
           "requirement": {
             "raw": "Nothing.",
             "mode": "expression",
@@ -232233,8 +233024,8 @@
           "unresolved_reasons": [],
           "alias": "J",
           "name": "Jump",
-          "source_node_id": "underworks/underworks-craftmetal-corridor#fuckass-jump-right",
-          "target_node_id": "underworks/underworks-craftmetal-corridor#fuckass-jump-left"
+          "source_node_id": "underworks/underworks-craftmetal-corridor#7-years-worth-the-wait",
+          "target_node_id": "underworks/underworks-craftmetal-corridor#australian-bug-goes-to-the-store"
         }
       ],
       "events": [],
@@ -232260,7 +233051,7 @@
           "logic_status": "active",
           "unresolved_reasons": [],
           "label": "Underworks: Craftmetal #1",
-          "node_id": "underworks/underworks-craftmetal-corridor#fuckass-jump-left",
+          "node_id": "underworks/underworks-craftmetal-corridor#australian-bug-goes-to-the-store",
           "canonical_location": "Underworks - Craftmetal",
           "canonical_mapping_confidence": "explicit",
           "currently_randomized": true
@@ -232268,9 +233059,100 @@
       ],
       "omitted_check_rows": [
         {
-          "mapper_id": "0c8d28a5-c4f7-427f-ad91-4fe25e30919e",
-          "label": "import enemies",
-          "kind": "unknown"
+          "mapper_id": "d3b6f4c0-94b5-4aa3-ab32-524e497e30e9",
+          "label": "Cogwork Underfly 1",
+          "kind": "enemy",
+          "drops": "unknown",
+          "node_id": "underworks/underworks-craftmetal-corridor#australian-bug-goes-to-the-store",
+          "in_game_id": "\"Understore Automaton (1)\"[0]",
+          "requirement": {
+            "raw": "none",
+            "mode": "none",
+            "dnf": [
+              []
+            ],
+            "unresolved_reasons": []
+          },
+          "logic_status": "active",
+          "is_todo": false,
+          "is_verified": true,
+          "position": {
+            "x": 58.83786,
+            "y": 10.862854,
+            "z": 0.006297376
+          }
+        },
+        {
+          "mapper_id": "594de694-53b6-4f13-acef-deecc6149de3",
+          "label": "Underloft 1",
+          "kind": "enemy",
+          "drops": "unknown",
+          "node_id": "underworks/underworks-craftmetal-corridor#australian-bug-goes-to-the-store",
+          "in_game_id": "\"Understore Thrower\"[0]",
+          "requirement": {
+            "raw": "none",
+            "mode": "none",
+            "dnf": [
+              []
+            ],
+            "unresolved_reasons": []
+          },
+          "logic_status": "active",
+          "is_todo": false,
+          "is_verified": true,
+          "position": {
+            "x": 94.52,
+            "y": 15.27,
+            "z": 0.00656713033
+          }
+        },
+        {
+          "mapper_id": "542bdb4f-1d03-46ef-81a1-9fc8d7c45204",
+          "label": "Cogwork Hauler 1",
+          "kind": "enemy",
+          "drops": "unknown",
+          "node_id": "underworks/underworks-craftmetal-corridor#australian-bug-goes-to-the-store",
+          "in_game_id": "\"Understore Automaton EX (4)\"[0]",
+          "requirement": {
+            "raw": "none",
+            "mode": "none",
+            "dnf": [
+              []
+            ],
+            "unresolved_reasons": []
+          },
+          "logic_status": "active",
+          "is_todo": false,
+          "is_verified": true,
+          "position": {
+            "x": 50.7167244,
+            "y": 9.061955,
+            "z": 0.006620431
+          }
+        },
+        {
+          "mapper_id": "8afbd856-1ee0-405c-860c-8d35da2c9fe0",
+          "label": "Undercrank 1",
+          "kind": "enemy",
+          "drops": "unknown",
+          "node_id": "underworks/underworks-craftmetal-corridor#australian-bug-goes-to-the-store",
+          "in_game_id": "\"Understore Heavy\"[0]",
+          "requirement": {
+            "raw": "none",
+            "mode": "none",
+            "dnf": [
+              []
+            ],
+            "unresolved_reasons": []
+          },
+          "logic_status": "active",
+          "is_todo": false,
+          "is_verified": true,
+          "position": {
+            "x": 21.42,
+            "y": 14.3699989,
+            "z": 0.007475959
+          }
         }
       ]
     },
@@ -234889,7 +235771,7 @@
       "area_id": "underworks",
       "name": "Underworks Lava Flow Corridor",
       "source_file": "underworks/underworks-lava-flow-corridor.json",
-      "source_sha256": "23bd0dedad4b9585fcd4891f89fd641a7487e8345a563c9de1a00fa15f11945a",
+      "source_sha256": "c68aad2c8d57d1f5821b02dffcb0134f763aea701acfe791edcb981d10257697",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -234902,6 +235784,12 @@
         {
           "id": "underworks/underworks-lava-flow-corridor#main",
           "name": "Main",
+          "notes": "",
+          "declared": true
+        },
+        {
+          "id": "underworks/underworks-lava-flow-corridor#right-exit-hangoff",
+          "name": "Right Exit Hangoff",
           "notes": "",
           "declared": true
         }
@@ -234972,19 +235860,22 @@
       ],
       "connections": [
         {
-          "id": "underworks/underworks-lava-flow-corridor#right-exit>main@j",
+          "id": "underworks/underworks-lava-flow-corridor#main>right-exit@j",
           "requirement": {
-            "raw": "Clawline OR Sharp Dart OR Dash OR Faydown Cloak OR Drifter's Cloak OR Scuttlebrace",
+            "raw": "Clawline Right \nOR Cling Grip Left\nOR Sharp Dart \nOR Dash Right\nOR Faydown Cloak \nOR Drifter's Cloak \nOR Scuttlebrace\nOR Run\nOR Flea Brew\nOR Easy [Hunter, Beast, Architect, Shaman, Reaper, Witch] Pogo\nOR Easy Naked Pogo\nOR Easy [Architect, Beast, Wanderer, Witch] Needle Strike\nOR Easy [Voltvessels, Plasmium, Flintslate] Stall\nOR Easy [Thread Storm, Cross Stitch, Pale Nails] Stall\nOR Medium [Rune Rage, Air Bind] Stall\nOR Easy [Witch, Beast] Heal Stall",
             "mode": "expression",
             "dnf": [
               [
-                "item:clawline"
+                "mapper:clawline:right:1"
+              ],
+              [
+                "mapper:cling-grip-direction:left"
               ],
               [
                 "mapper:sharpdart:1"
               ],
               [
-                "macro:progressive-swift-step-full"
+                "mapper:dash-direction:right"
               ],
               [
                 "item:faydown-cloak"
@@ -234994,10 +235885,78 @@
               ],
               [
                 "mapper:scuttlebrace:none"
+              ],
+              [
+                "macro:progressive-swift-step-first"
+              ],
+              [
+                "mapper:flea-brew-jump:none"
+              ],
+              [
+                "mapper:hunter-crest-pogo:easy"
+              ],
+              [
+                "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "mapper:architect-crest-pogo:easy"
+              ],
+              [
+                "mapper:shaman-crest-pogo:easy"
+              ],
+              [
+                "mapper:reaper-crest-pogo:easy"
+              ],
+              [
+                "mapper:witch-crest-pogo:easy"
+              ],
+              [
+                "mapper:architect-crest-needle-strike:easy"
+              ],
+              [
+                "mapper:beast-crest-needle-strike:easy"
+              ],
+              [
+                "mapper:wanderer-crest-needle-strike:easy"
+              ],
+              [
+                "mapper:witch-crest-needle-strike:easy"
+              ],
+              [
+                "mapper:tool-stall:Voltvessels:easy:1"
+              ],
+              [
+                "mapper:tool-stall:Plasmium Phial:easy:1"
+              ],
+              [
+                "mapper:tool-stall:Flintslate:easy:1"
+              ],
+              [
+                "mapper:skill-stall:Thread Storm:easy:1"
+              ],
+              [
+                "mapper:skill-stall:Cross Stitch:easy:1"
+              ],
+              [
+                "mapper:skill-stall:Pale Nails:easy:1"
+              ],
+              [
+                "mapper:skill-stall:Rune Rage:medium:1"
+              ],
+              [
+                "mapper:air-bind-stall:medium:1"
+              ],
+              [
+                "mapper:witch-crest-heal-stall:easy"
+              ],
+              [
+                "mapper:beast-crest-heal-stall:easy"
               ]
             ],
-            "annotations": [],
-            "catalogue_recovered": true,
+            "annotations": [
+              "unsupported mapper capability: capability:naked-pogo:easy"
+            ],
+            "catalogue_recovered": false,
             "minimum_skip_tier": 0,
             "unresolved_reasons": []
           },
@@ -235010,45 +235969,114 @@
           "unresolved_reasons": [],
           "alias": "J",
           "name": "Jump",
-          "source_node_id": "underworks/underworks-lava-flow-corridor#right-exit",
-          "target_node_id": "underworks/underworks-lava-flow-corridor#main"
+          "source_node_id": "underworks/underworks-lava-flow-corridor#main",
+          "target_node_id": "underworks/underworks-lava-flow-corridor#right-exit"
         },
         {
-          "id": "underworks/underworks-lava-flow-corridor#main>right-exit@j",
+          "id": "underworks/underworks-lava-flow-corridor#right-exit>main@j",
           "requirement": {
-            "raw": "Scuttlebrace OR ((Clawline OR Sharp Dart OR Dash) AND (Faydown Cloak OR Cling Grip))",
+            "raw": "Clawline Left\nOR Sharp Dart \nOR Dash Left\nOR Faydown Cloak \nOR Drifter's Cloak \nOR Scuttlebrace\nOR Run\nOR Flea Brew\nOR Easy [Hunter, Beast, Architect, Shaman] Pogo\nOR (Easy [Witch, Reaper] Pogo AND (Ledge Grab Left OR Cling Grip Left))\nOR Easy Naked Pogo\nOR Easy [Architect, Beast, Wanderer] Needle Strike\nOR Medium Witch Needle Strike\nOR Easy [Voltvessels, Plasmium, Flintslate] Stall\nOR Easy [Thread Storm, Cross Stitch, Pale Nails] Stall\nOR Medium [Rune Rage, Air Bind] Stall\nOR Easy [Witch, Beast] Heal Stall",
             "mode": "expression",
             "dnf": [
+              [
+                "mapper:clawline:left:1"
+              ],
+              [
+                "mapper:sharpdart:1"
+              ],
+              [
+                "mapper:dash-direction:left"
+              ],
+              [
+                "item:faydown-cloak"
+              ],
+              [
+                "item:drifters-cloak"
+              ],
               [
                 "mapper:scuttlebrace:none"
               ],
               [
-                "item:clawline",
-                "item:faydown-cloak"
+                "macro:progressive-swift-step-first"
               ],
               [
-                "item:clawline",
-                "item:cling-grip"
+                "mapper:flea-brew-jump:none"
               ],
               [
-                "mapper:sharpdart:1",
-                "item:faydown-cloak"
+                "mapper:hunter-crest-pogo:easy"
               ],
               [
-                "mapper:sharpdart:1",
-                "item:cling-grip"
+                "mapper:beast-crest-pogo:easy"
               ],
               [
-                "macro:progressive-swift-step-full",
-                "item:faydown-cloak"
+                "mapper:architect-crest-pogo:easy"
               ],
               [
-                "macro:progressive-swift-step-full",
-                "item:cling-grip"
+                "mapper:shaman-crest-pogo:easy"
+              ],
+              [
+                "mapper:witch-crest-pogo:easy",
+                "mapper:ledge-grab-direction:left"
+              ],
+              [
+                "mapper:witch-crest-pogo:easy",
+                "mapper:cling-grip-direction:left"
+              ],
+              [
+                "mapper:reaper-crest-pogo:easy",
+                "mapper:ledge-grab-direction:left"
+              ],
+              [
+                "mapper:reaper-crest-pogo:easy",
+                "mapper:cling-grip-direction:left"
+              ],
+              [
+                "mapper:architect-crest-needle-strike:easy"
+              ],
+              [
+                "mapper:beast-crest-needle-strike:easy"
+              ],
+              [
+                "mapper:wanderer-crest-needle-strike:easy"
+              ],
+              [
+                "mapper:witch-crest-needle-strike:medium"
+              ],
+              [
+                "mapper:tool-stall:Voltvessels:easy:1"
+              ],
+              [
+                "mapper:tool-stall:Plasmium Phial:easy:1"
+              ],
+              [
+                "mapper:tool-stall:Flintslate:easy:1"
+              ],
+              [
+                "mapper:skill-stall:Thread Storm:easy:1"
+              ],
+              [
+                "mapper:skill-stall:Cross Stitch:easy:1"
+              ],
+              [
+                "mapper:skill-stall:Pale Nails:easy:1"
+              ],
+              [
+                "mapper:skill-stall:Rune Rage:medium:1"
+              ],
+              [
+                "mapper:air-bind-stall:medium:1"
+              ],
+              [
+                "mapper:witch-crest-heal-stall:easy"
+              ],
+              [
+                "mapper:beast-crest-heal-stall:easy"
               ]
             ],
-            "annotations": [],
-            "catalogue_recovered": true,
+            "annotations": [
+              "unsupported mapper capability: capability:naked-pogo:easy"
+            ],
+            "catalogue_recovered": false,
             "minimum_skip_tier": 0,
             "unresolved_reasons": []
           },
@@ -235061,17 +236089,284 @@
           "unresolved_reasons": [],
           "alias": "J",
           "name": "Jump",
-          "source_node_id": "underworks/underworks-lava-flow-corridor#main",
+          "source_node_id": "underworks/underworks-lava-flow-corridor#right-exit",
+          "target_node_id": "underworks/underworks-lava-flow-corridor#main"
+        },
+        {
+          "id": "underworks/underworks-lava-flow-corridor#right-exit>right-exit-hangoff@el",
+          "requirement": {
+            "raw": "Faydown Cloak\nOR Cling Grip Right\nOR (Medium Scuttlebrace AND (Cling Grip Left OR Ledge Grab Left))",
+            "mode": "expression",
+            "dnf": [
+              [
+                "item:faydown-cloak"
+              ],
+              [
+                "mapper:cling-grip-direction:right"
+              ],
+              [
+                "mapper:scuttlebrace:medium",
+                "mapper:cling-grip-direction:left"
+              ],
+              [
+                "mapper:scuttlebrace:medium",
+                "mapper:ledge-grab-direction:left"
+              ]
+            ],
+            "annotations": [],
+            "catalogue_recovered": false,
+            "minimum_skip_tier": 0,
+            "unresolved_reasons": []
+          },
+          "notes": "",
+          "source_line": 0,
+          "raw_cells": {
+            "mapper_id": "b6787c78-89d1-427f-8492-d317f0290328"
+          },
+          "logic_status": "active",
+          "unresolved_reasons": [],
+          "alias": "EL",
+          "name": "Exit Lift",
+          "source_node_id": "underworks/underworks-lava-flow-corridor#right-exit",
+          "target_node_id": "underworks/underworks-lava-flow-corridor#right-exit-hangoff"
+        },
+        {
+          "id": "underworks/underworks-lava-flow-corridor#right-exit-hangoff>right-exit@el",
+          "requirement": {
+            "raw": "none (falling)",
+            "mode": "expression",
+            "dnf": [
+              []
+            ],
+            "annotations": [],
+            "catalogue_recovered": false,
+            "minimum_skip_tier": 0,
+            "unresolved_reasons": []
+          },
+          "notes": "",
+          "source_line": 0,
+          "raw_cells": {
+            "mapper_id": "cd8c510d-7865-4f6c-a323-92a96b72d2d5"
+          },
+          "logic_status": "active",
+          "unresolved_reasons": [],
+          "alias": "EL",
+          "name": "Exit Lift",
+          "source_node_id": "underworks/underworks-lava-flow-corridor#right-exit-hangoff",
           "target_node_id": "underworks/underworks-lava-flow-corridor#right-exit"
+        },
+        {
+          "id": "underworks/underworks-lava-flow-corridor#main>right-exit-hangoff@hj",
+          "requirement": {
+            "raw": "Cling Grip Left AND\n(Clawline Right\nOR Sharpdart\nOR (Easy Beast Needle Strike AND (Dash Right OR Drifter's Cloak))\nOR (Easy Architect Needle Strike AND Dash Right AND (Ledge Grab Right OR Cling Grip Right))\nOR (Medium Architect Needle Strike AND Drifter's cloak) OR (Easy Shaman Pogo AND (Ledge Grab Right OR Cling Grip Right) AND (Dash Right OR Drifter's Cloak))\nOR (Easy Shaman Pogo AND Drifter's Cloak AND Dash Right))",
+            "mode": "expression",
+            "dnf": [
+              [
+                "mapper:cling-grip-direction:left",
+                "mapper:clawline:right:1"
+              ],
+              [
+                "mapper:cling-grip-direction:left",
+                "mapper:sharpdart:1"
+              ],
+              [
+                "mapper:cling-grip-direction:left",
+                "mapper:beast-crest-needle-strike:easy",
+                "mapper:dash-direction:right"
+              ],
+              [
+                "mapper:cling-grip-direction:left",
+                "mapper:beast-crest-needle-strike:easy",
+                "item:drifters-cloak"
+              ],
+              [
+                "mapper:cling-grip-direction:left",
+                "mapper:architect-crest-needle-strike:easy",
+                "mapper:dash-direction:right",
+                "mapper:ledge-grab-direction:right"
+              ],
+              [
+                "mapper:cling-grip-direction:left",
+                "mapper:architect-crest-needle-strike:easy",
+                "mapper:dash-direction:right",
+                "mapper:cling-grip-direction:right"
+              ],
+              [
+                "mapper:cling-grip-direction:left",
+                "mapper:architect-crest-needle-strike:medium",
+                "item:drifters-cloak"
+              ],
+              [
+                "mapper:cling-grip-direction:left",
+                "mapper:shaman-crest-pogo:easy",
+                "mapper:ledge-grab-direction:right",
+                "mapper:dash-direction:right"
+              ],
+              [
+                "mapper:cling-grip-direction:left",
+                "mapper:shaman-crest-pogo:easy",
+                "mapper:ledge-grab-direction:right",
+                "item:drifters-cloak"
+              ],
+              [
+                "mapper:cling-grip-direction:left",
+                "mapper:shaman-crest-pogo:easy",
+                "mapper:cling-grip-direction:right",
+                "mapper:dash-direction:right"
+              ],
+              [
+                "mapper:cling-grip-direction:left",
+                "mapper:shaman-crest-pogo:easy",
+                "mapper:cling-grip-direction:right",
+                "item:drifters-cloak"
+              ],
+              [
+                "mapper:cling-grip-direction:left",
+                "mapper:shaman-crest-pogo:easy",
+                "item:drifters-cloak",
+                "mapper:dash-direction:right"
+              ]
+            ],
+            "annotations": [],
+            "catalogue_recovered": false,
+            "minimum_skip_tier": 0,
+            "unresolved_reasons": []
+          },
+          "notes": "Redudant Inverse, Shared Connections with Jump",
+          "source_line": 0,
+          "raw_cells": {
+            "mapper_id": "ec610009-5924-4ce1-8811-203ecf0f0e21"
+          },
+          "logic_status": "active",
+          "unresolved_reasons": [],
+          "alias": "HJ",
+          "name": "Hangoff Jump",
+          "source_node_id": "underworks/underworks-lava-flow-corridor#main",
+          "target_node_id": "underworks/underworks-lava-flow-corridor#right-exit-hangoff"
         }
       ],
       "events": [],
       "checks": [],
       "omitted_check_rows": [
         {
-          "mapper_id": "8b791369-5200-49b9-9f1f-910b12e36329",
-          "label": "import enemies",
-          "kind": "unknown"
+          "mapper_id": "ddf3622b-7e35-4e84-be92-69fd9e8d0850",
+          "label": "Undersweep 1",
+          "kind": "enemy",
+          "drops": "unknown",
+          "node_id": "underworks/underworks-lava-flow-corridor#right-exit-hangoff",
+          "in_game_id": "\"Pilgrim Staff Understore\"[0]",
+          "requirement": {
+            "raw": "none",
+            "mode": "none",
+            "dnf": [
+              []
+            ],
+            "unresolved_reasons": []
+          },
+          "logic_status": "active",
+          "is_todo": false,
+          "is_verified": true,
+          "position": {
+            "x": 146.65,
+            "y": 19.4259987,
+            "z": 0.006
+          }
+        },
+        {
+          "mapper_id": "346c6a7c-6d88-4689-a2bc-4528f5728eb5",
+          "label": "Cogwork Underfly 1",
+          "kind": "enemy",
+          "drops": "unknown",
+          "node_id": "underworks/underworks-lava-flow-corridor#main",
+          "in_game_id": "\"Understore Automaton\"[0]",
+          "requirement": {
+            "raw": "none",
+            "mode": "none",
+            "dnf": [
+              []
+            ],
+            "unresolved_reasons": []
+          },
+          "logic_status": "active",
+          "is_todo": false,
+          "is_verified": true,
+          "position": {
+            "x": 102.83,
+            "y": 15.81,
+            "z": 0
+          }
+        },
+        {
+          "mapper_id": "4ef40a98-3657-4918-bbba-9c188875354c",
+          "label": "Cogwork Hauler 1",
+          "kind": "enemy",
+          "drops": "unknown",
+          "node_id": "underworks/underworks-lava-flow-corridor#main",
+          "in_game_id": "\"Understore Automaton EX (9)\"[0]",
+          "requirement": {
+            "raw": "none",
+            "mode": "none",
+            "dnf": [
+              []
+            ],
+            "unresolved_reasons": []
+          },
+          "logic_status": "active",
+          "is_todo": false,
+          "is_verified": true,
+          "position": {
+            "x": 76.97,
+            "y": 16.46,
+            "z": 0
+          }
+        },
+        {
+          "mapper_id": "328f9cf8-0a30-4e40-9323-7210d49b45fa",
+          "label": "Cogwork Hauler 2",
+          "kind": "enemy",
+          "drops": "unknown",
+          "node_id": "underworks/underworks-lava-flow-corridor#right-exit",
+          "in_game_id": "\"Understore Automaton EX (11)\"[0]",
+          "requirement": {
+            "raw": "none",
+            "mode": "none",
+            "dnf": [
+              []
+            ],
+            "unresolved_reasons": []
+          },
+          "logic_status": "active",
+          "is_todo": false,
+          "is_verified": true,
+          "position": {
+            "x": 143.32,
+            "y": 11.77,
+            "z": 0
+          }
+        },
+        {
+          "mapper_id": "4f3dd453-8b6a-497a-993a-6675a14d978b",
+          "label": "Underscrub 1",
+          "kind": "enemy",
+          "drops": "unknown",
+          "node_id": "underworks/underworks-lava-flow-corridor#main",
+          "in_game_id": "\"Pilgrim 03 Understore (1)\"[0]",
+          "requirement": {
+            "raw": "none",
+            "mode": "none",
+            "dnf": [
+              []
+            ],
+            "unresolved_reasons": []
+          },
+          "logic_status": "active",
+          "is_todo": false,
+          "is_verified": true,
+          "position": {
+            "x": 100.94,
+            "y": 10.1391058,
+            "z": 0.006
+          }
         }
       ]
     },
@@ -266582,28 +267877,6 @@
           "name": "Vertical",
           "source_node_id": "choral-chambers/bellway-centipede-arena#entrance",
           "target_node_id": "choral-chambers/bellway-centipede-arena#arena"
-        },
-        {
-          "id": "choral-chambers/bellway-centipede-arena#entrance>arena@native-reviewed",
-          "alias": "choral-chambers/bellway-centipede-arena#entrance>arena@native-reviewed",
-          "name": "Entrance to Arena",
-          "source_node_id": "choral-chambers/bellway-centipede-arena#entrance",
-          "target_node_id": "choral-chambers/bellway-centipede-arena#arena",
-          "requirement": {
-            "raw": "",
-            "mode": "expression",
-            "dnf": [
-              []
-            ],
-            "annotations": [],
-            "minimum_skip_tier": 0,
-            "unresolved_reasons": []
-          },
-          "notes": "",
-          "source_line": 0,
-          "raw_cells": {},
-          "logic_status": "active",
-          "unresolved_reasons": []
         }
       ],
       "events": [
@@ -266728,7 +268001,7 @@
       "area_id": "cogwork-core",
       "name": "Cog Dancers",
       "source_file": "cogwork-core/cog-dancers.json",
-      "source_sha256": "128d83dec1496cb0b2040d1e8f5131dfd731efc337db05baa88cd0cd43a9a188",
+      "source_sha256": "f30cb9a48e6893e43342db53c9ffeae2d3ed8c364deec41ffc298461ec013e9b",
       "geometry_act_independent": true,
       "notes": "Boss needs only any crest to be beatable. The big line attack can be parried with appropriate timing.",
       "nodes": [
@@ -266753,6 +268026,12 @@
         {
           "id": "cogwork-core/cog-dancers#bossarena",
           "name": "BossArena",
+          "notes": "",
+          "declared": true
+        },
+        {
+          "id": "cogwork-core/cog-dancers#post-mechanism",
+          "name": "post mechanism",
           "notes": "",
           "declared": true
         }
@@ -266823,10 +268102,12 @@
         {
           "id": "cogwork-core/cog-dancers@b1",
           "requirement": {
-            "raw": "none",
+            "raw": "defeat Cogwork Dancers Boss Fight",
             "mode": "expression",
             "dnf": [
-              []
+              [
+                "event:mapper/282aae6f-3964-4935-93ea-5beaa6ef9fa4"
+              ]
             ],
             "annotations": [],
             "catalogue_recovered": false,
@@ -266854,10 +268135,12 @@
         {
           "id": "cogwork-core/cog-dancers@b2",
           "requirement": {
-            "raw": "none",
+            "raw": "defeat Cogwork Dancers Boss Fight",
             "mode": "expression",
             "dnf": [
-              []
+              [
+                "event:mapper/282aae6f-3964-4935-93ea-5beaa6ef9fa4"
+              ]
             ],
             "annotations": [],
             "catalogue_recovered": false,
@@ -266949,49 +268232,17 @@
         {
           "id": "cogwork-core/cog-dancers@t",
           "requirement": {
-            "raw": "activate Cog dancers - clawline mechanism 2 AND (cling grip left OR easy scuttlebrace OR (faydown AND (ledge grab right OR easy [reaper,architect,beast,shaman] pogo)))",
+            "raw": "none",
             "mode": "expression",
             "dnf": [
-              [
-                "event:mapper/bea53919-190a-4a4d-929c-276f0e5df104",
-                "mapper:cling-grip-direction:left"
-              ],
-              [
-                "event:mapper/bea53919-190a-4a4d-929c-276f0e5df104",
-                "mapper:scuttlebrace:easy"
-              ],
-              [
-                "event:mapper/bea53919-190a-4a4d-929c-276f0e5df104",
-                "item:faydown-cloak",
-                "mapper:ledge-grab-direction:right"
-              ],
-              [
-                "event:mapper/bea53919-190a-4a4d-929c-276f0e5df104",
-                "item:faydown-cloak",
-                "mapper:reaper-crest-pogo:easy"
-              ],
-              [
-                "event:mapper/bea53919-190a-4a4d-929c-276f0e5df104",
-                "item:faydown-cloak",
-                "mapper:architect-crest-pogo:easy"
-              ],
-              [
-                "event:mapper/bea53919-190a-4a4d-929c-276f0e5df104",
-                "item:faydown-cloak",
-                "mapper:beast-crest-pogo:easy"
-              ],
-              [
-                "event:mapper/bea53919-190a-4a4d-929c-276f0e5df104",
-                "item:faydown-cloak",
-                "mapper:shaman-crest-pogo:easy"
-              ]
+              []
             ],
             "annotations": [],
             "catalogue_recovered": false,
             "minimum_skip_tier": 0,
             "unresolved_reasons": []
           },
-          "notes": "probably one way",
+          "notes": "",
           "source_line": 0,
           "raw_cells": {
             "mapper_id": "8b4eece4-3386-4546-828a-900bf38e31fa"
@@ -267000,7 +268251,7 @@
           "unresolved_reasons": [],
           "alias": "T",
           "name": "top1",
-          "source_node_id": "cogwork-core/cog-dancers#top",
+          "source_node_id": "cogwork-core/cog-dancers#post-mechanism",
           "target": {
             "raw": "cogwork-core/cogwork-core-north-main@b",
             "room_id": "cogwork-core/cogwork-core-north-main",
@@ -267174,6 +268425,90 @@
           "name": "LeftSide",
           "source_node_id": "cogwork-core/cog-dancers#baseleft",
           "target_node_id": "cogwork-core/cog-dancers#bossarena"
+        },
+        {
+          "id": "cogwork-core/cog-dancers#top>post-mechanism@pm",
+          "requirement": {
+            "raw": "activate Cog dancers - clawline mechanism 2 AND (cling grip left OR easy scuttlebrace OR (faydown AND (ledge grab right OR easy [reaper,architect,beast,shaman] pogo)))",
+            "mode": "expression",
+            "dnf": [
+              [
+                "event:mapper/bea53919-190a-4a4d-929c-276f0e5df104",
+                "mapper:cling-grip-direction:left"
+              ],
+              [
+                "event:mapper/bea53919-190a-4a4d-929c-276f0e5df104",
+                "mapper:scuttlebrace:easy"
+              ],
+              [
+                "event:mapper/bea53919-190a-4a4d-929c-276f0e5df104",
+                "item:faydown-cloak",
+                "mapper:ledge-grab-direction:right"
+              ],
+              [
+                "event:mapper/bea53919-190a-4a4d-929c-276f0e5df104",
+                "item:faydown-cloak",
+                "mapper:reaper-crest-pogo:easy"
+              ],
+              [
+                "event:mapper/bea53919-190a-4a4d-929c-276f0e5df104",
+                "item:faydown-cloak",
+                "mapper:architect-crest-pogo:easy"
+              ],
+              [
+                "event:mapper/bea53919-190a-4a4d-929c-276f0e5df104",
+                "item:faydown-cloak",
+                "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "event:mapper/bea53919-190a-4a4d-929c-276f0e5df104",
+                "item:faydown-cloak",
+                "mapper:shaman-crest-pogo:easy"
+              ]
+            ],
+            "annotations": [],
+            "catalogue_recovered": false,
+            "minimum_skip_tier": 0,
+            "unresolved_reasons": []
+          },
+          "notes": "",
+          "source_line": 0,
+          "raw_cells": {
+            "mapper_id": "afe87ec3-fd37-4df4-aad0-9e3a4331ff3a"
+          },
+          "logic_status": "active",
+          "unresolved_reasons": [],
+          "alias": "PM",
+          "name": "post mechanism",
+          "source_node_id": "cogwork-core/cog-dancers#top",
+          "target_node_id": "cogwork-core/cog-dancers#post-mechanism"
+        },
+        {
+          "id": "cogwork-core/cog-dancers#post-mechanism>top@pm",
+          "requirement": {
+            "raw": "activate Cog dancers - clawline mechanism 2 ",
+            "mode": "expression",
+            "dnf": [
+              [
+                "event:mapper/bea53919-190a-4a4d-929c-276f0e5df104"
+              ]
+            ],
+            "annotations": [],
+            "catalogue_recovered": false,
+            "minimum_skip_tier": 0,
+            "unresolved_reasons": []
+          },
+          "notes": "",
+          "source_line": 0,
+          "raw_cells": {
+            "mapper_id": "e6de2c6b-c536-4ec8-b843-b06e1fb3af18"
+          },
+          "logic_status": "active",
+          "unresolved_reasons": [],
+          "alias": "PM",
+          "name": "post mechanism",
+          "source_node_id": "cogwork-core/cog-dancers#post-mechanism",
+          "target_node_id": "cogwork-core/cog-dancers#top"
         }
       ],
       "events": [
@@ -276855,11 +278190,21 @@
             "dnf": [
               [
                 "mapper:silk-soar:1"
+              ],
+              [
+                "event:mapper/2bcd3044-2e86-4845-87d5-6b0f8a41becf",
+                "mapper:proficient-movement:none"
+              ],
+              [
+                "event:mapper/2bcd3044-2e86-4845-87d5-6b0f8a41becf",
+                "item:cling-grip"
+              ],
+              [
+                "event:mapper/2bcd3044-2e86-4845-87d5-6b0f8a41becf",
+                "mapper:scuttlebrace:easy"
               ]
             ],
-            "annotations": [
-              "dependency needs one exact event: Activate Whispering Vaults Shard Box"
-            ],
+            "annotations": [],
             "catalogue_recovered": true,
             "minimum_skip_tier": 0,
             "unresolved_reasons": []
@@ -278171,26 +279516,41 @@
           "id": "whispering-vaults/whispering-vaults-hub-area#this-fucking-thing>lowest-hallway@a1",
           "requirement": {
             "raw": "(Activate Fuckass Shortcut Box I Forgot About AND (Silk Soar OR Ledge Grab OR Clawline OR Faydown Cloak OR Cling Grip))",
-            "mode": "unresolved",
-            "dnf": [],
-            "annotations": [
-              "dependency needs one exact event: Activate Fuckass Shortcut Box I Forgot About"
+            "mode": "expression",
+            "dnf": [
+              [
+                "event:mapper/fbeee50d-411d-485f-9005-fa12553fc888",
+                "mapper:silk-soar:1"
+              ],
+              [
+                "event:mapper/fbeee50d-411d-485f-9005-fa12553fc888",
+                "capability:ledge-grab"
+              ],
+              [
+                "event:mapper/fbeee50d-411d-485f-9005-fa12553fc888",
+                "item:clawline"
+              ],
+              [
+                "event:mapper/fbeee50d-411d-485f-9005-fa12553fc888",
+                "item:faydown-cloak"
+              ],
+              [
+                "event:mapper/fbeee50d-411d-485f-9005-fa12553fc888",
+                "item:cling-grip"
+              ]
             ],
+            "annotations": [],
             "catalogue_recovered": true,
             "minimum_skip_tier": 0,
-            "unresolved_reasons": [
-              "dependency needs one exact event: Activate Fuckass Shortcut Box I Forgot About"
-            ]
+            "unresolved_reasons": []
           },
           "notes": "",
           "source_line": 0,
           "raw_cells": {
             "mapper_id": "edb43c34-b531-496f-8146-9e3d0f3e6aa7"
           },
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "dependency needs one exact event: Activate Fuckass Shortcut Box I Forgot About"
-          ],
+          "logic_status": "active",
+          "unresolved_reasons": [],
           "alias": "A1",
           "name": "Ascent 1",
           "source_node_id": "whispering-vaults/whispering-vaults-hub-area#this-fucking-thing",
@@ -279066,28 +280426,6 @@
           "name": "IHATEYOUIHATEYOUIHATEYOU",
           "source_node_id": "whispering-vaults/whispering-vaults-hub-area#this-fucking-thing",
           "target_node_id": "whispering-vaults/whispering-vaults-hub-area#ground"
-        },
-        {
-          "id": "reviewed:vaults-hub-lower-descent",
-          "alias": "reviewed:vaults-hub-lower-descent",
-          "name": "Left Side Shaft to Lowest Hallway",
-          "source_node_id": "whispering-vaults/whispering-vaults-hub-area#left-side-shaft",
-          "target_node_id": "whispering-vaults/whispering-vaults-hub-area#lowest-hallway",
-          "requirement": {
-            "raw": "",
-            "mode": "expression",
-            "dnf": [
-              []
-            ],
-            "annotations": [],
-            "minimum_skip_tier": 0,
-            "unresolved_reasons": []
-          },
-          "notes": "",
-          "source_line": 0,
-          "raw_cells": {},
-          "logic_status": "active",
-          "unresolved_reasons": []
         }
       ],
       "events": [
@@ -280045,7 +281383,7 @@
       "area_id": "whispering-vaults",
       "name": "Whispering Vaults Jumps",
       "source_file": "whispering-vaults/whispering-vaults-jumps.json",
-      "source_sha256": "86736ca3f8a07147d5fb6d1bd845d7b5eb6c22be1e6423994209240bbbd72190",
+      "source_sha256": "b5c7e6d8ad245c22d24419c6a75363de1db7b5535b70251afdde82da893fc288",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -280108,7 +281446,7 @@
         {
           "id": "whispering-vaults/whispering-vaults-jumps@b",
           "requirement": {
-            "raw": "Nothing.",
+            "raw": "None",
             "mode": "expression",
             "dnf": [
               []
@@ -281506,32 +282844,6 @@
           "name": "Collect More",
           "source_node_id": "whispering-vaults/whispering-vaults-palace#collectibles-2-tm",
           "target_node_id": "whispering-vaults/whispering-vaults-palace#sky-high"
-        },
-        {
-          "id": "whispering-vaults/whispering-vaults-palace#collectibles-tm>collectibles-2-tm@native-reviewed",
-          "alias": "whispering-vaults/whispering-vaults-palace#collectibles-tm>collectibles-2-tm@native-reviewed",
-          "name": "Collectibles(TM) to Collectibles 2(TM)",
-          "source_node_id": "whispering-vaults/whispering-vaults-palace#collectibles-tm",
-          "target_node_id": "whispering-vaults/whispering-vaults-palace#collectibles-2-tm",
-          "requirement": {
-            "raw": "",
-            "mode": "expression",
-            "dnf": [
-              [
-                "item:cling-grip",
-                "item:faydown-cloak",
-                "item:clawline"
-              ]
-            ],
-            "annotations": [],
-            "minimum_skip_tier": 0,
-            "unresolved_reasons": []
-          },
-          "notes": "",
-          "source_line": 0,
-          "raw_cells": {},
-          "logic_status": "active",
-          "unresolved_reasons": []
         }
       ],
       "events": [
@@ -282800,11 +284112,13 @@
                 "mapper:scuttlebrace:none",
                 "macro:progressive-swift-step-full",
                 "capability:ledge-grab"
+              ],
+              [
+                "event:mapper/7421475b-a0c0-4d59-8948-f9826d9c3dfc",
+                "item:faydown-cloak"
               ]
             ],
-            "annotations": [
-              "dependency needs one exact event: Activate Logic Box"
-            ],
+            "annotations": [],
             "catalogue_recovered": true,
             "minimum_skip_tier": 0,
             "unresolved_reasons": []
@@ -286249,57 +287563,6 @@
           "name": "Bottom Right Upper to Lower",
           "source_node_id": "whiteward/whiteward-descent-connection#bottom-right-upper",
           "target_node_id": "whiteward/whiteward-descent-connection#bottom-right-lower"
-        },
-        {
-          "id": "reviewed:whiteward-mrb-upper:up",
-          "alias": "reviewed:whiteward-mrb-upper:up",
-          "name": "Bottom Right (Upper) to Middle (Right)",
-          "source_node_id": "whiteward/whiteward-descent-connection#bottom-right-upper",
-          "target_node_id": "whiteward/whiteward-descent-connection#middle-right",
-          "requirement": {
-            "raw": "",
-            "mode": "expression",
-            "dnf": [
-              [
-                "macro:usable-magma-bell",
-                "item:silk-soar"
-              ],
-              [
-                "item:faydown-cloak",
-                "item:cling-grip"
-              ]
-            ],
-            "annotations": [],
-            "minimum_skip_tier": 0,
-            "unresolved_reasons": []
-          },
-          "notes": "",
-          "source_line": 0,
-          "raw_cells": {},
-          "logic_status": "active",
-          "unresolved_reasons": []
-        },
-        {
-          "id": "reviewed:whiteward-mrb-upper:down",
-          "alias": "reviewed:whiteward-mrb-upper:down",
-          "name": "Middle (Right) to Bottom Right (Upper)",
-          "source_node_id": "whiteward/whiteward-descent-connection#middle-right",
-          "target_node_id": "whiteward/whiteward-descent-connection#bottom-right-upper",
-          "requirement": {
-            "raw": "",
-            "mode": "expression",
-            "dnf": [
-              []
-            ],
-            "annotations": [],
-            "minimum_skip_tier": 0,
-            "unresolved_reasons": []
-          },
-          "notes": "",
-          "source_line": 0,
-          "raw_cells": {},
-          "logic_status": "active",
-          "unresolved_reasons": []
         }
       ],
       "events": [
@@ -289713,7 +290976,7 @@
       "area_id": "high-halls",
       "name": "High Halls Shaft Bottom",
       "source_file": "high-halls/high-halls-shaft-bottom.json",
-      "source_sha256": "1445d93b65805af87576f54bf83d7e964c578ae1524d8484992c06d366cf5a4e",
+      "source_sha256": "0e6ad00b3f61d555a980bd248b0f0ddf607cdb55a41141307ba3b4bbfe76cb86",
       "geometry_act_independent": true,
       "notes": "can touch up this room later, it looks functional right now.",
       "nodes": [
@@ -290294,7 +291557,7 @@
         {
           "id": "high-halls/high-halls-shaft-bottom#top-right>top@t",
           "requirement": {
-            "raw": "(faydown cloak AND (((run OR clawline left) AND ledge grab left) OR cling grip left)) OR silk soar OR (cling grip left AND easy pogo off Minister) ",
+            "raw": "(faydown cloak AND (((run OR clawline left) AND ledge grab left) OR cling grip left)) OR silk soar OR (cling grip left AND easy pogo off Minister) \nOR (easy shaman pogo AND easy pogo off minister AND faydown)",
             "mode": "expression",
             "dnf": [
               [
@@ -290317,6 +291580,11 @@
               [
                 "mapper:cling-grip-direction:left",
                 "mapper:enemy-type-pogo:Song Administrator:easy"
+              ],
+              [
+                "mapper:shaman-crest-pogo:easy",
+                "mapper:enemy-type-pogo:Song Administrator:easy",
+                "item:faydown-cloak"
               ]
             ],
             "annotations": [],
@@ -308325,7 +309593,7 @@
       "area_id": "bilewater",
       "name": "Bilewater Upper Bloatroach Tower",
       "source_file": "bilewater/bilewater-upper-bloatroach-tower.json",
-      "source_sha256": "69a98960dc24db84c2521440d1d36e2d7212ba06ba02e2e14447c0fc40bcde2a",
+      "source_sha256": "49446a5afa911cf5814e1a90d0e95f2d4b1b2a6b9aaddaff56e7eb5f997bda52",
       "geometry_act_independent": true,
       "notes": "MASSIVE OVERHAUL - 11/25/26 by Hutyrix",
       "nodes": [
@@ -308707,7 +309975,7 @@
         {
           "id": "bilewater/bilewater-upper-bloatroach-tower#lower-left>middle-right@lmr",
           "requirement": {
-            "raw": "(cling grip both AND clawline right x 4 AND (drifters OR (clawline left x 1 AND medium [flea brew,plasmium,voltvessels] stall x 1))) \n\nOR (medium silk soar cancel x 1 AND cling grip left AND (faydown AND clawline right x 2 AND ledge grab right))\n\n\nOR (intended pogo off bloatroach AND (faydown OR clawline both x 5) AND cling grip right)\nOR (easy pogo off bloatroach AND (easy shaman pogo OR medium [reaper,beast] pogo) AND faydown)\nOR (medium pogo off bloatroach AND cling grip right AND faydown AND medium damage boost off bloatroach (x 2))\nOR (medium pogo off bloatroach AND medium silk soar cancel x 1 AND cling grip both AND (easy beast pogo OR (dash right AND (easy [wanderer,reaper,shaman] pogo OR (medium damage boost x 2 AND medium [witch,architect] pogo)))))\n\nOR (hard shaman scuttle slide AND hard damage boost x 2 AND medium pogo off bloatroach AND hard pale nails stall x 2 (good luck))",
+            "raw": "(cling grip both AND clawline right x 4 AND (drifters OR (clawline left x 1 AND medium [flea brew,plasmium,voltvessels] stall x 1))) \n\nOR (medium silk soar cancel x 1 AND cling grip left AND (faydown AND clawline right x 2 AND ledge grab right))\n\n\nOR (intended pogo off bloatroach AND (faydown OR clawline both x 5) AND cling grip right)\nOR (easy pogo off bloatroach AND (easy shaman pogo OR medium [reaper,beast] pogo) AND faydown)\nOR (medium pogo off bloatroach AND cling grip right AND faydown AND medium damage boost off bloatroach (x 2))\nOR (medium pogo off bloatroach AND medium silk soar cancel x 1 AND cling grip both AND (easy beast pogo OR clawline right x 2 OR (dash right AND (easy [wanderer,reaper,shaman] pogo OR (medium damage boost x 2 AND medium [witch,architect] pogo)))))\n\nOR (hard shaman scuttle slide AND hard damage boost x 2 AND medium pogo off bloatroach AND hard pale nails stall x 2 (good luck))",
             "mode": "expression",
             "dnf": [
               [
@@ -308776,6 +310044,12 @@
                 "mapper:silk-soar-cancel:medium:1",
                 "mapper:cling-grip-direction:both",
                 "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "mapper:enemy-type-pogo:Bloat Roach:medium",
+                "mapper:silk-soar-cancel:medium:1",
+                "mapper:cling-grip-direction:both",
+                "mapper:clawline:right:2"
               ],
               [
                 "mapper:enemy-type-pogo:Bloat Roach:medium",
@@ -309883,13 +311157,13 @@
         {
           "id": "bilewater/bilewater-upper-bloatroach-tower#middle-left>top@mlt",
           "requirement": {
-            "raw": "(silk soar x 1 AND (proficient movement OR silkhearts x 1) AND (cling grip left OR faydown)) OR (medium silk soar cancel x 1 OR (easy silk soar cancel AND silkhearts x 1))",
+            "raw": "(silk soar x 1 AND (proficient movement OR silkhearts x 1) AND (cling grip right OR faydown)) OR (medium silk soar cancel x 1 OR (easy silk soar cancel AND silkhearts x 1))",
             "mode": "expression",
             "dnf": [
               [
                 "mapper:silk-soar:1",
                 "mapper:proficient-movement:none",
-                "mapper:cling-grip-direction:left"
+                "mapper:cling-grip-direction:right"
               ],
               [
                 "mapper:silk-soar:1",
@@ -309899,7 +311173,7 @@
               [
                 "mapper:silk-soar:1",
                 "count:progressive-silkheart:1",
-                "mapper:cling-grip-direction:left"
+                "mapper:cling-grip-direction:right"
               ],
               [
                 "mapper:silk-soar:1",
@@ -323564,7 +324838,7 @@
       "area_id": "memorium",
       "name": "Seed Shooty Memorium",
       "source_file": "memorium/seed-shooty-memorium.json",
-      "source_sha256": "3ffe655a71bba23ec018d676cb3dc49f1ff9224e06ce404b0d639372a6de5f51",
+      "source_sha256": "490ed730abbcb1c4e38669aae644f76f0a3c78824cdf887e5332f8944bba48b6",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -323835,7 +325109,7 @@
         {
           "id": "memorium/seed-shooty-memorium#middle>top@3",
           "requirement": {
-            "raw": "(faydown AND (cling grip either OR (Easy scuttlebrace))) \nOR silk soar\nOR (faydown AND easy pogo off pollenica AND (easy [reaper,wanderer,shaman] pogo OR medium [hunter] pogo))\nOR (ledge grab either AND faydown AND easy pogo off pollenica AND (easy [hunter,beast,witch,architect] pogo))\nOR (cling grip right AND (hard reaper bind stall OR hard shaman pogo OR ((cbt wanderer  bind stall OR (hard wanderer bind stall AND clawline right x 1)) AND have tool: multibinder AND ( Have: Crest Slot Wanderer Blue 1 OR Have: Crest Slot Wanderer Blue 2))))\nOR (cling grip either AND drifters AND easy shaman pogo)\nOR (cling grip left AND hard flea brew stall AND hard beast heal stall)",
+            "raw": "(faydown AND (cling grip either OR (Easy scuttlebrace))) \nOR silk soar\nOR (faydown AND easy pogo off pollenica AND (easy [reaper,wanderer,shaman] pogo OR medium [hunter] pogo))\nOR (ledge grab either AND faydown AND easy pogo off pollenica AND (easy [hunter,beast,witch,architect] pogo))\nOR (cling grip right AND (hard reaper bind stall OR hard shaman pogo OR (hard reaper pogo AND medium damage boost) OR ((cbt wanderer  bind stall OR (hard wanderer bind stall AND clawline right x 1)) AND have tool: multibinder AND ( Have: Crest Slot Wanderer Blue 1 OR Have: Crest Slot Wanderer Blue 2))))\nOR (cling grip either AND drifters AND easy shaman pogo)\nOR (cling grip left AND hard flea brew stall AND hard beast heal stall)",
             "mode": "expression",
             "dnf": [
               [
@@ -323903,6 +325177,11 @@
               ],
               [
                 "mapper:cling-grip-direction:right",
+                "mapper:reaper-crest-pogo:hard",
+                "mapper:damage-boost:medium:1"
+              ],
+              [
+                "mapper:cling-grip-direction:right",
                 "mapper:wanderer-crest-heal-stall:cbt",
                 "received:Multibinder",
                 "received:Crest Slot: Wanderer (Blue 1)"
@@ -323943,7 +325222,7 @@
             "minimum_skip_tier": 0,
             "unresolved_reasons": []
           },
-          "notes": "OR (clawline AND hard wanderer pogo) feels a bit to hard to me idk\n\ncouldn't replicate  reaper + cling grip right, removed, probably it was old syntax without mentioning heal stall?",
+          "notes": "couldn't replicate  reaper + cling grip right, removed, probably it was old syntax without mentioning heal stall? \n\n(heric here I KNOW its possible but I cant recreat it for the life of me so wont add it back)",
           "source_line": 0,
           "raw_cells": {
             "mapper_id": "bf11dd99-e199-44aa-a669-8dcb0225c617"
@@ -323958,22 +325237,14 @@
         {
           "id": "memorium/seed-shooty-memorium#bottom>middle@4",
           "requirement": {
-            "raw": "silk soar x 1\nOR Easy scuttlebrace\nOR (faydown cloak AND (ledge grab right OR medium shaman pogo OR cling grip right)) \nOR (faydown cloak AND medium pogo off mawling AND (medium [reaper,wanderer,beast,witch] pogo OR hard [hunter,architect] pogo))\n\nOR cling grip left (hutyrix added this from report in discord 16/11, not to mention cling grip both was NOT accounted)",
+            "raw": "silk soar OR cling grip left OR (Faydown AND (cling grip right OR medium shaman pogo OR ledge grab right OR medium beast needle strike OR (easy damage boost off mawling AND (easy beast pogo OR dash right OR clawline right OR drifters)))) OR easy scuttlebrace(hutyrix added this from report in discord 16/11, not to mention cling grip both was NOT accounted)",
             "mode": "expression",
             "dnf": [
               [
                 "mapper:silk-soar:1"
               ],
               [
-                "mapper:scuttlebrace:easy"
-              ],
-              [
-                "item:faydown-cloak",
-                "mapper:ledge-grab-direction:right"
-              ],
-              [
-                "item:faydown-cloak",
-                "mapper:shaman-crest-pogo:medium"
+                "mapper:cling-grip-direction:left"
               ],
               [
                 "item:faydown-cloak",
@@ -323981,36 +325252,38 @@
               ],
               [
                 "item:faydown-cloak",
-                "mapper:enemy-type-pogo:Bone Roller:medium",
-                "mapper:reaper-crest-pogo:medium"
+                "mapper:shaman-crest-pogo:medium"
               ],
               [
                 "item:faydown-cloak",
-                "mapper:enemy-type-pogo:Bone Roller:medium",
-                "mapper:wanderer-crest-pogo:medium"
+                "mapper:ledge-grab-direction:right"
               ],
               [
                 "item:faydown-cloak",
-                "mapper:enemy-type-pogo:Bone Roller:medium",
-                "mapper:beast-crest-pogo:medium"
+                "mapper:beast-crest-needle-strike:medium"
               ],
               [
                 "item:faydown-cloak",
-                "mapper:enemy-type-pogo:Bone Roller:medium",
-                "mapper:witch-crest-pogo:medium"
+                "mapper:enemy-damage-boost:Bone Roller:easy",
+                "mapper:beast-crest-pogo:easy"
               ],
               [
                 "item:faydown-cloak",
-                "mapper:enemy-type-pogo:Bone Roller:medium",
-                "mapper:hunter-crest-pogo:hard"
+                "mapper:enemy-damage-boost:Bone Roller:easy",
+                "mapper:dash-direction:right"
               ],
               [
                 "item:faydown-cloak",
-                "mapper:enemy-type-pogo:Bone Roller:medium",
-                "mapper:architect-crest-pogo:hard"
+                "mapper:enemy-damage-boost:Bone Roller:easy",
+                "mapper:clawline:right:1"
               ],
               [
-                "mapper:cling-grip-direction:left"
+                "item:faydown-cloak",
+                "mapper:enemy-damage-boost:Bone Roller:easy",
+                "item:drifters-cloak"
+              ],
+              [
+                "mapper:scuttlebrace:easy"
               ]
             ],
             "annotations": [],
@@ -327763,7 +329036,7 @@
       "area_id": "the-slab",
       "name": "Slab Cell",
       "source_file": "the-slab/slab-cell.json",
-      "source_sha256": "01ed20bfdf576b1b9a5fb7a1820b77c6d64559ac6b7a33fb7010e39d57d049f6",
+      "source_sha256": "3760f55eb827c252698d0863ce672767417666a7bb8a85745a69348762c8db86",
       "geometry_act_independent": true,
       "notes": "I'll go over this when I'm more sane",
       "nodes": [
@@ -327870,12 +329143,6 @@
           "declared": true
         },
         {
-          "id": "the-slab/slab-cell#fall1",
-          "name": "Fall1",
-          "notes": "",
-          "declared": true
-        },
-        {
           "id": "the-slab/slab-cell#prelude1",
           "name": "Prelude1",
           "notes": "",
@@ -327906,8 +329173,8 @@
           "declared": true
         },
         {
-          "id": "the-slab/slab-cell#bottom",
-          "name": "Bottom",
+          "id": "the-slab/slab-cell#almost-bottom",
+          "name": "Almost Bottom",
           "notes": "",
           "declared": true
         }
@@ -329484,7 +330751,7 @@
         {
           "id": "the-slab/slab-cell#bridge-center-top>bridge-center@o",
           "requirement": {
-            "raw": "activate heretic lever lower AND (cling grip any OR scuttlebrace)",
+            "raw": "activate heretic lever lower AND (cling grip any OR scuttlebrace OR faydown)",
             "mode": "expression",
             "dnf": [
               [
@@ -329494,6 +330761,10 @@
               [
                 "event:mapper/0b547d15-6aa6-417a-8a2f-6db28b472360",
                 "mapper:scuttlebrace:none"
+              ],
+              [
+                "event:mapper/0b547d15-6aa6-417a-8a2f-6db28b472360",
+                "item:faydown-cloak"
               ]
             ],
             "annotations": [],
@@ -329541,15 +330812,26 @@
         {
           "id": "the-slab/slab-cell#cavern>bridge-center-top@p",
           "requirement": {
-            "raw": "cling grip right OR (faydown cloak AND scuttlebrace)",
+            "raw": "cling grip either OR silk soar OR (easy scuttlebrace AND (faydown OR medium shaman pogo OR medium beast bind stall))",
             "mode": "expression",
             "dnf": [
               [
-                "mapper:cling-grip-direction:right"
+                "mapper:cling-grip-direction:any"
               ],
               [
-                "item:faydown-cloak",
-                "mapper:scuttlebrace:none"
+                "mapper:silk-soar:1"
+              ],
+              [
+                "mapper:scuttlebrace:easy",
+                "item:faydown-cloak"
+              ],
+              [
+                "mapper:scuttlebrace:easy",
+                "mapper:shaman-crest-pogo:medium"
+              ],
+              [
+                "mapper:scuttlebrace:easy",
+                "mapper:beast-crest-heal-stall:medium"
               ]
             ],
             "annotations": [],
@@ -329570,18 +330852,67 @@
           "target_node_id": "the-slab/slab-cell#bridge-center-top"
         },
         {
-          "id": "the-slab/slab-cell#flea2>bridge-center-top@q",
+          "id": "the-slab/slab-cell#flea2>cavern@r",
           "requirement": {
-            "raw": "faydown cloak AND (scuttlebrace OR cling grip left)",
+            "raw": "sprint right OR faydown OR sharpdart OR clawline right OR cling grip either OR easy beast pogo OR flea brew OR (medium [hunter,architect] pogo AND (medium voltvessels stall OR medium plasmium stall x 2 OR ((medium silkshot original stall OR easy plasmium stall) AND ledge grab right)))",
             "mode": "expression",
             "dnf": [
               [
-                "item:faydown-cloak",
-                "mapper:scuttlebrace:none"
+                "mapper:sprint-direction:right"
               ],
               [
-                "item:faydown-cloak",
-                "mapper:cling-grip-direction:left"
+                "item:faydown-cloak"
+              ],
+              [
+                "mapper:sharpdart:1"
+              ],
+              [
+                "mapper:clawline:right:1"
+              ],
+              [
+                "mapper:cling-grip-direction:any"
+              ],
+              [
+                "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "mapper:flea-brew-jump:none"
+              ],
+              [
+                "mapper:hunter-crest-pogo:medium",
+                "mapper:tool-stall:Voltvessels:medium:1"
+              ],
+              [
+                "mapper:hunter-crest-pogo:medium",
+                "mapper:tool-stall:Plasmium Phial:medium:2"
+              ],
+              [
+                "mapper:hunter-crest-pogo:medium",
+                "mapper:tool-stall:Silkshot (Original):medium:1",
+                "mapper:ledge-grab-direction:right"
+              ],
+              [
+                "mapper:hunter-crest-pogo:medium",
+                "mapper:tool-stall:Plasmium Phial:easy:1",
+                "mapper:ledge-grab-direction:right"
+              ],
+              [
+                "mapper:architect-crest-pogo:medium",
+                "mapper:tool-stall:Voltvessels:medium:1"
+              ],
+              [
+                "mapper:architect-crest-pogo:medium",
+                "mapper:tool-stall:Plasmium Phial:medium:2"
+              ],
+              [
+                "mapper:architect-crest-pogo:medium",
+                "mapper:tool-stall:Silkshot (Original):medium:1",
+                "mapper:ledge-grab-direction:right"
+              ],
+              [
+                "mapper:architect-crest-pogo:medium",
+                "mapper:tool-stall:Plasmium Phial:easy:1",
+                "mapper:ledge-grab-direction:right"
               ]
             ],
             "annotations": [],
@@ -329592,41 +330923,58 @@
           "notes": "",
           "source_line": 0,
           "raw_cells": {
-            "mapper_id": "fdf283e9-bec8-423b-bd4b-f6b2f1777f9d"
+            "mapper_id": "85118270-c064-4d96-a4ae-4b5c1e21bb98"
           },
           "logic_status": "active",
           "unresolved_reasons": [],
-          "alias": "Q",
-          "name": "Flea2",
+          "alias": "R",
+          "name": "CavernCrossing",
           "source_node_id": "the-slab/slab-cell#flea2",
-          "target_node_id": "the-slab/slab-cell#bridge-center-top"
+          "target_node_id": "the-slab/slab-cell#cavern"
         },
         {
-          "id": "the-slab/slab-cell#bridge-center-top>flea2@q",
+          "id": "the-slab/slab-cell#cavern>flea2@r",
           "requirement": {
-            "raw": "faydown cloak OR dash left OR clawline left x 1 OR sharpdart x 1 OR drifters cloak OR medium beast needle strike OR medium beast pogo",
+            "raw": "sprint left OR cling grip left OR ledge grab left OR sharpdart OR clawline left OR easy flea brew stall OR (easy [hunter,architect] pogo AND medium silkshot original stall) OR easy [voltvessels,plasmium] stall OR easy shaman pogo OR easy beast pogo",
             "mode": "expression",
             "dnf": [
               [
-                "item:faydown-cloak"
+                "mapper:sprint-direction:left"
               ],
               [
-                "mapper:dash-direction:left"
+                "mapper:cling-grip-direction:left"
               ],
               [
-                "mapper:clawline:left:1"
+                "mapper:ledge-grab-direction:left"
               ],
               [
                 "mapper:sharpdart:1"
               ],
               [
-                "item:drifters-cloak"
+                "mapper:clawline:left:1"
               ],
               [
-                "mapper:beast-crest-needle-strike:medium"
+                "mapper:tool-stall:Flea Brew:easy:1"
               ],
               [
-                "mapper:beast-crest-pogo:medium"
+                "mapper:hunter-crest-pogo:easy",
+                "mapper:tool-stall:Silkshot (Original):medium:1"
+              ],
+              [
+                "mapper:architect-crest-pogo:easy",
+                "mapper:tool-stall:Silkshot (Original):medium:1"
+              ],
+              [
+                "mapper:tool-stall:Voltvessels:easy:1"
+              ],
+              [
+                "mapper:tool-stall:Plasmium Phial:easy:1"
+              ],
+              [
+                "mapper:shaman-crest-pogo:easy"
+              ],
+              [
+                "mapper:beast-crest-pogo:easy"
               ]
             ],
             "annotations": [],
@@ -329634,20 +330982,20 @@
             "minimum_skip_tier": 0,
             "unresolved_reasons": []
           },
-          "notes": "with no horizontal you miss the platform and land in Fall1",
+          "notes": "",
           "source_line": 0,
           "raw_cells": {
-            "mapper_id": "bace6bd4-ce56-4b5f-8564-34f7f79d9363"
+            "mapper_id": "01fbd1a6-58e7-4310-b344-9fc38e0dfe52"
           },
           "logic_status": "active",
           "unresolved_reasons": [],
-          "alias": "Q",
-          "name": "Flea2",
-          "source_node_id": "the-slab/slab-cell#bridge-center-top",
+          "alias": "R",
+          "name": "CavernCrossing",
+          "source_node_id": "the-slab/slab-cell#cavern",
           "target_node_id": "the-slab/slab-cell#flea2"
         },
         {
-          "id": "the-slab/slab-cell#flea2>fall1@r",
+          "id": "the-slab/slab-cell#flea2>prelude1@s",
           "requirement": {
             "raw": "none (falling)",
             "mode": "expression",
@@ -329662,121 +331010,17 @@
           "notes": "",
           "source_line": 0,
           "raw_cells": {
-            "mapper_id": "34ad38e8-f1b4-4fd5-a87d-e8af98f6fcf8"
+            "mapper_id": "6d55a4ec-b792-44f8-b75a-3de20209db12"
           },
           "logic_status": "active",
           "unresolved_reasons": [],
-          "alias": "R",
-          "name": "FleaFall",
+          "alias": "S",
+          "name": "DropPrelude",
           "source_node_id": "the-slab/slab-cell#flea2",
-          "target_node_id": "the-slab/slab-cell#fall1"
+          "target_node_id": "the-slab/slab-cell#prelude1"
         },
         {
-          "id": "the-slab/slab-cell#fall1>flea2@r",
-          "requirement": {
-            "raw": "cling grip left OR ledge grab left OR medium shaman pogo OR scuttlebrace OR faydown cloak OR silk soar",
-            "mode": "expression",
-            "dnf": [
-              [
-                "mapper:cling-grip-direction:left"
-              ],
-              [
-                "mapper:ledge-grab-direction:left"
-              ],
-              [
-                "mapper:shaman-crest-pogo:medium"
-              ],
-              [
-                "mapper:scuttlebrace:none"
-              ],
-              [
-                "item:faydown-cloak"
-              ],
-              [
-                "mapper:silk-soar:1"
-              ]
-            ],
-            "annotations": [],
-            "catalogue_recovered": false,
-            "minimum_skip_tier": 0,
-            "unresolved_reasons": []
-          },
-          "notes": "",
-          "source_line": 0,
-          "raw_cells": {
-            "mapper_id": "ebf8b03d-871f-4e1a-8da0-278438a9b083"
-          },
-          "logic_status": "active",
-          "unresolved_reasons": [],
-          "alias": "R",
-          "name": "FleaFall",
-          "source_node_id": "the-slab/slab-cell#fall1",
-          "target_node_id": "the-slab/slab-cell#flea2"
-        },
-        {
-          "id": "the-slab/slab-cell#cavern>fall1@s",
-          "requirement": {
-            "raw": "none (jump)",
-            "mode": "expression",
-            "dnf": [
-              []
-            ],
-            "annotations": [],
-            "catalogue_recovered": false,
-            "minimum_skip_tier": 0,
-            "unresolved_reasons": []
-          },
-          "notes": "",
-          "source_line": 0,
-          "raw_cells": {
-            "mapper_id": "bc328dd4-65ea-4848-a22a-410819cf8a72"
-          },
-          "logic_status": "active",
-          "unresolved_reasons": [],
-          "alias": "S",
-          "name": "CavernFall",
-          "source_node_id": "the-slab/slab-cell#cavern",
-          "target_node_id": "the-slab/slab-cell#fall1"
-        },
-        {
-          "id": "the-slab/slab-cell#fall1>cavern@s",
-          "requirement": {
-            "raw": "faydown cloak OR cling grip right OR scuttlebrace OR (medium beast needle strike AND ledge grab right)",
-            "mode": "expression",
-            "dnf": [
-              [
-                "item:faydown-cloak"
-              ],
-              [
-                "mapper:cling-grip-direction:right"
-              ],
-              [
-                "mapper:scuttlebrace:none"
-              ],
-              [
-                "mapper:beast-crest-needle-strike:medium",
-                "mapper:ledge-grab-direction:right"
-              ]
-            ],
-            "annotations": [],
-            "catalogue_recovered": false,
-            "minimum_skip_tier": 0,
-            "unresolved_reasons": []
-          },
-          "notes": "",
-          "source_line": 0,
-          "raw_cells": {
-            "mapper_id": "0eb9d58c-3d13-4227-9016-109dbef36ec8"
-          },
-          "logic_status": "active",
-          "unresolved_reasons": [],
-          "alias": "S",
-          "name": "CavernFall",
-          "source_node_id": "the-slab/slab-cell#fall1",
-          "target_node_id": "the-slab/slab-cell#cavern"
-        },
-        {
-          "id": "the-slab/slab-cell#fall1>prelude1@t",
+          "id": "the-slab/slab-cell#cavern>prelude1@t",
           "requirement": {
             "raw": "none (falling)",
             "mode": "expression",
@@ -329797,20 +331041,25 @@
           "unresolved_reasons": [],
           "alias": "T",
           "name": "FallPrelude",
-          "source_node_id": "the-slab/slab-cell#fall1",
+          "source_node_id": "the-slab/slab-cell#cavern",
           "target_node_id": "the-slab/slab-cell#prelude1"
         },
         {
-          "id": "the-slab/slab-cell#prelude1>fall1@t",
+          "id": "the-slab/slab-cell#prelude1>cavern@t",
           "requirement": {
-            "raw": "cling grip right OR scuttlebrace OR (faydown cloak AND cling grip left) OR silk soar",
+            "raw": "cling grip right \nOR (medium scuttlebrace AND (medium shaman pogo OR easy beast bind stall)) \nOR (faydown cloak AND cling grip left) OR silk soar",
             "mode": "expression",
             "dnf": [
               [
                 "mapper:cling-grip-direction:right"
               ],
               [
-                "mapper:scuttlebrace:none"
+                "mapper:scuttlebrace:medium",
+                "mapper:shaman-crest-pogo:medium"
+              ],
+              [
+                "mapper:scuttlebrace:medium",
+                "mapper:beast-crest-heal-stall:easy"
               ],
               [
                 "item:faydown-cloak",
@@ -329835,17 +331084,15 @@
           "alias": "T",
           "name": "FallPrelude",
           "source_node_id": "the-slab/slab-cell#prelude1",
-          "target_node_id": "the-slab/slab-cell#fall1"
+          "target_node_id": "the-slab/slab-cell#cavern"
         },
         {
-          "id": "the-slab/slab-cell#prelude1>poodle-top@u",
+          "id": "the-slab/slab-cell#prelude1>almost-bottom@u",
           "requirement": {
-            "raw": "clear poodle blockade",
+            "raw": "none (falling)",
             "mode": "expression",
             "dnf": [
-              [
-                "event:mapper/ee8a0436-e281-44b9-856d-ceadf809de0f"
-              ]
+              []
             ],
             "annotations": [],
             "catalogue_recovered": false,
@@ -329862,20 +331109,18 @@
           "alias": "U",
           "name": "PreludePoodle",
           "source_node_id": "the-slab/slab-cell#prelude1",
-          "target_node_id": "the-slab/slab-cell#poodle-top"
+          "target_node_id": "the-slab/slab-cell#almost-bottom"
         },
         {
-          "id": "the-slab/slab-cell#poodle-top>prelude1@u",
+          "id": "the-slab/slab-cell#almost-bottom>prelude1@u",
           "requirement": {
-            "raw": "clear poodle blockade AND (cling grip any OR scuttlebrace)",
+            "raw": "(cling grip any OR scuttlebrace)",
             "mode": "expression",
             "dnf": [
               [
-                "event:mapper/ee8a0436-e281-44b9-856d-ceadf809de0f",
                 "mapper:cling-grip-direction:any"
               ],
               [
-                "event:mapper/ee8a0436-e281-44b9-856d-ceadf809de0f",
                 "mapper:scuttlebrace:none"
               ]
             ],
@@ -329893,17 +331138,32 @@
           "unresolved_reasons": [],
           "alias": "U",
           "name": "PreludePoodle",
-          "source_node_id": "the-slab/slab-cell#poodle-top",
+          "source_node_id": "the-slab/slab-cell#almost-bottom",
           "target_node_id": "the-slab/slab-cell#prelude1"
         },
         {
-          "id": "the-slab/slab-cell#prelude1>bottom@v",
+          "id": "the-slab/slab-cell#almost-bottom>window@v",
           "requirement": {
-            "raw": "swim",
+            "raw": "swim OR dash right OR clawline right OR faydown OR drifters OR sharpdart",
             "mode": "expression",
             "dnf": [
               [
                 "capability:swim"
+              ],
+              [
+                "mapper:dash-direction:right"
+              ],
+              [
+                "mapper:clawline:right:1"
+              ],
+              [
+                "item:faydown-cloak"
+              ],
+              [
+                "item:drifters-cloak"
+              ],
+              [
+                "mapper:sharpdart:1"
               ]
             ],
             "annotations": [],
@@ -329920,17 +331180,32 @@
           "unresolved_reasons": [],
           "alias": "V",
           "name": "PreludeBottom",
-          "source_node_id": "the-slab/slab-cell#prelude1",
-          "target_node_id": "the-slab/slab-cell#bottom"
+          "source_node_id": "the-slab/slab-cell#almost-bottom",
+          "target_node_id": "the-slab/slab-cell#window"
         },
         {
-          "id": "the-slab/slab-cell#poodle-top>bottom@w",
+          "id": "the-slab/slab-cell#almost-bottom>poodle-bottom@w",
           "requirement": {
-            "raw": "swim",
+            "raw": "swim OR dash left OR clawline left OR faydown OR drifters OR sharpdart",
             "mode": "expression",
             "dnf": [
               [
                 "capability:swim"
+              ],
+              [
+                "mapper:dash-direction:left"
+              ],
+              [
+                "mapper:clawline:left:1"
+              ],
+              [
+                "item:faydown-cloak"
+              ],
+              [
+                "item:drifters-cloak"
+              ],
+              [
+                "mapper:sharpdart:1"
               ]
             ],
             "annotations": [],
@@ -329947,17 +331222,128 @@
           "unresolved_reasons": [],
           "alias": "W",
           "name": "PoodleBottom",
-          "source_node_id": "the-slab/slab-cell#poodle-top",
-          "target_node_id": "the-slab/slab-cell#bottom"
+          "source_node_id": "the-slab/slab-cell#almost-bottom",
+          "target_node_id": "the-slab/slab-cell#poodle-bottom"
         },
         {
-          "id": "the-slab/slab-cell#poodle-bottom>bottom@x",
+          "id": "the-slab/slab-cell#poodle-bottom>almost-bottom@w",
           "requirement": {
-            "raw": "swim",
+            "raw": "(proficient movement AND faydown AND dash left AND cling grip left)\nOR (cling grip either AND ((faydown AND easy [hunter,wanderer] voltwater pogo) OR medium wanderer voltwater pogo))\nOR (cling grip left AND medium hunter voltwater pogo x 2)",
+            "mode": "expression",
+            "dnf": [
+              [
+                "mapper:proficient-movement:none",
+                "item:faydown-cloak",
+                "mapper:dash-direction:left",
+                "mapper:cling-grip-direction:left"
+              ],
+              [
+                "mapper:cling-grip-direction:any",
+                "item:faydown-cloak",
+                "mapper:voltvessel-water-pogo:hunter:easy:1"
+              ],
+              [
+                "mapper:cling-grip-direction:any",
+                "item:faydown-cloak",
+                "mapper:voltvessel-water-pogo:wanderer:easy:1"
+              ],
+              [
+                "mapper:cling-grip-direction:any",
+                "mapper:voltvessel-water-pogo:wanderer:medium:1"
+              ],
+              [
+                "mapper:cling-grip-direction:left",
+                "mapper:voltvessel-water-pogo:hunter:medium:2"
+              ]
+            ],
+            "annotations": [],
+            "catalogue_recovered": false,
+            "minimum_skip_tier": 0,
+            "unresolved_reasons": []
+          },
+          "notes": "",
+          "source_line": 0,
+          "raw_cells": {
+            "mapper_id": "96604329-03ce-492b-a291-b4539e8c42f1"
+          },
+          "logic_status": "active",
+          "unresolved_reasons": [],
+          "alias": "W",
+          "name": "PoodleBottom",
+          "source_node_id": "the-slab/slab-cell#poodle-bottom",
+          "target_node_id": "the-slab/slab-cell#almost-bottom"
+        },
+        {
+          "id": "the-slab/slab-cell#poodle-bottom>window@x",
+          "requirement": {
+            "raw": "swim \nOR sprint right \nOR clawline right \nOR faydown \nOR drifters\nOR easy beast pogo\nOR easy [architect,beast] charge\nOR (ledge grab right AND (medium architect pogo OR easy voltvessels stall x 2 OR ((medium hunter pogo OR hard shaman pogo) AND cling grip left AND proficient movement)))\nOR (easy [hunter,architect] pogo AND medium [voltvessels,silkshot original] stall)\nOR easy [hunter,wanderer] voltwater pogo",
             "mode": "expression",
             "dnf": [
               [
                 "capability:swim"
+              ],
+              [
+                "mapper:sprint-direction:right"
+              ],
+              [
+                "mapper:clawline:right:1"
+              ],
+              [
+                "item:faydown-cloak"
+              ],
+              [
+                "item:drifters-cloak"
+              ],
+              [
+                "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "mapper:architect-crest-needle-strike:easy"
+              ],
+              [
+                "mapper:beast-crest-needle-strike:easy"
+              ],
+              [
+                "mapper:ledge-grab-direction:right",
+                "mapper:architect-crest-pogo:medium"
+              ],
+              [
+                "mapper:ledge-grab-direction:right",
+                "mapper:tool-stall:Voltvessels:easy:2"
+              ],
+              [
+                "mapper:ledge-grab-direction:right",
+                "mapper:hunter-crest-pogo:medium",
+                "mapper:cling-grip-direction:left",
+                "mapper:proficient-movement:none"
+              ],
+              [
+                "mapper:ledge-grab-direction:right",
+                "mapper:shaman-crest-pogo:hard",
+                "mapper:cling-grip-direction:left",
+                "mapper:proficient-movement:none"
+              ],
+              [
+                "mapper:hunter-crest-pogo:easy",
+                "mapper:tool-stall:Voltvessels:medium:1"
+              ],
+              [
+                "mapper:hunter-crest-pogo:easy",
+                "mapper:tool-stall:Silkshot (Original):medium:1"
+              ],
+              [
+                "mapper:architect-crest-pogo:easy",
+                "mapper:tool-stall:Voltvessels:medium:1"
+              ],
+              [
+                "mapper:architect-crest-pogo:easy",
+                "mapper:tool-stall:Silkshot (Original):medium:1"
+              ],
+              [
+                "mapper:voltvessel-water-pogo:hunter:easy:1"
+              ],
+              [
+                "mapper:voltvessel-water-pogo:wanderer:easy:1"
               ]
             ],
             "annotations": [],
@@ -329975,16 +331361,61 @@
           "alias": "X",
           "name": "PoodleBB",
           "source_node_id": "the-slab/slab-cell#poodle-bottom",
-          "target_node_id": "the-slab/slab-cell#bottom"
+          "target_node_id": "the-slab/slab-cell#window"
         },
         {
-          "id": "the-slab/slab-cell#bottom>poodle-bottom@x",
+          "id": "the-slab/slab-cell#window>poodle-bottom@x",
           "requirement": {
-            "raw": "swim",
+            "raw": "swim \nOR sprint left \nOR clawline left \nOR faydown \nOR drifters \nOR easy beast pogo \nOR ((ledge grab left OR cling grip left) AND (easy architect charge))\nOR (easy [hunter,architect] pogo AND medium [voltvessels,silkshot original] stall)\nOR easy [hunter,wanderer] voltwater pogo",
             "mode": "expression",
             "dnf": [
               [
                 "capability:swim"
+              ],
+              [
+                "mapper:sprint-direction:left"
+              ],
+              [
+                "mapper:clawline:left:1"
+              ],
+              [
+                "item:faydown-cloak"
+              ],
+              [
+                "item:drifters-cloak"
+              ],
+              [
+                "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "mapper:ledge-grab-direction:left",
+                "mapper:architect-crest-needle-strike:easy"
+              ],
+              [
+                "mapper:cling-grip-direction:left",
+                "mapper:architect-crest-needle-strike:easy"
+              ],
+              [
+                "mapper:hunter-crest-pogo:easy",
+                "mapper:tool-stall:Voltvessels:medium:1"
+              ],
+              [
+                "mapper:hunter-crest-pogo:easy",
+                "mapper:tool-stall:Silkshot (Original):medium:1"
+              ],
+              [
+                "mapper:architect-crest-pogo:easy",
+                "mapper:tool-stall:Voltvessels:medium:1"
+              ],
+              [
+                "mapper:architect-crest-pogo:easy",
+                "mapper:tool-stall:Silkshot (Original):medium:1"
+              ],
+              [
+                "mapper:voltvessel-water-pogo:hunter:easy:1"
+              ],
+              [
+                "mapper:voltvessel-water-pogo:wanderer:easy:1"
               ]
             ],
             "annotations": [],
@@ -330001,62 +331432,8 @@
           "unresolved_reasons": [],
           "alias": "X",
           "name": "PoodleBB",
-          "source_node_id": "the-slab/slab-cell#bottom",
-          "target_node_id": "the-slab/slab-cell#poodle-bottom"
-        },
-        {
-          "id": "the-slab/slab-cell#window>bottom@y",
-          "requirement": {
-            "raw": "swim",
-            "mode": "expression",
-            "dnf": [
-              [
-                "capability:swim"
-              ]
-            ],
-            "annotations": [],
-            "catalogue_recovered": false,
-            "minimum_skip_tier": 0,
-            "unresolved_reasons": []
-          },
-          "notes": "",
-          "source_line": 0,
-          "raw_cells": {
-            "mapper_id": "0172bcd6-5088-42c6-ae9e-f0e1f29658f8"
-          },
-          "logic_status": "active",
-          "unresolved_reasons": [],
-          "alias": "Y",
-          "name": "BottomWindow",
           "source_node_id": "the-slab/slab-cell#window",
-          "target_node_id": "the-slab/slab-cell#bottom"
-        },
-        {
-          "id": "the-slab/slab-cell#bottom>window@y",
-          "requirement": {
-            "raw": "swim",
-            "mode": "expression",
-            "dnf": [
-              [
-                "capability:swim"
-              ]
-            ],
-            "annotations": [],
-            "catalogue_recovered": false,
-            "minimum_skip_tier": 0,
-            "unresolved_reasons": []
-          },
-          "notes": "",
-          "source_line": 0,
-          "raw_cells": {
-            "mapper_id": "4f646753-a1a6-4ea4-84c4-c15e896e6426"
-          },
-          "logic_status": "active",
-          "unresolved_reasons": [],
-          "alias": "Y",
-          "name": "BottomWindow",
-          "source_node_id": "the-slab/slab-cell#bottom",
-          "target_node_id": "the-slab/slab-cell#window"
+          "target_node_id": "the-slab/slab-cell#poodle-bottom"
         },
         {
           "id": "the-slab/slab-cell#prelude1>prelude2@pre",
@@ -330111,6 +331488,60 @@
           "name": "PreludeInternal",
           "source_node_id": "the-slab/slab-cell#prelude2",
           "target_node_id": "the-slab/slab-cell#prelude1"
+        },
+        {
+          "id": "the-slab/slab-cell#poodle-top>almost-bottom@y",
+          "requirement": {
+            "raw": "unlock poodle blockade",
+            "mode": "expression",
+            "dnf": [
+              [
+                "event:mapper/ee8a0436-e281-44b9-856d-ceadf809de0f"
+              ]
+            ],
+            "annotations": [],
+            "catalogue_recovered": false,
+            "minimum_skip_tier": 0,
+            "unresolved_reasons": []
+          },
+          "notes": "",
+          "source_line": 0,
+          "raw_cells": {
+            "mapper_id": "c2aad0c8-fe34-4575-9529-4d208d650e59"
+          },
+          "logic_status": "active",
+          "unresolved_reasons": [],
+          "alias": "Y",
+          "name": "PoodleTopCross",
+          "source_node_id": "the-slab/slab-cell#poodle-top",
+          "target_node_id": "the-slab/slab-cell#almost-bottom"
+        },
+        {
+          "id": "the-slab/slab-cell#almost-bottom>poodle-top@y",
+          "requirement": {
+            "raw": "unlock poodle blockade",
+            "mode": "expression",
+            "dnf": [
+              [
+                "event:mapper/ee8a0436-e281-44b9-856d-ceadf809de0f"
+              ]
+            ],
+            "annotations": [],
+            "catalogue_recovered": false,
+            "minimum_skip_tier": 0,
+            "unresolved_reasons": []
+          },
+          "notes": "",
+          "source_line": 0,
+          "raw_cells": {
+            "mapper_id": "da7ea8c4-4669-4c0b-acc0-4484d640fda5"
+          },
+          "logic_status": "active",
+          "unresolved_reasons": [],
+          "alias": "Y",
+          "name": "PoodleTopCross",
+          "source_node_id": "the-slab/slab-cell#almost-bottom",
+          "target_node_id": "the-slab/slab-cell#poodle-top"
         }
       ],
       "events": [
@@ -330322,7 +331753,7 @@
           "label": "Guardfly 2",
           "kind": "enemy",
           "drops": "both",
-          "node_id": "the-slab/slab-cell#fall1",
+          "node_id": "the-slab/slab-cell#flea2",
           "in_game_id": "\"Slab Fly Mid (1)\"[0]",
           "requirement": {
             "raw": "none",
@@ -331096,7 +332527,7 @@
       "area_id": "the-slab",
       "name": "Slab Cave Entrance",
       "source_file": "the-slab/slab-cave-entrance.json",
-      "source_sha256": "dd32abd63cc6e16e2cb1649d06ecd78c05d2fe897f4c681b71bd8cc7b2441761",
+      "source_sha256": "e1c70bfb412a4907534fc42140f3bcaca35f60835041fb85890543a793af0cd5",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -331111,7 +332542,7 @@
         {
           "id": "the-slab/slab-cave-entrance@d",
           "requirement": {
-            "raw": "silk soar OR (faydown cloak AND (cling grip any OR (scuttlebrace AND (hard air bind stall OR medium shaman pogo))))",
+            "raw": "silk soar OR (faydown cloak AND (cling grip any OR (scuttlebrace AND (easy bind stall OR easy shaman pogo))))",
             "mode": "expression",
             "dnf": [
               [
@@ -331124,12 +332555,12 @@
               [
                 "item:faydown-cloak",
                 "mapper:scuttlebrace:none",
-                "mapper:air-bind-stall:hard:1"
+                "mapper:heal-stall:easy"
               ],
               [
                 "item:faydown-cloak",
                 "mapper:scuttlebrace:none",
-                "mapper:shaman-crest-pogo:medium"
+                "mapper:shaman-crest-pogo:easy"
               ]
             ],
             "annotations": [],
@@ -335412,7 +336843,7 @@
       "area_id": "the-slab",
       "name": "Slab Prelude",
       "source_file": "the-slab/slab-prelude.json",
-      "source_sha256": "0d3a7c93c6bbfaeb962c582f6039416ceee4beef0aee5788f373f37a4b6c1414",
+      "source_sha256": "efaef517ef71968c49b55ecfd3d04c1c65ca9be0a69aece0a16472f4f7e957ee",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -335497,7 +336928,7 @@
         {
           "id": "the-slab/slab-prelude#lower>upper@lu",
           "requirement": {
-            "raw": "(faydown AND (cling grip any OR scuttlebrace)) OR silk soar",
+            "raw": "(faydown AND (cling grip any OR scuttlebrace)) OR silk soar\nOR (proficient movement AND hard beast bind stall AND cling grip left AND (dash left OR clawline left OR sharpdart OR medium plasmium stall OR cling grip right))\nOR (proficient movement AND cling grip both AND cbt shaman pogo AND cbt pale nails stall)",
             "mode": "expression",
             "dnf": [
               [
@@ -335510,6 +336941,42 @@
               ],
               [
                 "mapper:silk-soar:1"
+              ],
+              [
+                "mapper:proficient-movement:none",
+                "mapper:beast-crest-heal-stall:hard",
+                "mapper:cling-grip-direction:left",
+                "mapper:dash-direction:left"
+              ],
+              [
+                "mapper:proficient-movement:none",
+                "mapper:beast-crest-heal-stall:hard",
+                "mapper:cling-grip-direction:left",
+                "mapper:clawline:left:1"
+              ],
+              [
+                "mapper:proficient-movement:none",
+                "mapper:beast-crest-heal-stall:hard",
+                "mapper:cling-grip-direction:left",
+                "mapper:sharpdart:1"
+              ],
+              [
+                "mapper:proficient-movement:none",
+                "mapper:beast-crest-heal-stall:hard",
+                "mapper:cling-grip-direction:left",
+                "mapper:tool-stall:Plasmium Phial:medium:1"
+              ],
+              [
+                "mapper:proficient-movement:none",
+                "mapper:beast-crest-heal-stall:hard",
+                "mapper:cling-grip-direction:left",
+                "mapper:cling-grip-direction:right"
+              ],
+              [
+                "mapper:proficient-movement:none",
+                "mapper:cling-grip-direction:both",
+                "mapper:shaman-crest-pogo:cbt",
+                "mapper:skill-stall:Pale Nails:cbt:1"
               ]
             ],
             "annotations": [],
@@ -336937,7 +338404,7 @@
       "area_id": "the-slab",
       "name": "Slab Window",
       "source_file": "the-slab/slab-window.json",
-      "source_sha256": "1667bb6fe17c1ae60dfde2c6ea4ad197daae7487d238dff8f8dced33c48068b1",
+      "source_sha256": "584dd039fdaf6925563f492cd6e4c431803b6386a4d1d33e2faa75c3b6a7ef14",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -336956,6 +338423,12 @@
         {
           "id": "the-slab/slab-window#effigy",
           "name": "effigy",
+          "notes": "",
+          "declared": true
+        },
+        {
+          "id": "the-slab/slab-window#center",
+          "name": "center",
           "notes": "",
           "declared": true
         }
@@ -336999,19 +338472,17 @@
         {
           "id": "the-slab/slab-window#left>shards@ls",
           "requirement": {
-            "raw": "swim",
+            "raw": "none",
             "mode": "expression",
             "dnf": [
-              [
-                "capability:swim"
-              ]
+              []
             ],
             "annotations": [],
             "catalogue_recovered": false,
             "minimum_skip_tier": 0,
             "unresolved_reasons": []
           },
-          "notes": "",
+          "notes": "fall and hit left before water",
           "source_line": 0,
           "raw_cells": {
             "mapper_id": "49f585f9-6d22-4ffd-ad80-004b3f538af1"
@@ -337019,53 +338490,85 @@
           "logic_status": "active",
           "unresolved_reasons": [],
           "alias": "LS",
-          "name": "Shards",
+          "name": "Shards Left",
           "source_node_id": "the-slab/slab-window#left",
           "target_node_id": "the-slab/slab-window#shards"
         },
         {
-          "id": "the-slab/slab-window#shards>left@ls",
+          "id": "the-slab/slab-window#center>shards@rs",
           "requirement": {
-            "raw": "cling grip right OR scuttlebrace OR (faydown cloak AND cling grip left)",
+            "raw": "none",
             "mode": "expression",
             "dnf": [
-              [
-                "mapper:cling-grip-direction:right"
-              ],
-              [
-                "mapper:scuttlebrace:none"
-              ],
-              [
-                "item:faydown-cloak",
-                "mapper:cling-grip-direction:left"
-              ]
+              []
             ],
             "annotations": [],
             "catalogue_recovered": false,
             "minimum_skip_tier": 0,
             "unresolved_reasons": []
           },
-          "notes": "",
+          "notes": "same as above",
           "source_line": 0,
           "raw_cells": {
-            "mapper_id": "1314de43-6e15-4c4d-aa83-a4fe7d6e25e6"
+            "mapper_id": "1c47da6e-516e-4305-823a-2465b3e4279c"
           },
           "logic_status": "active",
           "unresolved_reasons": [],
-          "alias": "LS",
-          "name": "Shards",
-          "source_node_id": "the-slab/slab-window#shards",
-          "target_node_id": "the-slab/slab-window#left"
+          "alias": "RS",
+          "name": "Shards Right",
+          "source_node_id": "the-slab/slab-window#center",
+          "target_node_id": "the-slab/slab-window#shards"
         },
         {
-          "id": "the-slab/slab-window#left>effigy@le",
+          "id": "the-slab/slab-window#left>center@fj",
           "requirement": {
-            "raw": "hit right AND cling grip right",
+            "raw": "cling grip either\nOR faydown\nOR sprint right\nOR clawline right\nOR sharpdart\nOR easy beast pogo\nOR medium shaman pogo\nOR (ledge grab right AND (proficient movement OR flea brew OR drifters OR easy voltvessels stall OR easy shaman pogo OR easy architect charge))",
             "mode": "expression",
             "dnf": [
               [
-                "mapper:attack:right",
-                "mapper:cling-grip-direction:right"
+                "mapper:cling-grip-direction:any"
+              ],
+              [
+                "item:faydown-cloak"
+              ],
+              [
+                "mapper:sprint-direction:right"
+              ],
+              [
+                "mapper:clawline:right:1"
+              ],
+              [
+                "mapper:sharpdart:1"
+              ],
+              [
+                "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "mapper:shaman-crest-pogo:medium"
+              ],
+              [
+                "mapper:ledge-grab-direction:right",
+                "mapper:proficient-movement:none"
+              ],
+              [
+                "mapper:ledge-grab-direction:right",
+                "mapper:flea-brew-jump:none"
+              ],
+              [
+                "mapper:ledge-grab-direction:right",
+                "item:drifters-cloak"
+              ],
+              [
+                "mapper:ledge-grab-direction:right",
+                "mapper:tool-stall:Voltvessels:easy:1"
+              ],
+              [
+                "mapper:ledge-grab-direction:right",
+                "mapper:shaman-crest-pogo:easy"
+              ],
+              [
+                "mapper:ledge-grab-direction:right",
+                "mapper:architect-crest-needle-strike:easy"
               ]
             ],
             "annotations": [],
@@ -337073,24 +338576,39 @@
             "minimum_skip_tier": 0,
             "unresolved_reasons": []
           },
-          "notes": "needs ironing",
+          "notes": "clawline and sharpdart are a little tight, but I wouldn't call them 'proficient movement'",
           "source_line": 0,
           "raw_cells": {
-            "mapper_id": "74492d18-72e9-4d12-95ea-92454b3e8c69"
+            "mapper_id": "da9f9e2b-047f-4b9b-9cea-efae8e320976"
           },
           "logic_status": "active",
           "unresolved_reasons": [],
-          "alias": "LE",
-          "name": "Effigy",
+          "alias": "FJ",
+          "name": "First Jump",
           "source_node_id": "the-slab/slab-window#left",
-          "target_node_id": "the-slab/slab-window#effigy"
+          "target_node_id": "the-slab/slab-window#center"
         },
         {
-          "id": "the-slab/slab-window#effigy>left@le",
+          "id": "the-slab/slab-window#center>left@fj",
           "requirement": {
-            "raw": "clawline left x 1 OR sharpdart x 1",
+            "raw": "sprint left\nOR faydown\nOR drifters\nOR ledge grab left\nOR cling grip either\nOR clawline left\nOR sharpdart",
             "mode": "expression",
             "dnf": [
+              [
+                "mapper:sprint-direction:left"
+              ],
+              [
+                "item:faydown-cloak"
+              ],
+              [
+                "item:drifters-cloak"
+              ],
+              [
+                "mapper:ledge-grab-direction:left"
+              ],
+              [
+                "mapper:cling-grip-direction:any"
+              ],
               [
                 "mapper:clawline:left:1"
               ],
@@ -337106,14 +338624,234 @@
           "notes": "",
           "source_line": 0,
           "raw_cells": {
-            "mapper_id": "a05f5ac7-282f-4327-aa1c-d8a3218076de"
+            "mapper_id": "e5751781-2f1b-48b3-b746-702268725f7e"
           },
           "logic_status": "active",
           "unresolved_reasons": [],
-          "alias": "LE",
-          "name": "Effigy",
-          "source_node_id": "the-slab/slab-window#effigy",
+          "alias": "FJ",
+          "name": "First Jump",
+          "source_node_id": "the-slab/slab-window#center",
           "target_node_id": "the-slab/slab-window#left"
+        },
+        {
+          "id": "the-slab/slab-window#center>effigy@sj",
+          "requirement": {
+            "raw": "sharpdart\nOR clawline right\nOR drifters\nOR (sprint right AND (dash right OR easy beast pogo OR easy beast charge OR (medium architect charge AND ledge grab right)))\n\nOR (faydown AND (proficient movement OR flea brew OR cling grip right OR easy [voltvessels,plasmium,flintslate,pale nails,thread storm,rune rage,cross stitch] stall OR easy bind stall OR easy [hunter,beast,architect,shaman,reaper,witch] pogo OR easy [beast,architect,wanderer] charge))\n\nOR (cling grip right AND (flea brew OR easy voltvessels stall OR easy [hunter,beast,reaper,architect] pogo OR easy [flintslate,thread storm,cross stitch,pale nails] stall x 2))\n\nOR (ledge grab right AND (easy beast charge OR medium beast pogo))\n",
+            "mode": "expression",
+            "dnf": [
+              [
+                "mapper:sharpdart:1"
+              ],
+              [
+                "mapper:clawline:right:1"
+              ],
+              [
+                "item:drifters-cloak"
+              ],
+              [
+                "mapper:sprint-direction:right",
+                "mapper:dash-direction:right"
+              ],
+              [
+                "mapper:sprint-direction:right",
+                "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "mapper:sprint-direction:right",
+                "mapper:beast-crest-needle-strike:easy"
+              ],
+              [
+                "mapper:sprint-direction:right",
+                "mapper:architect-crest-needle-strike:medium",
+                "mapper:ledge-grab-direction:right"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:proficient-movement:none"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:flea-brew-jump:none"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:cling-grip-direction:right"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:tool-stall:Voltvessels:easy:1"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:tool-stall:Plasmium Phial:easy:1"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:tool-stall:Flintslate:easy:1"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:skill-stall:Pale Nails:easy:1"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:skill-stall:Thread Storm:easy:1"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:skill-stall:Rune Rage:easy:1"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:skill-stall:Cross Stitch:easy:1"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:heal-stall:easy"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:hunter-crest-pogo:easy"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:architect-crest-pogo:easy"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:shaman-crest-pogo:easy"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:reaper-crest-pogo:easy"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:witch-crest-pogo:easy"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:beast-crest-needle-strike:easy"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:architect-crest-needle-strike:easy"
+              ],
+              [
+                "item:faydown-cloak",
+                "mapper:wanderer-crest-needle-strike:easy"
+              ],
+              [
+                "mapper:cling-grip-direction:right",
+                "mapper:flea-brew-jump:none"
+              ],
+              [
+                "mapper:cling-grip-direction:right",
+                "mapper:tool-stall:Voltvessels:easy:1"
+              ],
+              [
+                "mapper:cling-grip-direction:right",
+                "mapper:hunter-crest-pogo:easy"
+              ],
+              [
+                "mapper:cling-grip-direction:right",
+                "mapper:beast-crest-pogo:easy"
+              ],
+              [
+                "mapper:cling-grip-direction:right",
+                "mapper:reaper-crest-pogo:easy"
+              ],
+              [
+                "mapper:cling-grip-direction:right",
+                "mapper:architect-crest-pogo:easy"
+              ],
+              [
+                "mapper:cling-grip-direction:right",
+                "mapper:tool-stall:Flintslate:easy:2"
+              ],
+              [
+                "mapper:cling-grip-direction:right",
+                "mapper:skill-stall:Thread Storm:easy:2"
+              ],
+              [
+                "mapper:cling-grip-direction:right",
+                "mapper:skill-stall:Cross Stitch:easy:2"
+              ],
+              [
+                "mapper:cling-grip-direction:right",
+                "mapper:skill-stall:Pale Nails:easy:2"
+              ],
+              [
+                "mapper:ledge-grab-direction:right",
+                "mapper:beast-crest-needle-strike:easy"
+              ],
+              [
+                "mapper:ledge-grab-direction:right",
+                "mapper:beast-crest-pogo:medium"
+              ]
+            ],
+            "annotations": [],
+            "catalogue_recovered": false,
+            "minimum_skip_tier": 0,
+            "unresolved_reasons": []
+          },
+          "notes": "",
+          "source_line": 0,
+          "raw_cells": {
+            "mapper_id": "166f1ade-bd6e-43ea-a6f3-426bbb90a03b"
+          },
+          "logic_status": "active",
+          "unresolved_reasons": [],
+          "alias": "SJ",
+          "name": "Second Jump",
+          "source_node_id": "the-slab/slab-window#center",
+          "target_node_id": "the-slab/slab-window#effigy"
+        },
+        {
+          "id": "the-slab/slab-window#effigy>center@sj",
+          "requirement": {
+            "raw": "clawline left\nOR sharpdart\nOR (sprint left AND (dash left OR faydown))\nOR (cling grip right AND faydown)",
+            "mode": "expression",
+            "dnf": [
+              [
+                "mapper:clawline:left:1"
+              ],
+              [
+                "mapper:sharpdart:1"
+              ],
+              [
+                "mapper:sprint-direction:left",
+                "mapper:dash-direction:left"
+              ],
+              [
+                "mapper:sprint-direction:left",
+                "item:faydown-cloak"
+              ],
+              [
+                "mapper:cling-grip-direction:right",
+                "item:faydown-cloak"
+              ]
+            ],
+            "annotations": [],
+            "catalogue_recovered": false,
+            "minimum_skip_tier": 0,
+            "unresolved_reasons": []
+          },
+          "notes": "",
+          "source_line": 0,
+          "raw_cells": {
+            "mapper_id": "a095c45e-7df7-4c63-8beb-0886b77285d7"
+          },
+          "logic_status": "active",
+          "unresolved_reasons": [],
+          "alias": "SJ",
+          "name": "Second Jump",
+          "source_node_id": "the-slab/slab-window#effigy",
+          "target_node_id": "the-slab/slab-window#center"
         }
       ],
       "events": [],
@@ -352416,7 +354154,7 @@
       "area_id": "sands-of-karak",
       "name": "Sands of Karak Upper Left Long Room",
       "source_file": "sands-of-karak/sands-of-karak-upper-left-long-room.json",
-      "source_sha256": "fd4a94a61dd30586fd4126690fd07f7269bc620f6570daebae8cad082c31019b",
+      "source_sha256": "c55bfb71866757a0e3339f06841c9b4f7e0626dbcc160213e119dcb143165fed",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -352443,7 +354181,7 @@
         {
           "id": "sands-of-karak/sands-of-karak-upper-left-long-room@l",
           "requirement": {
-            "raw": "None",
+            "raw": "defeat THE Boss: Raging Conchfly",
             "mode": "expression",
             "dnf": [
               [
@@ -376033,7 +377771,7 @@
       "area_id": "putrified-ducts",
       "name": "Putrified Ducts Map Room",
       "source_file": "putrified-ducts/putrified-ducts-map-room.json",
-      "source_sha256": "47f0d841ddbc68a699a477706668a64fb93f694b62cbf7a877bdd0114b65a856",
+      "source_sha256": "98e91cd480ebb747988251832a8c87f87feafebd8e02a75778e0f8524657b2c6",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -376082,11 +377820,11 @@
         {
           "id": "event:mapper/59af2fb6-eb02-436c-b9f6-f619529f89a7",
           "requirement": {
-            "raw": "Intended pogo off barnak OR Silk Soar",
+            "raw": "required surprise adoption OR Silk Soar",
             "mode": "expression",
             "dnf": [
               [
-                "mapper:enemy-type-pogo:Swamp Barnacle:none"
+                "mapper:enemy-presence:Barnak"
               ],
               [
                 "mapper:silk-soar:1"
@@ -376113,11 +377851,11 @@
         {
           "id": "putrified-ducts/putrified-ducts-map-room::mapper-check:59af2fb6-eb02-436c-b9f6-f619529f89a7:836212",
           "requirement": {
-            "raw": "Intended pogo off barnak OR Silk Soar",
+            "raw": "required surprise adoption OR Silk Soar",
             "mode": "expression",
             "dnf": [
               [
-                "mapper:enemy-type-pogo:Swamp Barnacle:none"
+                "mapper:enemy-presence:Barnak"
               ],
               [
                 "mapper:silk-soar:1"
@@ -376203,7 +377941,7 @@
       "area_id": "putrified-ducts",
       "name": "Putrified Ducts Path To Vog",
       "source_file": "putrified-ducts/putrified-ducts-path-to-vog.json",
-      "source_sha256": "2b65c02c7ba67ebc49f0a4e55dea67c9ec3c580bc9411650f01579dbb0d84f04",
+      "source_sha256": "5a2109703c8314e3b01b2ecee453247afb4a1b3bc45e32c75dbbff6ce5141f5c",
       "geometry_act_independent": true,
       "notes": "",
       "nodes": [
@@ -376412,7 +378150,7 @@
         {
           "id": "putrified-ducts/putrified-ducts-path-to-vog#main>camp@tc",
           "requirement": {
-            "raw": "Clawline Right OR Sharpdart OR ( Swim AND ( Dash Right OR Sprint Right OR Drifters Cloak OR Faydown Cloak OR ( intended pogo off barnak AND ( Easy hunter pogo OR Hard reaper pogo OR ( ledge grab right AND Easy reaper pogo ) OR easy beast pogo OR easy architect pogo OR Easy shaman pogo OR Easy plasmium stall OR easy Flintslate stall OR easy voltvessels stall OR flea brew jump OR easy thread storm stall OR easy cross stitch stall OR easy rune rage stall OR easy pale nails stall ) ) ) )",
+            "raw": "Clawline Right OR Sharpdart OR ( Swim AND ( Dash Right OR Sprint Right OR Drifters Cloak OR Faydown Cloak OR ( intended pogo off barnak AND ( Easy hunter pogo OR Hard reaper pogo OR ( ledge grab right AND Easy reaper pogo ) OR easy beast pogo OR easy architect pogo OR Easy shaman pogo OR Easy plasmium stall OR easy Flintslate stall OR easy voltvessels stall OR flea brew jump OR easy thread storm stall OR easy cross stitch stall OR easy rune rage stall OR easy pale nails stall ) ) ) ) OR ( sprint right AND faydown cloak )",
             "mode": "expression",
             "dnf": [
               [
@@ -376507,6 +378245,10 @@
                 "capability:swim",
                 "mapper:enemy-type-pogo:Swamp Barnacle:none",
                 "mapper:skill-stall:Pale Nails:easy:1"
+              ],
+              [
+                "mapper:sprint-direction:right",
+                "item:faydown-cloak"
               ]
             ],
             "annotations": [],
@@ -397213,7 +398955,7 @@
       "area_id": "wish-menus",
       "name": "Bone Bottom Wish Wall",
       "source_file": "wish-menus/bone-bottom-wish-wall.json",
-      "source_sha256": "5839c1e1313ce0a7f9326dedd7a6450246a9fa4912ba16d5f4cf921caf0a4f3c",
+      "source_sha256": "1b034f1d6909364d75eac88b7c082f9047ff8b1420cb5bda7fe04be322e6e778",
       "geometry_act_independent": true,
       "notes": "Access to the Wish Wall (and this virtual room) is gated by defeating Bell Beast. All wishes below therefore have that as a prerequisite.",
       "nodes": [
@@ -397755,7 +399497,7 @@
           },
           "logic_status": "active",
           "unresolved_reasons": [],
-          "label": "hornet statuette",
+          "label": "Hornet Statuette",
           "node_id": "wish-menus/bone-bottom-wish-wall#room",
           "canonical_location": "Hornet Statuette",
           "canonical_mapping_confidence": "explicit",

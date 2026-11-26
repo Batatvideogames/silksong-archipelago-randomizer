@@ -698,11 +698,12 @@ USEFUL_ITEMS: FrozenSet[str] = frozenset(
 item_table: Dict[str, int] = {
     name: ITEM_BASE_ID + index
     for index, (name, _category) in enumerate(ITEM_TABLE_SOURCE)
+    if not name.startswith(('Journal Entry: ', 'Journal Completion: '))
 }
 
 ITEM_TABLE_SOURCE = tuple(
     row for row in dict.fromkeys(ITEM_TABLE_SOURCE)
-    if row[1] != LORE_TABLET_CATEGORY or row[0] in LORE_TABLET_ITEM_NAMES
+    if row[0] in item_table and (row[1] != LORE_TABLET_CATEGORY or row[0] in LORE_TABLET_ITEM_NAMES)
 )
 
 from .enemy_souls import SOUL_CATALOGUE as ENEMY_SOUL_CATALOGUE, item_name as enemy_soul_name
@@ -781,7 +782,6 @@ item_name_groups: Dict[str, set[str]] = {
     "Currency": {name for name, category in ITEM_TABLE_SOURCE if category == "Currency"},
     "Resources": {name for name, category in ITEM_TABLE_SOURCE if category == "Resource"},
     "Boss Credits": set(BOSS_CREDIT_BY_LOCATION.values()),
-    "Journal Entries": set(JOURNAL_ITEMS.values()) - {JOURNAL},
     "Enemy Souls": {enemy_soul_name(row["name"]) for row in ENEMY_SOUL_CATALOGUE},
     "NPC Souls": {npc_soul_name(row["name"]) for row in NPC_SOUL_CATALOGUE if not row.get("legacy")},
     "Boss Souls": {row["item"] for row in BOSS_SOUL_CATALOGUE} | {SETH_SOUL},
@@ -811,8 +811,6 @@ def _classification_for(name: str) -> ItemClassification:
         return ItemClassification.progression
     if name == JOURNAL:
         return ItemClassification.progression
-    if ITEM_CATEGORY_BY_NAME[name] == "Journal":
-        return ItemClassification.progression if name.startswith('Journal Entry: ') else ItemClassification.filler
     if name in PROGRESSION_ITEMS:
         return ItemClassification.progression
     if name in USEFUL_ITEMS:
@@ -1485,6 +1483,7 @@ def get_dynamic_trap_capacity(
     shuffle_wish_offers: bool = False,
     starting_silk_soar: bool = False,
     starting_craw_summons: bool = False,
+    journal_locations: frozenset[str] | None = None,
 ) -> int:
     """Count filler entries that can be replaced by traps."""
 
@@ -1499,6 +1498,7 @@ def get_dynamic_trap_capacity(
             act_two_only=act_two_only,
             start_fully_mapped=start_fully_mapped,
             act_one_only=act_one_only,
+            journal_locations=journal_locations,
 
             retain_green_prince_key=retain_green_prince_key,
             alphabet_mode=alphabet_mode,
@@ -1828,7 +1828,7 @@ def build_item_pool_entries(
             from .boss_journal import excluded_locations, ITEM_BY_LOCATION
             journal_locations = frozenset(ITEM_BY_LOCATION) - excluded_locations(
                 goal_excluded_location_names, 1 if act_one_only else 2 if act_two_only else 3)
-        entries.extend(ItemPoolEntry(item, "Journal")
+        entries.extend(ItemPoolEntry(JOURNAL if item == JOURNAL else "Rosaries (60)", "Journal")
                        for location, item in JOURNAL_ITEMS.items() if location in journal_locations)
 
     # Act 2 may keep the otherwise Verdania-only key as an optional bingo
@@ -1921,11 +1921,11 @@ def build_item_pool_entries(
         indices = [index for index, entry in enumerate(entries)
                    if entry.placement_category is None
                    and item_data_table[entry.name].classification == ItemClassification.filler
-                   and entry.source_category not in {'Memento', 'Materium', 'Farsight', 'Bellhome', 'MemoryLocket', 'Journal'}]
+                   and entry.source_category not in {'Memento', 'Materium', 'Farsight', 'Bellhome', 'MemoryLocket'}]
         if len(indices) < len(soul_pool_entries):
             raise OptionError(
                 f"Soul randomization needs {len(soul_pool_entries)} anywhere filler slots. "
-                f"only {len(indices)} are available. Enable more anywhere cache or resource checks."
+                f"only {len(indices)} are available. Enable Journal Randomization or more anywhere cache or resource checks."
             )
         rng = trap_randomizer or Random(0)
         for soul, index in zip(soul_pool_entries, rng.sample(indices, len(soul_pool_entries))):

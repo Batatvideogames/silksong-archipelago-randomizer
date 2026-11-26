@@ -187,8 +187,7 @@ def prepare_world(world, graph):
             result[quota(name)] = ()
     for row in CATALOGUE:
         name = row['name']
-        result[seen(name)] = (req('Journal Entry: ' + name if 'Journal: ' + name in randomized
-                                 else encounter(name), crest=False),)
+        result[seen(name)] = (req(encounter(name), crest=False),)
     book = (req(boss_journal.JOURNAL, crest=False),) if randomized else gate_location(
         world, boss_journal.JOURNAL_LOCATION, REQUIREMENTS[boss_journal.JOURNAL_LOCATION])
     result['Event: Bugs of Pharloom Completed'] = tuple(replace(rule, all_of=(*rule.all_of, ENTRY_COUNT))

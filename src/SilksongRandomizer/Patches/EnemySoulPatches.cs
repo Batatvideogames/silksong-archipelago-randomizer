@@ -16,8 +16,6 @@ namespace SilksongRandomizer.Patches
     {
         private static readonly AccessTools.FieldRef<EnemyDeathEffects, EnemyJournalRecord> Journal =
             AccessTools.FieldRefAccess<EnemyDeathEffects, EnemyJournalRecord>("journalRecord");
-        private static readonly AccessTools.FieldRef<EnemyDeathEffects, bool> DidFire =
-            AccessTools.FieldRefAccess<EnemyDeathEffects, bool>("didFire");
         private static readonly Dictionary<GameObject, (SaveState state, string[] species)> Hidden =
             new Dictionary<GameObject, (SaveState, string[])>();
         private static readonly Dictionary<GameObject, (SaveState state, BattleWave wave)> SkippedBossEnemies = new Dictionary<GameObject, (SaveState, BattleWave)>();
@@ -135,8 +133,8 @@ namespace SilksongRandomizer.Patches
             key += "|" + fsm + "|" + name;
             if (States.TryGetValue(key, out string[] required)) Add(required);
             if (StateBattles.TryGetValue(key, out string parent)) Add(Battles[parent]);
-            if (IsClawmaidenRemoval(scene, path, fsm, name) && EnemySoulState.IsFirstKillPending(state, "Clawmaiden"))
-                missing.Add("First Kill: Clawmaiden pending");
+            if (IsClawmaidenRemoval(scene, path, fsm, name) && EnemySoulState.IsJournalCheckPending(state, "Clawmaiden"))
+                missing.Add("Journal: Clawmaiden pending");
         }
 
         private static Dictionary<string, string> BuildStateBattles()
@@ -159,7 +157,7 @@ namespace SilksongRandomizer.Patches
         internal static bool CanEnterState(string scene, string path, string fsm, string name, SaveState state)
         {
             if (IsActThreeIntroBattle(scene, path)) return true;
-            if (IsClawmaidenRemoval(scene, path, fsm, name) && EnemySoulState.IsFirstKillPending(state, "Clawmaiden")) return false;
+            if (IsClawmaidenRemoval(scene, path, fsm, name) && EnemySoulState.IsJournalCheckPending(state, "Clawmaiden")) return false;
             string key = scene + "|" + path + "|" + fsm + "|" + name;
             return (!States.TryGetValue(key, out string[] species) || !MissingAny(state, species)) &&
                 (!StateBattles.TryGetValue(key, out string battle) || !MissingAny(state, Battles[battle]));
@@ -198,7 +196,7 @@ namespace SilksongRandomizer.Patches
             {
                 if (__instance.boolName?.Value != "marionettesBurned" ||
                     __instance.Fsm.GameObject.scene.name != "Hang_14" || __instance.Fsm.Name != "Control" ||
-                    !EnemySoulState.IsFirstKillPending(SaveState.Instance, "Clawmaiden")) return true;
+                    !EnemySoulState.IsJournalCheckPending(SaveState.Instance, "Clawmaiden")) return true;
                 string path = Utils.GetHierarchyPath(__instance.Fsm.GameObject.transform);
                 if (!(path == "Handmaiden Scene" && __instance.State.Name == "Idle") &&
                     !(IsClawmaidenActor(path) && __instance.State.Name == "Burned?")) return true;
@@ -217,7 +215,7 @@ namespace SilksongRandomizer.Patches
         {
             private static bool Prefix(DeactivateIfPlayerdataTrue __instance) =>
                 __instance.boolName != "defeatedWispPyreEffigy" || __instance.objectToDeactivate != null ||
-                !EnemySoulState.IsFirstKillPending(SaveState.Instance, "Burning Bug") ||
+                !EnemySoulState.IsJournalCheckPending(SaveState.Instance, "Burning Bug") ||
                 !IsBurningBugActor(__instance.gameObject.scene.name, Utils.GetHierarchyPath(__instance.transform));
         }
 
@@ -227,7 +225,7 @@ namespace SilksongRandomizer.Patches
             private static bool Prefix(PlayerDataTestResponse __instance, PlayerDataTest ___test)
             {
                 if (__instance.gameObject.scene.name != "Wisp_02" ||
-                    !EnemySoulState.IsFirstKillPending(SaveState.Instance, "Burning Bug") ||
+                    !EnemySoulState.IsJournalCheckPending(SaveState.Instance, "Burning Bug") ||
                     !IsBurningBugActor("Wisp_02", Utils.GetHierarchyPath(__instance.transform)) ||
                     ___test?.TestGroups?.Length != 1) return true;
                 var tests = ___test.TestGroups[0].Tests;
@@ -235,11 +233,6 @@ namespace SilksongRandomizer.Patches
                     !tests[0].BoolValue || tests[1].FieldName != "wisp02_enemiesReturned" || tests[1].BoolValue;
             }
         }
-
-        private static readonly ConditionalWeakTable<object, Reward> Rewards = new ConditionalWeakTable<object, Reward>();
-        private static readonly MethodInfo NativeCurrency = AccessTools.Method(typeof(HealthManager), "SpawnCurrency");
-
-        private sealed class Reward { internal bool Replaced; }
 
         internal static bool TryGetSpecies(Component component, out string species)
         {
@@ -270,28 +263,6 @@ namespace SilksongRandomizer.Patches
         private static EnemyJournalRecord JournalRecord(FsmStateAction action) =>
             (action is RecordJournalKill kill ? kill.Record?.Value :
                 action is RecordJournalKillV2 killV2 ? killV2.Record?.Value : null) as EnemyJournalRecord;
-
-        [HarmonyPatch]
-        private static class JournalActionDeath
-        {
-            private static IEnumerable<MethodBase> TargetMethods()
-            {
-                yield return AccessTools.Method(typeof(RecordJournalKill), nameof(RecordJournalKill.OnEnter));
-                yield return AccessTools.Method(typeof(RecordJournalKillV2), nameof(RecordJournalKillV2.OnEnter));
-            }
-
-            private static void Prefix(FsmStateAction __instance)
-            {
-                if (!EnemySoulState.TryGetSpecies(JournalRecord(__instance), out string species) ||
-                    !EnemySoulState.IsJournalDeath(species, __instance.Fsm.Name, __instance.State.Name)) return;
-                HealthManager health = __instance.Fsm.GameObject.GetComponent<HealthManager>();
-                if (health != null && health.WillAwardJournalKill && ClaimKill(SaveState.Instance, species))
-                {
-                    Rewards.Remove(health);
-                    Rewards.Add(health, new Reward { Replaced = true });
-                }
-            }
-        }
 
         internal static bool Hold(Transform transform)
         {
@@ -550,104 +521,5 @@ namespace SilksongRandomizer.Patches
             private static IEnumerator Empty() { yield break; }
         }
 
-        internal static bool ClaimKill(SaveState state, string species)
-        {
-            string location = EnemySoulState.LocationName(species, state);
-            if (!EnemySoulState.IsEnabled(state, species) || !state.IsLocationInSeed(location) ||
-                state.checkedLocations.Contains(location)) return false;
-            state.CheckLocation(location);
-            return state.checkedLocations.Contains(location);
-        }
-
-        [HarmonyPatch]
-        private static class EnemyDeath
-        {
-            private static MethodBase TargetMethod() => AccessTools.Method(typeof(EnemyDeathEffects), "ReceiveDeathEvent",
-                new[] { typeof(float?), typeof(AttackTypes), typeof(NailElements), typeof(GameObject), typeof(float),
-                        typeof(bool), typeof(Action<Transform>), typeof(bool).MakeByRefType(), typeof(GameObject).MakeByRefType() });
-
-            private static void Prefix(EnemyDeathEffects __instance, bool resetDeathEvent, Action<Transform> onCorpseBegin)
-            {
-                if (SaveState.Instance == null || string.IsNullOrEmpty(SaveState.Instance.enemySoulsJson) || SaveState.Instance.enemySoulsJson == "[]") return;
-                if (DidFire(__instance) && !resetDeathEvent) return;
-                HealthManager health = __instance.GetComponent<HealthManager>();
-                if (health == null || health.hasSpecialDeath || !health.isDead || !health.WillAwardJournalKill ||
-                    !TryGetSpecies(__instance, out string species)) return;
-                bool replaced = ClaimKill(SaveState.Instance, species);
-                if (onCorpseBegin?.Target != null)
-                {
-                    Rewards.Remove(onCorpseBegin.Target);
-                    Rewards.Add(onCorpseBegin.Target, new Reward { Replaced = replaced });
-                }
-            }
-        }
-
-        [HarmonyPatch(typeof(EnemyDeathEffects), "RecordKillForJournal")]
-        private static class ScriptedEnemyDeath
-        {
-            private static void Prefix(EnemyDeathEffects __instance)
-            {
-                if (string.IsNullOrEmpty(SaveState.Instance?.enemySoulsJson) || SaveState.Instance.enemySoulsJson == "[]") return;
-                HealthManager health = __instance.GetComponent<HealthManager>();
-                if (health == null || !health.WillAwardJournalKill ||
-                    !TryGetSpecies(__instance, out string species) || !EnemySoulState.HasScriptedDeath(species)) return;
-                if (ClaimKill(SaveState.Instance, species))
-                {
-                    Rewards.Remove(health);
-                    Rewards.Add(health, new Reward { Replaced = true });
-                }
-            }
-        }
-
-        [HarmonyPatch(typeof(HealthManager), nameof(HealthManager.Die), new[] {
-            typeof(float?), typeof(AttackTypes), typeof(NailElements), typeof(GameObject),
-            typeof(bool), typeof(float), typeof(bool), typeof(bool) })]
-        private static class ScriptedDeathCurrency
-        {
-            private static void Prefix(HealthManager __instance) => Rewards.Remove(__instance);
-            private static void Finalizer(HealthManager __instance) => Rewards.Remove(__instance);
-        }
-
-        internal static bool IsReplaced(object closure)
-        {
-            if (closure == null) return false;
-            if (Rewards.TryGetValue(closure, out Reward reward)) return reward.Replaced;
-            foreach (FieldInfo field in closure.GetType().GetFields(BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic))
-                if (field.FieldType.IsDefined(typeof(CompilerGeneratedAttribute), false) &&
-                    field.GetValue(closure) is object parent && Rewards.TryGetValue(parent, out reward)) return reward.Replaced;
-            return false;
-        }
-
-        [HarmonyPatch]
-        private static class CurrencyCallbacks
-        {
-            private static IEnumerable<MethodBase> TargetMethods() => typeof(HealthManager)
-                .GetNestedTypes(BindingFlags.Public | BindingFlags.NonPublic)
-                .SelectMany(type => type.GetMethods(BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.DeclaredOnly))
-                .Where(method => method.Name.StartsWith("<Die>", StringComparison.Ordinal));
-
-            private static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions)
-            {
-                MethodInfo replacement = AccessTools.Method(typeof(EnemySoulPatches), nameof(SpawnCurrency));
-                foreach (CodeInstruction instruction in instructions)
-                {
-                    if (instruction.Calls(NativeCurrency))
-                    {
-                        var closure = new CodeInstruction(instruction) { opcode = OpCodes.Ldarg_0, operand = null };
-                        yield return closure;
-                        yield return new CodeInstruction(OpCodes.Call, replacement);
-                    }
-                    else yield return instruction;
-                }
-            }
-        }
-
-        private static void SpawnCurrency(HealthManager health, Transform spawnPoint,
-            float speedMin, float speedMax, float angleMin, float angleMax,
-            int small, int medium, int large, int smooth, bool geoFlash, int shards, bool shardFlash, object closure)
-        {
-            if (!IsReplaced(closure) && !(Rewards.TryGetValue(health, out Reward reward) && reward.Replaced)) NativeCurrency.Invoke(health,
-                new object[] { spawnPoint, speedMin, speedMax, angleMin, angleMax, small, medium, large, smooth, geoFlash, shards, shardFlash });
-        }
     }
 }

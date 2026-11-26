@@ -73,10 +73,6 @@ def item_name(name):
     return 'Soul of ' + name
 
 
-def location_name(name):
-    return 'First Kill: ' + name
-
-
 def encounter_name(name):
     return 'Enemy encounter: ' + name
 
@@ -130,7 +126,8 @@ def check_requirements(name, enabled=None, route_indices=None, native_source=Non
         if native_source is not None and not any(native_source in e.get('native_sources', ()) for e in route.get('mapped_encounters', ())):
             continue
         act = route.get('requires_act', route['act'])
-        prefix = (item_name(name), *(('Act: ' + str(act),) if act > 1 else ()),
+        prefix = (item_name(name), *(('Combat: Grom',) if name == 'Grom' else ()),
+                  *(('Act: ' + str(act),) if act > 1 else ()),
                   *route.get('events', ()),
                   *(item_name(soul) for soul in route.get('souls', ()) if soul in enabled))
         if 'mapped_encounters' in route or route.get('mapper_generated'):
@@ -204,51 +201,9 @@ def _mapped_requirements(name, index, enabled=None, native_source=None, encounte
     return tuple(dict.fromkeys(rules))
 
 
-def shared_journal_species(world):
-    if not world.options.enemy_souls or world.get_category_mode('Journal') == 'vanilla':
-        return frozenset()
-    from .journal_randomization import selected_locations
-    journals = selected_locations(world)
-    return frozenset(name for name in enabled_enemies(world) if 'Journal: ' + name in journals)
-
-
-def shared_pool_entries(world):
+def pool_entries(world):
     from .items import ItemPoolEntry
-    shared = shared_journal_species(world)
-    return tuple(ItemPoolEntry(item_name(name), 'EnemySoul') for name in enabled_enemies(world) if name in shared)
-
-
-def add_souls_to_pool(world, entries):
-    from .items import ItemPoolEntry
-    shared = shared_journal_species(world)
-    entries.extend(ItemPoolEntry(item_name(name), 'EnemySoul') for name in enabled_enemies(world) if name not in shared)
-
-
-def create_locations(world, region):
-    from .locations import SilksongLocation
-    from .room_graph_logic import native_region_name
-    shared = shared_journal_species(world)
-    for name in enabled_enemies(world):
-        if name in shared:
-            continue
-        parent = (world.get_region(native_region_name(encounter_name(name)))
-                  if encounter_name(name) in world._silksong_native_compiled_requirements else region)
-        parent.locations.append(SilksongLocation(world.player, location_name(name), BY_NAME[name]['location_id'], parent))
-
-
-def set_rules(world):
-    from .native_regions import native_rule_options
-    from .requirement_rules import build_requirements_rule
-    from .requirements import req
-    shared = shared_journal_species(world)
-    for name in enabled_enemies(world):
-        if name in shared:
-            continue
-        location = world.multiworld.get_location(location_name(name), world.player)
-        rules = ((req(encounter_name(name)),) if encounter_name(name) in world._silksong_native_abstract_names
-                 else check_requirements(name, enabled_enemies(world)))
-        world.set_rule(location, build_requirements_rule(rules,
-            extra_abstract_requirement_names=world._silksong_native_abstract_names, **native_rule_options(world)))
+    return tuple(ItemPoolEntry(item_name(name), 'EnemySoul') for name in enabled_enemies(world))
 
 
 @lru_cache(maxsize=8)
@@ -526,19 +481,12 @@ def location_overrides(world, rules):
 
 
 def export_world(world, slot_data):
-    from .requirements import _export_requirement_group, req
+    from .requirements import _export_requirement_group
     names = enabled_enemies(world)
     slot_data['enemy_souls'] = bool(world.options.enemy_souls)
     slot_data['enemy_soul_species'] = list(names)
     if not names:
         return
-    shared = shared_journal_species(world)
-    for name in names:
-        if name in shared:
-            continue
-        rules = ((req(encounter_name(name)),) if encounter_name(name) in world._silksong_native_abstract_names
-                 else check_requirements(name, names))
-        slot_data['requirements'][location_name(name)] = _export_requirement_group(rules)
     from .entrance_randomization import node_overrides as entrance_nodes
     connected_nodes = entrance_nodes(world, connected=True) or {}
     for name, rules in world._silksong_native_abstract_requirements.items():

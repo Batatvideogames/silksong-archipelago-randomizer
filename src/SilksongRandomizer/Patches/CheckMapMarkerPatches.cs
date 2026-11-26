@@ -243,7 +243,7 @@ namespace SilksongRandomizer.Patches
                 activeLocationNames.Any(locationName =>
                     MapLogicEvaluator.RequiresLogicVerification(
                         state,
-                        EnemySoulMapMarkers.LogicName(locationName, marker.Scene.Name)
+                        JournalRandomization.MarkerLogicName(locationName, marker.Scene.Name)
                     )
                 );
             Sprite categorySprite = !logicUnknown && RandomizerPlugin.Instance?.UseCategoryMapIcons == true
@@ -258,7 +258,7 @@ namespace SilksongRandomizer.Patches
                     activeLocationNames.All(locationName =>
                         reachabilityByLocation != null &&
                         reachabilityByLocation.TryGetValue(
-                            EnemySoulMapMarkers.LogicName(locationName, marker.Scene.Name),
+                            JournalRandomization.MarkerLogicName(locationName, marker.Scene.Name),
                             out MapCheckReachability reachability
                         ) &&
                         reachability == MapCheckReachability.Unreachable
@@ -268,7 +268,7 @@ namespace SilksongRandomizer.Patches
             }
             RefreshTrickBadge(marker, visible && activeLocationNames.Any(name =>
                 reachabilityByLocation != null && reachabilityByLocation.TryGetValue(
-                    EnemySoulMapMarkers.LogicName(name, marker.Scene.Name), out var result) &&
+                    JournalRandomization.MarkerLogicName(name, marker.Scene.Name), out var result) &&
                 result == MapCheckReachability.TrickOnly));
 
             bool hinted = activeLocationNames.Any(locationName =>
@@ -1001,8 +1001,8 @@ namespace SilksongRandomizer.Patches
                 if (state.IsLocationEnabled(locationName) &&
                     state.IsLocationInSeed(locationName) &&
                     !state.IsLocationChecked(locationName) &&
-                    EnemySoulMapMarkers.IsAvailable(state, locationName) &&
-                    JournalRandomization.IsMarkerAvailable(state, locationName, marker.Scene.Name))
+                    JournalRandomization.IsMarkerAvailable(state, locationName, marker.Scene.Name) &&
+                    JournalRandomization.IsMarkerInLogic(locationName, marker.Scene.Name, ReachabilityByLocation))
                 {
                     yield return locationName;
                 }
@@ -1572,7 +1572,7 @@ namespace SilksongRandomizer.Patches
             {
                 bool haveReachability =
                     ReachabilityByLocation.TryGetValue(
-                        EnemySoulMapMarkers.LogicName(locationName, closest.Scene.Name),
+                        JournalRandomization.MarkerLogicName(locationName, closest.Scene.Name),
                         out MapCheckReachability reachability
                     );
                 Color nameColor =
@@ -1594,7 +1594,7 @@ namespace SilksongRandomizer.Patches
                 foreach (LogicTooltipLine extra in
                     MapLogicEvaluator.Explain(
                         state,
-                        EnemySoulMapMarkers.LogicName(locationName, closest.Scene.Name),
+                        JournalRandomization.MarkerLogicName(locationName, closest.Scene.Name),
                         haveReachability
                             ? reachability
                             : MapCheckReachability.Unknown

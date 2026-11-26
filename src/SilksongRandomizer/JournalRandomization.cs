@@ -18,11 +18,6 @@ namespace SilksongRandomizer
         internal static readonly JArray Catalogue = Load();
         private static readonly Dictionary<string, string> LocationsByRecord = Catalogue.ToDictionary(
             row => (string)row["record"], row => "Journal: " + (string)row["name"], StringComparer.Ordinal);
-        private static readonly Dictionary<string, string> RecordsByItem = Catalogue.SelectMany(row =>
-            ((int)row["kills_required"] > 1 ? new[] { "Journal Entry: ", "Journal Completion: " } : new[] { "Journal Entry: " })
-                .Select(prefix => new KeyValuePair<string, string>(prefix + (string)row["name"], (string)row["record"])))
-            .ToDictionary(pair => pair.Key, pair => pair.Value, StringComparer.Ordinal);
-
         internal sealed class MarkerSource
         {
             internal string Location;
@@ -115,22 +110,15 @@ namespace SilksongRandomizer
             (SaveState.Instance.IsLocationInSeed(location) || SaveState.Instance.IsLocationInSeed(
                 "Journal Completion: " + location.Substring("Journal: ".Length)));
 
-        internal static bool IsEntryRandomized(string record) => Enabled && record != null &&
-            LocationsByRecord.TryGetValue(record, out string location) && SaveState.Instance.IsLocationInSeed(location);
+        internal static bool IsKillLocation(string location) => location != null &&
+            (location.StartsWith("Journal: ", StringComparison.Ordinal) ||
+             location.StartsWith("Journal Completion: ", StringComparison.Ordinal));
 
-        internal static bool HasEntry(string record) => LocationsByRecord.TryGetValue(record, out string location) &&
-            SaveState.Instance?.receivedItems?.Contains("Journal Entry: " + location.Substring("Journal: ".Length)) == true;
-
-        internal static int VisibleKills(string record, int required, int nativeKills)
-        {
-            string entry = LocationsByRecord[record];
-            bool randomizedEntry = SaveState.Instance.IsLocationInSeed(entry);
-            if (randomizedEntry ? !HasEntry(record) : nativeKills <= 0) return 0;
-            string completion = "Journal Completion: " + LocationsByRecord[record].Substring("Journal: ".Length);
-            if (required <= 1) return 1;
-            if (!SaveState.Instance.IsLocationInSeed(completion)) return Math.Max(1, nativeKills);
-            return SaveState.Instance.receivedItems.Contains(completion) ? required : 1;
-        }
+        internal static bool IsMarkerInLogic(string location, string scene,
+            IReadOnlyDictionary<string, MapCheckReachability> reachability) =>
+            !IsKillLocation(location) || reachability != null &&
+            reachability.TryGetValue(MarkerLogicName(location, scene), out var result) &&
+            result == MapCheckReachability.Reachable;
 
         internal static void ReportKill(string record, int kills, int required)
         {
@@ -159,8 +147,6 @@ namespace SilksongRandomizer
         internal static IEnumerable<Item> Items()
         {
             yield return new Item(Journal, ItemType.Journal, () => PlayerData.instance.hasJournal = true);
-            foreach (var pair in RecordsByItem)
-                yield return new Item(pair.Key, ItemType.Journal, () => { });
         }
 
         internal static IEnumerable<Location> Locations()
@@ -168,8 +154,8 @@ namespace SilksongRandomizer
             yield return new Location(JournalLocation, ItemType.Journal, null);
             foreach (string location in LocationsByRecord.Values)
                 yield return new Location(location, ItemType.Journal, null);
-            foreach (string item in RecordsByItem.Keys.Where(name => name.StartsWith("Journal Completion: ", StringComparison.Ordinal)))
-                yield return new Location(item, ItemType.Journal, null);
+            foreach (var row in Catalogue.Where(row => (int)row["kills_required"] > 1))
+                yield return new Location("Journal Completion: " + (string)row["name"], ItemType.Journal, null);
         }
 
         internal static IEnumerable<MapCheckPosition> MapPositions(IEnumerable<MapCheckPosition> anchors)
@@ -199,11 +185,6 @@ namespace SilksongRandomizer
             new MapCheckPosition(location, anchor.SceneName, anchor.PositionInScene.x, anchor.PositionInScene.y,
                 anchor.SceneSize.x, anchor.SceneSize.y, anchor.Confidence);
 
-        internal static Sprite GetIcon(string item)
-        {
-            if (item == null || !RecordsByItem.ContainsKey(item)) return null;
-            return ItemIcons.GetSprite("Journal Entry", null);
-        }
     }
 }
 
@@ -211,8 +192,6 @@ namespace SilksongRandomizer.Patches
 {
     internal static class JournalPatches
     {
-        [ThreadStatic] private static int nativeAwardDepth;
-
         [HarmonyPatch(typeof(EnemyDeathEffects), nameof(EnemyDeathEffects.RecordKillForJournal))]
         private static class LaceJournalAwardPatch
         {
@@ -233,33 +212,10 @@ namespace SilksongRandomizer.Patches
             }
         }
 
-        [HarmonyPatch(typeof(EnemyJournalManager), nameof(EnemyJournalManager.GetKillData))]
-        private static class EntryDataPatch
-        {
-            [HarmonyPostfix]
-            private static void Postfix(EnemyJournalRecord journalRecord, ref EnemyJournalKillData.KillData __result)
-            {
-                if (nativeAwardDepth != 0 || journalRecord == null ||
-                    !JournalRandomization.IsRandomizedRecord(journalRecord.name)) return;
-                __result.Kills = JournalRandomization.VisibleKills(journalRecord.name, journalRecord.KillsRequired, __result.Kills);
-            }
-        }
-
         [HarmonyPatch(typeof(EnemyJournalManager), nameof(EnemyJournalManager.RecordKill),
             new Type[] { typeof(EnemyJournalRecord), typeof(bool), typeof(bool) })]
         private static class RecordKillPatch
         {
-            [HarmonyPrefix]
-            private static void Prefix(EnemyJournalRecord journalRecord, ref bool showPopup, out int __state)
-            {
-                __state = nativeAwardDepth;
-                nativeAwardDepth++;
-                if (journalRecord == null || !JournalRandomization.IsRandomizedRecord(journalRecord.name)) return;
-                int kills = GameManager.instance?.playerData?.EnemyJournalKillData.GetKillData(journalRecord.name).Kills ?? 0;
-                if (JournalRandomization.IsEntryRandomized(journalRecord.name) || kills + 1 >= journalRecord.KillsRequired)
-                    showPopup = false;
-            }
-
             [HarmonyPostfix]
             private static void Postfix(EnemyJournalRecord journalRecord)
             {
@@ -267,44 +223,9 @@ namespace SilksongRandomizer.Patches
                 if (journalRecord == null || data == null) return;
                 int kills = data.GetKillData(journalRecord.name).Kills;
                 JournalRandomization.ReportKill(journalRecord.name, kills, journalRecord.KillsRequired);
-                if (kills > 0 && EnemySoulState.TryGetSpecies(journalRecord, out string species) &&
-                    EnemySoulState.HasJournalCredit(species))
-                    Patches.EnemySoulPatches.ClaimKill(SaveState.Instance, species);
+
             }
 
-            [HarmonyFinalizer]
-            private static Exception Finalizer(Exception __exception, int __state)
-            {
-                nativeAwardDepth = __state;
-                return __exception;
-            }
-        }
-
-        // Full-entry awards loop over KillCount. They still need the real kills.
-        [HarmonyPatch]
-        private static class FullEntryAwardPatch
-        {
-            [HarmonyTargetMethods]
-            private static IEnumerable<MethodBase> TargetMethods()
-            {
-                yield return AccessTools.Method(typeof(CompleteJournalRecord), "OnEnter");
-                yield return AccessTools.Method(typeof(CompleteJournalRecordV2), "OnEnter");
-                yield return AccessTools.Method(typeof(EnemyDeathEffects), "RecordKillForJournal");
-            }
-
-            [HarmonyPrefix]
-            private static void Prefix(out int __state)
-            {
-                __state = nativeAwardDepth;
-                nativeAwardDepth++;
-            }
-
-            [HarmonyFinalizer]
-            private static Exception Finalizer(Exception __exception, int __state)
-            {
-                nativeAwardDepth = __state;
-                return __exception;
-            }
         }
 
         [HarmonyPatch(typeof(PlayMakerFSM), "Start")]

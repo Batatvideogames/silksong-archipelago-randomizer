@@ -826,9 +826,6 @@
     "sections": [
      {
       "name": "Wish: Bone Bottom Supplies"
-     },
-     {
-      "name": "hornet statuette"
      }
     ],
     "map_locations": [
@@ -26393,6 +26390,12 @@
      },
      {
       "name": "Journal Completion: Undercrank"
+     },
+     {
+      "name": "Journal: Cogwork Underfly"
+     },
+     {
+      "name": "Journal Completion: Cogwork Underfly"
      }
     ],
     "map_locations": [
@@ -26808,13 +26811,31 @@
      },
      {
       "name": "Journal Completion: Cogwork Hauler"
+     },
+     {
+      "name": "Journal: Underscrub"
+     },
+     {
+      "name": "Journal Completion: Underscrub"
+     },
+     {
+      "name": "Journal: Undersweep"
+     },
+     {
+      "name": "Journal Completion: Undersweep"
+     },
+     {
+      "name": "Journal: Cogwork Underfly"
+     },
+     {
+      "name": "Journal Completion: Cogwork Underfly"
      }
     ],
     "map_locations": [
      {
       "map": "Underworks Lava Flow Corridor",
-      "x": 543,
-      "y": 73
+      "x": 540,
+      "y": 60
      }
     ]
    },
@@ -26828,7 +26849,7 @@
     "map_locations": [
      {
       "map": "Underworks Lava Flow Corridor",
-      "x": 958,
+      "x": 952,
       "y": 3
      }
     ]
@@ -26844,7 +26865,7 @@
      {
       "map": "Underworks Lava Flow Corridor",
       "x": 0,
-      "y": 49
+      "y": 50
      }
     ]
    }
@@ -29831,6 +29852,21 @@
   "name": "Choral Chambers Over Dining",
   "children": [
    {
+    "name": "Over dining - Great Gourmand's necklace",
+    "sections": [
+     {
+      "name": "Over dining - Great Gourmand's necklace"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Choral Chambers Over Dining",
+      "x": 250,
+      "y": 487
+     }
+    ]
+   },
+   {
     "name": "Over dining - food budget",
     "sections": [
      {
@@ -29887,21 +29923,6 @@
       "map": "Choral Chambers Over Dining",
       "x": 270,
       "y": 237
-     }
-    ]
-   },
-   {
-    "name": "Choral Chambers - Rosary Necklace #2",
-    "sections": [
-     {
-      "name": "Choral Chambers - Rosary Necklace #2"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Choral Chambers Over Dining",
-      "x": 250,
-      "y": 487
      }
     ]
    },

@@ -48,7 +48,6 @@ namespace SilksongRandomizer
         internal static string Category(SaveState state, IReadOnlyList<string> names)
         {
             if (state?.locations == null || names.Count == 0) return null;
-            if (names.All(EnemySoulMapMarkers.IsLocation)) return "First Time Kill";
             if (!ReferenceEquals(source, state.locations))
             {
                 source = state.locations;

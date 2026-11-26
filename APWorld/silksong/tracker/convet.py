@@ -30,7 +30,7 @@ def load(path):
 
 
 def is_spatial(name):
-    return not name.startswith(("First Kill: ", "Crest Slot: ")) and name not in {"Crest: Hunter", "Goal"}
+    return not name.startswith("Crest Slot: ") and name not in {"Crest: Hunter", "Goal"}
 
 
 def scene_point(x, y, room, width, height, entrance=False):

@@ -179,7 +179,7 @@ def prepare_world(world, graph):
     if not enabled(world):
         return graph
     from .requirements import req, item_count
-    from .rosary_economy import gate as rosary_gate
+    from .rosary_economy import FARM, gate as rosary_gate
 
     original = {owner: rosary_gate(world, rules, owner) for owner, rules in graph.items()}
     graph = {owner: tuple(gate(rule) if source_node(rule) else clean(rule) for rule in rules)
@@ -195,12 +195,14 @@ def prepare_world(world, graph):
             regeneration.append(req('Usable Weavelight', crest=False,
                 item_counts=(item_count(amount - 1, 'Progressive Silkheart'),) if amount > 1 else ()))
         graph[f'Silk regeneration: {amount}'] = tuple(regeneration)
-    impossible = {name for name, rules in original.items() if not rules and name not in nodes}
+    external = set(world._progression_events) | {FARM}
+    impossible = {name for name, rules in original.items() if not rules and name not in nodes and name not in external}
     skip = int(getattr(getattr(world.options, 'skips', 0), 'value', 0))
     def possible(rule):
         return rule.minimum_skip_tier <= skip and not impossible.intersection(rule.all_of)
     while True:
-        added = {name for name, rules in original.items() if name not in impossible and name not in nodes and not any(possible(rule) for rule in rules)}
+        added = {name for name, rules in original.items() if name not in impossible and name not in nodes
+                 and name not in external and not any(possible(rule) for rule in rules)}
         if not added:
             break
         impossible.update(added)
@@ -223,7 +225,7 @@ def prepare_world(world, graph):
         for amount in range(1, MAX_SILK + 1):
             rules = []
             if node not in impossible:
-                if amount <= 3:
+                if amount <= 4:
                     rules.append(req(node, f'Silk regeneration: {amount}', crest=False))
                 if graph[refill]:
                     rules.append(req(node, refill, f'Silk capacity: {amount}', crest=False))

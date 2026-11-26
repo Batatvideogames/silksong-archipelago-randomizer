@@ -855,9 +855,6 @@ namespace SilksongRandomizer
 
         internal static IEnumerable<MapCheckPosition> GetPositions()
         {
-            foreach (MapCheckPosition position in EnemySoulMapMarkers.Positions(SaveState.Instance))
-                yield return position;
-
             foreach (MapCheckPosition position in JournalRandomization.MapPositions(StaticPositions))
                 yield return position;
 
