@@ -227,6 +227,7 @@ def set_silksong_rules(world) -> None:
     voltvessel_water_pogo_tier = int(world.options.voltvessel_water_pogo.value)
     silk_soar_cancel_tier = int(world.options.silk_soar_cancel_logic.value)
     crest_pogo_tier = int(world.options.crest_pogo_logic.value)
+    naked_pogo_tier = int(world.options.naked_pogo_logic.value)
     needle_strike_tier = int(world.options.needle_strike_logic.value)
     enemy_pogo_tier = int(world.options.enemy_pogo_logic.value)
     drill_crystal_pogo_tier = int(world.options.drill_crystal_pogo_logic.value)
@@ -353,6 +354,7 @@ def set_silksong_rules(world) -> None:
                 voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
                 silk_soar_cancel_tier=silk_soar_cancel_tier,
                 crest_pogo_tier=crest_pogo_tier,
+                naked_pogo_tier=naked_pogo_tier,
                 needle_strike_tier=needle_strike_tier,
                 enemy_pogo_tier=enemy_pogo_tier,
                 drill_crystal_pogo_tier=drill_crystal_pogo_tier,
@@ -410,6 +412,7 @@ def set_silksong_rules(world) -> None:
                 voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
                 silk_soar_cancel_tier=silk_soar_cancel_tier,
                 crest_pogo_tier=crest_pogo_tier,
+                naked_pogo_tier=naked_pogo_tier,
                 needle_strike_tier=needle_strike_tier,
                 enemy_pogo_tier=enemy_pogo_tier,
                 drill_crystal_pogo_tier=drill_crystal_pogo_tier,
@@ -457,6 +460,7 @@ def set_silksong_rules(world) -> None:
                     voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
                     silk_soar_cancel_tier=silk_soar_cancel_tier,
                     crest_pogo_tier=crest_pogo_tier,
+                    naked_pogo_tier=naked_pogo_tier,
                     needle_strike_tier=needle_strike_tier,
                     enemy_pogo_tier=enemy_pogo_tier,
                     drill_crystal_pogo_tier=drill_crystal_pogo_tier,
@@ -501,6 +505,7 @@ def set_silksong_rules(world) -> None:
                 voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
                 silk_soar_cancel_tier=silk_soar_cancel_tier,
                 crest_pogo_tier=crest_pogo_tier,
+                naked_pogo_tier=naked_pogo_tier,
                 needle_strike_tier=needle_strike_tier,
                 enemy_pogo_tier=enemy_pogo_tier,
                 drill_crystal_pogo_tier=drill_crystal_pogo_tier,
@@ -650,6 +655,7 @@ def set_silksong_rules(world) -> None:
                     voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
                     silk_soar_cancel_tier=silk_soar_cancel_tier,
                     crest_pogo_tier=crest_pogo_tier,
+                    naked_pogo_tier=naked_pogo_tier,
                     needle_strike_tier=needle_strike_tier,
                     enemy_pogo_tier=enemy_pogo_tier,
                     drill_crystal_pogo_tier=drill_crystal_pogo_tier,
@@ -733,6 +739,7 @@ def set_silksong_rules(world) -> None:
         voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
         silk_soar_cancel_tier=silk_soar_cancel_tier,
         crest_pogo_tier=crest_pogo_tier,
+        naked_pogo_tier=naked_pogo_tier,
         needle_strike_tier=needle_strike_tier,
         enemy_pogo_tier=enemy_pogo_tier,
         drill_crystal_pogo_tier=drill_crystal_pogo_tier,

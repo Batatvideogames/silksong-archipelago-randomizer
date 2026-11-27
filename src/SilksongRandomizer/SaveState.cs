@@ -432,6 +432,9 @@ namespace SilksongRandomizer
         public int silkHeartLevel = 0;
         public int needleUpgradeLevel = 0;
         public int selectedNeedleUpgradeLevel = -1;
+        public int selectedCurveclawLevel = -1;
+        public int selectedCloakMode = -1;
+        public string cloakRestoreCrest = string.Empty;
         public int plinneyPaleOilSpent;
         public bool abyssShrineVisited;
 
@@ -724,6 +727,8 @@ namespace SilksongRandomizer
                 Math.Min(4, needleUpgradeLevel)
             );
             selectedNeedleUpgradeLevel = Math.Max(-1, Math.Min(4, selectedNeedleUpgradeLevel));
+            selectedCurveclawLevel = Math.Max(-1, Math.Min(2, selectedCurveclawLevel));
+            selectedCloakMode = Math.Max(-1, Math.Min(3, selectedCloakMode));
             if (splitDashAndSprint)
             {
                 if (swiftStepLevel >= 1)

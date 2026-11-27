@@ -1694,8 +1694,8 @@
  {
   "name": "Underworks Flea Room",
   "img": "01-geometry/8b2fa996-d0e3-459a-a4f5-38a8da715eb2.webp",
-  "location_size": 17,
-  "location_border_thickness": 2
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Underworks Lava Flow Corridor",
@@ -1718,7 +1718,7 @@
  {
   "name": "Underworks Silk Spool",
   "img": "01-geometry/631516fa-63b8-4137-9adb-ead265f5f24a.webp",
-  "location_size": 18,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
@@ -2528,14 +2528,14 @@
  {
   "name": "BEEG flea",
   "img": "01-geometry/a4da652f-9607-445b-a0db-e7c30ad40e0c.webp",
-  "location_size": 15,
-  "location_border_thickness": 2
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Memorium Bench",
   "img": "01-geometry/c837412d-1e99-49f8-8833-c3677803abcd.webp",
-  "location_size": 14,
-  "location_border_thickness": 2
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Memorium Karak",
@@ -2546,49 +2546,49 @@
  {
   "name": "Memorium Mossy",
   "img": "01-geometry/a936eaee-431a-4cca-9908-09fbc92892be.webp",
-  "location_size": 18,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
   "name": "Memorium Puzzle",
   "img": "01-geometry/e6a36e12-4434-450d-a154-b295dc80ad1d.webp",
-  "location_size": 14,
-  "location_border_thickness": 2
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Memorium Rhino Room",
   "img": "01-geometry/b2d40eec-c234-4791-b34d-fc058c68e621.webp",
-  "location_size": 18,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
   "name": "Memorium Start Shaft",
   "img": "01-geometry/9587b67c-f0b0-4848-b7a4-5142e9e0f9c8.webp",
-  "location_size": 18,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
   "name": "Memorium Ventrica",
   "img": "01-geometry/9c1b7f40-e4fe-4232-a2af-06b056f09ea6.webp",
-  "location_size": 20,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
   "name": "Memorium Voltnest",
   "img": "01-geometry/b44f3921-2e11-4f1f-8cde-9daf6cd728aa.webp",
-  "location_size": 18,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
   "name": "Memorium Water Room",
   "img": "01-geometry/d7eb652c-1764-41c0-9dda-98574eeb8896.webp",
-  "location_size": 18,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
-  "name": "Seed Shooty Memorium",
+  "name": "Memorium Seed Shooty",
   "img": "01-geometry/2ec3db9b-1276-40f5-a23f-43aaefb2f507.webp",
-  "location_size": 18,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {

@@ -1,5 +1,5 @@
 {
-  "mapper_source": "a1c5b3fd40de791be687e7447f91ea47822af4c1ddacde909d678457cf130f59",
+  "mapper_source": "c66611c3075b1b44b6e17e05242ab9f3766d9190ac20b0ece65747464d48a05f",
   "scenes": {
     "moss-grotto/moss-grotto-center": "tut_01",
     "moss-grotto/moss-grotto-west": "tut_02",
@@ -20500,19 +20500,19 @@
     },
     "7085d848-d243-48c9-8b1d-a6e2212a9ee6": {
       "name": "Massive Mossgrub 1",
-      "node": "memorium/memorium-mossy#unassigned",
+      "node": "memorium/memorium-mossy#bottom",
       "drops": "unknown",
       "reset": "unverified"
     },
     "6b8ae87c-9c91-4aa7-a50b-e10932f6bcf0": {
       "name": "Mossgrub 1",
-      "node": "memorium/memorium-mossy#unassigned",
+      "node": "memorium/memorium-mossy#bottom",
       "drops": "unknown",
       "reset": "unverified"
     },
     "df6b9d7b-e3b8-45cf-bd0f-2ff0dda55f3f": {
       "name": "Massive Mossgrub 2",
-      "node": "memorium/memorium-mossy#unassigned",
+      "node": "memorium/memorium-mossy#bottom",
       "drops": "unknown",
       "reset": "unverified"
     },

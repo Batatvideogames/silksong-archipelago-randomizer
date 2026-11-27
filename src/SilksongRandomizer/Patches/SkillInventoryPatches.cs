@@ -98,7 +98,7 @@ namespace SilksongRandomizer.Patches
             PlayerData playerData = PlayerData.instance;
             if (state == null ||
                 playerData == null ||
-                !state.IsRandomized(ItemType.Skill) ||
+                !state.IsRoomBound ||
                 instance == null ||
                 !string.Equals(
                     instance.name,
@@ -114,8 +114,8 @@ namespace SilksongRandomizer.Patches
                 NativeBrolly = playerData.hasBrolly,
                 NativeDoubleJump = playerData.hasDoubleJump,
             };
-            playerData.hasBrolly = state.canBrolly;
-            playerData.hasDoubleJump = state.canDoubleJump;
+            playerData.hasBrolly = CloakSelection.AllowsDrifters(state.IsRandomized(ItemType.Skill) ? state.canBrolly : snapshot.NativeBrolly);
+            playerData.hasDoubleJump = CloakSelection.AllowsFaydown(state.IsRandomized(ItemType.Skill) ? state.canDoubleJump : snapshot.NativeDoubleJump);
         }
 
         private static Exception FinalizeDressesEvaluation(
@@ -154,8 +154,8 @@ namespace SilksongRandomizer.Patches
         {
             stateIndex = 0;
             SaveState state = SaveState.Instance;
-            if (state == null ||
-                !state.IsRandomized(ItemType.Skill) ||
+            if (state == null || PlayerData.instance == null ||
+                !state.IsRoomBound ||
                 instance == null ||
                 !string.Equals(
                     instance.name,
@@ -166,8 +166,8 @@ namespace SilksongRandomizer.Patches
             }
 
             stateIndex = ResolveDressesStateIndex(
-                state.canBrolly,
-                state.canDoubleJump
+                CloakSelection.AllowsDrifters(state.IsRandomized(ItemType.Skill) ? state.canBrolly : PlayerData.instance.hasBrolly),
+                CloakSelection.AllowsFaydown(state.IsRandomized(ItemType.Skill) ? state.canDoubleJump : PlayerData.instance.hasDoubleJump)
             );
             return true;
         }

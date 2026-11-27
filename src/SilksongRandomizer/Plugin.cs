@@ -847,6 +847,7 @@ namespace SilksongRandomizer
 
             TrapManager.Update();
             StartingCrestFix.UpdateNakedStart();
+            CloakSelection.Update();
             SlabCaptureWarpSafety.Update();
             MossMotherWarpSafety.Update();
             BellhomePhaseManager.Update();

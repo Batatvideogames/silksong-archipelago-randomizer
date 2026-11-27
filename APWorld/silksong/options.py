@@ -612,10 +612,12 @@ class ShellShardCacheRandomization(MinorCacheRandomization):
 
 class JournalRandomization(GlobalRandomization):
     """
-    Randomizes the Hunter's Journal and the selected journal entries or completions.
+    Randomizes the Hunter's Journal and adds checks for the selected kills.
+    These checks add filler to the item pool. Journal entries and notes are
+    earned by fighting enemies yourself.
 
     false: keeps the usual journal
-    true: mixes journal items into the multiworld
+    true: adds journal checks to the multiworld
     """
 
     display_name = "Journal Randomization"
@@ -634,9 +636,9 @@ class JournalScope(Choice):
 
 class JournalChecks(Choice):
     """
-    First kills randomizes the entry unlocked by the first kill.
-    Completions randomizes the notes unlocked after the full kill count.
-    Both gives them separate checks and items.
+    First kills adds a check for defeating a creature for the first time.
+    Completions adds a check for reaching its full journal kill count.
+    Both adds separate checks for these milestones.
 
     Creatures that need only one kill have one check in every mode.
     """
@@ -680,7 +682,7 @@ class BossSouls(Toggle):
 class EnemySouls(Toggle):
     """
     Randomize Enemy Souls into the item pool.
-    Enemies do not spawn and their respective gauntlets are not available until their "soul" has been collected. Bosses and boss gauntlets are affected by the boss souls option. Killing an enemy for the first time grants a check, shared with its journal entry when that entry is randomized.
+    Enemies do not spawn and their respective gauntlets are not available until their "soul" has been collected. Bosses and boss gauntlets are affected by the boss souls option. Souls replace filler items. Enable Journal Randomization to add more filler slots.
     """
     display_name = "Enemy Souls (Beta)"
     visibility = Visibility.none
@@ -1282,12 +1284,22 @@ class DrillCrystalPogoLogic(TechniqueDifficulty):
 class CrestPogoLogic(TechniqueDifficulty):
     """
     Use crest-specific pogo techniques to gain height or extend jumps.
-    Covers pogo skips for every crest.
 
     None disables these techniques. Higher settings also allow easier uses.
     """
 
     display_name = "Crest Pogo Skip Logic"
+
+
+class NakedPogoLogic(TechniqueDifficulty):
+    """
+    Use the cloakless needle's pogo angle to gain height or clear gaps.
+    May require downgrading cloak in inventory.
+
+    None disables these techniques. Higher settings also allow easier uses.
+    """
+
+    display_name = "Naked Pogo Logic"
 
 
 class NeedleStrikeLogic(TechniqueDifficulty):
@@ -1790,6 +1802,7 @@ class SilksongOptions(PerGameCommonOptions):
     red_tool_stall_logic: RedToolStallLogic
     drill_crystal_pogo_logic: DrillCrystalPogoLogic
     crest_pogo_logic: CrestPogoLogic
+    naked_pogo_logic: NakedPogoLogic
     needle_strike_logic: NeedleStrikeLogic
     sharpdart_logic: SharpdartLogic
     scuttlebrace_logic: ScuttlebraceLogic
@@ -1933,6 +1946,7 @@ silksong_option_groups = [
         DrillCrystalPogoLogic,
         EnemyPogoLogic,
         CrestPogoLogic,
+        NakedPogoLogic,
         NeedleStrikeLogic,
         SharpdartLogic,
         ScuttlebraceLogic,

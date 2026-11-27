@@ -1025,7 +1025,7 @@ tracker_map_groups = [
 		("Memorium Ventrica", "Memorium Ventrica"),
 		("Memorium Voltnest", "Memorium Voltnest"),
 		("Memorium Water Room", "Memorium Water Room"),
-		("Seed Shooty Memorium", "Seed Shooty Memorium"),
+		("Memorium Seed Shooty", "Memorium Seed Shooty"),
 		("Shopkeeper Hides", "Shopkeeper Hides"),
 	]),
 	("The Slab", [

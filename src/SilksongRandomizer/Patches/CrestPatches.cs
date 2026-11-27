@@ -147,6 +147,7 @@ namespace SilksongRandomizer.Patches
 
         private static bool NeedsRandomizerRepair(string currentCrestId)
         {
+            if (CloakSelection.IsSelectedNaked) return false;
             return NeedsRepair(currentCrestId) ||
                    NeedsOwnershipRepair(currentCrestId);
         }

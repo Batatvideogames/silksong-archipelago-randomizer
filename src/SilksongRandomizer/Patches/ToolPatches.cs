@@ -981,6 +981,8 @@ namespace SilksongRandomizer.Patches
                 // inventory visibility. The base prerequisite remains true after
                 // its second tier is received while the upgrade requires two
                 // progressive copies.
+                if (__instance.name == "Curve Claws" || __instance.name == "Curve Claws Upgraded")
+                    level = state.curveclawLevel;
                 __result = level >= requiredLevel ? 1 : 0;
                 return false;
             }

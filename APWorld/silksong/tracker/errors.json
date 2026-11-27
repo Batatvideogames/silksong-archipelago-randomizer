@@ -1,6 +1,7 @@
 {
  "coverage_source": "map_logic.json",
  "missing_locs": [
+  "Memorimum Cogheart Piece",
   "Wish: Balm for the Wounded",
   "Wish: Liquid Lacquer"
  ],
@@ -118,6 +119,20 @@
    ]
   },
   {
+   "name": "Memorimum Cogheart Piece",
+   "scene": "Arborium_10",
+   "room": "Memorium Puzzle",
+   "reason": "coordinate frames differ",
+   "source_dimensions": [
+    39,
+    28
+   ],
+   "map_dimensions": [
+    32,
+    28
+   ]
+  },
+  {
    "name": "Wish: Liquid Lacquer",
    "scene": "Peak_Mask_Maker",
    "room": "Mask Maker",
@@ -178,21 +193,21 @@
   ],
   "geometry_objects": {
    "bench": 65,
-   "blockade": 177,
+   "blockade": 178,
    "boss": 10,
-   "collectible": 86,
-   "enemy": 2557,
+   "collectible": 85,
+   "enemy": 2587,
    "event": 174,
    "gauntlet": 28,
    "lock": 37,
-   "logic-point": 30,
+   "logic-point": 29,
    "lore": 18,
    "miniboss": 13,
    "resource": 13,
-   "spawn": 1,
+   "spawn": 9,
    "switch": 184,
    "travel": 4,
-   "unknown": 27
+   "unknown": 23
   },
   "aliases_resolved_elsewhere": [
    {

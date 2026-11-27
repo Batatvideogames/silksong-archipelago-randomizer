@@ -2486,7 +2486,7 @@
  "blasted-steps/blasted-steps-bellway@l": {
   "scene": "Bellway_08",
   "gate": "left1",
-  "x": 0.426667,
+  "x": 0.0,
   "y": 0.484848
  },
  "blasted-steps/blasted-steps-grindle@r": {
@@ -2889,43 +2889,43 @@
   "scene": "Under_13",
   "gate": "left3",
   "x": 0.0,
-  "y": 0.084615
+  "y": 0.085938
  },
  "underworks/underworks-east-shaft@br": {
   "scene": "Under_13",
   "gate": "right3",
-  "x": 1.0,
-  "y": 0.130769
+  "x": 0.9375,
+  "y": 0.132812
  },
  "underworks/underworks-east-shaft@tl": {
   "scene": "Under_13",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.769231
+  "y": 0.78125
  },
  "underworks/underworks-east-shaft@tr": {
   "scene": "Under_13",
   "gate": "right1",
-  "x": 1.0,
-  "y": 0.930769
+  "x": 0.9375,
+  "y": 0.945312
  },
  "underworks/underworks-east-shaft@hl": {
   "scene": "Under_13",
   "gate": "left4",
   "x": 0.0,
-  "y": 0.607692
+  "y": 0.617188
  },
  "underworks/underworks-east-shaft@mr": {
   "scene": "Under_13",
   "gate": "right2",
-  "x": 1.0,
-  "y": 0.507692
+  "x": 0.9375,
+  "y": 0.515625
  },
  "underworks/underworks-east-shaft@ll": {
   "scene": "Under_13",
   "gate": "left2",
   "x": 0.0,
-  "y": 0.269231
+  "y": 0.273438
  },
  "underworks/underworks-eastern-gauntlet@l": {
   "scene": "Under_10",
@@ -2960,7 +2960,7 @@
  "underworks/underworks-flea-room@r": {
   "scene": "Under_21",
   "gate": "right1",
-  "x": 1.0,
+  "x": 0.994048,
   "y": 0.423077
  },
  "underworks/underworks-lava-flow-corridor@t": {
@@ -2997,7 +2997,7 @@
   "scene": "Library_11b",
   "gate": "left3",
   "x": 0.0,
-  "y": 0.64557
+  "y": 0.641026
  },
  "underworks/underworks-twelfth-architect@fl": {
   "scene": "Under_17",
@@ -4196,8 +4196,8 @@
  "memorium/beeg-flea@b": {
   "scene": "Arborium_08",
   "gate": "bot1",
-  "x": 0.568182,
-  "y": 0.033333
+  "x": 0.707547,
+  "y": 0.037037
  },
  "memorium/memorium-bench@l": {
   "scene": "Arborium_04",
@@ -4221,25 +4221,25 @@
   "scene": "Arborium_09",
   "gate": "right1",
   "x": 1.0,
-  "y": 0.875
+  "y": 0.87037
  },
  "memorium/memorium-puzzle@l": {
   "scene": "Arborium_10",
   "gate": "left1",
-  "x": 0.012821,
+  "x": 0.015625,
   "y": 0.214286
  },
  "memorium/memorium-rhino-room@r": {
   "scene": "Arborium_02",
   "gate": "right1",
   "x": 1.0,
-  "y": 0.344828
+  "y": 0.24
  },
  "memorium/memorium-rhino-room@l": {
   "scene": "Arborium_02",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.344828
+  "y": 0.24
  },
  "memorium/memorium-start-shaft@r": {
   "scene": "Arborium_01",
@@ -4281,55 +4281,55 @@
   "scene": "Arborium_Tube",
   "gate": "right1",
   "x": 1.0,
-  "y": 0.318182
+  "y": 0.285714
  },
  "memorium/memorium-voltnest@l": {
   "scene": "Arborium_07",
   "gate": "left1",
-  "x": 0.005556,
-  "y": 0.363636
+  "x": 0.006061,
+  "y": 0.333333
  },
  "memorium/memorium-voltnest@t": {
   "scene": "Arborium_07",
   "gate": "top1",
-  "x": 0.416667,
-  "y": 0.977273
+  "x": 0.454545,
+  "y": 0.97619
  },
  "memorium/memorium-water-room@r": {
   "scene": "Arborium_05",
   "gate": "right1",
   "x": 1.0,
-  "y": 0.344828
+  "y": 0.269231
  },
  "memorium/seed-shooty-memorium@ll": {
   "scene": "Arborium_03",
   "gate": "left3",
   "x": 0.0,
-  "y": 0.381818
+  "y": 0.346154
  },
  "memorium/seed-shooty-memorium@bl": {
   "scene": "Arborium_03",
   "gate": "left4",
   "x": 0.0,
-  "y": 0.118182
+  "y": 0.067308
  },
  "memorium/seed-shooty-memorium@t": {
   "scene": "Arborium_03",
   "gate": "left2",
   "x": 0.0,
-  "y": 0.627273
+  "y": 0.605769
  },
  "memorium/seed-shooty-memorium@r": {
   "scene": "Arborium_03",
   "gate": "right1",
   "x": 1.0,
-  "y": 0.381818
+  "y": 0.346154
  },
  "memorium/seed-shooty-memorium@lr": {
   "scene": "Arborium_03",
   "gate": "right2",
   "x": 1.0,
-  "y": 0.118182
+  "y": 0.067308
  },
  "memorium/shopkeeper-hides@l": {
   "scene": "Arborium_11",

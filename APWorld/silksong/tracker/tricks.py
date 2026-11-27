@@ -23,6 +23,7 @@ TECHNIQUES = {
     'Hazard Respawn': 'hazard_respawn_logic',
     'Scuttlebrace': 'scuttlebrace_logic',
     'Crest Pogo': 'crest_pogo_logic',
+    'Naked Pogo': 'naked_pogo_logic',
     'Needle Strike': 'needle_strike_logic',
     'Enemy Pogo': 'enemy_pogo_logic',
     'Drill Crystal Pogo': 'drill_crystal_pogo_logic',
@@ -47,7 +48,7 @@ def trick_rules(world, requirements):
             return
         result[name] = (alternatives, f'Outside your logic. Needs {label}. Your setting: {selected}.')
 
-    techniques = technique_requirement_overrides(4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4)
+    techniques = technique_requirement_overrides(4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4)
     for technique, option in TECHNIQUES.items():
         selected = int(getattr(world.options, option).value)
         for tier in range(selected + 1, 5):

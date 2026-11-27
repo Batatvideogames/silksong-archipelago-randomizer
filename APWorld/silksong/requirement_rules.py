@@ -156,6 +156,7 @@ class AbstractRequirementRule(Rule, game=GAME_NAME):
     voltvessel_water_pogo_tier: int = 0
     silk_soar_cancel_tier: int = 0
     crest_pogo_tier: int = 0
+    naked_pogo_tier: int = 0
     needle_strike_tier: int = 0
     enemy_pogo_tier: int = 0
     drill_crystal_pogo_tier: int = 0
@@ -200,6 +201,7 @@ class AbstractRequirementRule(Rule, game=GAME_NAME):
             self.voltvessel_water_pogo_tier,
             self.silk_soar_cancel_tier,
             self.crest_pogo_tier,
+            self.naked_pogo_tier,
             self.needle_strike_tier,
             self.enemy_pogo_tier,
             self.drill_crystal_pogo_tier,
@@ -242,6 +244,7 @@ class AbstractRequirementRule(Rule, game=GAME_NAME):
         voltvessel_water_pogo_tier: int
         silk_soar_cancel_tier: int
         crest_pogo_tier: int
+        naked_pogo_tier: int
         needle_strike_tier: int
         enemy_pogo_tier: int
         drill_crystal_pogo_tier: int
@@ -289,6 +292,7 @@ class AbstractRequirementRule(Rule, game=GAME_NAME):
                 voltvessel_water_pogo_tier=self.voltvessel_water_pogo_tier,
                 silk_soar_cancel_tier=self.silk_soar_cancel_tier,
                 crest_pogo_tier=self.crest_pogo_tier,
+                naked_pogo_tier=self.naked_pogo_tier,
                 needle_strike_tier=self.needle_strike_tier,
                 enemy_pogo_tier=self.enemy_pogo_tier,
                 drill_crystal_pogo_tier=self.drill_crystal_pogo_tier,
@@ -599,6 +603,7 @@ class NativeSourceRule(Rule, game=GAME_NAME):
     voltvessel_water_pogo_tier: int = 0
     silk_soar_cancel_tier: int = 0
     crest_pogo_tier: int = 0
+    naked_pogo_tier: int = 0
     needle_strike_tier: int = 0
     enemy_pogo_tier: int = 0
     drill_crystal_pogo_tier: int = 0
@@ -652,6 +657,7 @@ class NativeSourceRule(Rule, game=GAME_NAME):
             voltvessel_water_pogo_tier=self.voltvessel_water_pogo_tier,
             silk_soar_cancel_tier=self.silk_soar_cancel_tier,
             crest_pogo_tier=self.crest_pogo_tier,
+            naked_pogo_tier=self.naked_pogo_tier,
             needle_strike_tier=self.needle_strike_tier,
             enemy_pogo_tier=self.enemy_pogo_tier,
             drill_crystal_pogo_tier=self.drill_crystal_pogo_tier,
@@ -876,6 +882,7 @@ def _compile_named_requirement(
     voltvessel_water_pogo_tier: int = 0,
     silk_soar_cancel_tier: int = 0,
     crest_pogo_tier: int = 0,
+    naked_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
     drill_crystal_pogo_tier: int = 0,
@@ -926,6 +933,7 @@ def _compile_named_requirement(
             voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
             silk_soar_cancel_tier=silk_soar_cancel_tier,
             crest_pogo_tier=crest_pogo_tier,
+            naked_pogo_tier=naked_pogo_tier,
             needle_strike_tier=needle_strike_tier,
             enemy_pogo_tier=enemy_pogo_tier,
             drill_crystal_pogo_tier=drill_crystal_pogo_tier,
@@ -994,6 +1002,7 @@ def _compile_requirement(
     voltvessel_water_pogo_tier: int = 0,
     silk_soar_cancel_tier: int = 0,
     crest_pogo_tier: int = 0,
+    naked_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
     drill_crystal_pogo_tier: int = 0,
@@ -1044,6 +1053,7 @@ def _compile_requirement(
             voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
             silk_soar_cancel_tier=silk_soar_cancel_tier,
             crest_pogo_tier=crest_pogo_tier,
+            naked_pogo_tier=naked_pogo_tier,
             needle_strike_tier=needle_strike_tier,
             enemy_pogo_tier=enemy_pogo_tier,
             drill_crystal_pogo_tier=drill_crystal_pogo_tier,
@@ -1100,6 +1110,7 @@ def _compile_requirement(
                 voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
                 silk_soar_cancel_tier=silk_soar_cancel_tier,
                 crest_pogo_tier=crest_pogo_tier,
+                naked_pogo_tier=naked_pogo_tier,
                 needle_strike_tier=needle_strike_tier,
                 enemy_pogo_tier=enemy_pogo_tier,
                 drill_crystal_pogo_tier=drill_crystal_pogo_tier,
@@ -1216,6 +1227,7 @@ def build_requirements_rule(
     voltvessel_water_pogo_tier: int = 0,
     silk_soar_cancel_tier: int = 0,
     crest_pogo_tier: int = 0,
+    naked_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
     drill_crystal_pogo_tier: int = 0,
@@ -1257,6 +1269,7 @@ def build_requirements_rule(
         voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
         silk_soar_cancel_tier=silk_soar_cancel_tier,
         crest_pogo_tier=crest_pogo_tier,
+        naked_pogo_tier=naked_pogo_tier,
         needle_strike_tier=needle_strike_tier,
         enemy_pogo_tier=enemy_pogo_tier,
         drill_crystal_pogo_tier=drill_crystal_pogo_tier,
@@ -1305,6 +1318,7 @@ def build_requirements_rule(
             voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
             silk_soar_cancel_tier=silk_soar_cancel_tier,
             crest_pogo_tier=crest_pogo_tier,
+            naked_pogo_tier=naked_pogo_tier,
             needle_strike_tier=needle_strike_tier,
             enemy_pogo_tier=enemy_pogo_tier,
             drill_crystal_pogo_tier=drill_crystal_pogo_tier,
@@ -1349,6 +1363,7 @@ def build_location_rule(
     voltvessel_water_pogo_tier: int = 0,
     silk_soar_cancel_tier: int = 0,
     crest_pogo_tier: int = 0,
+    naked_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
     drill_crystal_pogo_tier: int = 0,
@@ -1394,6 +1409,7 @@ def build_location_rule(
         voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
         silk_soar_cancel_tier=silk_soar_cancel_tier,
         crest_pogo_tier=crest_pogo_tier,
+        naked_pogo_tier=naked_pogo_tier,
         needle_strike_tier=needle_strike_tier,
         enemy_pogo_tier=enemy_pogo_tier,
         drill_crystal_pogo_tier=drill_crystal_pogo_tier,
@@ -1439,6 +1455,7 @@ def build_goal_rule(
     voltvessel_water_pogo_tier: int = 0,
     silk_soar_cancel_tier: int = 0,
     crest_pogo_tier: int = 0,
+    naked_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
     drill_crystal_pogo_tier: int = 0,
@@ -1484,6 +1501,7 @@ def build_goal_rule(
         voltvessel_water_pogo_tier=voltvessel_water_pogo_tier,
         silk_soar_cancel_tier=silk_soar_cancel_tier,
         crest_pogo_tier=crest_pogo_tier,
+        naked_pogo_tier=naked_pogo_tier,
         needle_strike_tier=needle_strike_tier,
         enemy_pogo_tier=enemy_pogo_tier,
         drill_crystal_pogo_tier=drill_crystal_pogo_tier,
@@ -1527,6 +1545,7 @@ def build_native_source_rule(
     voltvessel_water_pogo_tier: int = 0,
     silk_soar_cancel_tier: int = 0,
     crest_pogo_tier: int = 0,
+    naked_pogo_tier: int = 0,
     needle_strike_tier: int = 0,
     enemy_pogo_tier: int = 0,
     drill_crystal_pogo_tier: int = 0,
@@ -1569,6 +1588,7 @@ def build_native_source_rule(
         voltvessel_water_pogo_tier,
         silk_soar_cancel_tier,
         crest_pogo_tier,
+        naked_pogo_tier,
         needle_strike_tier,
         enemy_pogo_tier,
         drill_crystal_pogo_tier,

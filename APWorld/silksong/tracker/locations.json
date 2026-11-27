@@ -21969,7 +21969,7 @@
     "map_locations": [
      {
       "map": "Blasted Steps Bellway",
-      "x": 596,
+      "x": 190,
       "y": 128
      }
     ]
@@ -21984,7 +21984,7 @@
     "map_locations": [
      {
       "map": "Blasted Steps Bellway",
-      "x": 952,
+      "x": 546,
       "y": 120
      }
     ]
@@ -21999,7 +21999,7 @@
     "map_locations": [
      {
       "map": "Blasted Steps Bellway",
-      "x": 591,
+      "x": 185,
       "y": 129
      }
     ]
@@ -22014,7 +22014,7 @@
     "map_locations": [
      {
       "map": "Blasted Steps Bellway",
-      "x": 406,
+      "x": 0,
       "y": 108
      }
     ]
@@ -26439,6 +26439,12 @@
       "name": "Journal Completion: Cogwork Hauler"
      },
      {
+      "name": "Journal: Underscrub"
+     },
+     {
+      "name": "Journal Completion: Underscrub"
+     },
+     {
       "name": "Journal: Cogwork Underfly"
      },
      {
@@ -26448,8 +26454,8 @@
     "map_locations": [
      {
       "map": "Underworks East Shaft",
-      "x": 165,
-      "y": 413
+      "x": 178,
+      "y": 406
      }
     ]
    },
@@ -26464,7 +26470,7 @@
      {
       "map": "Underworks East Shaft",
       "x": 0,
-      "y": 756
+      "y": 743
      }
     ]
    },
@@ -26478,8 +26484,8 @@
     "map_locations": [
      {
       "map": "Underworks East Shaft",
-      "x": 330,
-      "y": 717
+      "x": 333,
+      "y": 705
      }
     ]
    },
@@ -26494,7 +26500,7 @@
      {
       "map": "Underworks East Shaft",
       "x": 0,
-      "y": 190
+      "y": 177
      }
     ]
    },
@@ -26508,8 +26514,8 @@
     "map_locations": [
      {
       "map": "Underworks East Shaft",
-      "x": 330,
-      "y": 57
+      "x": 333,
+      "y": 44
      }
     ]
    },
@@ -26524,7 +26530,7 @@
      {
       "map": "Underworks East Shaft",
       "x": 0,
-      "y": 324
+      "y": 311
      }
     ]
    },
@@ -26538,8 +26544,8 @@
     "map_locations": [
      {
       "map": "Underworks East Shaft",
-      "x": 330,
-      "y": 406
+      "x": 333,
+      "y": 393
      }
     ]
    },
@@ -26554,7 +26560,7 @@
      {
       "map": "Underworks East Shaft",
       "x": 0,
-      "y": 603
+      "y": 590
      }
     ]
    }
@@ -26763,8 +26769,8 @@
     "map_locations": [
      {
       "map": "Underworks Flea Room",
-      "x": 28,
-      "y": 60
+      "x": 27,
+      "y": 69
      }
     ]
    },
@@ -26781,8 +26787,8 @@
     "map_locations": [
      {
       "map": "Underworks Flea Room",
-      "x": 278,
-      "y": 77
+      "x": 266,
+      "y": 82
      }
     ]
    },
@@ -26796,8 +26802,8 @@
     "map_locations": [
      {
       "map": "Underworks Flea Room",
-      "x": 557,
-      "y": 89
+      "x": 529,
+      "y": 95
      }
     ]
    }
@@ -26999,7 +27005,7 @@
     "map_locations": [
      {
       "map": "Underworks Silk Spool",
-      "x": 252,
+      "x": 266,
       "y": 106
      }
     ]
@@ -27014,8 +27020,8 @@
     "map_locations": [
      {
       "map": "Underworks Silk Spool",
-      "x": 180,
-      "y": 119
+      "x": 189,
+      "y": 120
      }
     ]
    },
@@ -27029,7 +27035,7 @@
     "map_locations": [
      {
       "map": "Underworks Silk Spool",
-      "x": 252,
+      "x": 265,
       "y": 91
      }
     ]
@@ -27044,7 +27050,7 @@
     "map_locations": [
      {
       "map": "Underworks Silk Spool",
-      "x": 236,
+      "x": 249,
       "y": 82
      }
     ]
@@ -27059,8 +27065,8 @@
     "map_locations": [
      {
       "map": "Underworks Silk Spool",
-      "x": 166,
-      "y": 435
+      "x": 175,
+      "y": 438
      }
     ]
    },
@@ -27074,8 +27080,8 @@
     "map_locations": [
      {
       "map": "Underworks Silk Spool",
-      "x": 147,
-      "y": 435
+      "x": 154,
+      "y": 438
      }
     ]
    },
@@ -27089,8 +27095,8 @@
     "map_locations": [
      {
       "map": "Underworks Silk Spool",
-      "x": 139,
-      "y": 945
+      "x": 146,
+      "y": 953
      }
     ]
    },
@@ -27113,8 +27119,8 @@
     "map_locations": [
      {
       "map": "Underworks Silk Spool",
-      "x": 347,
-      "y": 498
+      "x": 365,
+      "y": 495
      }
     ]
    },
@@ -27129,7 +27135,7 @@
      {
       "map": "Underworks Silk Spool",
       "x": 0,
-      "y": 353
+      "y": 355
      }
     ]
    },
@@ -27143,8 +27149,8 @@
     "map_locations": [
      {
       "map": "Underworks Silk Spool",
-      "x": 694,
-      "y": 132
+      "x": 730,
+      "y": 133
      }
     ]
    }
@@ -38309,8 +38315,8 @@
     "map_locations": [
      {
       "map": "BEEG flea",
-      "x": 147,
-      "y": 103
+      "x": 194,
+      "y": 88
      }
     ]
    },
@@ -38324,8 +38330,8 @@
     "map_locations": [
      {
       "map": "BEEG flea",
-      "x": 319,
-      "y": 155
+      "x": 336,
+      "y": 171
      }
     ]
    },
@@ -38339,8 +38345,8 @@
     "map_locations": [
      {
       "map": "BEEG flea",
-      "x": 362,
-      "y": 300
+      "x": 476,
+      "y": 330
      }
     ]
    },
@@ -38355,7 +38361,7 @@
      {
       "map": "BEEG flea",
       "x": 0,
-      "y": 274
+      "y": 298
      }
     ]
    }
@@ -38374,8 +38380,8 @@
     "map_locations": [
      {
       "map": "Memorium Bench",
-      "x": 468,
-      "y": 88
+      "x": 452,
+      "y": 114
      }
     ]
    },
@@ -38404,8 +38410,8 @@
     "map_locations": [
      {
       "map": "Memorium Bench",
-      "x": 434,
-      "y": 83
+      "x": 419,
+      "y": 108
      }
     ]
    },
@@ -38420,7 +38426,7 @@
      {
       "map": "Memorium Bench",
       "x": 0,
-      "y": 126
+      "y": 165
      }
     ]
    },
@@ -38434,8 +38440,8 @@
     "map_locations": [
      {
       "map": "Memorium Bench",
-      "x": 868,
-      "y": 126
+      "x": 838,
+      "y": 165
      }
     ]
    }
@@ -38454,8 +38460,8 @@
     "map_locations": [
      {
       "map": "Memorium Karak",
-      "x": 37,
-      "y": 70
+      "x": 36,
+      "y": 67
      }
     ]
    },
@@ -38469,8 +38475,8 @@
     "map_locations": [
      {
       "map": "Memorium Karak",
-      "x": 470,
-      "y": 26
+      "x": 449,
+      "y": 25
      }
     ]
    },
@@ -38499,8 +38505,8 @@
     "map_locations": [
      {
       "map": "Memorium Karak",
-      "x": 439,
-      "y": 95
+      "x": 419,
+      "y": 92
      }
     ]
    },
@@ -38514,8 +38520,8 @@
     "map_locations": [
      {
       "map": "Memorium Karak",
-      "x": 878,
-      "y": 125
+      "x": 838,
+      "y": 120
      }
     ]
    },
@@ -38529,8 +38535,8 @@
     "map_locations": [
      {
       "map": "Memorium Karak",
-      "x": 439,
-      "y": 191
+      "x": 419,
+      "y": 184
      }
     ]
    },
@@ -38545,7 +38551,7 @@
      {
       "map": "Memorium Karak",
       "x": 0,
-      "y": 125
+      "y": 120
      }
     ]
    }
@@ -38564,8 +38570,8 @@
     "map_locations": [
      {
       "map": "Memorium Mossy",
-      "x": 93,
-      "y": 479
+      "x": 25,
+      "y": 500
      }
     ]
    },
@@ -38589,7 +38595,7 @@
      {
       "map": "Memorium Mossy",
       "x": 162,
-      "y": 340
+      "y": 343
      }
     ]
    },
@@ -38603,8 +38609,8 @@
     "map_locations": [
      {
       "map": "Memorium Mossy",
-      "x": 325,
-      "y": 85
+      "x": 324,
+      "y": 88
      }
     ]
    },
@@ -38618,8 +38624,8 @@
     "map_locations": [
      {
       "map": "Memorium Mossy",
-      "x": 325,
-      "y": 601
+      "x": 324,
+      "y": 628
      }
     ]
    }
@@ -38628,21 +38634,6 @@
  {
   "name": "Memorium Puzzle",
   "children": [
-   {
-    "name": "Memorimum Cogheart Piece",
-    "sections": [
-     {
-      "name": "Memorimum Cogheart Piece"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Memorium Puzzle",
-      "x": 112,
-      "y": 107
-     }
-    ]
-   },
    {
     "name": "Memorium puzzle - left1",
     "sections": [
@@ -38654,7 +38645,7 @@
      {
       "map": "Memorium Puzzle",
       "x": 3,
-      "y": 106
+      "y": 139
      }
     ]
    }
@@ -38673,8 +38664,8 @@
     "map_locations": [
      {
       "map": "Memorium Rhino Room",
-      "x": 693,
-      "y": 123
+      "x": 704,
+      "y": 127
      }
     ]
    },
@@ -38727,8 +38718,8 @@
     "map_locations": [
      {
       "map": "Memorium Rhino Room",
-      "x": 412,
-      "y": 89
+      "x": 419,
+      "y": 79
      }
     ]
    },
@@ -38742,8 +38733,8 @@
     "map_locations": [
      {
       "map": "Memorium Rhino Room",
-      "x": 824,
-      "y": 117
+      "x": 838,
+      "y": 120
      }
     ]
    },
@@ -38758,7 +38749,7 @@
      {
       "map": "Memorium Rhino Room",
       "x": 0,
-      "y": 117
+      "y": 120
      }
     ]
    }
@@ -38777,8 +38768,8 @@
     "map_locations": [
      {
       "map": "Memorium Start Shaft",
-      "x": 89,
-      "y": 826
+      "x": 80,
+      "y": 852
      }
     ]
    },
@@ -38807,8 +38798,8 @@
     "map_locations": [
      {
       "map": "Memorium Start Shaft",
-      "x": 102,
-      "y": 465
+      "x": 92,
+      "y": 479
      }
     ]
    },
@@ -38823,7 +38814,7 @@
      {
       "map": "Memorium Start Shaft",
       "x": 0,
-      "y": 849
+      "y": 876
      }
     ]
    },
@@ -38837,8 +38828,8 @@
     "map_locations": [
      {
       "map": "Memorium Start Shaft",
-      "x": 205,
-      "y": 326
+      "x": 184,
+      "y": 336
      }
     ]
    },
@@ -38853,7 +38844,7 @@
      {
       "map": "Memorium Start Shaft",
       "x": 0,
-      "y": 197
+      "y": 203
      }
     ]
    },
@@ -38867,8 +38858,8 @@
     "map_locations": [
      {
       "map": "Memorium Start Shaft",
-      "x": 205,
-      "y": 61
+      "x": 184,
+      "y": 63
      }
     ]
    },
@@ -38882,8 +38873,8 @@
     "map_locations": [
      {
       "map": "Memorium Start Shaft",
-      "x": 98,
-      "y": 930
+      "x": 88,
+      "y": 959
      }
     ]
    },
@@ -38898,7 +38889,7 @@
      {
       "map": "Memorium Start Shaft",
       "x": 0,
-      "y": 314
+      "y": 323
      }
     ]
    },
@@ -38912,8 +38903,8 @@
     "map_locations": [
      {
       "map": "Memorium Start Shaft",
-      "x": 205,
-      "y": 849
+      "x": 184,
+      "y": 876
      }
     ]
    },
@@ -38927,8 +38918,8 @@
     "map_locations": [
      {
       "map": "Memorium Start Shaft",
-      "x": 205,
-      "y": 153
+      "x": 184,
+      "y": 158
      }
     ]
    },
@@ -38942,8 +38933,8 @@
     "map_locations": [
      {
       "map": "Memorium Start Shaft",
-      "x": 205,
-      "y": 671
+      "x": 184,
+      "y": 692
      }
     ]
    }
@@ -38962,8 +38953,8 @@
     "map_locations": [
      {
       "map": "Memorium Ventrica",
-      "x": 87,
-      "y": 89
+      "x": 70,
+      "y": 84
      }
     ]
    },
@@ -38977,8 +38968,8 @@
     "map_locations": [
      {
       "map": "Memorium Ventrica",
-      "x": 174,
-      "y": 100
+      "x": 171,
+      "y": 95
      }
     ]
    },
@@ -38992,8 +38983,8 @@
     "map_locations": [
      {
       "map": "Memorium Ventrica",
-      "x": 87,
-      "y": 105
+      "x": 70,
+      "y": 99
      }
     ]
    }
@@ -39012,8 +39003,8 @@
     "map_locations": [
      {
       "map": "Memorium Voltnest",
-      "x": 666,
-      "y": 98
+      "x": 988,
+      "y": 88
      }
     ]
    },
@@ -39027,7 +39018,7 @@
     "map_locations": [
      {
       "map": "Memorium Voltnest",
-      "x": 399,
+      "x": 656,
       "y": 68
      }
     ]
@@ -39045,8 +39036,8 @@
     "map_locations": [
      {
       "map": "Memorium Voltnest",
-      "x": 347,
-      "y": 69
+      "x": 524,
+      "y": 66
      }
     ]
    },
@@ -39060,7 +39051,7 @@
     "map_locations": [
      {
       "map": "Memorium Voltnest",
-      "x": 3,
+      "x": 6,
       "y": 88
      }
     ]
@@ -39075,7 +39066,7 @@
     "map_locations": [
      {
       "map": "Memorium Voltnest",
-      "x": 289,
+      "x": 476,
       "y": 3
      }
     ]
@@ -39095,8 +39086,8 @@
     "map_locations": [
      {
       "map": "Memorium Water Room",
-      "x": 24,
-      "y": 134
+      "x": 25,
+      "y": 137
      }
     ]
    },
@@ -39125,8 +39116,8 @@
     "map_locations": [
      {
       "map": "Memorium Water Room",
-      "x": 415,
-      "y": 89
+      "x": 419,
+      "y": 82
      }
     ]
    },
@@ -39140,7 +39131,7 @@
     "map_locations": [
      {
       "map": "Memorium Water Room",
-      "x": 415,
+      "x": 419,
       "y": 0
      }
     ]
@@ -39155,15 +39146,15 @@
     "map_locations": [
      {
       "map": "Memorium Water Room",
-      "x": 830,
-      "y": 117
+      "x": 838,
+      "y": 120
      }
     ]
    }
   ]
  },
  {
-  "name": "Seed Shooty Memorium",
+  "name": "Memorium Seed Shooty",
   "children": [
    {
     "name": "Memorium - Orders",
@@ -39174,9 +39165,9 @@
     ],
     "map_locations": [
      {
-      "map": "Seed Shooty Memorium",
-      "x": 152,
-      "y": 72
+      "map": "Memorium Seed Shooty",
+      "x": 113,
+      "y": 74
      }
     ]
    },
@@ -39204,24 +39195,24 @@
     ],
     "map_locations": [
      {
-      "map": "Seed Shooty Memorium",
-      "x": 123,
-      "y": 338
+      "map": "Memorium Seed Shooty",
+      "x": 92,
+      "y": 330
      }
     ]
    },
    {
-    "name": "Seed Shooty Memorium - left1 (UT)",
+    "name": "Memorium Seed Shooty - left1 (UT)",
     "sections": [
      {
-      "name": "Seed Shooty Memorium - left1 (UT)"
+      "name": "Memorium Seed Shooty - left1 (UT)"
      }
     ],
     "map_locations": [
      {
-      "map": "Seed Shooty Memorium",
+      "map": "Memorium Seed Shooty",
       "x": 0,
-      "y": 73
+      "y": 76
      }
     ]
    },
@@ -39234,9 +39225,9 @@
     ],
     "map_locations": [
      {
-      "map": "Seed Shooty Memorium",
+      "map": "Memorium Seed Shooty",
       "x": 0,
-      "y": 418
+      "y": 431
      }
     ]
    },
@@ -39249,9 +39240,9 @@
     ],
     "map_locations": [
      {
-      "map": "Seed Shooty Memorium",
+      "map": "Memorium Seed Shooty",
       "x": 0,
-      "y": 596
+      "y": 615
      }
     ]
    },
@@ -39264,9 +39255,9 @@
     ],
     "map_locations": [
      {
-      "map": "Seed Shooty Memorium",
+      "map": "Memorium Seed Shooty",
       "x": 0,
-      "y": 252
+      "y": 260
      }
     ]
    },
@@ -39279,9 +39270,9 @@
     ],
     "map_locations": [
      {
-      "map": "Seed Shooty Memorium",
-      "x": 247,
-      "y": 418
+      "map": "Memorium Seed Shooty",
+      "x": 184,
+      "y": 431
      }
     ]
    },
@@ -39294,9 +39285,9 @@
     ],
     "map_locations": [
      {
-      "map": "Seed Shooty Memorium",
-      "x": 247,
-      "y": 596
+      "map": "Memorium Seed Shooty",
+      "x": 184,
+      "y": 615
      }
     ]
    }
@@ -41457,8 +41448,8 @@
     "map_locations": [
      {
       "map": "Mount Fay Entrance",
-      "x": 522,
-      "y": 787
+      "x": 517,
+      "y": 676
      }
     ]
    },

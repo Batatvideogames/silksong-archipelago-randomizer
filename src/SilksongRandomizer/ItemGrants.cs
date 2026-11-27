@@ -438,6 +438,7 @@ namespace SilksongRandomizer
                 nextLevel
             );
             state.curveclawLevel = nextLevel;
+            state.selectedCurveclawLevel = -1;
             SynchronizeProgressiveToolPair(
                 baseTool,
                 upgradedTool,
@@ -566,7 +567,7 @@ namespace SilksongRandomizer
             SynchronizeProgressiveToolPair(
                 curveclaw,
                 curvesickle,
-                state.curveclawLevel
+                Patches.CurveclawSelection.GetSelectedLevel(state)
             );
             return true;
         }
@@ -611,7 +612,7 @@ namespace SilksongRandomizer
                     CurveclawAssetName,
                     StringComparison.OrdinalIgnoreCase))
             {
-                level = state.curveclawLevel;
+                level = Patches.CurveclawSelection.GetSelectedLevel(state);
                 requiredLevel = 1;
                 isBaseTier = true;
                 return true;
@@ -621,7 +622,7 @@ namespace SilksongRandomizer
                     CurvesickleAssetName,
                     StringComparison.OrdinalIgnoreCase))
             {
-                level = state.curveclawLevel;
+                level = Patches.CurveclawSelection.GetSelectedLevel(state);
                 requiredLevel = 2;
                 return true;
             }
@@ -643,7 +644,7 @@ namespace SilksongRandomizer
             return baseTool != null && upgradedTool != null;
         }
 
-        private static void SynchronizeProgressiveToolPair(
+        internal static void SynchronizeProgressiveToolPair(
             ToolItem baseTool,
             ToolItem upgradedTool,
             int level

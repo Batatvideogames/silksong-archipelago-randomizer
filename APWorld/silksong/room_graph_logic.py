@@ -1075,7 +1075,7 @@ _EXTERNAL_BOUNDARY_SEEDS: Mapping[str, tuple[CompiledRoomClause, ...]] = {
         _part("Event: Widow Defeated"),
     ),
     # Bellway travel reaches this room but does not skip the Slab route.
-    "the-slab/slab-bellway#room": (
+    "the-slab/slab-bellway#bellway": (
         _part("Path: Bellway - The Slab"),
     ),
     # The capture sequence ends at Slab_Cell L1.
@@ -1453,10 +1453,11 @@ def _atom_alternatives(atom: str) -> tuple[CompiledRoomClause, ...]:
         return (_part('Option: Elite Ball Knowledge'),)
     if atom.startswith(('mapper:damage-boost:', 'mapper:enemy-damage-boost:')):
         parts = atom.split(':')
-        counted = parts[1] == 'damage-boost' and len(parts) == 4
-        difficulty = parts[2] if counted else parts[-1]
+        counted = ((parts[1] == 'damage-boost' and len(parts) == 4)
+                   or (parts[1] == 'enemy-damage-boost' and len(parts) == 5))
+        difficulty = parts[-2] if counted else parts[-1]
         tier = {'none': 1, 'easy': 1, 'medium': 2, 'hard': 3, 'cbt': 4}[difficulty]
-        damage = int(parts[3]) if counted else 1
+        damage = int(parts[-1]) if counted else 1
         if damage < 1:
             raise ValueError(f'invalid damage boost count: {atom}')
         shards = max(0, damage - 4) * 4
@@ -1524,6 +1525,12 @@ def _atom_alternatives(atom: str) -> tuple[CompiledRoomClause, ...]:
             raise ValueError(f'invalid bind stall count: {atom}')
         tier = {'easy': 1, 'medium': 2, 'hard': 3, 'cbt': 4}[difficulty]
         return (_part(f'Technique: Heal Stall {tier}'),)
+    if atom.startswith('mapper:reserve-bind-stall:'):
+        _, _, crest, difficulty = atom.split(':')
+        tier = {'easy': 1, 'medium': 2, 'hard': 3, 'cbt': 4}[difficulty]
+        base = 'heal-stall' if crest == 'none' else crest + '-crest-heal-stall'
+        return tuple(_merge(rule, _part('Usable Reserve Bind', f'Technique: Smart Tool Usage {tier}'))
+                     for rule in _atom_alternatives('mapper:' + base + ':' + difficulty))
     if atom.startswith("mapper:"):
         _, kind, difficulty = atom.split(":")
         if kind.endswith("-direction") and difficulty in {"up", "down", "left", "right", "any", "both"}:
@@ -1611,6 +1618,8 @@ def _atom_alternatives(atom: str) -> tuple[CompiledRoomClause, ...]:
                          for crest in _ATOM_ALTERNATIVES["macro:spike-pogo"])
         if kind == "enemy-pogo":
             return (_part(f"Technique: Enemy Pogo {tier}"),) if tier else (_part(),)
+        if kind == 'naked-pogo':
+            return (_part(f'Technique: Naked Pogo {tier}'),) if tier else (_part(),)
         if kind.endswith("-crest-pogo"):
             return (_part("Crest: " + kind.removesuffix("-crest-pogo").title(), f"Technique: Crest Pogo {max(1, tier)}"),)
         if kind.endswith("-crest-needle-strike"):
@@ -1742,6 +1751,7 @@ def _compile_spec(
         counted_silk = continuous or any(atom.startswith(('mapper:clawline:', 'mapper:sharpdart:', 'mapper:silk-soar:',
                                            'mapper:silk-soar-cancel:',
                                            'mapper:smart-skill:', 'mapper:skill-stall:', 'mapper:air-bind-stall:',
+                                           'mapper:reserve-bind-stall:',
                                            'mapper:smart-tool:Silkshot (', 'mapper:tool-stall:Silkshot (')) for atom in source_clause)
         tool_uses = {}
         tool_atoms = {}

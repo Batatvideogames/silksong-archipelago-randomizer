@@ -9877,8 +9877,8 @@
   },
   "event:mapper/5b9060a0-3b7d-4ac3-a74f-3153ef8eb3ff": {
     "name": "gauntlet blast rock",
-    "kind": "logic-point",
-    "mapper_kind": "logic-point",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
     "locations": []
   },
   "event:mapper/d2efda53-fd05-43ec-9684-98bbcc6e90dd": {
