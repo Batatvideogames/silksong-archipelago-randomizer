@@ -6054,69 +6054,6 @@
       "y": 117
      }
     ]
-   },
-   {
-    "name": "Alchemist",
-    "sections": [
-     {
-      "name": "Turn-in: Wish: Bone Bottom Repairs"
-     },
-     {
-      "name": "Turn-in: Wish: A Lifesaving Bridge"
-     },
-     {
-      "name": "Turn-in: Wish: An Icon of Hope"
-     },
-     {
-      "name": "Turn-in: Wish: Garb of the Pilgrims"
-     },
-     {
-      "name": "Turn-in: Wish: Volatile Flintbeetles"
-     },
-     {
-      "name": "Turn-in: Volatile Flintbeetles - Memory Locket"
-     },
-     {
-      "name": "Turn-in: Wish: The Terrible Tyrant"
-     },
-     {
-      "name": "Turn-in: Wish: Restoration of Bellhart"
-     },
-     {
-      "name": "Turn-in: Wish: Bellhart's Glory"
-     },
-     {
-      "name": "Turn-in: Wish: Hero's Call"
-     },
-     {
-      "name": "Turn-in: Wish: Silver Bells"
-     },
-     {
-      "name": "Turn-in: Savage Beastfly - Mask Shard"
-     },
-     {
-      "name": "Turn-in: The Hidden Hunter - Mask Shard"
-     },
-     {
-      "name": "Turn-in: Wish: Fine Pins"
-     },
-     {
-      "name": "Turn-in: Wish: Cloaks of the Choir"
-     },
-     {
-      "name": "Turn-in: Wish: Building Up Songclave"
-     },
-     {
-      "name": "Turn-in: Wish: Strengthening Songclave"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Wormways Laboratory",
-      "x": 126,
-      "y": 75
-     }
-    ]
    }
   ]
  },
@@ -11214,10 +11151,10 @@
   "name": "Far Fields Skull Room East",
   "children": [
    {
-    "name": "Far Fields - Rosary Cache #7",
+    "name": "Far Fields - Skull Room East - Hoker Grave Beads",
     "sections": [
      {
-      "name": "Far Fields - Rosary Cache #7"
+      "name": "Far Fields - Skull Room East - Hoker Grave Beads"
      }
     ],
     "map_locations": [
@@ -11229,10 +11166,10 @@
     ]
    },
    {
-    "name": "Far Fields - Rosary Cache #8",
+    "name": "Far Fields - Skull Room East - Hoker Grave Beads 2",
     "sections": [
      {
-      "name": "Far Fields - Rosary Cache #8"
+      "name": "Far Fields - Skull Room East - Hoker Grave Beads 2"
      }
     ],
     "map_locations": [
@@ -12162,10 +12099,10 @@
   "name": "Far Fields Deep Fort",
   "children": [
    {
-    "name": "Far Fields (Act 3) - Memory Locket",
+    "name": "Far Fields - Deep Fort - Last Skarr Records - Memory Locket",
     "sections": [
      {
-      "name": "Far Fields (Act 3) - Memory Locket"
+      "name": "Far Fields - Deep Fort - Last Skarr Records - Memory Locket"
      }
     ],
     "map_locations": [
@@ -12375,10 +12312,10 @@
   "name": "Sprintmaster Cave",
   "children": [
    {
-    "name": "Swift rosary necklace",
+    "name": "Far Fields - Swift Race 1 - Rosary Necklace",
     "sections": [
      {
-      "name": "Swift rosary necklace"
+      "name": "Far Fields - Swift Race 1 - Rosary Necklace"
      }
     ],
     "map_locations": [
@@ -12390,10 +12327,10 @@
     ]
    },
    {
-    "name": "Swift beast shard",
+    "name": "Far Fields - Swift Race 2 - Beast Shard",
     "sections": [
      {
-      "name": "Swift beast shard"
+      "name": "Far Fields - Swift Race 2 - Beast Shard"
      }
     ],
     "map_locations": [
@@ -12405,10 +12342,10 @@
     ]
    },
    {
-    "name": "Fastest in Pharloom - Mask Shard",
+    "name": "Far Fields - Swift Race 3 - Fastest in Pharloom - Mask Shard",
     "sections": [
      {
-      "name": "Fastest in Pharloom - Mask Shard"
+      "name": "Far Fields - Swift Race 3 - Fastest in Pharloom - Mask Shard"
      }
     ],
     "map_locations": [
@@ -29523,7 +29460,7 @@
      {
       "map": "Choral Chambers Flea Shaft",
       "x": 300,
-      "y": 887
+      "y": 886
      }
     ]
    },
@@ -29565,7 +29502,7 @@
      {
       "map": "Choral Chambers Flea Shaft",
       "x": 190,
-      "y": 597
+      "y": 574
      }
     ]
    },
@@ -29625,7 +29562,7 @@
      {
       "map": "Choral Chambers Flea Shaft",
       "x": 22,
-      "y": 946
+      "y": 945
      }
     ]
    },
@@ -29640,7 +29577,7 @@
      {
       "map": "Choral Chambers Flea Shaft",
       "x": 381,
-      "y": 1086
+      "y": 1085
      }
     ]
    },
@@ -32653,8 +32590,8 @@
     "map_locations": [
      {
       "map": "Vaultkeeper Cauldron Entrance",
-      "x": 73,
-      "y": 193
+      "x": 89,
+      "y": 165
      }
     ]
    },
@@ -32668,8 +32605,8 @@
     "map_locations": [
      {
       "map": "Vaultkeeper Cauldron Entrance",
-      "x": 401,
-      "y": 222
+      "x": 488,
+      "y": 190
      }
     ]
    },
@@ -32684,7 +32621,7 @@
      {
       "map": "Vaultkeeper Cauldron Entrance",
       "x": 0,
-      "y": 192
+      "y": 164
      }
     ]
    }
@@ -32834,8 +32771,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Bench",
-      "x": 751,
-      "y": 17
+      "x": 685,
+      "y": 10
      }
     ]
    },
@@ -32849,8 +32786,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Bench",
-      "x": 733,
-      "y": 46
+      "x": 668,
+      "y": 36
      }
     ]
    },
@@ -32864,8 +32801,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Bench",
-      "x": 760,
-      "y": 30
+      "x": 692,
+      "y": 21
      }
     ]
    },
@@ -32879,8 +32816,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Bench",
-      "x": 591,
-      "y": 72
+      "x": 538,
+      "y": 59
      }
     ]
    },
@@ -32912,8 +32849,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Bench",
-      "x": 205,
-      "y": 197
+      "x": 187,
+      "y": 173
      }
     ]
    },
@@ -32927,8 +32864,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Bench",
-      "x": 801,
-      "y": 160
+      "x": 730,
+      "y": 139
      }
     ]
    },
@@ -32943,7 +32880,7 @@
      {
       "map": "Whispering Vaults Bench",
       "x": 0,
-      "y": 230
+      "y": 203
      }
     ]
    }
@@ -33364,21 +33301,6 @@
   "name": "Whispering Vaults Jumps",
   "children": [
    {
-    "name": "Songclave - Heavy Rosary Necklace",
-    "sections": [
-     {
-      "name": "Songclave - Heavy Rosary Necklace"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Whispering Vaults Jumps",
-      "x": 162,
-      "y": 619
-     }
-    ]
-   },
-   {
     "name": "Relic: Psalm Cylinder (East Whispering Vaults)",
     "sections": [
      {
@@ -33388,8 +33310,23 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Jumps",
+      "x": 162,
+      "y": 595
+     }
+    ]
+   },
+   {
+    "name": "Songclave - Heavy Rosary Necklace",
+    "sections": [
+     {
+      "name": "Songclave - Heavy Rosary Necklace"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Whispering Vaults Jumps",
       "x": 89,
-      "y": 460
+      "y": 442
      }
     ]
    },
@@ -33406,8 +33343,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Jumps",
-      "x": 476,
-      "y": 589
+      "x": 475,
+      "y": 566
      }
     ]
    },
@@ -33421,8 +33358,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Jumps",
-      "x": 806,
-      "y": 40
+      "x": 805,
+      "y": 39
      }
     ]
    },
@@ -33442,17 +33379,41 @@
       "name": "Journal Completion: Pharlid Diver"
      },
      {
+      "name": "Journal: Drapefly"
+     },
+     {
+      "name": "Journal Completion: Drapefly"
+     },
+     {
+      "name": "Journal: Choir Bellbearer"
+     },
+     {
+      "name": "Journal Completion: Choir Bellbearer"
+     },
+     {
       "name": "Journal: Drapelord"
      },
      {
       "name": "Journal Completion: Drapelord"
+     },
+     {
+      "name": "Journal: Choristor"
+     },
+     {
+      "name": "Journal Completion: Choristor"
+     },
+     {
+      "name": "Journal: Reed"
+     },
+     {
+      "name": "Journal Completion: Reed"
      }
     ],
     "map_locations": [
      {
       "map": "Whispering Vaults Jumps",
-      "x": 509,
-      "y": 350
+      "x": 508,
+      "y": 336
      }
     ]
    },
@@ -33466,8 +33427,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Jumps",
-      "x": 884,
-      "y": 700
+      "x": 882,
+      "y": 673
      }
     ]
    },
@@ -33482,7 +33443,7 @@
      {
       "map": "Whispering Vaults Jumps",
       "x": 0,
-      "y": 614
+      "y": 590
      }
     ]
    }
@@ -33596,8 +33557,26 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Silkeater",
-      "x": 286,
-      "y": 82
+      "x": 346,
+      "y": 17
+     }
+    ]
+   },
+   {
+    "name": "Journal: Vaultkeeper",
+    "sections": [
+     {
+      "name": "Journal: Vaultkeeper"
+     },
+     {
+      "name": "Journal Completion: Vaultkeeper"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Whispering Vaults Silkeater",
+      "x": 190,
+      "y": 63
      }
     ]
    },
@@ -33612,7 +33591,7 @@
      {
       "map": "Whispering Vaults Silkeater",
       "x": 0,
-      "y": 168
+      "y": 101
      }
     ]
    }
@@ -33621,6 +33600,24 @@
  {
   "name": "Whispering Vaults Vaultborn Lever",
   "children": [
+   {
+    "name": "Journal: Vaultborn",
+    "sections": [
+     {
+      "name": "Journal: Vaultborn"
+     },
+     {
+      "name": "Journal Completion: Vaultborn"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Whispering Vaults Vaultborn Lever",
+      "x": 286,
+      "y": 63
+     }
+    ]
+   },
    {
     "name": "Whispering Vaults Vaultborn Lever - right1 (R)",
     "sections": [
@@ -33692,6 +33689,84 @@
   "name": "Songclave Steam Tunnel",
   "children": [
    {
+    "name": "Journal: Drapemite",
+    "sections": [
+     {
+      "name": "Journal: Drapemite"
+     },
+     {
+      "name": "Journal Completion: Drapemite"
+     },
+     {
+      "name": "Journal: Drapefly"
+     },
+     {
+      "name": "Journal Completion: Drapefly"
+     },
+     {
+      "name": "Journal: Choir Bellbearer"
+     },
+     {
+      "name": "Journal Completion: Choir Bellbearer"
+     },
+     {
+      "name": "Journal: Choir Flyer"
+     },
+     {
+      "name": "Journal Completion: Choir Flyer"
+     },
+     {
+      "name": "Journal: Choir Elder"
+     },
+     {
+      "name": "Journal Completion: Choir Elder"
+     },
+     {
+      "name": "Journal: Choir Pouncer"
+     },
+     {
+      "name": "Journal Completion: Choir Pouncer"
+     },
+     {
+      "name": "Journal: Choir Hornhead"
+     },
+     {
+      "name": "Journal Completion: Choir Hornhead"
+     },
+     {
+      "name": "Journal: Vaultkeeper"
+     },
+     {
+      "name": "Journal Completion: Vaultkeeper"
+     },
+     {
+      "name": "Journal: Choristor"
+     },
+     {
+      "name": "Journal Completion: Choristor"
+     },
+     {
+      "name": "Journal: Reed"
+     },
+     {
+      "name": "Journal Completion: Reed"
+     },
+     {
+      "name": "Journal: Vaultborn"
+     },
+     {
+      "name": "Journal Completion: Vaultborn"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Songclave Steam Tunnel",
+      "x": 381,
+      "y": 190
+     }
+    ]
+   },
+   {
     "name": "Songclave Steam Tunnel - left2",
     "sections": [
      {
@@ -33702,7 +33777,7 @@
      {
       "map": "Songclave Steam Tunnel",
       "x": 3,
-      "y": 89
+      "y": 95
      }
     ]
    },
@@ -33716,8 +33791,8 @@
     "map_locations": [
      {
       "map": "Songclave Steam Tunnel",
-      "x": 781,
-      "y": 71
+      "x": 762,
+      "y": 76
      }
     ]
    },
@@ -33732,7 +33807,7 @@
      {
       "map": "Songclave Steam Tunnel",
       "x": 0,
-      "y": 322
+      "y": 342
      }
     ]
    },
@@ -33746,8 +33821,8 @@
     "map_locations": [
      {
       "map": "Songclave Steam Tunnel",
-      "x": 781,
-      "y": 337
+      "x": 762,
+      "y": 358
      }
     ]
    }
@@ -33756,6 +33831,39 @@
  {
   "name": "Trobbio",
   "children": [
+   {
+    "name": "Claw Mirror",
+    "sections": [
+     {
+      "name": "Claw Mirror"
+     },
+     {
+      "name": "Dark Mirror"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Trobbio",
+      "x": 423,
+      "y": 271
+     }
+    ]
+   },
+   {
+    "name": "Whispering Vaults - Trobio's bone pile",
+    "sections": [
+     {
+      "name": "Whispering Vaults - Trobio's bone pile"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Trobbio",
+      "x": 110,
+      "y": 175
+     }
+    ]
+   },
    {
     "name": "Boss: Trobbio",
     "sections": [
@@ -33769,38 +33877,8 @@
     "map_locations": [
      {
       "map": "Trobbio",
-      "x": 479,
-      "y": 240
-     }
-    ]
-   },
-   {
-    "name": "Claw Mirror",
-    "sections": [
-     {
-      "name": "Claw Mirror"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Trobbio",
-      "x": 478,
-      "y": 259
-     }
-    ]
-   },
-   {
-    "name": "Whispering Vaults - Shell Shard Cache #2",
-    "sections": [
-     {
-      "name": "Whispering Vaults - Shell Shard Cache #2"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Trobbio",
-      "x": 159,
-      "y": 168
+      "x": 423,
+      "y": 251
      }
     ]
    },
@@ -33817,23 +33895,8 @@
     "map_locations": [
      {
       "map": "Trobbio",
-      "x": 492,
-      "y": 212
-     }
-    ]
-   },
-   {
-    "name": "Dark Mirror",
-    "sections": [
-     {
-      "name": "Dark Mirror"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Trobbio",
-      "x": 479,
-      "y": 259
+      "x": 436,
+      "y": 222
      }
     ]
    },
@@ -33847,8 +33910,8 @@
     "map_locations": [
      {
       "map": "Trobbio",
-      "x": 500,
-      "y": 241
+      "x": 444,
+      "y": 252
      }
     ]
    },
@@ -33862,8 +33925,8 @@
     "map_locations": [
      {
       "map": "Trobbio",
-      "x": 806,
-      "y": 72
+      "x": 743,
+      "y": 76
      }
     ]
    },
@@ -33877,8 +33940,8 @@
     "map_locations": [
      {
       "map": "Trobbio",
-      "x": 48,
-      "y": 236
+      "x": 3,
+      "y": 247
      }
     ]
    },
@@ -33892,8 +33955,8 @@
     "map_locations": [
      {
       "map": "Trobbio",
-      "x": 806,
-      "y": 248
+      "x": 743,
+      "y": 260
      }
     ]
    }
@@ -33903,17 +33966,17 @@
   "name": "Trobbio Entrance",
   "children": [
    {
-    "name": "Whispering Vaults - Theatre Desk",
+    "name": "Whispering Vaults - Quill Lore 2",
     "sections": [
      {
-      "name": "Whispering Vaults - Theatre Desk"
+      "name": "Whispering Vaults - Quill Lore 2"
      }
     ],
     "map_locations": [
      {
       "map": "Trobbio Entrance",
-      "x": 123,
-      "y": 60
+      "x": 145,
+      "y": 51
      }
     ]
    },
@@ -33928,7 +33991,7 @@
      {
       "map": "Trobbio Entrance",
       "x": 0,
-      "y": 80
+      "y": 69
      }
     ]
    },
@@ -33942,8 +34005,8 @@
     "map_locations": [
      {
       "map": "Trobbio Entrance",
-      "x": 447,
-      "y": 80
+      "x": 464,
+      "y": 69
      }
     ]
    }
@@ -33962,8 +34025,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Music Box",
-      "x": 233,
-      "y": 116
+      "x": 97,
+      "y": 103
      }
     ]
    },
@@ -33977,8 +34040,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Music Box",
-      "x": 317,
-      "y": 100
+      "x": 210,
+      "y": 88
      }
     ]
    }
@@ -34122,8 +34185,8 @@
     "map_locations": [
      {
       "map": "Whiteward Sherma Gauntlet",
-      "x": 1682,
-      "y": 307
+      "x": 2068,
+      "y": 310
      }
     ]
    },
@@ -39321,8 +39384,8 @@
     "map_locations": [
      {
       "map": "Shopkeeper Hides",
-      "x": 84,
-      "y": 321
+      "x": 105,
+      "y": 296
      }
     ]
    },

@@ -121,6 +121,54 @@ class RequiredLocationRule(Rule, game=GAME_NAME):
         ).resolve(world)
 
 
+@dataclasses.dataclass
+class GuideRule(Rule, game=GAME_NAME):
+    child: Rule
+    guides: tuple[tuple[str, str], ...]
+
+    def _instantiate(self, world):
+        child = self.child.resolve(world)
+        if child.always_false:
+            return child
+        return self.Resolved(child, self.guides, player=world.player,
+                             caching_enabled=getattr(world, 'rule_caching_enabled', False))
+
+    class Resolved(Rule.Resolved):
+        child: Rule.Resolved
+        guides: tuple[tuple[str, str], ...]
+
+        def __post_init__(self):
+            object.__setattr__(self, 'force_recalculate', self.child.force_recalculate)
+            super().__post_init__()
+
+        def _evaluate(self, state):
+            return self.child(state)
+
+        def item_dependencies(self):
+            return {name: rules | {id(self)} for name, rules in self.child.item_dependencies().items()}
+
+        def region_dependencies(self):
+            return {name: rules | {id(self)} for name, rules in self.child.region_dependencies().items()}
+
+        def location_dependencies(self):
+            return {name: rules | {id(self)} for name, rules in self.child.location_dependencies().items()}
+
+        def entrance_dependencies(self):
+            return {name: rules | {id(self)} for name, rules in self.child.entrance_dependencies().items()}
+
+        def explain_json(self, state=None):
+            return self.child.explain_json(state) + [
+                {'type': 'text', 'text': f'\n    Video: {name} — {link}'}
+                for name, link in self.guides]
+
+        def explain_str(self, state=None):
+            return self.child.explain_str(state) + ''.join(
+                f'\n    Video: {name} — {link}' for name, link in self.guides)
+
+        def __str__(self):
+            return self.explain_str()
+
+
 @dataclasses.dataclass()
 class AbstractRequirementRule(Rule, game=GAME_NAME):
     """Evaluate one named node in Silksong's cyclic route graph.
@@ -1159,7 +1207,8 @@ def _compile_requirement(
         compile_required_location(location_name)
         for location_name in requirement.required_locations
     )
-    return _and_rules(rules)
+    result = _and_rules(rules)
+    return GuideRule(result, requirement.guides) if requirement.guides else result
 
 
 @lru_cache(maxsize=32)
@@ -1173,7 +1222,7 @@ def _combined_names(base, extra):
 
 
 def _factor_requirement_rules(requirements, compile_rule, depth=0):
-    if len(requirements) < 2 or depth == 16:
+    if len(requirements) < 2 or depth == 16 or any(rule.guides for rule in requirements):
         return _or_rules(compile_rule(rule) for rule in requirements)
     occurrences = {}
     for index, rule in enumerate(requirements):

@@ -34,6 +34,7 @@ class CompiledRoomClause:
     minimum_skip_tier: int = 0
     silk_cost: int = 0
     rosary_prices: tuple[str, ...] = ()
+    guides: tuple[tuple[str, str], ...] = ()
 
     @cached_property
     def _all_of_set(self):
@@ -1423,6 +1424,7 @@ def _merge(left: CompiledRoomClause, right: CompiledRoomClause) -> CompiledRoomC
         all_of=tuple(dict.fromkeys((*left.all_of, *right.all_of))),
         silk_cost=left.silk_cost + right.silk_cost,
         rosary_prices=tuple(dict.fromkeys((*left.rosary_prices, *right.rosary_prices))),
+        guides=tuple(dict.fromkeys((*left.guides, *right.guides))),
         item_counts=tuple(merged_counts.items()),
         require_silk_spear=left.require_silk_spear or right.require_silk_spear,
         minimum_skip_tier=max(
@@ -1747,7 +1749,7 @@ def _compile_spec(
         return (_part(*prefix),)
 
     compiled: list[CompiledRoomClause] = []
-    for source_clause in requirement.dnf:
+    for branch_index, source_clause in enumerate(requirement.dnf):
         counted_silk = continuous or any(atom.startswith(('mapper:clawline:', 'mapper:sharpdart:', 'mapper:silk-soar:',
                                            'mapper:silk-soar-cancel:',
                                            'mapper:smart-skill:', 'mapper:skill-stall:', 'mapper:air-bind-stall:',
@@ -1794,6 +1796,8 @@ def _compile_spec(
                     clause = _merge(clause, _part(item_counts=((SPOOL_FRAGMENT_COUNT_ITEM, 2 * (cost - 9)),)))
                 if silk_costs:
                     clause = replace(clause, silk_cost=cost)
+            if requirement.branch_guides:
+                clause = replace(clause, guides=requirement.branch_guides[branch_index])
             compiled.append(clause)
     return tuple(dict.fromkeys(compiled))
 
@@ -1825,6 +1829,8 @@ def _clause_subsumes(
 ) -> bool:
     """Return whether satisfying ``stronger`` always satisfies ``weaker``."""
 
+    if weaker.guides != stronger.guides:
+        return False
     if not weaker._all_of_set.issubset(stronger._all_of_set):
         return False
     if weaker.require_silk_spear and not stronger.require_silk_spear:
@@ -1998,17 +2004,21 @@ def _continuous_connection_specs(graph):
                 raise ValueError('continuous crossing has an intermediate stop')
         if intermediate.intersection(graph.assumptions.get('starting_nodes', ())) or any(row['node_id'] in intermediate for row in graph.assumptions.get('story_arrivals', ())):
             raise ValueError('continuous crossing cannot contain a starting node')
-        dnf = ((),)
+        branches = (((), ()),)
         for edge in chain:
             parts = edge.requirement.dnf if edge.is_compilable else ()
-            dnf = tuple(left + right for left, right in product(dnf, parts))
-            result[edge.id] = (chain[0].source_node_id, replace(edge.requirement, dnf=dnf))
+            guides = edge.requirement.branch_guides or ((),) * len(parts)
+            branches = tuple((left + right, tuple(dict.fromkeys((*before, *after))))
+                             for (left, before), (right, after) in product(branches, zip(parts, guides)))
+            result[edge.id] = (chain[0].source_node_id, replace(edge.requirement,
+                dnf=tuple(atoms for atoms, _ in branches),
+                branch_guides=tuple(links for _, links in branches) if any(links for _, links in branches) else ()))
     return result
 
 
 def compile_room_graph(graph=None, *, node_seeds=None, legacy_rules=None, transition_targets=None, silk_costs=False) -> CompiledRoomGraph:
     graph = load_room_graph() if graph is None else graph
-    mapper = graph.assumptions.get("mapper_schema") == 3
+    mapper = graph.assumptions.get("mapper_schema") in (3, 4)
     if legacy_rules is None:
         legacy_rules = not mapper
     if mapper and legacy_rules:

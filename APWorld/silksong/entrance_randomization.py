@@ -251,14 +251,15 @@ def _early_sweep_locations(world):
 
 def _early_item_assignment(world):
     state = CollectionState(world.multiworld)
-    state.sweep_for_advancements(locations=(
-        location for location in _early_sweep_locations(world)
-        if location.address is None or location in getattr(world, '_soul_opening_locations', ())
-    ))
+    state.sweep_for_advancements(_early_sweep_locations(world))
     pending = dict(world.multiworld.local_early_items[world.player])
+    for location in state.advancements:
+        item = location.item
+        if location.player == world.player and item.player == world.player and pending.get(item.name, 0) > 0:
+            pending[item.name] -= 1
     items = []
     for item in world.multiworld.itempool:
-        if item.player == world.player and pending.get(item.name, 0) > 0:
+        if item.location is None and item.player == world.player and pending.get(item.name, 0) > 0:
             items.append(item)
             pending[item.name] -= 1
     locations = [location for location in world.get_locations()
@@ -289,7 +290,7 @@ def _has_early_item_space(world):
     if world.multiworld.completion_condition[world.player](state):
         return True
     pending = [item for item in world.multiworld.itempool
-               if item.player == world.player and item.advancement and item not in items]
+               if item.location is None and item.player == world.player and item.advancement and item not in items]
     remaining = [location for location in world.get_locations()
                  if location.item is None and location not in assigned]
     reachable = [location for location in remaining if location.can_reach(state)

@@ -1,5 +1,5 @@
 {
-  "mapper_source": "c66611c3075b1b44b6e17e05242ab9f3766d9190ac20b0ece65747464d48a05f",
+  "mapper_source": "7f1454edbf7671c58aa3c1bbe763e3ee2db2708cc59c6d72ba1359447b482f46",
   "scenes": {
     "moss-grotto/moss-grotto-center": "tut_01",
     "moss-grotto/moss-grotto-west": "tut_02",
@@ -17127,7 +17127,7 @@
     },
     "ece3a402-ff4b-4b44-a6ef-fced7322219f": {
       "name": "Reed 1",
-      "node": "choral-chambers/grand-bellway-shaft#right-stage",
+      "node": "choral-chambers/grand-bellway-shaft#reed-snipe",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -17551,7 +17551,7 @@
     },
     "674b3463-c323-4d9d-b0de-5e20af674b54": {
       "name": "Surgeon 1",
-      "node": "whiteward/whiteward-sherma-gauntlet#room",
+      "node": "whiteward/whiteward-sherma-gauntlet#arena",
       "drops": "both",
       "reset": "scene",
       "species": "Surgeon",
@@ -17572,7 +17572,7 @@
     },
     "d6da7a1d-e416-4df3-ac77-f85a58788838": {
       "name": "Surgeon 2",
-      "node": "whiteward/whiteward-sherma-gauntlet#room",
+      "node": "whiteward/whiteward-sherma-gauntlet#arena",
       "drops": "both",
       "reset": "scene",
       "species": "Surgeon",
@@ -17593,7 +17593,7 @@
     },
     "46b4471f-8e7b-4eaa-8064-c9fde8827feb": {
       "name": "Surgeon 3",
-      "node": "whiteward/whiteward-sherma-gauntlet#room",
+      "node": "whiteward/whiteward-sherma-gauntlet#arena",
       "drops": "both",
       "reset": "encounter",
       "species": "Surgeon",
@@ -17614,7 +17614,7 @@
     },
     "8e35b119-45dd-4168-8bb4-8109653d46fc": {
       "name": "Mortician 1",
-      "node": "whiteward/whiteward-sherma-gauntlet#room",
+      "node": "whiteward/whiteward-sherma-gauntlet#arena",
       "drops": "both",
       "reset": "encounter",
       "species": "Mortician",
@@ -17635,7 +17635,7 @@
     },
     "1aa0feea-daec-44da-aa5a-878688d76b93": {
       "name": "Mortician 2",
-      "node": "whiteward/whiteward-sherma-gauntlet#room",
+      "node": "whiteward/whiteward-sherma-gauntlet#arena",
       "drops": "both",
       "reset": "encounter",
       "species": "Mortician",
@@ -17656,7 +17656,7 @@
     },
     "284e7db2-aedd-4bf2-98f7-65666c12cfaa": {
       "name": "Surgeon 4",
-      "node": "whiteward/whiteward-sherma-gauntlet#room",
+      "node": "whiteward/whiteward-sherma-gauntlet#arena",
       "drops": "both",
       "reset": "encounter",
       "species": "Surgeon",
@@ -17677,7 +17677,7 @@
     },
     "bfe64d07-2984-4d7c-bf0a-7aeda3641dbf": {
       "name": "Surgeon 5",
-      "node": "whiteward/whiteward-sherma-gauntlet#room",
+      "node": "whiteward/whiteward-sherma-gauntlet#arena",
       "drops": "both",
       "reset": "encounter",
       "species": "Surgeon",
@@ -17698,7 +17698,7 @@
     },
     "0e75cc11-e0d5-450a-a919-706759730497": {
       "name": "Surgeon 6",
-      "node": "whiteward/whiteward-sherma-gauntlet#room",
+      "node": "whiteward/whiteward-sherma-gauntlet#arena",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -18800,7 +18800,7 @@
     },
     "766e9b0c-4984-4610-a7a8-e91296fe646b": {
       "name": "Miremite 1",
-      "node": "bilewater/bilewater-lower-bloatroach-tower#halfway-up",
+      "node": "bilewater/bilewater-lower-bloatroach-tower#halfway-plat",
       "drops": "shell_shards",
       "reset": "scene",
       "species": "Miremite",
@@ -20325,7 +20325,7 @@
     },
     "ba835036-0b06-4642-92c6-4de487938be8": {
       "name": "Drapefly 3",
-      "node": "bilewater/exhaust-organ-interior#maze",
+      "node": "bilewater/exhaust-organ-interior#cocoon-nursery",
       "drops": "shell_shards",
       "reset": "scene",
       "species": "Drapefly",
@@ -20759,120 +20759,6 @@
     "d6a8998c-9b7c-4b57-8f09-356dec63eb1d": {
       "name": "Mawling 2",
       "node": "memorium/seed-shooty-memorium#middle",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
-    "eea55aa9-71f4-4072-99c5-449b026fe65a": {
-      "name": "Drapelord 1",
-      "node": "memorium/shopkeeper-hides#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
-    "041f611e-7cc3-4098-8f3b-7e914672739f": {
-      "name": "Drapefly 1",
-      "node": "memorium/shopkeeper-hides#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
-    "383735c7-6ba0-4903-a725-eafe29151363": {
-      "name": "Drapefly 2",
-      "node": "memorium/shopkeeper-hides#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
-    "8cc964d6-33ba-4cdc-be45-f7e5efcd5bbe": {
-      "name": "Drapefly 3",
-      "node": "memorium/shopkeeper-hides#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
-    "4505724b-c8be-47c4-aca5-1a720f3b63d9": {
-      "name": "Drapefly 4",
-      "node": "memorium/shopkeeper-hides#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
-    "01ce3691-4469-4449-801f-1c7c1e821ff7": {
-      "name": "Drapelord 2",
-      "node": "memorium/shopkeeper-hides#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
-    "82a3e61e-425e-4bec-b331-514b551cf292": {
-      "name": "Drapelord 3",
-      "node": "memorium/shopkeeper-hides#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
-    "002f081b-fb5f-414a-b6d2-42b710416c14": {
-      "name": "Drapefly 5",
-      "node": "memorium/shopkeeper-hides#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
-    "9a490b70-ef5b-4b7c-93f5-6838ca5f2ae0": {
-      "name": "Drapefly 6",
-      "node": "memorium/shopkeeper-hides#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
-    "695b387e-c421-4714-8b92-1e991d164546": {
-      "name": "Drapefly 7",
-      "node": "memorium/shopkeeper-hides#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
-    "57a6b6a7-fc9b-43a4-8eec-849d476d505c": {
-      "name": "Drapefly 8",
-      "node": "memorium/shopkeeper-hides#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
-    "b05b2044-262e-42d8-8eec-db31d8ecbf3a": {
-      "name": "Drapelord 4",
-      "node": "memorium/shopkeeper-hides#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
-    "87c61a00-5847-4d61-b3b0-e42cddc59f9f": {
-      "name": "Drapelord 5",
-      "node": "memorium/shopkeeper-hides#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
-    "bd1f72a5-30a2-4b3e-9310-621b6737d7f7": {
-      "name": "Drapefly 9",
-      "node": "memorium/shopkeeper-hides#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
-    "1671fc3b-a3b4-4484-ba47-664762385089": {
-      "name": "Drapefly 10",
-      "node": "memorium/shopkeeper-hides#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
-    "66d790d8-ab17-4396-837e-a7da781cf1ea": {
-      "name": "Drapefly 11",
-      "node": "memorium/shopkeeper-hides#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
-    "14052463-069f-4bac-836b-d83b2a0fb766": {
-      "name": "Drapefly 12",
-      "node": "memorium/shopkeeper-hides#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
-    "1176882f-9c6e-4665-8987-2ca03a1e26ab": {
-      "name": "Drapelord 6",
-      "node": "memorium/shopkeeper-hides#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
-    "61026e6e-8897-425b-88b4-555a7386f36e": {
-      "name": "Drapelord 7",
-      "node": "memorium/shopkeeper-hides#unassigned",
       "drops": "unknown",
       "reset": "unverified"
     },

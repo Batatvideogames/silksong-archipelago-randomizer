@@ -2102,7 +2102,7 @@
  {
   "name": "Vaultkeeper Cauldron Entrance",
   "img": "01-geometry/8444106d-8adf-49c6-b356-ad2400709a30.webp",
-  "location_size": 22,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
@@ -2114,7 +2114,7 @@
  {
   "name": "Whispering Vaults Bench",
   "img": "01-geometry/2f828f35-e9e5-4a32-8985-bbad35ecf224.webp",
-  "location_size": 20,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
@@ -2168,25 +2168,25 @@
  {
   "name": "Songclave Steam Tunnel",
   "img": "01-geometry/fa7a7480-9a65-4f63-b5dd-60c8b7a2aedc.webp",
-  "location_size": 17,
-  "location_border_thickness": 2
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Trobbio",
   "img": "01-geometry/a93a27dc-dd85-4b9f-b322-7955d1922b67.webp",
-  "location_size": 18,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
   "name": "Trobbio Entrance",
   "img": "01-geometry/097777d8-1214-410f-b778-53eb5e900b37.webp",
-  "location_size": 13,
-  "location_border_thickness": 2
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Whispering Vaults Music Box",
   "img": "01-geometry/6ce5acee-62b0-444d-872f-87a52da7abc9.webp",
-  "location_size": 21,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {

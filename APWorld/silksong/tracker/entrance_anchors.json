@@ -692,8 +692,8 @@
  "wormways/wormways-laboratory@f": {
   "scene": "Crawl_08",
   "gate": "bot1",
-  "x": 0.854167,
-  "y": 0.159091
+  "x": 0.904412,
+  "y": 0.075
  },
  "wormways/wormways-lower-east@c": {
   "scene": "Crawl_07",
@@ -3453,13 +3453,13 @@
   "scene": "Library_08",
   "gate": "right1",
   "x": 1.0,
-  "y": 0.425
+  "y": 0.435897
  },
  "whispering-vaults/whispering-vaults-bench@l": {
   "scene": "Library_08",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.175
+  "y": 0.179487
  },
  "whispering-vaults/whispering-vaults-east-to-west@bl": {
   "scene": "Library_05",
@@ -3591,7 +3591,7 @@
   "scene": "Library_14",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.133333
+  "y": 0.2
  },
  "whispering-vaults/grand-bellway-library@r": {
   "scene": "Library_03",
@@ -3603,49 +3603,49 @@
   "scene": "Library_02",
   "gate": "left2",
   "x": 0.004167,
-  "y": 0.765625
+  "y": 0.75
  },
  "whispering-vaults/songclave-steam-tunnel@tr": {
   "scene": "Library_02",
   "gate": "right2",
   "x": 1.0,
-  "y": 0.8125
+  "y": 0.8
  },
  "whispering-vaults/songclave-steam-tunnel@bl": {
   "scene": "Library_02",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.15625
+  "y": 0.1
  },
  "whispering-vaults/songclave-steam-tunnel@br": {
   "scene": "Library_02",
   "gate": "right1",
   "x": 1.0,
-  "y": 0.117188
+  "y": 0.058333
  },
  "whispering-vaults/trobbio@tr": {
   "scene": "Library_13",
   "gate": "right1",
   "x": 1.0,
-  "y": 0.785714
+  "y": 0.73913
  },
  "whispering-vaults/trobbio@br": {
   "scene": "Library_13",
   "gate": "right2",
   "x": 1.0,
-  "y": 0.267857
+  "y": 0.108696
  },
  "whispering-vaults/trobbio-entrance@l": {
   "scene": "Library_13b",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.28
+  "y": 0.388889
  },
  "whispering-vaults/trobbio-entrance@r": {
   "scene": "Library_13b",
   "gate": "right1",
   "x": 1.0,
-  "y": 0.28
+  "y": 0.388889
  },
  "whispering-vaults/whispering-vaults-music-box@r": {
   "scene": "Library_16",

@@ -2168,18 +2168,18 @@
     "mapper_kind": "event"
   },
   "event:mapper/cd809d8d-e9cc-4d55-82ac-b7b003838951": {
-    "name": "Far Fields - Rosary Cache #7",
+    "name": "Far Fields - Skull Room East - Hoker Grave Beads",
     "kind": "collectible",
     "locations": [
-      "Far Fields - Rosary Cache #7"
+      "Far Fields - Skull Room East - Hoker Grave Beads"
     ],
     "mapper_kind": "collectible"
   },
   "event:mapper/b28565e6-d70a-4915-b8b8-1658b0fc5acb": {
-    "name": "Far Fields - Rosary Cache #8",
+    "name": "Far Fields - Skull Room East - Hoker Grave Beads 2",
     "kind": "collectible",
     "locations": [
-      "Far Fields - Rosary Cache #8"
+      "Far Fields - Skull Room East - Hoker Grave Beads 2"
     ],
     "mapper_kind": "collectible"
   },
@@ -2372,10 +2372,10 @@
     "mapper_kind": "collectible"
   },
   "event:mapper/2be14ac4-51c8-42ee-b50c-31d1b04f6197": {
-    "name": "Far Fields (Act 3) - Memory Locket",
+    "name": "Far Fields - Deep Fort - Last Skarr Records - Memory Locket",
     "kind": "collectible",
     "locations": [
-      "Far Fields (Act 3) - Memory Locket"
+      "Far Fields - Deep Fort - Last Skarr Records - Memory Locket"
     ],
     "mapper_kind": "collectible"
   },
@@ -2448,26 +2448,26 @@
     "mapper_kind": "event"
   },
   "event:mapper/89aab9a5-1d44-4533-ac71-1c6d82d82b82": {
-    "name": "Swift rosary necklace",
+    "name": "Far Fields - Swift Race 1 - Rosary Necklace",
     "kind": "collectible",
     "locations": [
-      "Swift rosary necklace"
+      "Far Fields - Swift Race 1 - Rosary Necklace"
     ],
     "mapper_kind": "collectible"
   },
   "event:mapper/4e7d7773-67a3-4862-9861-349cdb0ed746": {
-    "name": "Swift beast shard",
+    "name": "Far Fields - Swift Race 2 - Beast Shard",
     "kind": "collectible",
     "locations": [
-      "Swift beast shard"
+      "Far Fields - Swift Race 2 - Beast Shard"
     ],
     "mapper_kind": "collectible"
   },
   "event:mapper/4d8402fc-b70a-469d-a143-8e0e7e864a82": {
-    "name": "Fastest in Pharloom - Mask Shard",
+    "name": "Far Fields - Swift Race 3 - Fastest in Pharloom - Mask Shard",
     "kind": "collectible",
     "locations": [
-      "Fastest in Pharloom - Mask Shard"
+      "Far Fields - Swift Race 3 - Fastest in Pharloom - Mask Shard"
     ],
     "mapper_kind": "collectible"
   },
@@ -6032,14 +6032,6 @@
     "locations": [],
     "mapper_kind": "switch"
   },
-  "event:mapper/7f3b9ded-7a6d-4ae3-b57e-3d4041691b95": {
-    "name": "Relic: Psalm Cylinder (East Whispering Vaults)",
-    "kind": "collectible",
-    "locations": [
-      "Relic: Psalm Cylinder (East Whispering Vaults)"
-    ],
-    "mapper_kind": "collectible"
-  },
   "event:mapper/1349c1ef-0fbf-4485-ab26-1b557653d4b7": {
     "name": "Whispering Vaults Totally Not White Palace - Whispering Vaults: Clawline Ring",
     "kind": "switch",
@@ -9051,18 +9043,6 @@
     "locations": [],
     "mapper_kind": "blockade"
   },
-  "event:mapper/6d40805f-f98b-480c-adaf-6d976149c1c2": {
-    "name": "Sinner's Road North Hall - Secret Wall To The Mists Left",
-    "kind": "blockade",
-    "locations": [],
-    "mapper_kind": "blockade"
-  },
-  "event:mapper/88e9abd4-6b12-4544-ad50-0da5c6f6525b": {
-    "name": "Sinner's Road North Hall - Secret Wall To The Mists Right",
-    "kind": "blockade",
-    "locations": [],
-    "mapper_kind": "blockade"
-  },
   "event:mapper/afc6baab-9c9c-45c4-81c7-f9c53c7f9407": {
     "name": "Sinner's Road North Hall - Secret Wall Logic",
     "kind": "logic-point",
@@ -9973,6 +9953,86 @@
   },
   "event:mapper/3ba43783-bdbf-46f4-b8f8-4ab1aaf27575": {
     "name": "Fake Bench collapser",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/e3a23621-38ce-4508-ad4c-01cd8c81fe4f": {
+    "name": "Garmond and Zaza Meeting Choral Chambers (Choral Chambers Above Spa)",
+    "kind": "event",
+    "mapper_kind": "event",
+    "locations": []
+  },
+  "event:mapper/71f2fc97-ed65-4726-aa24-a519f75a59ec": {
+    "name": "Garmond and Zaza Meeting Choral Chambers",
+    "kind": "event",
+    "mapper_kind": "event",
+    "locations": []
+  },
+  "event:mapper/6a53c68b-a73f-49e6-92e8-83c23b5acaf8": {
+    "name": "Whispering Vaults - Cauldron Bench",
+    "kind": "bench",
+    "mapper_kind": "bench",
+    "locations": []
+  },
+  "event:mapper/ed4882d6-e9d2-46a5-9638-62f188b26f44": {
+    "name": "Relic: Psalm Cylinder (East Whispering Vaults)",
+    "kind": "collectible",
+    "mapper_kind": "collectible",
+    "locations": [
+      "Relic: Psalm Cylinder (East Whispering Vaults)"
+    ]
+  },
+  "event:mapper/81e384ac-ebad-4ebb-8ca9-e33a468701ec": {
+    "name": "Garmond and Zaza Whispering Vault meeting",
+    "kind": "event",
+    "mapper_kind": "event",
+    "locations": []
+  },
+  "event:mapper/5be15d23-22a0-482c-91ac-95a504e1acf5": {
+    "name": "Whispering Vaults: Arena #2",
+    "kind": "gauntlet",
+    "mapper_kind": "gauntlet",
+    "locations": []
+  },
+  "event:mapper/cbbe1476-ed3f-41be-ac11-3b9f69eb89ee": {
+    "name": "Slab - Window Spikes wall 1",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/30f0c340-8f87-40e6-8c41-287fbab0024e": {
+    "name": "Slab - Window Spikes wall 2",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/e7a4276f-f19a-4e29-be23-01950d426e6e": {
+    "name": "Slab - Window Spikes wall 3",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/8fe1efd0-352b-48a5-8bee-57706e6cdf6a": {
+    "name": "Slab - Window Spikes wall 4",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/f8ef5936-b871-47ce-8d58-e6816915317f": {
+    "name": "Slab - Window Spikes wall 5",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/3040fdce-41f4-4867-9a9c-3da2f4c1b0bb": {
+    "name": "Slab - Window Breakable floor",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/61b78e7b-d1ec-450c-abb7-2d0a4aaef040": {
+    "name": "Slab - Window Breakable floor 2",
     "kind": "blockade",
     "mapper_kind": "blockade",
     "locations": []

@@ -369,7 +369,7 @@ def _canonicalize_compiled_checks(
     )
 
 
-MAPPER_GRAPH_ENABLED = load_room_graph().assumptions.get("mapper_schema") == 3
+MAPPER_GRAPH_ENABLED = load_room_graph().assumptions.get("mapper_schema") in (3, 4)
 _SOURCE_COMPILED_ROOM_GRAPH = compile_room_graph()
 (
     _CANONICAL_ROOM_GRAPH_CHECK_REQUIREMENTS,
@@ -1287,6 +1287,7 @@ class LocationRequirement:
     path_name: str = ""
     item_counts: tuple[ItemCountRequirement, ...] = field(default_factory=tuple)
     rosary_prices: tuple[str, ...] = ()
+    guides: tuple[tuple[str, str], ...] = ()
 
     def as_slot_data(self) -> dict[str, object]:
         return {
@@ -1328,6 +1329,7 @@ def req(
     path_name: str = "",
     item_counts: Iterable[ItemCountRequirement] = (),
     rosary_prices: Iterable[str] = (),
+    guides: Iterable[tuple[str, str]] = (),
 ) -> LocationRequirement:
     return LocationRequirement(
         all_of=tuple(all_of),
@@ -1344,6 +1346,7 @@ def req(
         path_name=path_name,
         item_counts=tuple(item_counts),
         rosary_prices=tuple(rosary_prices),
+        guides=tuple(guides),
     )
 
 
@@ -1456,6 +1459,7 @@ def _compiled_room_clause_requirement(
         silk_spear=clause.require_silk_spear,
         skip_tier=clause.minimum_skip_tier,
         rosary_prices=clause.rosary_prices,
+        guides=clause.guides,
         item_counts=(
             item_count(
                 minimum,
@@ -6173,7 +6177,7 @@ def get_mapper_option_quarantines(unavailable_items=frozenset(), vanilla_station
         for name in reached:
             del pending[name]
     return frozenset(
-        name for name in ROOM_GRAPH_CANONICAL_CHECK_NAMES
+        name for name in ROOM_GRAPH_CANONICAL_CHECK_NAMES | enemy_journal_requirements().keys()
         if not make_requirements_rule(get_location_requirements(name), 1, **options)(state)
     )
 

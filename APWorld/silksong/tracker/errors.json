@@ -149,6 +149,20 @@
  ],
  "missing_turn_ins": [
   {
+   "host": "Alchemist",
+   "room": "Wormways Laboratory",
+   "scene": "Crawl_08",
+   "reason": "coordinate frames differ",
+   "source_dimensions": [
+    105.0,
+    22.0
+   ],
+   "map_dimensions": [
+    101,
+    22
+   ]
+  },
+  {
    "host": "Seamstress",
    "room": "Far Fields Pinstress Hut Interior",
    "scene": "Bone_East_Umbrella",
@@ -192,22 +206,22 @@
    "Goal"
   ],
   "geometry_objects": {
-   "bench": 65,
-   "blockade": 178,
+   "bench": 66,
+   "blockade": 183,
    "boss": 10,
-   "collectible": 85,
-   "enemy": 2587,
-   "event": 174,
-   "gauntlet": 28,
+   "collectible": 84,
+   "enemy": 2639,
+   "event": 177,
+   "gauntlet": 29,
    "lock": 37,
    "logic-point": 29,
    "lore": 18,
    "miniboss": 13,
-   "resource": 13,
+   "resource": 14,
    "spawn": 9,
    "switch": 184,
    "travel": 4,
-   "unknown": 23
+   "unknown": 13
   },
   "aliases_resolved_elsewhere": [
    {

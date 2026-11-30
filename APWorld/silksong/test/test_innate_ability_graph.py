@@ -134,7 +134,7 @@ class TestInnateAbilityGraphRows(TestCase):
         self.assertTrue(all("mapper:sprint-direction:right" in clause for clause in sharpdart))
 
     def test_mapper_compiler_rejects_legacy_boundary_fallbacks(self):
-        self.assertEqual(self.graph.assumptions["mapper_schema"], 3)
+        self.assertIn(self.graph.assumptions["mapper_schema"], (3, 4))
         with self.assertRaisesRegex(ValueError, "cannot use legacy traversal rules"):
             compile_room_graph(self.graph, legacy_rules=True)
 
