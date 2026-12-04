@@ -3058,6 +3058,7 @@ ABSTRACT_REQUIREMENTS = _VersionedRequirementMap(
     {
         PROFICIENT_COMBAT_REQUIREMENT: (),
         'Renewable Rosaries': (),
+        'Capability: Bind': tuple(req(crest, crest=False) for crest in sorted(CREST_ITEMS)),
         "Option: Proficient Movement": (),
         "Option: Elite Ball Knowledge": (),
         **directional_requirements(req),

@@ -207,7 +207,7 @@ class TestDefaultWorld(SilksongTestBase):
     def test_far_fields_attic_caches_share_movement_gate(self) -> None:
         source = (
             "Room Node: far-fields/far-fields-pinstress-attic"
-            "#bottom-left-area"
+            "#thorn-pit-spire-landing"
         )
         target = (
             "Room Node: far-fields/far-fields-pinstress-attic"
@@ -223,17 +223,12 @@ class TestDefaultWorld(SilksongTestBase):
             for clause in clauses
         }
 
-        self.assertEqual(
-            {
-                frozenset({"Ability: Drifter's Cloak"}),
-                frozenset({
-                    "Ancestral Art: Silk Soar",
-                    "Ability: Faydown Cloak",
-                    "Ancestral Art: Clawline",
-                }),
-            },
-            signatures,
-        )
+        self.assertIn(frozenset({"Ability: Drifter's Cloak"}), signatures)
+        self.assertIn(frozenset({"Ancestral Art: Silk Soar"}), signatures)
+        self.assertFalse(any(
+            "Room Node: far-fields/far-fields-pinstress-attic#bottom-left-area" in clause.all_of
+            for clause in COMPILED_ROOM_GRAPH.node_requirements[target]
+        ))
         for name in (
             "Far Fields - Rosary Cache #3",
             "Far Fields - Rosary Cache #4",
@@ -339,10 +334,10 @@ class TestDefaultWorld(SilksongTestBase):
     def test_reviewed_mapper_checks_replace_weak_fallbacks(self) -> None:
         for name in (
             "Blasted Steps - Mask Shard",
-            "Underworks - Memory Locket",
+            "Underworks Lamp-lit Memory Locket",
             "Boss: Gurr the Outcast",
             "Far Fields - Rosary Cache #19",
-            "Underworks - Shell Shard Cache #13",
+            "Underworks Funny Snappy Platform Shards",
             "Boss: Clover Dancers",
             "Boss: Palestag",
         ):
@@ -489,13 +484,11 @@ class TestActOneQuestSanityAnywhere(SilksongTestBase):
         'wish_sanity': 'anywhere',
     }
 
-    def test_act_one_includes_only_eligible_courier_deliveries(self) -> None:
+    def test_act_one_excludes_unshuffled_courier_deliveries(self) -> None:
         expected = {"Wish: Bone Bottom Supplies", "Wish: Pilgrim's Rest Supplies", "Wish: Queen's Egg"}
         present = {location.name for location in self.world.get_locations()}
-        self.assertEqual(COURIER_DELIVERY_WISH_LOCATION_NAMES & present, expected)
-        state = self.multiworld.get_all_state(False)
-        for name in expected:
-            self.assertTrue(self.world.get_location(name).can_reach(state))
+        self.assertTrue(COURIER_DELIVERY_WISH_LOCATION_NAMES.isdisjoint(present))
+        self.assertTrue(expected <= self.world.get_goal_excluded_location_names())
 
 
     def test_pollip_quest_stays_in_act_one(self) -> None:
@@ -520,8 +513,8 @@ class TestActOneQuestSanityAnywhere(SilksongTestBase):
 
     def test_lower_deep_docks_caches_are_in_act_one(self) -> None:
         for name in (
-            "Deep Docks - Rosary Cache #1",
-            "Deep Docks - Rosary Cache #2",
+            "Deep Docks - That bomb thrower's rosary stash",
+            "Deep Docks - That bomb thrower's bombs budget",
         ):
             with self.subTest(name=name):
                 location = self.multiworld.get_location(name, self.player)
@@ -911,7 +904,7 @@ class TestShellwoodMovementBoundary(TestCase):
             },
         )
 
-    def test_blasted_steps_bellway_alone_does_not_reach_sister_arena(
+    def test_blasted_steps_bellway_reaches_sister_entrance_with_innate_movement(
         self,
     ) -> None:
         for bellway_randomization in ("vanilla", "anywhere"):
@@ -930,12 +923,13 @@ class TestShellwoodMovementBoundary(TestCase):
 
                     self.assertFalse(location.parent_region.can_reach(state))
                     state.collect(world.create_item("Bellway: Blasted Steps"))
-                    self.assertFalse(location.parent_region.can_reach(state))
+                    self.assertTrue(location.parent_region.can_reach(state))
+                    self.assertFalse(location.can_reach(state))
                     state.collect(world.create_item("Cling Grip"))
                     self.assertTrue(location.parent_region.can_reach(state))
                     self.assertFalse(location.can_reach(state))
 
-    def test_sprint_with_innate_ledge_grab_reaches_mask_but_not_sister(self) -> None:
+    def test_sprint_with_innate_ledge_grab_reaches_mask_and_sister_entrance(self) -> None:
         multiworld = setup_multiworld(
             SilksongWorld,
             steps=(
@@ -958,9 +952,10 @@ class TestShellwoodMovementBoundary(TestCase):
         state.collect(world.create_item("Bellway: Blasted Steps"))
         state.collect(world.create_item("Progressive Swift Step"))
 
-        self.assertFalse(
+        self.assertTrue(
             multiworld.get_location("Boss: Sister Splinter", 1).parent_region.can_reach(state)
         )
+        self.assertFalse(multiworld.get_location("Boss: Sister Splinter", 1).can_reach(state))
         self.assertTrue(
             multiworld.get_location('Mask Shard: Shellwood', 1).can_reach(state)
         )

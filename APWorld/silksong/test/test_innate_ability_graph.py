@@ -99,23 +99,25 @@ class TestInnateAbilityGraphRows(TestCase):
         self.assertFalse(self.permits(forward, ("Flea Brew",), randomize_ledge_grab=True, **options))
         self.assertFalse(self.permits(reverse, ("Flea Brew",), randomize_ledge_grab=True, **options))
 
-    def test_throwing_ring_traversal_keeps_swim_and_proficient_clawline_routes(self):
-        row = self.graph.connection_by_id[
-            "bilewater/bilewater-waterfall#left-exit>trails-end@cr"]
-        self.assertTrue(row.requirement.dnf)
-        for clause in row.requirement.dnf:
-            self.assertTrue({"item:faydown-cloak", "item:cling-grip"} <= set(clause))
-            self.assertTrue("capability:swim" in clause or {
-                "mapper:proficient-movement:none", "mapper:clawline:right:2", "mapper:cling-grip-direction:right"
-            } <= set(clause))
-        self.assertTrue(any("capability:swim" not in clause for clause in row.requirement.dnf))
-        reverse = self.graph.connection_by_id[
-            "bilewater/bilewater-waterfall#trails-end>left-exit@cr"]
-        self.assertTrue(all("capability:swim" in clause for clause in reverse.requirement.dnf))
+    def test_throwing_ring_traversal_keeps_the_mapped_swim_sections(self):
+        room = "bilewater/bilewater-waterfall"
+        route = ("left-exit", "pilky-subroom-1", "pilky-subroom-2", "trails-end")
+        movement = ("Faydown Cloak", "Cling Grip")
+        rows = [self.connection(room, source, target) for source, target in zip(route, route[1:])]
+        self.assertNotIn(room + "#left-exit>trails-end@cr", self.graph.connection_by_id)
+        for row in rows:
+            self.assertTrue(self.permits(row, movement))
+            self.assertTrue(self.permits(row, (*movement, "Swim"), randomize_swim=True))
+        self.assertFalse(self.permits(rows[1], movement, randomize_swim=True))
+        self.assertFalse(self.permits(rows[1], (*movement, "Clawline"), randomize_swim=True))
+        reverse = self.connection(room, "trails-end", "left-exit")
+        self.assertTrue(self.permits(reverse, movement))
+        self.assertFalse(self.permits(reverse, movement, randomize_swim=True))
+        self.assertTrue(self.permits(reverse, (*movement, "Swim"), randomize_swim=True))
         checks = [check for check in self.graph.check_by_id.values()
                   if check.canonical_location == "Throwing Ring"]
         self.assertEqual(len(checks), 1)
-        self.assertEqual(checks[0].node_id, row.target_node_id)
+        self.assertEqual(checks[0].node_id, rows[-1].target_node_id)
         self.assertTrue(all(any(atom.startswith("event:") for atom in clause)
                             for clause in checks[0].requirement.dnf))
 

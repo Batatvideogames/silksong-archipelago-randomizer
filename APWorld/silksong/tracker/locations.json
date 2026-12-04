@@ -22453,14 +22453,8 @@
     ]
    },
    {
-    "name": "Journal: Pharlid",
+    "name": "Journal: Driznit",
     "sections": [
-     {
-      "name": "Journal: Pharlid"
-     },
-     {
-      "name": "Journal Completion: Pharlid"
-     },
      {
       "name": "Journal: Driznit"
      },
@@ -25936,7 +25930,7 @@
      {
       "map": "Vaults & Bellway Cauldron Entrance",
       "x": 0,
-      "y": 64
+      "y": 82
      }
     ]
    },
@@ -25951,7 +25945,7 @@
      {
       "map": "Vaults & Bellway Cauldron Entrance",
       "x": 0,
-      "y": 188
+      "y": 241
      }
     ]
    },
@@ -25965,8 +25959,8 @@
     "map_locations": [
      {
       "map": "Vaults & Bellway Cauldron Entrance",
-      "x": 282,
-      "y": 1009
+      "x": 286,
+      "y": 1295
      }
     ]
    },
@@ -25981,7 +25975,7 @@
      {
       "map": "Vaults & Bellway Cauldron Entrance",
       "x": 0,
-      "y": 905
+      "y": 1162
      }
     ]
    },
@@ -25995,8 +25989,8 @@
     "map_locations": [
      {
       "map": "Vaults & Bellway Cauldron Entrance",
-      "x": 282,
-      "y": 574
+      "x": 286,
+      "y": 736
      }
     ]
    }
@@ -26050,8 +26044,8 @@
     "map_locations": [
      {
       "map": "Underworks Below Vaultkeeper",
-      "x": 375,
-      "y": 452
+      "x": 244,
+      "y": 532
      }
     ]
    },
@@ -26065,8 +26059,8 @@
     "map_locations": [
      {
       "map": "Underworks Below Vaultkeeper",
-      "x": 283,
-      "y": 442
+      "x": 9,
+      "y": 521
      }
     ]
    },
@@ -26080,7 +26074,7 @@
     "map_locations": [
      {
       "map": "Underworks Below Vaultkeeper",
-      "x": 391,
+      "x": 285,
       "y": 0
      }
     ]
@@ -26516,8 +26510,56 @@
     "map_locations": [
      {
       "map": "Underworks Eastern Gauntlet",
-      "x": 108,
-      "y": 58
+      "x": 141,
+      "y": 65
+     }
+    ]
+   },
+   {
+    "name": "Journal: Underpoke",
+    "sections": [
+     {
+      "name": "Journal: Underpoke"
+     },
+     {
+      "name": "Journal Completion: Underpoke"
+     },
+     {
+      "name": "Journal: Underworker"
+     },
+     {
+      "name": "Journal Completion: Underworker"
+     },
+     {
+      "name": "Journal: Underloft"
+     },
+     {
+      "name": "Journal Completion: Underloft"
+     },
+     {
+      "name": "Journal: Undercrank"
+     },
+     {
+      "name": "Journal Completion: Undercrank"
+     },
+     {
+      "name": "Journal: Underscrub"
+     },
+     {
+      "name": "Journal Completion: Underscrub"
+     },
+     {
+      "name": "Journal: Undersweep"
+     },
+     {
+      "name": "Journal Completion: Undersweep"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Underworks Eastern Gauntlet",
+      "x": 254,
+      "y": 63
      }
     ]
    },
@@ -26546,7 +26588,7 @@
     "map_locations": [
      {
       "map": "Underworks Eastern Gauntlet",
-      "x": 497,
+      "x": 508,
       "y": 88
      }
     ]
@@ -26566,8 +26608,8 @@
     "map_locations": [
      {
       "map": "Underworks Exhaust Organ Transit",
-      "x": 288,
-      "y": 65
+      "x": 259,
+      "y": 652
      }
     ]
    },
@@ -26581,8 +26623,8 @@
     "map_locations": [
      {
       "map": "Underworks Exhaust Organ Transit",
-      "x": 241,
-      "y": 620
+      "x": 250,
+      "y": 652
      }
     ]
    },
@@ -26596,8 +26638,8 @@
     "map_locations": [
      {
       "map": "Underworks Exhaust Organ Transit",
-      "x": 249,
-      "y": 620
+      "x": 300,
+      "y": 112
      }
     ]
    },
@@ -26611,8 +26653,8 @@
     "map_locations": [
      {
       "map": "Underworks Exhaust Organ Transit",
-      "x": 772,
-      "y": 555
+      "x": 802,
+      "y": 582
      }
     ]
    },
@@ -26626,8 +26668,8 @@
     "map_locations": [
      {
       "map": "Underworks Exhaust Organ Transit",
-      "x": 273,
-      "y": 70
+      "x": 284,
+      "y": 118
      }
     ]
    },
@@ -26642,7 +26684,7 @@
      {
       "map": "Underworks Exhaust Organ Transit",
       "x": 0,
-      "y": 102
+      "y": 108
      }
     ]
    },
@@ -26657,7 +26699,7 @@
      {
       "map": "Underworks Exhaust Organ Transit",
       "x": 0,
-      "y": 629
+      "y": 660
      }
     ]
    },
@@ -26671,8 +26713,8 @@
     "map_locations": [
      {
       "map": "Underworks Exhaust Organ Transit",
-      "x": 725,
-      "y": 92
+      "x": 754,
+      "y": 97
      }
     ]
    },
@@ -26686,8 +26728,8 @@
     "map_locations": [
      {
       "map": "Underworks Exhaust Organ Transit",
-      "x": 831,
-      "y": 193
+      "x": 864,
+      "y": 203
      }
     ]
    }
@@ -26828,13 +26870,19 @@
      },
      {
       "name": "Journal Completion: Underworker"
+     },
+     {
+      "name": "Journal: Underscrub"
+     },
+     {
+      "name": "Journal Completion: Underscrub"
      }
     ],
     "map_locations": [
      {
       "map": "Underworks Lever Spike Corridor",
-      "x": 249,
-      "y": 63
+      "x": 254,
+      "y": 60
      }
     ]
    },
@@ -26849,7 +26897,7 @@
      {
       "map": "Underworks Lever Spike Corridor",
       "x": 0,
-      "y": 86
+      "y": 82
      }
     ]
    },
@@ -26863,8 +26911,8 @@
     "map_locations": [
      {
       "map": "Underworks Lever Spike Corridor",
-      "x": 498,
-      "y": 86
+      "x": 508,
+      "y": 82
      }
     ]
    }
@@ -26883,8 +26931,8 @@
     "map_locations": [
      {
       "map": "Underworks Rosary Room",
-      "x": 252,
-      "y": 96
+      "x": 210,
+      "y": 61
      }
     ]
    },
@@ -26907,8 +26955,8 @@
     "map_locations": [
      {
       "map": "Underworks Rosary Room",
-      "x": 152,
-      "y": 99
+      "x": 127,
+      "y": 63
      }
     ]
    },
@@ -26923,7 +26971,7 @@
      {
       "map": "Underworks Rosary Room",
       "x": 0,
-      "y": 149
+      "y": 95
      }
     ]
    }
@@ -27956,13 +28004,25 @@
      },
      {
       "name": "Journal Completion: Underloft"
+     },
+     {
+      "name": "Journal: Undersweep"
+     },
+     {
+      "name": "Journal Completion: Undersweep"
+     },
+     {
+      "name": "Journal: Void Mass"
+     },
+     {
+      "name": "Journal Completion: Void Mass"
      }
     ],
     "map_locations": [
      {
       "map": "Underworks Central Shaft",
-      "x": 106,
-      "y": 455
+      "x": 92,
+      "y": 435
      }
     ]
    },
@@ -27977,7 +28037,7 @@
      {
       "map": "Underworks Central Shaft",
       "x": 0,
-      "y": 116
+      "y": 114
      }
     ]
    },
@@ -27991,8 +28051,8 @@
     "map_locations": [
      {
       "map": "Underworks Central Shaft",
-      "x": 213,
-      "y": 309
+      "x": 184,
+      "y": 304
      }
     ]
    },
@@ -28007,7 +28067,7 @@
      {
       "map": "Underworks Central Shaft",
       "x": 0,
-      "y": 535
+      "y": 527
      }
     ]
    },
@@ -28021,8 +28081,8 @@
     "map_locations": [
      {
       "map": "Underworks Central Shaft",
-      "x": 213,
-      "y": 535
+      "x": 184,
+      "y": 527
      }
     ]
    },
@@ -28037,7 +28097,7 @@
      {
       "map": "Underworks Central Shaft",
       "x": 0,
-      "y": 703
+      "y": 692
      }
     ]
    },
@@ -28051,8 +28111,8 @@
     "map_locations": [
      {
       "map": "Underworks Central Shaft",
-      "x": 213,
-      "y": 116
+      "x": 184,
+      "y": 114
      }
     ]
    }
@@ -32640,8 +32700,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Below Bench",
-      "x": 257,
-      "y": 100
+      "x": 246,
+      "y": 102
      }
     ]
    },
@@ -32655,8 +32715,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Below Bench",
-      "x": 235,
-      "y": 64
+      "x": 229,
+      "y": 68
      }
     ]
    },
@@ -32670,14 +32730,20 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Below Bench",
-      "x": 266,
-      "y": 72
+      "x": 235,
+      "y": 61
      }
     ]
    },
    {
-    "name": "Journal: Giant Drapemite",
+    "name": "Journal: Drapemite",
     "sections": [
+     {
+      "name": "Journal: Drapemite"
+     },
+     {
+      "name": "Journal Completion: Drapemite"
+     },
      {
       "name": "Journal: Giant Drapemite"
      },
@@ -32697,17 +32763,29 @@
       "name": "Journal Completion: Scrollreader"
      },
      {
+      "name": "Journal: Lampbearer"
+     },
+     {
+      "name": "Journal Completion: Lampbearer"
+     },
+     {
       "name": "Journal: Vaultborn"
      },
      {
       "name": "Journal Completion: Vaultborn"
+     },
+     {
+      "name": "Journal: Void Mass"
+     },
+     {
+      "name": "Journal Completion: Void Mass"
      }
     ],
     "map_locations": [
      {
       "map": "Whispering Vaults Below Bench",
-      "x": 218,
-      "y": 242
+      "x": 209,
+      "y": 247
      }
     ]
    },
@@ -32722,7 +32800,7 @@
      {
       "map": "Whispering Vaults Below Bench",
       "x": 0,
-      "y": 441
+      "y": 450
      }
     ]
    },
@@ -32736,8 +32814,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Below Bench",
-      "x": 437,
-      "y": 43
+      "x": 419,
+      "y": 44
      }
     ]
    },
@@ -32752,7 +32830,7 @@
      {
       "map": "Whispering Vaults Below Bench",
       "x": 0,
-      "y": 161
+      "y": 165
      }
     ]
    }
@@ -32899,8 +32977,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults East To West",
-      "x": 98,
-      "y": 51
+      "x": 106,
+      "y": 49
      }
     ]
    },
@@ -32915,7 +32993,7 @@
      {
       "map": "Whispering Vaults East To West",
       "x": 0,
-      "y": 492
+      "y": 470
      }
     ]
    },
@@ -32929,8 +33007,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults East To West",
-      "x": 288,
-      "y": 492
+      "x": 311,
+      "y": 470
      }
     ]
    },
@@ -32944,8 +33022,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults East To West",
-      "x": 288,
-      "y": 186
+      "x": 311,
+      "y": 177
      }
     ]
    },
@@ -32960,7 +33038,7 @@
      {
       "map": "Whispering Vaults East To West",
       "x": 0,
-      "y": 186
+      "y": 177
      }
     ]
    }
@@ -32979,8 +33057,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Flea Shaft",
-      "x": 330,
-      "y": 147
+      "x": 307,
+      "y": 139
      }
     ]
    },
@@ -32992,13 +33070,37 @@
      },
      {
       "name": "Journal Completion: Drapemite"
+     },
+     {
+      "name": "Journal: Drapefly"
+     },
+     {
+      "name": "Journal Completion: Drapefly"
+     },
+     {
+      "name": "Journal: Scrollreader"
+     },
+     {
+      "name": "Journal Completion: Scrollreader"
+     },
+     {
+      "name": "Journal: Lampbearer"
+     },
+     {
+      "name": "Journal Completion: Lampbearer"
+     },
+     {
+      "name": "Journal: Vaultborn"
+     },
+     {
+      "name": "Journal Completion: Vaultborn"
      }
     ],
     "map_locations": [
      {
       "map": "Whispering Vaults Flea Shaft",
-      "x": 205,
-      "y": 375
+      "x": 190,
+      "y": 355
      }
     ]
    },
@@ -33012,8 +33114,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Flea Shaft",
-      "x": 410,
-      "y": 703
+      "x": 381,
+      "y": 666
      }
     ]
    },
@@ -33028,7 +33130,7 @@
      {
       "map": "Whispering Vaults Flea Shaft",
       "x": 0,
-      "y": 575
+      "y": 545
      }
     ]
    },
@@ -33042,8 +33144,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Flea Shaft",
-      "x": 410,
-      "y": 80
+      "x": 381,
+      "y": 76
      }
     ]
    },
@@ -33058,7 +33160,7 @@
      {
       "map": "Whispering Vaults Flea Shaft",
       "x": 0,
-      "y": 80
+      "y": 76
      }
     ]
    },
@@ -33073,7 +33175,7 @@
      {
       "map": "Whispering Vaults Flea Shaft",
       "x": 0,
-      "y": 703
+      "y": 666
      }
     ]
    }
@@ -33113,13 +33215,49 @@
     ]
    },
    {
-    "name": "Journal: Lampbearer",
+    "name": "Journal: Drapemite",
     "sections": [
+     {
+      "name": "Journal: Drapemite"
+     },
+     {
+      "name": "Journal Completion: Drapemite"
+     },
+     {
+      "name": "Journal: Drapefly"
+     },
+     {
+      "name": "Journal Completion: Drapefly"
+     },
+     {
+      "name": "Journal: Vaultkeeper"
+     },
+     {
+      "name": "Journal Completion: Vaultkeeper"
+     },
+     {
+      "name": "Journal: Scrollreader"
+     },
+     {
+      "name": "Journal Completion: Scrollreader"
+     },
      {
       "name": "Journal: Lampbearer"
      },
      {
       "name": "Journal Completion: Lampbearer"
+     },
+     {
+      "name": "Journal: Vaultborn"
+     },
+     {
+      "name": "Journal Completion: Vaultborn"
+     },
+     {
+      "name": "Journal: Void Mass"
+     },
+     {
+      "name": "Journal Completion: Void Mass"
      }
     ],
     "map_locations": [
@@ -33462,8 +33600,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Totally Not White Palace",
-      "x": 187,
-      "y": 168
+      "x": 251,
+      "y": 214
      }
     ]
    },
@@ -33477,8 +33615,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Totally Not White Palace",
-      "x": 263,
-      "y": 233
+      "x": 352,
+      "y": 296
      }
     ]
    },
@@ -33493,7 +33631,7 @@
      {
       "map": "Whispering Vaults Totally Not White Palace",
       "x": 0,
-      "y": 160
+      "y": 203
      }
     ]
    },
@@ -33508,7 +33646,7 @@
      {
       "map": "Whispering Vaults Totally Not White Palace",
       "x": 0,
-      "y": 305
+      "y": 387
      }
     ]
    },
@@ -33522,8 +33660,8 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Totally Not White Palace",
-      "x": 113,
-      "y": 2
+      "x": 152,
+      "y": 3
      }
     ]
    },
@@ -33537,8 +33675,38 @@
     "map_locations": [
      {
       "map": "Whispering Vaults Totally Not White Palace",
-      "x": 280,
-      "y": 861
+      "x": 374,
+      "y": 1092
+     }
+    ]
+   },
+   {
+    "name": "Whispering Vaults Totally Not White Palace - bot2 (B2)",
+    "sections": [
+     {
+      "name": "Whispering Vaults Totally Not White Palace - bot2 (B2)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Whispering Vaults Totally Not White Palace",
+      "x": 428,
+      "y": 1092
+     }
+    ]
+   },
+   {
+    "name": "Whispering Vaults Totally Not White Palace - bot3 (B3)",
+    "sections": [
+     {
+      "name": "Whispering Vaults Totally Not White Palace - bot3 (B3)"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Whispering Vaults Totally Not White Palace",
+      "x": 476,
+      "y": 1092
      }
     ]
    }
@@ -33648,8 +33816,8 @@
     "map_locations": [
      {
       "map": "Grand Bellway Library",
-      "x": 42,
-      "y": 145
+      "x": 51,
+      "y": 142
      }
     ]
    },
@@ -33664,7 +33832,7 @@
      {
       "map": "Grand Bellway Library",
       "x": 0,
-      "y": 207
+      "y": 203
      }
     ]
    },
@@ -33678,8 +33846,8 @@
     "map_locations": [
      {
       "map": "Grand Bellway Library",
-      "x": 615,
-      "y": 375
+      "x": 743,
+      "y": 367
      }
     ]
    }
@@ -39057,21 +39225,6 @@
   "name": "Memorium Voltnest",
   "children": [
    {
-    "name": "Voltvessels",
-    "sections": [
-     {
-      "name": "Voltvessels"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Memorium Voltnest",
-      "x": 988,
-      "y": 88
-     }
-    ]
-   },
-   {
     "name": "Materium",
     "sections": [
      {
@@ -39083,6 +39236,21 @@
       "map": "Memorium Voltnest",
       "x": 656,
       "y": 68
+     }
+    ]
+   },
+   {
+    "name": "Voltvessels",
+    "sections": [
+     {
+      "name": "Voltvessels"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Memorium Voltnest",
+      "x": 979,
+      "y": 72
      }
     ]
    },
@@ -39099,7 +39267,7 @@
     "map_locations": [
      {
       "map": "Memorium Voltnest",
-      "x": 524,
+      "x": 517,
       "y": 66
      }
     ]
@@ -39229,8 +39397,8 @@
     "map_locations": [
      {
       "map": "Memorium Seed Shooty",
-      "x": 113,
-      "y": 74
+      "x": 112,
+      "y": 78
      }
     ]
    },
@@ -39369,8 +39537,8 @@
     "map_locations": [
      {
       "map": "Shopkeeper Hides",
-      "x": 1671,
-      "y": 301
+      "x": 1689,
+      "y": 405
      }
     ]
    },
@@ -39384,8 +39552,8 @@
     "map_locations": [
      {
       "map": "Shopkeeper Hides",
-      "x": 105,
-      "y": 296
+      "x": 106,
+      "y": 398
      }
     ]
    },
@@ -39399,8 +39567,8 @@
     "map_locations": [
      {
       "map": "Shopkeeper Hides",
-      "x": 1027,
-      "y": 290
+      "x": 1038,
+      "y": 390
      }
     ]
    },
@@ -39415,7 +39583,7 @@
      {
       "map": "Shopkeeper Hides",
       "x": 0,
-      "y": 285
+      "y": 384
      }
     ]
    },
@@ -39429,8 +39597,8 @@
     "map_locations": [
      {
       "map": "Shopkeeper Hides",
-      "x": 1757,
-      "y": 172
+      "x": 1776,
+      "y": 232
      }
     ]
    }
@@ -41729,8 +41897,8 @@
     "map_locations": [
      {
       "map": "Brightvein",
-      "x": 32,
-      "y": 1217
+      "x": 93,
+      "y": 1184
      }
     ]
    },
@@ -41744,8 +41912,8 @@
     "map_locations": [
      {
       "map": "Brightvein",
-      "x": 17,
-      "y": 1236
+      "x": 73,
+      "y": 1199
      }
     ]
    },
@@ -41759,8 +41927,8 @@
     "map_locations": [
      {
       "map": "Brightvein",
-      "x": 154,
-      "y": 29
+      "x": 190,
+      "y": 100
      }
     ]
    },
@@ -41853,8 +42021,8 @@
     "map_locations": [
      {
       "map": "FayForn",
-      "x": 508,
-      "y": 224
+      "x": 520,
+      "y": 223
      }
     ]
    },
@@ -42101,7 +42269,7 @@
     "map_locations": [
      {
       "map": "Mount Fay Bench Toll",
-      "x": 85,
+      "x": 91,
       "y": 85
      }
     ]

@@ -13,8 +13,6 @@
   "The Marrow Bellshrine - right (R)",
   "Underworks Ventrica - door_tubeEnter (V)",
   "Varga Caravan Room - right1 (R)",
-  "Whispering Vaults Totally Not White Palace - bot2 (B2)",
-  "Whispering Vaults Totally Not White Palace - bot3 (B3)",
   "Wisp Thicket Grounds - top1 (T)"
  ],
  "entrance_details": [
@@ -66,20 +64,6 @@
    "scene": "Room_Caravan_Interior",
    "id": "flea-caravan/varga-caravan-room@r",
    "gate": "right1"
-  },
-  {
-   "name": "Whispering Vaults Totally Not White Palace - bot2 (B2)",
-   "room": "Whispering Vaults Totally Not White Palace",
-   "scene": "Library_07",
-   "id": "whispering-vaults/whispering-vaults-palace@b2",
-   "gate": null
-  },
-  {
-   "name": "Whispering Vaults Totally Not White Palace - bot3 (B3)",
-   "room": "Whispering Vaults Totally Not White Palace",
-   "scene": "Library_07",
-   "id": "whispering-vaults/whispering-vaults-palace@b3",
-   "gate": null
   },
   {
    "name": "Wisp Thicket Grounds - top1 (T)",
@@ -206,22 +190,21 @@
    "Goal"
   ],
   "geometry_objects": {
-   "bench": 66,
-   "blockade": 183,
+   "bench": 67,
+   "blockade": 188,
    "boss": 10,
    "collectible": 84,
-   "enemy": 2639,
+   "enemy": 2702,
    "event": 177,
    "gauntlet": 29,
-   "lock": 37,
-   "logic-point": 29,
+   "lock": 40,
+   "logic-point": 34,
    "lore": 18,
    "miniboss": 13,
    "resource": 14,
    "spawn": 9,
-   "switch": 184,
-   "travel": 4,
-   "unknown": 13
+   "switch": 185,
+   "travel": 4
   },
   "aliases_resolved_elsewhere": [
    {

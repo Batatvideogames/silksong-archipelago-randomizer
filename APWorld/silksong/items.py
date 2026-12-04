@@ -1891,10 +1891,11 @@ def build_item_pool_entries(
         reserved = (alphabet_nonadvancement_demand_by_placement_category or {}).get(None, 0)
         capacity = min(len(eligible_indices), max(0, nonadvancement_count - reserved))
         if len(needed_items) > capacity:
+            shortfall = len(needed_items) - capacity
             raise OptionError(
-                f"The enabled checks need {len(needed_items)} more items "
-                "in the pool, but there is not enough unrestricted filler. "
-                "Set more categories to anywhere or disable some checks."
+                f"The enabled settings need {shortfall} more filler "
+                f"{'item' if shortfall == 1 else 'items'} in the pool. "
+                "Enable more randomization categories or disable a setting that adds items to the pool."
             )
         for index, name in zip(eligible_indices, needed_items):
             entry = entries[index]
@@ -1925,7 +1926,9 @@ def build_item_pool_entries(
         if len(indices) < len(soul_pool_entries):
             raise OptionError(
                 f"Soul randomization needs {len(soul_pool_entries)} anywhere filler slots. "
-                f"only {len(indices)} are available. Enable Journal Randomization or more anywhere cache or resource checks."
+                f"Only {len(indices)} are available. "
+                "Enable Journal Randomization with Journal Scope and Journal Checks both set to Both. "
+                "Rosary Cache Randomization and Shell Shard Cache Randomization also add filler."
             )
         rng = trap_randomizer or Random(0)
         for soul, index in zip(soul_pool_entries, rng.sample(indices, len(soul_pool_entries))):

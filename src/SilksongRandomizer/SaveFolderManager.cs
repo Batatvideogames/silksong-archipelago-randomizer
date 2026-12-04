@@ -66,14 +66,14 @@ namespace SilksongRandomizer
             if (!string.IsNullOrEmpty(lastDirectory.Value) &&
                 !string.Equals(lastDirectory.Value, directory, comparison))
             {
-                notice = "The game is using a different save folder. This can happen when its account service " +
-                    "is unavailable. Some save slots may not appear. Your other saves have not been moved or deleted.";
+                notice = "Some saves may be missing because the game is using a different save folder. " +
+                    "If you play through Steam, start or restart it, then restart the game.";
             }
             else if (Path.GetFileName(directory) == "default" &&
                 !UsesLocalGamePassSaves && !defaultNoticeDismissed.Value)
             {
-                notice = "The game is using its offline save folder. You can play offline, " +
-                    "but saves from your account folder may not appear here.";
+                notice = "The game is using its offline save folder. If your usual saves are missing and you play " +
+                    "through Steam, start or restart Steam, then restart the game.";
             }
             needsConfirmation = !string.IsNullOrEmpty(notice);
             if (!needsConfirmation) RememberFolder();

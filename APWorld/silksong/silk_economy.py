@@ -37,7 +37,9 @@ def atom_cost(atoms, clause):
     skill_cost = 0
     bind_uses = 0
     for atom in atoms:
-        if atom.startswith(('mapper:smart-skill:', 'mapper:skill-stall:')):
+        if atom == 'capability:bind':
+            skill_cost += 9
+        elif atom.startswith(('mapper:smart-skill:', 'mapper:skill-stall:')):
             skill_cost += 4 * int(atom.rsplit(':', 1)[1])
         elif atom.startswith(('mapper:smart-tool:Silkshot (', 'mapper:tool-stall:Silkshot (')):
             skill_cost += int(atom.rsplit(':', 1)[1])

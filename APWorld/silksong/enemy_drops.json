@@ -1,5 +1,5 @@
 {
-  "mapper_source": "7f1454edbf7671c58aa3c1bbe763e3ee2db2708cc59c6d72ba1359447b482f46",
+  "mapper_source": "aa82647e657841ad630d035a4f6109fab2ce2909858a4f24b67cc149cec58732",
   "scenes": {
     "moss-grotto/moss-grotto-center": "tut_01",
     "moss-grotto/moss-grotto-west": "tut_02",
@@ -3408,7 +3408,7 @@
               "item:faydown-cloak"
             ],
             [
-              "item:silk-soar"
+              "mapper:silk-soar:1"
             ],
             [
               "mapper:reaper-crest-attack:up"
@@ -7086,19 +7086,19 @@
       "reset": "unverified"
     },
     "26b00aee-97d0-419e-926b-5c56048d1b8d": {
-      "name": "vicious caranid 1",
+      "name": "Vicious Caranid 1",
       "node": "far-fields/far-fields-bellway#thorn-path",
       "drops": "unknown",
       "reset": "unverified"
     },
     "dea91105-b9f6-44c8-814a-0e73b55d6af9": {
-      "name": "vicious caranid 2",
+      "name": "Vicious Caranid 2",
       "node": "far-fields/far-fields-bellway#thorn-path",
       "drops": "unknown",
       "reset": "unverified"
     },
     "02195abf-cf49-4a7c-8826-9bfa171c0537": {
-      "name": "vicious caranid 3",
+      "name": "Vicious Caranid 3",
       "node": "far-fields/far-fields-bellway#thorn-path",
       "drops": "unknown",
       "reset": "unverified"
@@ -7985,7 +7985,7 @@
       "reset": "unverified"
     },
     "2c134add-ea37-4906-9fb0-c0b92d6970dc": {
-      "name": "Skarrgard 1",
+      "name": "Skarrgard the March Gatekeeper",
       "node": "hunter-s-march/hunters-march-entrance#before-door",
       "drops": "unknown",
       "reset": "unverified"
@@ -8434,7 +8434,7 @@
     },
     "bc9d2ebc-6e12-4846-a7bd-2a04b634be8b": {
       "name": "Phacia 2",
-      "node": "shellwood/cling-grip-side-room#middle-zone",
+      "node": "shellwood/cling-grip-side-room#lower-left",
       "drops": "none",
       "reset": "scene",
       "species": "Phacia",
@@ -8453,7 +8453,7 @@
     },
     "ac4fdc18-f3bd-4600-a081-7c0ac3a880f2": {
       "name": "Gahlia 1",
-      "node": "shellwood/cling-grip-side-room#middle-zone",
+      "node": "shellwood/cling-grip-side-room#lower-left",
       "drops": "none",
       "reset": "scene",
       "species": "Gahlia",
@@ -8472,7 +8472,7 @@
     },
     "d53c1357-910d-4626-b2b1-0923fcdaee38": {
       "name": "Gahlia 2",
-      "node": "shellwood/cling-grip-side-room#middle-zone",
+      "node": "shellwood/cling-grip-side-room#upper-middle-left-wall",
       "drops": "none",
       "reset": "scene",
       "species": "Gahlia",
@@ -8491,7 +8491,7 @@
     },
     "0466939d-8d0d-482a-a4c8-93d5c62d3d0a": {
       "name": "Gahlia 3",
-      "node": "shellwood/cling-grip-side-room#middle-zone",
+      "node": "shellwood/cling-grip-side-room#upper-middle-left-wall",
       "drops": "none",
       "reset": "scene",
       "species": "Gahlia",
@@ -8510,7 +8510,7 @@
     },
     "6fd52810-6e7d-4c71-8d1c-e228c100ea65": {
       "name": "Gahlia 4",
-      "node": "shellwood/cling-grip-side-room#middle-zone",
+      "node": "shellwood/cling-grip-side-room#upper-left-left-wall",
       "drops": "none",
       "reset": "scene",
       "species": "Gahlia",
@@ -11193,7 +11193,7 @@
           "souls": [],
           "dnf": [
             [
-              "item:silk-soar"
+              "mapper:silk-soar:1"
             ],
             [
               "mapper:enemy-type-pogo:Mitefly:easy"
@@ -11217,7 +11217,7 @@
           "souls": [],
           "dnf": [
             [
-              "item:silk-soar"
+              "mapper:silk-soar:1"
             ],
             [
               "mapper:enemy-type-pogo:Mitefly:hard"
@@ -11256,7 +11256,7 @@
               "mapper:sharpdart:1"
             ],
             [
-              "item:silk-soar"
+              "mapper:silk-soar:1"
             ]
           ]
         }
@@ -11277,7 +11277,7 @@
           "souls": [],
           "dnf": [
             [
-              "item:silk-soar"
+              "mapper:silk-soar:1"
             ],
             [
               "mapper:enemy-type-pogo:Mitefly:hard"
@@ -11528,7 +11528,7 @@
           "souls": [],
           "dnf": [
             [
-              "item:silk-soar"
+              "mapper:silk-soar:1"
             ],
             [
               "mapper:ledge-grab-direction:any"
@@ -11654,7 +11654,7 @@
               "mapper:enemy-type-pogo:Mitefly:easy"
             ],
             [
-              "item:silk-soar"
+              "mapper:silk-soar:1"
             ],
             [
               "mapper:sharpdart:1"
@@ -14105,7 +14105,7 @@
     },
     "f127b515-a0d2-43cb-b3b2-63203d1656e4": {
       "name": "Judge 1",
-      "node": "blasted-steps/blasted-steps-shakra-map-room#middle-third-top",
+      "node": "blasted-steps/blasted-steps-shakra-map-room#middle-third-left",
       "drops": "both",
       "reset": "rest",
       "species": "Judge",
@@ -14143,13 +14143,13 @@
     },
     "57ead595-bd0e-489c-acfe-13cee3041888": {
       "name": "Driznit 2",
-      "node": "blasted-steps/blasted-steps-shakra-map-room#middle-third-top",
+      "node": "blasted-steps/blasted-steps-shakra-map-room#middle-third-bottom",
       "drops": "unknown",
       "reset": "unverified"
     },
     "93f46d58-fe85-4fe8-b522-cbf5f2639a68": {
       "name": "Pilgrim Hiker 1",
-      "node": "blasted-steps/blasted-steps-shakra-map-room#middle-third-entrance",
+      "node": "blasted-steps/blasted-steps-shakra-map-room#middle-third-top",
       "drops": "both",
       "reset": "rest",
       "species": "Pilgrim Hiker",
@@ -14174,7 +14174,7 @@
     },
     "b20ee55a-cd2e-4e16-baa8-fe924903a179": {
       "name": "Winged Pilgrim Bellbearer 1",
-      "node": "blasted-steps/blasted-steps-shakra-map-room#middle-third-entrance",
+      "node": "blasted-steps/blasted-steps-shakra-map-room#middle-third-top",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -14199,7 +14199,7 @@
     },
     "b2599083-40b9-4fdf-b53f-3cabb4814e10": {
       "name": "Void Mass 1",
-      "node": "blasted-steps/blasted-steps-shakra-map-room#middle-third-top",
+      "node": "blasted-steps/blasted-steps-shakra-map-room#middle-third-left",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -14593,10 +14593,10 @@
               "item:faydown-cloak"
             ],
             [
-              "mapper:enemy-pogo:medium"
+              "mapper:enemy-type-pogo:Coral Conch Shooter:medium"
             ],
             [
-              "item:silk-soar"
+              "mapper:silk-soar:1"
             ]
           ]
         }
@@ -15514,7 +15514,7 @@
             ],
             [
               "mapper:cling-grip-direction:both",
-              "item:silk-soar",
+              "mapper:silk-soar:1",
               "mapper:attack:up"
             ]
           ]
@@ -15707,7 +15707,7 @@
     },
     "1cfa0815-0320-457a-bcfb-6539f1841648": {
       "name": "Underloft 1",
-      "node": "underworks/underworks-silk-spool#bottom",
+      "node": "underworks/underworks-silk-spool#spool-quarry",
       "drops": "both",
       "reset": "rest",
       "species": "Underloft",
@@ -15726,7 +15726,7 @@
     },
     "93e3db14-cfe3-43ca-9c00-5290c6336c47": {
       "name": "Underloft 2",
-      "node": "underworks/underworks-silk-spool#upper-right",
+      "node": "underworks/underworks-silk-spool#quarry-shard-pulley",
       "drops": "both",
       "reset": "rest",
       "species": "Underloft",
@@ -16092,7 +16092,7 @@
     },
     "35777fbc-6062-4c60-b303-c487d63d29d1": {
       "name": "Choir Bellbearer 1",
-      "node": "choral-chambers/choral-chambers-flea-shaft#top-section-3-left",
+      "node": "choral-chambers/choral-chambers-flea-shaft#choir-bellbearer-snipe",
       "drops": "both",
       "reset": "rest",
       "species": "Choir Bellbearer",
@@ -17383,169 +17383,169 @@
     },
     "3f40d105-0728-4de5-83ba-8ffc588d6d94": {
       "name": "Vaultborn 1",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#shortcut-hallway",
       "drops": "unknown",
       "reset": "unverified"
     },
     "340806f4-71c1-4867-8a07-64ecf81560bd": {
       "name": "Vaultborn 2",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#middle-hallway",
       "drops": "unknown",
       "reset": "unverified"
     },
     "e9b0bbd7-928a-4160-b2bd-6d582896b1a6": {
       "name": "Vaultborn 3",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#lower-horizontal-shaft",
       "drops": "unknown",
       "reset": "unverified"
     },
     "4b63bcb0-8f34-4b60-955b-325a31401c50": {
       "name": "Vaultborn 4",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#left-side-shaft",
       "drops": "unknown",
       "reset": "unverified"
     },
     "bad96d4d-a6f0-4318-804e-9c01690c873c": {
       "name": "Vaultborn 5",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#left-side-shaft",
       "drops": "unknown",
       "reset": "unverified"
     },
     "7068dba2-ca35-4916-9209-904a29739ce8": {
       "name": "Vaultborn 6",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#ground",
       "drops": "unknown",
       "reset": "unverified"
     },
     "37e2aaf0-82c6-4c1d-abe8-9de66d04e77f": {
       "name": "Drapefly 1",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#middle-hallway",
       "drops": "unknown",
       "reset": "unverified"
     },
     "6281f9c0-de88-419e-af57-aa0dd028e675": {
       "name": "Vaultkeeper 1",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#shortcut-hallway",
       "drops": "unknown",
       "reset": "unverified"
     },
     "c5964e51-b9a9-40de-86e0-eb2b765cd676": {
       "name": "Lampbearer 1",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#ground",
       "drops": "unknown",
       "reset": "unverified"
     },
     "9fa29bba-90e5-4b82-9f95-b8fc4062fd99": {
       "name": "Vaultkeeper 2",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#ground",
       "drops": "unknown",
       "reset": "unverified"
     },
     "6167d71d-242c-4982-a9e7-1f474da231f1": {
       "name": "Drapemite 1",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#shortcut-box-1",
       "drops": "unknown",
       "reset": "unverified"
     },
     "108a6f7a-588a-4b50-a805-0d73c7979e1c": {
       "name": "Drapemite 2",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#lowest-hallway",
       "drops": "unknown",
       "reset": "unverified"
     },
     "79d2ce1c-57ab-4317-959d-c8201f254b41": {
       "name": "Drapemite 3",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#distant-entrance",
       "drops": "unknown",
       "reset": "unverified"
     },
     "016d0797-170b-4867-b853-1fde8d2077ad": {
       "name": "Drapemite 4",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#the-platform-in-between",
       "drops": "unknown",
       "reset": "unverified"
     },
     "fa5cda7c-e323-4c23-8bdf-c26b7aa92294": {
       "name": "Drapefly 2",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#center-right-drapefly",
       "drops": "unknown",
       "reset": "unverified"
     },
     "b5a7a2af-df93-41df-8cbb-25c044a9d174": {
       "name": "Lampbearer 2",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#left-side-shaft",
       "drops": "unknown",
       "reset": "unverified"
     },
     "39298181-0a01-4eee-92c6-41e2e1e2c50f": {
       "name": "Lampbearer 3",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#the-platform-in-between",
       "drops": "unknown",
       "reset": "unverified"
     },
     "69d6579a-3859-4c94-8f0d-74a8b0088717": {
       "name": "Scrollreader 1",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#top-hallway",
       "drops": "unknown",
       "reset": "unverified"
     },
     "1749d6dc-9001-4abb-b763-e1eafad82ce6": {
       "name": "Void Mass 1",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#void-mass",
       "drops": "unknown",
       "reset": "unverified"
     },
     "f91db1e4-e367-4c88-9312-7d8f28ee8bc9": {
       "name": "Void Mass 2",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#lower-horizontal-shaft",
       "drops": "unknown",
       "reset": "unverified"
     },
     "42e0a465-4bbc-4a30-b9df-6d1884854f48": {
       "name": "Lampbearer 4",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#middle-hallway",
       "drops": "unknown",
       "reset": "unverified"
     },
     "1da7d58e-445c-4ca3-88f4-c708c1a197a7": {
       "name": "Vaultborn 7",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#ground",
       "drops": "unknown",
       "reset": "unverified"
     },
     "ac2d8305-fdf8-48cd-ab40-00574796de11": {
       "name": "Vaultborn 8",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#upper-platform",
       "drops": "unknown",
       "reset": "unverified"
     },
     "1e370320-af5c-4a9d-bf4d-b56f775f5732": {
       "name": "Vaultborn 9",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#the-platform-in-between",
       "drops": "unknown",
       "reset": "unverified"
     },
     "91514abe-8999-4556-b89c-2ee3b0e7c346": {
       "name": "Vaultborn 10",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#middle-hallway",
       "drops": "unknown",
       "reset": "unverified"
     },
     "46f9926f-10d7-4e94-b9cd-37a7e9187b40": {
       "name": "Vaultborn 11",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#final-vertical-shaft",
       "drops": "unknown",
       "reset": "unverified"
     },
     "f916630a-9a44-40d4-b477-52d4a9eaaa5b": {
       "name": "Vaultborn 12",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#lowest-hallway",
       "drops": "unknown",
       "reset": "unverified"
     },
     "70270613-125d-4483-92df-7d50fb1c2c74": {
       "name": "Vaultborn 13",
-      "node": "whispering-vaults/whispering-vaults-hub-area#unassigned",
+      "node": "whispering-vaults/whispering-vaults-hub-area#distant-platform",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -17563,7 +17563,8 @@
           "souls": [],
           "dnf": [
             [
-              "state:act-3"
+              "state:act-3",
+              "event:mapper/949ba037-44c0-43f3-80ef-96197ccd0900"
             ]
           ]
         }
@@ -17584,7 +17585,8 @@
           "souls": [],
           "dnf": [
             [
-              "state:act-3"
+              "state:act-3",
+              "event:mapper/949ba037-44c0-43f3-80ef-96197ccd0900"
             ]
           ]
         }
@@ -18362,7 +18364,12 @@
           "events": [],
           "souls": [],
           "dnf": [
-            []
+            [
+              "mapper:attack:up"
+            ],
+            [
+              "event:mapper/3ba43783-bdbf-46f4-b8f8-4ab1aaf27575"
+            ]
           ]
         }
       ],
@@ -18381,7 +18388,12 @@
           "events": [],
           "souls": [],
           "dnf": [
-            []
+            [
+              "mapper:attack:up"
+            ],
+            [
+              "event:mapper/3ba43783-bdbf-46f4-b8f8-4ab1aaf27575"
+            ]
           ]
         }
       ],
@@ -18400,7 +18412,12 @@
           "events": [],
           "souls": [],
           "dnf": [
-            []
+            [
+              "mapper:attack:up"
+            ],
+            [
+              "event:mapper/3ba43783-bdbf-46f4-b8f8-4ab1aaf27575"
+            ]
           ]
         }
       ],
@@ -19388,7 +19405,84 @@
           "events": [],
           "souls": [],
           "dnf": [
-            []
+            [
+              "count:progressive-needle-upgrade:1",
+              "mapper:hunter-crest-attack:all"
+            ],
+            [
+              "count:progressive-needle-upgrade:1",
+              "mapper:wanderer-crest-attack:all"
+            ],
+            [
+              "count:progressive-needle-upgrade:1",
+              "mapper:beast-crest-attack:all"
+            ],
+            [
+              "count:progressive-needle-upgrade:1",
+              "mapper:architect-crest-attack:all"
+            ],
+            [
+              "count:progressive-needle-upgrade:1",
+              "mapper:shaman-crest-attack:all"
+            ],
+            [
+              "count:progressive-needle-upgrade:1",
+              "received:Needle Strike",
+              "mapper:hunter-crest-attack:left"
+            ],
+            [
+              "count:progressive-needle-upgrade:1",
+              "received:Needle Strike",
+              "mapper:reaper-crest-attack:left"
+            ],
+            [
+              "count:progressive-needle-upgrade:1",
+              "received:Needle Strike",
+              "mapper:wanderer-crest-attack:left"
+            ],
+            [
+              "count:progressive-needle-upgrade:1",
+              "received:Needle Strike",
+              "mapper:beast-crest-attack:left"
+            ],
+            [
+              "count:progressive-needle-upgrade:1",
+              "received:Needle Strike",
+              "mapper:architect-crest-attack:left"
+            ],
+            [
+              "count:progressive-needle-upgrade:1",
+              "received:Needle Strike",
+              "mapper:hunter-crest-attack:right"
+            ],
+            [
+              "count:progressive-needle-upgrade:1",
+              "received:Needle Strike",
+              "mapper:reaper-crest-attack:right"
+            ],
+            [
+              "count:progressive-needle-upgrade:1",
+              "received:Needle Strike",
+              "mapper:wanderer-crest-attack:right"
+            ],
+            [
+              "count:progressive-needle-upgrade:1",
+              "received:Needle Strike",
+              "mapper:beast-crest-attack:right"
+            ],
+            [
+              "count:progressive-needle-upgrade:1",
+              "received:Needle Strike",
+              "mapper:architect-crest-attack:right"
+            ],
+            [
+              "count:progressive-needle-upgrade:2",
+              "mapper:attack:left"
+            ],
+            [
+              "count:progressive-needle-upgrade:2",
+              "mapper:attack:right"
+            ]
           ]
         }
       ],
@@ -19678,7 +19772,9 @@
           "events": [],
           "souls": [],
           "dnf": [
-            []
+            [
+              "item:faydown-cloak"
+            ]
           ]
         }
       ],
@@ -19697,7 +19793,12 @@
           "events": [],
           "souls": [],
           "dnf": [
-            []
+            [
+              "mapper:sprint-direction:right"
+            ],
+            [
+              "item:faydown-cloak"
+            ]
           ]
         }
       ],
@@ -19716,7 +19817,9 @@
           "events": [],
           "souls": [],
           "dnf": [
-            []
+            [
+              "mapper:attack:down"
+            ]
           ]
         }
       ],
@@ -19735,7 +19838,9 @@
           "events": [],
           "souls": [],
           "dnf": [
-            []
+            [
+              "mapper:attack:down"
+            ]
           ]
         }
       ],
@@ -20000,11 +20105,11 @@
           "souls": [],
           "dnf": [
             [
-              "item:cling-grip",
+              "mapper:cling-grip-direction:right",
               "capability:swim"
             ],
             [
-              "item:cling-grip",
+              "mapper:cling-grip-direction:right",
               "item:faydown-cloak"
             ]
           ]
@@ -20026,11 +20131,11 @@
           "souls": [],
           "dnf": [
             [
-              "item:cling-grip",
+              "mapper:cling-grip-direction:right",
               "capability:swim"
             ],
             [
-              "item:cling-grip",
+              "mapper:cling-grip-direction:right",
               "item:faydown-cloak"
             ]
           ]
@@ -20052,11 +20157,11 @@
           "souls": [],
           "dnf": [
             [
-              "item:cling-grip",
+              "mapper:cling-grip-direction:right",
               "capability:swim"
             ],
             [
-              "item:cling-grip",
+              "mapper:cling-grip-direction:right",
               "item:faydown-cloak"
             ]
           ]
@@ -20350,121 +20455,121 @@
     },
     "e21e95e3-cc85-4aa8-8ae3-05b1fb69474a": {
       "name": "Mossgrub 1",
-      "node": "memorium/memorium-bench#unassigned",
+      "node": "memorium/memorium-bench#egg-room",
       "drops": "unknown",
       "reset": "unverified"
     },
     "1cc8d490-0161-462b-84b9-301be162b5ae": {
       "name": "MossBone Cocoon (2) 1",
-      "node": "memorium/memorium-bench#unassigned",
+      "node": "memorium/memorium-bench#egg-room",
       "drops": "unknown",
       "reset": "unverified"
     },
     "5990ba79-89ea-4c0c-9e9e-653e0bd9c16e": {
       "name": "Mossgrub 2",
-      "node": "memorium/memorium-bench#unassigned",
+      "node": "memorium/memorium-bench#mossmir-enclosure-right",
       "drops": "unknown",
       "reset": "unverified"
     },
     "37397639-b409-42a2-9283-050174183777": {
       "name": "MossBone Cocoon (3) 1",
-      "node": "memorium/memorium-bench#unassigned",
+      "node": "memorium/memorium-bench#egg-room",
       "drops": "unknown",
       "reset": "unverified"
     },
     "b782aaec-7050-41e4-b243-16f12bc56789": {
       "name": "MossBone Cocoon (1) 1",
-      "node": "memorium/memorium-bench#unassigned",
+      "node": "memorium/memorium-bench#egg-room",
       "drops": "unknown",
       "reset": "unverified"
     },
     "68722099-4de1-4437-8eee-72b72ee4cc47": {
       "name": "Marrowmaw 1",
-      "node": "memorium/memorium-bench#unassigned",
+      "node": "memorium/memorium-bench#mossmir-enclosure-right",
       "drops": "unknown",
       "reset": "unverified"
     },
     "2a20db63-a464-4ac7-a317-f5542086bb85": {
       "name": "MossBone Cocoon 1",
-      "node": "memorium/memorium-bench#unassigned",
+      "node": "memorium/memorium-bench#egg-room",
       "drops": "unknown",
       "reset": "unverified"
     },
     "17682fb1-cbb0-43d7-9759-eee49c5f77a0": {
       "name": "Mossmir 1",
-      "node": "memorium/memorium-bench#unassigned",
+      "node": "memorium/memorium-bench#egg-room",
       "drops": "unknown",
       "reset": "unverified"
     },
     "2f8fced3-28df-4f7c-87a8-1fef1f2c0ed7": {
       "name": "Mossgrub 3",
-      "node": "memorium/memorium-bench#unassigned",
+      "node": "memorium/memorium-bench#mossmir-enclosure-right",
       "drops": "unknown",
       "reset": "unverified"
     },
     "74b31a9c-fa7c-4fad-b0a9-9759a707685e": {
       "name": "Mossgrub 4",
-      "node": "memorium/memorium-bench#unassigned",
+      "node": "memorium/memorium-bench#egg-room",
       "drops": "unknown",
       "reset": "unverified"
     },
     "07216c24-c364-44b5-96be-a53f4815b45d": {
       "name": "Mossgrub 5",
-      "node": "memorium/memorium-bench#unassigned",
+      "node": "memorium/memorium-bench#egg-room",
       "drops": "unknown",
       "reset": "unverified"
     },
     "c2197e30-1b2d-48b5-99f4-7150c9edc8da": {
       "name": "MossBone Cocoon (2)(Clone) 1",
-      "node": "memorium/memorium-bench#unassigned",
+      "node": "memorium/memorium-bench#egg-room",
       "drops": "unknown",
       "reset": "unverified"
     },
     "1eb51ed8-0942-40c3-8a1f-780d52917211": {
       "name": "MossBone Cocoon (3)(Clone) 1",
-      "node": "memorium/memorium-bench#unassigned",
+      "node": "memorium/memorium-bench#egg-room",
       "drops": "unknown",
       "reset": "unverified"
     },
     "7605b5a6-37ac-40d8-9c45-445e17dc94cf": {
       "name": "MossBone Cocoon (1)(Clone) 1",
-      "node": "memorium/memorium-bench#unassigned",
+      "node": "memorium/memorium-bench#egg-room",
       "drops": "unknown",
       "reset": "unverified"
     },
     "b6e147a2-cb03-47ac-b82a-5a99d8216acc": {
       "name": "Marrowmaw 2",
-      "node": "memorium/memorium-bench#unassigned",
+      "node": "memorium/memorium-bench#mossmir-enclosure-right",
       "drops": "unknown",
       "reset": "unverified"
     },
     "74b2d093-77dc-4b5e-af6b-a9ed98413569": {
       "name": "MossBone Cocoon(Clone) 1",
-      "node": "memorium/memorium-bench#unassigned",
+      "node": "memorium/memorium-bench#egg-room",
       "drops": "unknown",
       "reset": "unverified"
     },
     "8b74b1a0-5274-40b3-ae7e-bf457f9506fd": {
       "name": "Mossgrub 6",
-      "node": "memorium/memorium-bench#unassigned",
+      "node": "memorium/memorium-bench#mossmir-enclosure-right",
       "drops": "unknown",
       "reset": "unverified"
     },
     "fac63dc4-4b4b-4da5-b3e8-dfc38f51baf1": {
       "name": "Mossgrub 7",
-      "node": "memorium/memorium-bench#unassigned",
+      "node": "memorium/memorium-bench#egg-room",
       "drops": "unknown",
       "reset": "unverified"
     },
     "906a2f6d-b8e5-408e-93d3-b72134cdc7a1": {
       "name": "Mossmir 2",
-      "node": "memorium/memorium-bench#unassigned",
+      "node": "memorium/memorium-bench#pre-wall",
       "drops": "unknown",
       "reset": "unverified"
     },
     "d93c805c-bd8f-4fee-b453-4201a04f36b4": {
       "name": "Mossmir 3",
-      "node": "memorium/memorium-bench#unassigned",
+      "node": "memorium/memorium-bench#pre-wall",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -20476,13 +20581,13 @@
     },
     "0e3e8552-3698-471e-8c4e-4aa024c3ba5e": {
       "name": "Driznarga 1",
-      "node": "memorium/memorium-karak#unassigned",
+      "node": "memorium/memorium-karak#plat",
       "drops": "unknown",
       "reset": "unverified"
     },
     "01ed373e-3635-4d67-8265-c65c4c93e110": {
       "name": "Driznit 1",
-      "node": "memorium/memorium-karak#unassigned",
+      "node": "memorium/memorium-karak#middle",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -20530,67 +20635,67 @@
     },
     "1ff4979f-a6f1-4f6c-ae56-7fe2462dbfcd": {
       "name": "Rhinogrund 1",
-      "node": "memorium/memorium-rhino-room#room",
+      "node": "memorium/memorium-rhino-room#everything-but-that-one-guy",
       "drops": "unknown",
       "reset": "unverified"
     },
     "edf5f0af-10f6-43d5-befb-808b67e465ee": {
       "name": "Kilik 1",
-      "node": "memorium/memorium-rhino-room#room",
+      "node": "memorium/memorium-rhino-room#that-one-guy",
       "drops": "unknown",
       "reset": "unverified"
     },
     "5c9ccaf0-94f0-415f-a493-b5ba2b192e6b": {
       "name": "Beastfly 1",
-      "node": "memorium/memorium-rhino-room#room",
+      "node": "memorium/memorium-rhino-room#everything-but-that-one-guy",
       "drops": "unknown",
       "reset": "unverified"
     },
     "15eeb689-4d45-4493-9404-d6afce22d9ea": {
       "name": "Beastfly 2",
-      "node": "memorium/memorium-rhino-room#room",
+      "node": "memorium/memorium-rhino-room#everything-but-that-one-guy",
       "drops": "unknown",
       "reset": "unverified"
     },
     "cee42ef4-ce24-4b8c-89ca-64e9c64cd2d6": {
       "name": "Skull Brute 1",
-      "node": "memorium/memorium-rhino-room#room",
+      "node": "memorium/memorium-rhino-room#everything-but-that-one-guy",
       "drops": "unknown",
       "reset": "unverified"
     },
     "1a9fd598-e1bb-47cd-8942-c1dfedf4819f": {
       "name": "Vicious Caranid 1",
-      "node": "memorium/memorium-rhino-room#room",
+      "node": "memorium/memorium-rhino-room#everything-but-that-one-guy",
       "drops": "unknown",
       "reset": "unverified"
     },
     "baf71f27-6573-47b8-8f8c-1c309133a6a5": {
       "name": "Vicious Caranid 2",
-      "node": "memorium/memorium-rhino-room#room",
+      "node": "memorium/memorium-rhino-room#everything-but-that-one-guy",
       "drops": "unknown",
       "reset": "unverified"
     },
     "cf0d4212-51e1-43d3-9dca-8b75ed862f4c": {
       "name": "Vicious Caranid 3",
-      "node": "memorium/memorium-rhino-room#room",
+      "node": "memorium/memorium-rhino-room#everything-but-that-one-guy",
       "drops": "unknown",
       "reset": "unverified"
     },
     "49c72d43-3037-4116-b136-97203f7e21ad": {
       "name": "Caranid 1",
-      "node": "memorium/memorium-rhino-room#room",
+      "node": "memorium/memorium-rhino-room#everything-but-that-one-guy",
       "drops": "unknown",
       "reset": "unverified"
     },
     "5e409195-36fe-4dbd-ae32-8a336291f78e": {
       "name": "Caranid 2",
-      "node": "memorium/memorium-rhino-room#room",
+      "node": "memorium/memorium-rhino-room#everything-but-that-one-guy",
       "drops": "unknown",
       "reset": "unverified"
     },
     "a56160c7-9338-44ea-8bd8-43fb319a7d7a": {
       "name": "Skull Scuttler 1",
-      "node": "memorium/memorium-rhino-room#room",
+      "node": "memorium/memorium-rhino-room#everything-but-that-one-guy",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -20626,13 +20731,13 @@
     },
     "526f7390-ad4b-4142-adc4-0ff3bfe0c5d3": {
       "name": "Memoria 1",
-      "node": "memorium/memorium-voltnest#unassigned",
+      "node": "memorium/memorium-voltnest#arena",
       "drops": "unknown",
       "reset": "unverified"
     },
     "8e1ecb20-6216-4dc8-b19e-05e456f3f8a4": {
       "name": "Memoria 2",
-      "node": "memorium/memorium-voltnest#unassigned",
+      "node": "memorium/memorium-voltnest#arena",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -20710,25 +20815,25 @@
     },
     "719ee3ce-b91a-4ddd-9092-f7a29e32d8d4": {
       "name": "Phacia 1",
-      "node": "memorium/seed-shooty-memorium#top",
+      "node": "memorium/seed-shooty-memorium#flower-hell",
       "drops": "unknown",
       "reset": "unverified"
     },
     "069c7814-6088-4666-8f1d-ac2db64048a6": {
       "name": "Phacia 2",
-      "node": "memorium/seed-shooty-memorium#top",
+      "node": "memorium/seed-shooty-memorium#flower-hell",
       "drops": "unknown",
       "reset": "unverified"
     },
     "60395dbd-e03e-4d01-a00c-a14468d952a8": {
       "name": "Memoria 1",
-      "node": "memorium/seed-shooty-memorium#unassigned",
+      "node": "memorium/seed-shooty-memorium#not-connected",
       "drops": "unknown",
       "reset": "unverified"
     },
     "2cf084e8-5687-4990-bec4-d2461b3bd751": {
       "name": "Pollenica 1",
-      "node": "memorium/seed-shooty-memorium#top",
+      "node": "memorium/seed-shooty-memorium#flower-hell",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -20752,7 +20857,7 @@
     },
     "a628be57-0cee-4752-82d0-e472a6306bfb": {
       "name": "Mawling 1",
-      "node": "memorium/seed-shooty-memorium#bottom",
+      "node": "memorium/seed-shooty-memorium#middle",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -21302,7 +21407,7 @@
             [
               "mapper:clawline:right:1",
               "item:drifters-cloak",
-              "item:silk-soar"
+              "mapper:silk-soar:1"
             ],
             [
               "mapper:clawline:right:1",
@@ -21312,7 +21417,7 @@
             [
               "mapper:clawline:right:1",
               "mapper:shaman-crest-pogo:easy",
-              "item:silk-soar"
+              "mapper:silk-soar:1"
             ]
           ]
         }
@@ -23173,7 +23278,7 @@
               "mapper:enemy-type-pogo:Peaks Drifter:none"
             ],
             [
-              "item:silk-soar"
+              "mapper:silk-soar:1"
             ]
           ]
         }
@@ -23207,7 +23312,7 @@
               "mapper:enemy-type-pogo:Peaks Drifter:none"
             ],
             [
-              "item:silk-soar"
+              "mapper:silk-soar:1"
             ]
           ]
         }
@@ -23241,7 +23346,7 @@
               "mapper:enemy-type-pogo:Peaks Drifter:none"
             ],
             [
-              "item:silk-soar"
+              "mapper:silk-soar:1"
             ]
           ]
         }
@@ -23262,7 +23367,7 @@
           "souls": [],
           "dnf": [
             [
-              "item:silk-soar"
+              "mapper:silk-soar:1"
             ],
             [
               "mapper:cling-grip-direction:both",
@@ -23294,7 +23399,7 @@
           "souls": [],
           "dnf": [
             [
-              "item:silk-soar"
+              "mapper:silk-soar:1"
             ],
             [
               "mapper:cling-grip-direction:both",
@@ -23326,7 +23431,7 @@
           "souls": [],
           "dnf": [
             [
-              "item:silk-soar"
+              "mapper:silk-soar:1"
             ],
             [
               "mapper:cling-grip-direction:both",
@@ -23358,7 +23463,7 @@
           "souls": [],
           "dnf": [
             [
-              "item:silk-soar"
+              "mapper:silk-soar:1"
             ],
             [
               "mapper:cling-grip-direction:both",
@@ -23378,7 +23483,7 @@
     },
     "e9c764c4-e451-4286-9097-f3076c7f071b": {
       "name": "Mnemonid 1",
-      "node": "mount-fay/brightvein#room",
+      "node": "mount-fay/brightvein#left",
       "drops": "none",
       "reset": "scene",
       "species": "Mnemonid",
@@ -23389,7 +23494,15 @@
           "events": [],
           "souls": [],
           "dnf": [
-            []
+            [
+              "item:faydown-cloak"
+            ],
+            [
+              "mapper:silk-soar:1"
+            ],
+            [
+              "mapper:shaman-crest-attack:up"
+            ]
           ]
         }
       ],
@@ -23397,7 +23510,7 @@
     },
     "2abe411a-407e-465d-a21a-08222bb51ca6": {
       "name": "Mnemonid 2",
-      "node": "mount-fay/brightvein#room",
+      "node": "mount-fay/brightvein#left",
       "drops": "none",
       "reset": "scene",
       "species": "Mnemonid",
@@ -23408,7 +23521,13 @@
           "events": [],
           "souls": [],
           "dnf": [
-            []
+            [
+              "item:faydown-cloak"
+            ],
+            [
+              "mapper:sprint-direction:right",
+              "mapper:clawline:right:1"
+            ]
           ]
         }
       ],
@@ -23416,7 +23535,7 @@
     },
     "f7cbef77-2d5e-40e1-bc26-3d046887c9eb": {
       "name": "Mnemonord 1",
-      "node": "mount-fay/brightvein#room",
+      "node": "mount-fay/brightvein#mid",
       "drops": "none",
       "reset": "scene",
       "species": "Mnemonord",
@@ -23440,7 +23559,7 @@
     },
     "1b9837e0-9c51-4c7e-a460-6ce6d8ed68ed": {
       "name": "Mnemonord 2",
-      "node": "mount-fay/brightvein#room",
+      "node": "mount-fay/brightvein#mid",
       "drops": "none",
       "reset": "scene",
       "species": "Mnemonord",
@@ -23464,7 +23583,7 @@
     },
     "3f16f3b3-6316-4af3-bff7-0cc1f98231aa": {
       "name": "Mnemonord 3",
-      "node": "mount-fay/brightvein#room",
+      "node": "mount-fay/brightvein#mid",
       "drops": "none",
       "reset": "scene",
       "species": "Mnemonord",
@@ -23488,7 +23607,7 @@
     },
     "1bcba32b-c6e2-4c90-925a-18e1cbdaad76": {
       "name": "Mnemonord 4",
-      "node": "mount-fay/brightvein#room",
+      "node": "mount-fay/brightvein#mid",
       "drops": "none",
       "reset": "scene",
       "species": "Mnemonord",
@@ -23512,7 +23631,7 @@
     },
     "103e54eb-cac5-4229-a467-66e452884c14": {
       "name": "Mnemonord 5",
-      "node": "mount-fay/brightvein#room",
+      "node": "mount-fay/brightvein#lowest-mnemonord",
       "drops": "none",
       "reset": "scene",
       "species": "Mnemonord",
@@ -23523,12 +23642,7 @@
           "events": [],
           "souls": [],
           "dnf": [
-            [
-              "mapper:clawline:both:1",
-              "mapper:cling-grip-direction:both",
-              "item:faydown-cloak",
-              "mapper:enemy-type-pogo:Crystal Drifter Giant:none"
-            ]
+            []
           ]
         }
       ],
@@ -23536,7 +23650,7 @@
     },
     "e21426ff-5e5f-4318-981c-bc6627717286": {
       "name": "Mnemonord 6",
-      "node": "mount-fay/brightvein#room",
+      "node": "mount-fay/brightvein#mid",
       "drops": "none",
       "reset": "scene",
       "species": "Mnemonord",
@@ -23560,7 +23674,7 @@
     },
     "3a7dafd7-ed24-4259-aa37-9fcefb0531e0": {
       "name": "Mnemonord 7",
-      "node": "mount-fay/brightvein#room",
+      "node": "mount-fay/brightvein#mid",
       "drops": "none",
       "reset": "scene",
       "species": "Mnemonord",
@@ -23584,7 +23698,7 @@
     },
     "ddf55cb4-d63c-4779-bba0-c064c7b5e5f7": {
       "name": "Mnemonord 8",
-      "node": "mount-fay/brightvein#room",
+      "node": "mount-fay/brightvein#mid",
       "drops": "none",
       "reset": "scene",
       "species": "Mnemonord",
@@ -23608,7 +23722,7 @@
     },
     "af8352ee-8755-45ed-b2a2-f42d275c800c": {
       "name": "Mnemonord 9",
-      "node": "mount-fay/brightvein#room",
+      "node": "mount-fay/brightvein#mid",
       "drops": "none",
       "reset": "scene",
       "species": "Mnemonord",
@@ -23632,7 +23746,7 @@
     },
     "15069dea-3103-4a8d-8716-6009eeb895dd": {
       "name": "Mnemonord 10",
-      "node": "mount-fay/brightvein#room",
+      "node": "mount-fay/brightvein#mid",
       "drops": "none",
       "reset": "scene",
       "species": "Mnemonord",
@@ -23656,7 +23770,7 @@
     },
     "d291ac40-5601-4799-9098-8b53e68d79b5": {
       "name": "Mnemonord 11",
-      "node": "mount-fay/brightvein#room",
+      "node": "mount-fay/brightvein#mid",
       "drops": "none",
       "reset": "scene",
       "species": "Mnemonord",
@@ -23680,13 +23794,13 @@
     },
     "1023cb85-fee0-4a85-8713-5f1ff82775d2": {
       "name": "Weaver Servitor Broken 1",
-      "node": "mount-fay/fayforn#lower-entrance",
+      "node": "mount-fay/fayforn#left-exit",
       "drops": "unknown",
       "reset": "unverified"
     },
     "53c4463e-16a3-4a3d-b63c-9546b6200dff": {
       "name": "Driftlin 1",
-      "node": "mount-fay/mask-maker-passage#mask-maker-hut",
+      "node": "mount-fay/mask-maker-passage#exit",
       "drops": "none",
       "reset": "scene",
       "species": "Driftlin",
@@ -23697,7 +23811,10 @@
           "events": [],
           "souls": [],
           "dnf": [
-            []
+            [
+              "mapper:silk-soar:1",
+              "mapper:clawline:left:1"
+            ]
           ]
         }
       ],
@@ -24058,26 +24175,7 @@
           "events": [],
           "souls": [],
           "dnf": [
-            [
-              "mapper:clawline:left:1",
-              "capability:swim",
-              "mapper:enemy-type-pogo:Crystal Drifter:none"
-            ],
-            [
-              "mapper:clawline:left:1",
-              "item:faydown-cloak",
-              "mapper:enemy-type-pogo:Crystal Drifter:none"
-            ],
-            [
-              "mapper:clawline:left:1",
-              "item:drifters-cloak",
-              "mapper:enemy-type-pogo:Crystal Drifter:none"
-            ],
-            [
-              "mapper:clawline:left:1",
-              "mapper:cling-grip-direction:left",
-              "mapper:enemy-type-pogo:Crystal Drifter:none"
-            ]
+            []
           ]
         }
       ],
@@ -24137,7 +24235,7 @@
     },
     "c1705ab6-8053-4de5-8148-3d70b39db7fb": {
       "name": "Driftlin 3",
-      "node": "mount-fay/mount-fay-lower-slope#right-exit",
+      "node": "mount-fay/mount-fay-lower-slope#bottom",
       "drops": "none",
       "reset": "scene",
       "species": "Driftlin",
@@ -24148,7 +24246,9 @@
           "events": [],
           "souls": [],
           "dnf": [
-            []
+            [
+              "mapper:silk-soar:1"
+            ]
           ]
         }
       ],
@@ -24168,7 +24268,7 @@
           "souls": [],
           "dnf": [
             [
-              "item:faydown-cloak"
+              "mapper:attack:up"
             ]
           ]
         }
@@ -24215,7 +24315,7 @@
     },
     "b91b5708-91e1-4716-b040-1848a1f69111": {
       "name": "Driftlin 7",
-      "node": "mount-fay/mount-fay-lower-slope#right-exit",
+      "node": "mount-fay/mount-fay-lower-slope#bottom",
       "drops": "none",
       "reset": "scene",
       "species": "Driftlin",
@@ -24226,7 +24326,35 @@
           "events": [],
           "souls": [],
           "dnf": [
-            []
+            [
+              "item:faydown-cloak"
+            ],
+            [
+              "mapper:cling-grip-direction:any",
+              "mapper:clawline:right:1"
+            ],
+            [
+              "mapper:cling-grip-direction:any",
+              "mapper:sharpdart:1"
+            ],
+            [
+              "mapper:cling-grip-direction:any",
+              "mapper:dash-direction:right",
+              "mapper:proficient-movement:none"
+            ],
+            [
+              "mapper:scuttlebrace:easy",
+              "mapper:clawline:right:1"
+            ],
+            [
+              "mapper:scuttlebrace:easy",
+              "mapper:sharpdart:1"
+            ],
+            [
+              "mapper:scuttlebrace:easy",
+              "mapper:dash-direction:right",
+              "mapper:proficient-movement:none"
+            ]
           ]
         }
       ],
@@ -24308,7 +24436,76 @@
           "events": [],
           "souls": [],
           "dnf": [
-            []
+            [
+              "item:faydown-cloak"
+            ],
+            [
+              "capability:swim",
+              "mapper:damage-boost:easy:1"
+            ],
+            [
+              "item:drifters-cloak"
+            ],
+            [
+              "mapper:sprint-direction:left"
+            ],
+            [
+              "mapper:clawline:left:1"
+            ],
+            [
+              "mapper:sharpdart:1"
+            ],
+            [
+              "mapper:beast-crest-pogo:easy"
+            ],
+            [
+              "mapper:architect-crest-pogo:easy"
+            ],
+            [
+              "mapper:smart-skill:Silkspear:easy:1"
+            ],
+            [
+              "mapper:smart-skill:Pale Nails:easy:1"
+            ],
+            [
+              "mapper:smart-tool:Straight Pin:easy:1"
+            ],
+            [
+              "mapper:smart-tool:Threefold Pin:easy:1"
+            ],
+            [
+              "mapper:smart-tool:Sting Shard:easy:1"
+            ],
+            [
+              "mapper:smart-tool:Longpin:easy:1"
+            ],
+            [
+              "mapper:smart-tool:Curveclaw:easy:1"
+            ],
+            [
+              "mapper:smart-tool:Throwing Ring:easy:1"
+            ],
+            [
+              "mapper:smart-tool:Pimpillo:easy:1"
+            ],
+            [
+              "mapper:smart-tool:Conchcutter:easy:1"
+            ],
+            [
+              "mapper:smart-tool:Silkshot (Original):easy:1"
+            ],
+            [
+              "mapper:smart-tool:Silkshot (Forge Daughter):easy:1"
+            ],
+            [
+              "mapper:smart-tool:Silkshot (Twelfth Architect):easy:1"
+            ],
+            [
+              "mapper:smart-tool:Voltvessels:easy:1"
+            ],
+            [
+              "mapper:smart-tool:Rosary Cannon:easy:1"
+            ]
           ]
         }
       ],
@@ -24316,7 +24513,7 @@
     },
     "b7b43beb-fdf1-47a5-96d1-915c68109441": {
       "name": "Driftlin 1",
-      "node": "mount-fay/mount-fay-mask-shard#room",
+      "node": "mount-fay/mount-fay-mask-shard#main",
       "drops": "none",
       "reset": "scene",
       "species": "Driftlin",
@@ -24327,7 +24524,99 @@
           "events": [],
           "souls": [],
           "dnf": [
-            []
+            [
+              "mapper:attack:up"
+            ],
+            [
+              "mapper:attack:left"
+            ],
+            [
+              "mapper:silk-soar:1"
+            ],
+            [
+              "item:faydown-cloak"
+            ],
+            [
+              "item:drifters-cloak"
+            ],
+            [
+              "mapper:clawline:left:1"
+            ],
+            [
+              "mapper:sprint-direction:left"
+            ],
+            [
+              "mapper:sharpdart:1"
+            ],
+            [
+              "mapper:flea-brew-jump:none"
+            ],
+            [
+              "mapper:reaper-crest-pogo:easy"
+            ],
+            [
+              "mapper:beast-crest-pogo:easy"
+            ],
+            [
+              "mapper:architect-crest-pogo:easy"
+            ],
+            [
+              "mapper:shaman-crest-pogo:easy"
+            ],
+            [
+              "mapper:tool-stall:Plasmium Phial:easy:2"
+            ],
+            [
+              "mapper:smart-skill:Silkspear:easy:1"
+            ],
+            [
+              "mapper:smart-skill:Thread Storm:easy:1"
+            ],
+            [
+              "mapper:smart-skill:Rune Rage:easy:1"
+            ],
+            [
+              "mapper:smart-skill:Pale Nails:easy:1"
+            ],
+            [
+              "mapper:smart-tool:Straight Pin:easy:1"
+            ],
+            [
+              "mapper:smart-tool:Threefold Pin:easy:1"
+            ],
+            [
+              "mapper:smart-tool:Sting Shard:easy:1"
+            ],
+            [
+              "mapper:smart-tool:Longpin:easy:1"
+            ],
+            [
+              "mapper:smart-tool:Curveclaw:easy:1"
+            ],
+            [
+              "mapper:smart-tool:Throwing Ring:easy:1"
+            ],
+            [
+              "mapper:smart-tool:Pimpillo:easy:1"
+            ],
+            [
+              "mapper:smart-tool:Conchcutter:easy:1"
+            ],
+            [
+              "mapper:smart-tool:Silkshot (Original):easy:1"
+            ],
+            [
+              "mapper:smart-tool:Silkshot (Twelfth Architect):easy:1"
+            ],
+            [
+              "mapper:smart-tool:Silkshot (Forge Daughter):easy:1"
+            ],
+            [
+              "mapper:smart-tool:Rosary Cannon:easy:1"
+            ],
+            [
+              "mapper:smart-tool:Voltvessels:easy:1"
+            ]
           ]
         }
       ],
@@ -24638,7 +24927,71 @@
           "events": [],
           "souls": [],
           "dnf": [
-            []
+            [
+              "mapper:dash-direction:left"
+            ],
+            [
+              "mapper:clawline:left:1"
+            ],
+            [
+              "mapper:reaper-crest-pogo:easy"
+            ],
+            [
+              "mapper:beast-crest-pogo:easy"
+            ],
+            [
+              "mapper:shaman-crest-pogo:easy"
+            ],
+            [
+              "mapper:witch-crest-pogo:medium"
+            ],
+            [
+              "mapper:architect-crest-pogo:medium"
+            ],
+            [
+              "mapper:hunter-crest-needle-strike:easy"
+            ],
+            [
+              "mapper:wanderer-crest-needle-strike:easy"
+            ],
+            [
+              "mapper:witch-crest-needle-strike:easy"
+            ],
+            [
+              "mapper:architect-crest-needle-strike:easy"
+            ],
+            [
+              "macro:any-crest",
+              "mapper:attack:up"
+            ],
+            [
+              "macro:any-crest",
+              "mapper:attack:right"
+            ],
+            [
+              "macro:any-crest",
+              "mapper:hunter-crest-attack:left"
+            ],
+            [
+              "macro:any-crest",
+              "mapper:reaper-crest-attack:left"
+            ],
+            [
+              "macro:any-crest",
+              "mapper:beast-crest-attack:left"
+            ],
+            [
+              "macro:any-crest",
+              "mapper:witch-crest-attack:left"
+            ],
+            [
+              "macro:any-crest",
+              "mapper:architect-crest-attack:left"
+            ],
+            [
+              "macro:any-crest",
+              "mapper:shaman-crest-attack:left"
+            ]
           ]
         }
       ],
@@ -24708,7 +25061,7 @@
               "item:drifters-cloak"
             ],
             [
-              "item:silk-soar"
+              "mapper:silk-soar:1"
             ],
             [
               "mapper:cling-grip-direction:right",
@@ -24720,15 +25073,15 @@
             ],
             [
               "mapper:cling-grip-direction:right",
-              "mapper:plasmium-phial-stall:easy"
+              "mapper:tool-stall:Plasmium Phial:easy:1"
             ],
             [
               "mapper:cling-grip-direction:right",
-              "mapper:voltvessels-stall:easy"
+              "mapper:tool-stall:Voltvessels:easy:1"
             ],
             [
               "mapper:cling-grip-direction:right",
-              "mapper:flea-brew-stall:easy"
+              "mapper:tool-stall:Flea Brew:easy:1"
             ]
           ]
         }
@@ -25191,7 +25544,7 @@
               "mapper:enemy-type-pogo:Swamp Mosquito Skinny:hard"
             ],
             [
-              "item:silk-soar"
+              "mapper:silk-soar:1"
             ],
             [
               "item:faydown-cloak"
@@ -25206,6 +25559,11 @@
             ],
             [
               "mapper:cling-grip-direction:right",
+              "mapper:air-bind-stall:easy:1",
+              "mapper:beast-crest-pogo:easy"
+            ],
+            [
+              "mapper:cling-grip-direction:right",
               "mapper:shaman-crest-pogo:easy"
             ],
             [
@@ -25214,11 +25572,15 @@
             ],
             [
               "mapper:cling-grip-direction:right",
-              "mapper:plasmium-phial-stall:easy"
+              "mapper:tool-stall:Plasmium Phial:easy:1"
             ],
             [
               "mapper:cling-grip-direction:right",
-              "mapper:voltvessels-stall:hard"
+              "mapper:tool-stall:Voltvessels:hard:1"
+            ],
+            [
+              "mapper:cling-grip-direction:right",
+              "mapper:tool-stall:Delver's Drill:medium:1"
             ]
           ]
         }
@@ -25248,7 +25610,7 @@
               "mapper:enemy-type-pogo:Swamp Mosquito Skinny:hard"
             ],
             [
-              "item:silk-soar"
+              "mapper:silk-soar:1"
             ],
             [
               "item:faydown-cloak"
@@ -25263,6 +25625,11 @@
             ],
             [
               "mapper:cling-grip-direction:right",
+              "mapper:air-bind-stall:easy:1",
+              "mapper:beast-crest-pogo:easy"
+            ],
+            [
+              "mapper:cling-grip-direction:right",
               "mapper:shaman-crest-pogo:easy"
             ],
             [
@@ -25271,11 +25638,15 @@
             ],
             [
               "mapper:cling-grip-direction:right",
-              "mapper:plasmium-phial-stall:easy"
+              "mapper:tool-stall:Plasmium Phial:easy:1"
             ],
             [
               "mapper:cling-grip-direction:right",
-              "mapper:voltvessels-stall:hard"
+              "mapper:tool-stall:Voltvessels:hard:1"
+            ],
+            [
+              "mapper:cling-grip-direction:right",
+              "mapper:tool-stall:Delver's Drill:medium:1"
             ]
           ]
         }
@@ -25795,7 +26166,17 @@
           "souls": [],
           "dnf": [
             [
-              "item:silk-soar",
+              "mapper:silk-soar:1",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "mapper:cling-grip-direction:both",
+              "mapper:clawline:both:1",
+              "mapper:proficient-movement:none",
+              "mapper:air-bind-stall:hard:1",
+              "mapper:damage-boost:hard:1"
+            ],
+            [
+              "mapper:silk-soar:1",
               "item:drifters-cloak",
               "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
               "item:faydown-cloak",
@@ -25807,7 +26188,7 @@
               "macro:spike-pogo"
             ],
             [
-              "item:silk-soar",
+              "mapper:silk-soar:1",
               "item:drifters-cloak",
               "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
               "mapper:clawline:both:1",
@@ -25833,7 +26214,17 @@
           "souls": [],
           "dnf": [
             [
-              "item:silk-soar",
+              "mapper:silk-soar:1",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "mapper:cling-grip-direction:both",
+              "mapper:clawline:both:1",
+              "mapper:proficient-movement:none",
+              "mapper:air-bind-stall:hard:1",
+              "mapper:damage-boost:hard:1"
+            ],
+            [
+              "mapper:silk-soar:1",
               "item:drifters-cloak",
               "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
               "item:faydown-cloak",
@@ -25845,7 +26236,7 @@
               "macro:spike-pogo"
             ],
             [
-              "item:silk-soar",
+              "mapper:silk-soar:1",
               "item:drifters-cloak",
               "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
               "mapper:clawline:both:1",
@@ -25871,7 +26262,17 @@
           "souls": [],
           "dnf": [
             [
-              "item:silk-soar",
+              "mapper:silk-soar:1",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "mapper:cling-grip-direction:both",
+              "mapper:clawline:both:1",
+              "mapper:proficient-movement:none",
+              "mapper:air-bind-stall:hard:1",
+              "mapper:damage-boost:hard:1"
+            ],
+            [
+              "mapper:silk-soar:1",
               "item:drifters-cloak",
               "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
               "item:faydown-cloak",
@@ -25883,7 +26284,7 @@
               "macro:spike-pogo"
             ],
             [
-              "item:silk-soar",
+              "mapper:silk-soar:1",
               "item:drifters-cloak",
               "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
               "mapper:clawline:both:1",
@@ -25909,7 +26310,17 @@
           "souls": [],
           "dnf": [
             [
-              "item:silk-soar",
+              "mapper:silk-soar:1",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "mapper:cling-grip-direction:both",
+              "mapper:clawline:both:1",
+              "mapper:proficient-movement:none",
+              "mapper:air-bind-stall:hard:1",
+              "mapper:damage-boost:hard:1"
+            ],
+            [
+              "mapper:silk-soar:1",
               "item:drifters-cloak",
               "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
               "item:faydown-cloak",
@@ -25921,7 +26332,7 @@
               "macro:spike-pogo"
             ],
             [
-              "item:silk-soar",
+              "mapper:silk-soar:1",
               "item:drifters-cloak",
               "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
               "mapper:clawline:both:1",
@@ -25947,7 +26358,17 @@
           "souls": [],
           "dnf": [
             [
-              "item:silk-soar",
+              "mapper:silk-soar:1",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "mapper:cling-grip-direction:both",
+              "mapper:clawline:both:1",
+              "mapper:proficient-movement:none",
+              "mapper:air-bind-stall:hard:1",
+              "mapper:damage-boost:hard:1"
+            ],
+            [
+              "mapper:silk-soar:1",
               "item:drifters-cloak",
               "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
               "item:faydown-cloak",
@@ -25959,7 +26380,7 @@
               "macro:spike-pogo"
             ],
             [
-              "item:silk-soar",
+              "mapper:silk-soar:1",
               "item:drifters-cloak",
               "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
               "mapper:clawline:both:1",
@@ -25985,7 +26406,17 @@
           "souls": [],
           "dnf": [
             [
-              "item:silk-soar",
+              "mapper:silk-soar:1",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "mapper:cling-grip-direction:both",
+              "mapper:clawline:both:1",
+              "mapper:proficient-movement:none",
+              "mapper:air-bind-stall:hard:1",
+              "mapper:damage-boost:hard:1"
+            ],
+            [
+              "mapper:silk-soar:1",
               "item:drifters-cloak",
               "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
               "item:faydown-cloak",
@@ -25997,7 +26428,7 @@
               "macro:spike-pogo"
             ],
             [
-              "item:silk-soar",
+              "mapper:silk-soar:1",
               "item:drifters-cloak",
               "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
               "mapper:clawline:both:1",
@@ -26023,7 +26454,17 @@
           "souls": [],
           "dnf": [
             [
-              "item:silk-soar",
+              "mapper:silk-soar:1",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "mapper:cling-grip-direction:both",
+              "mapper:clawline:both:1",
+              "mapper:proficient-movement:none",
+              "mapper:air-bind-stall:hard:1",
+              "mapper:damage-boost:hard:1"
+            ],
+            [
+              "mapper:silk-soar:1",
               "item:drifters-cloak",
               "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
               "item:faydown-cloak",
@@ -26035,7 +26476,7 @@
               "macro:spike-pogo"
             ],
             [
-              "item:silk-soar",
+              "mapper:silk-soar:1",
               "item:drifters-cloak",
               "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
               "mapper:clawline:both:1",
@@ -26061,7 +26502,17 @@
           "souls": [],
           "dnf": [
             [
-              "item:silk-soar",
+              "mapper:silk-soar:1",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "mapper:cling-grip-direction:both",
+              "mapper:clawline:both:1",
+              "mapper:proficient-movement:none",
+              "mapper:air-bind-stall:hard:1",
+              "mapper:damage-boost:hard:1"
+            ],
+            [
+              "mapper:silk-soar:1",
               "item:drifters-cloak",
               "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
               "item:faydown-cloak",
@@ -26073,7 +26524,7 @@
               "macro:spike-pogo"
             ],
             [
-              "item:silk-soar",
+              "mapper:silk-soar:1",
               "item:drifters-cloak",
               "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
               "mapper:clawline:both:1",
@@ -26099,7 +26550,17 @@
           "souls": [],
           "dnf": [
             [
-              "item:silk-soar",
+              "mapper:silk-soar:1",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "mapper:cling-grip-direction:both",
+              "mapper:clawline:both:1",
+              "mapper:proficient-movement:none",
+              "mapper:air-bind-stall:hard:1",
+              "mapper:damage-boost:hard:1"
+            ],
+            [
+              "mapper:silk-soar:1",
               "item:drifters-cloak",
               "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
               "item:faydown-cloak",
@@ -26111,7 +26572,7 @@
               "macro:spike-pogo"
             ],
             [
-              "item:silk-soar",
+              "mapper:silk-soar:1",
               "item:drifters-cloak",
               "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
               "mapper:clawline:both:1",
@@ -26137,7 +26598,17 @@
           "souls": [],
           "dnf": [
             [
-              "item:silk-soar",
+              "mapper:silk-soar:1",
+              "item:drifters-cloak",
+              "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
+              "mapper:cling-grip-direction:both",
+              "mapper:clawline:both:1",
+              "mapper:proficient-movement:none",
+              "mapper:air-bind-stall:hard:1",
+              "mapper:damage-boost:hard:1"
+            ],
+            [
+              "mapper:silk-soar:1",
               "item:drifters-cloak",
               "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
               "item:faydown-cloak",
@@ -26149,7 +26620,7 @@
               "macro:spike-pogo"
             ],
             [
-              "item:silk-soar",
+              "mapper:silk-soar:1",
               "item:drifters-cloak",
               "mapper:enemy-type-pogo:Bone Goomba Bounce Fly:none",
               "mapper:clawline:both:1",

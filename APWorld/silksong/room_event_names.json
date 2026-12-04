@@ -4497,22 +4497,22 @@
     "mapper_kind": "travel"
   },
   "event:mapper/b328f997-a795-4c60-a2cb-99f311cccf4f": {
-    "name": "Blasted Steps Bellway - Bellway Rosary Lock",
+    "name": "Blasted Steps Bellway Lock",
     "kind": "lock",
-    "locations": [],
-    "mapper_kind": "lock"
+    "mapper_kind": "lock",
+    "locations": []
   },
   "event:mapper/b097ea72-f6fe-454c-aa9a-9e9d5375a965": {
-    "name": "Blasted Steps Bellway - Bench",
+    "name": "Blasted Steps Bellway Bench",
     "kind": "bench",
-    "locations": [],
-    "mapper_kind": "bench"
+    "mapper_kind": "bench",
+    "locations": []
   },
   "event:mapper/21c320db-b0d7-4785-b985-64f34da8fc60": {
-    "name": "Blasted Steps Bellway - Bench Rosary Lock",
+    "name": "Blasted Steps Bellway Bench Lock",
     "kind": "lock",
-    "locations": [],
-    "mapper_kind": "lock"
+    "mapper_kind": "lock",
+    "locations": []
   },
   "event:mapper/cff7361d-f97c-4abe-937f-fc5b0759b2b7": {
     "name": "Thief's Mark",
@@ -5989,22 +5989,22 @@
     "mapper_kind": "blockade"
   },
   "event:mapper/46465faf-61c8-473b-9191-97c182ea8765": {
-    "name": "Whispering Vaults Hell - Whispering Vaults: Flip Switch #7",
+    "name": "Whispering Vaults: Long Side Shortcut Lever",
     "kind": "switch",
-    "locations": [],
-    "mapper_kind": "switch"
+    "mapper_kind": "switch",
+    "locations": []
   },
   "event:mapper/9340b36c-6aec-4d3f-99ca-32bc9a0cca9f": {
-    "name": "Whispering Vaults Hell - Whispering Vaults: Flip Switch #8",
+    "name": "Whispering Vaults: YOU SHALL pass actually you can pass now",
     "kind": "switch",
-    "locations": [],
-    "mapper_kind": "switch"
+    "mapper_kind": "switch",
+    "locations": []
   },
   "event:mapper/863f9869-aa13-4b7b-9c51-bba117bac928": {
-    "name": "Whispering Vaults Hell - Whispering Vaults: Flip Switch #9",
+    "name": "Whispering Vaults: Hell Room Map Lever",
     "kind": "switch",
-    "locations": [],
-    "mapper_kind": "switch"
+    "mapper_kind": "switch",
+    "locations": []
   },
   "event:mapper/eba9e5b4-85f7-4d0c-882f-17f083709ee9": {
     "name": "Whispering Vaults - Map Purchase",
@@ -6039,22 +6039,22 @@
     "mapper_kind": "switch"
   },
   "event:mapper/2b077200-9a7a-419b-be50-ca472ce64653": {
-    "name": "Whispering Vaults Totally Not White Palace - Whispering Vaults: Break Wall #2",
+    "name": "Whispering Vaults - Palace wall 1",
     "kind": "blockade",
-    "locations": [],
-    "mapper_kind": "blockade"
+    "mapper_kind": "blockade",
+    "locations": []
   },
   "event:mapper/60093235-1178-4fa0-a4bc-813597f80477": {
-    "name": "Whispering Vaults Totally Not White Palace - Whispering Vaults: Break Wall #3",
+    "name": "Whispering Vaults - Palace wall 2",
     "kind": "blockade",
-    "locations": [],
-    "mapper_kind": "blockade"
+    "mapper_kind": "blockade",
+    "locations": []
   },
   "event:mapper/48d51dbc-94de-47bc-9555-792b962fa4b0": {
-    "name": "Whispering Vaults Totally Not White Palace - Whispering Vaults: Flip Switch #2",
+    "name": "Whispering Vaults - Air current switch",
     "kind": "switch",
-    "locations": [],
-    "mapper_kind": "switch"
+    "mapper_kind": "switch",
+    "locations": []
   },
   "event:mapper/95d2a622-7c53-4424-b426-9a64f965ddd8": {
     "name": "Whispering Vaults Silkeater - Whispering Vaults: Break Wall #5",
@@ -6781,14 +6781,6 @@
     "locations": [],
     "mapper_kind": "blockade"
   },
-  "event:mapper/d173211e-265a-4ff7-96d3-5c1cdd6fc2f6": {
-    "name": "Brightvein - Mask Shard",
-    "kind": "collectible",
-    "locations": [
-      "Brightvein - Mask Shard"
-    ],
-    "mapper_kind": "collectible"
-  },
   "event:mapper/c26299ac-978e-440b-8051-b262287c2397": {
     "name": "Faydown Cloak",
     "kind": "collectible",
@@ -6824,16 +6816,16 @@
     "mapper_kind": "collectible"
   },
   "event:mapper/e841996c-f2f3-4f9e-aae9-085f5e778833": {
-    "name": "Mount Fay Bench Toll - Trapdoor Lever",
+    "name": "Mount Fay Bench Toll Trapdoor Lever",
     "kind": "switch",
-    "locations": [],
-    "mapper_kind": "switch"
+    "mapper_kind": "switch",
+    "locations": []
   },
   "event:mapper/adc662c1-f4a8-4562-a98d-c9b2f68f5e17": {
-    "name": "Mount Fay Bench Toll - Breakable Wall - Mount Fay Bench Toll",
+    "name": "Mount Fay Bench Toll Wall",
     "kind": "blockade",
-    "locations": [],
-    "mapper_kind": "blockade"
+    "mapper_kind": "blockade",
+    "locations": []
   },
   "event:mapper/609fd90c-7710-44ab-bbd0-255b7cd0b29a": {
     "name": "Flea: Mount Fay",
@@ -7932,10 +7924,10 @@
     "mapper_kind": "blockade"
   },
   "event:mapper/cea33212-345d-4731-9335-f6e21a34dfb2": {
-    "name": "Underworks Outside Choral Chambers - Upper Wall",
+    "name": "Rosary Fan Vent Wall",
     "kind": "blockade",
-    "locations": [],
-    "mapper_kind": "blockade"
+    "mapper_kind": "blockade",
+    "locations": []
   },
   "event:mapper/d0926b3f-f9fb-42bc-9326-54f0ca5030cb": {
     "name": "Underworks Shaft - Underground Entrance Lever",
@@ -8602,10 +8594,10 @@
     "mapper_kind": "switch"
   },
   "event:mapper/68e170cf-11b8-4c13-bd24-64135a20b3cf": {
-    "name": "Mount Fay Bench Toll - Bench Toll",
+    "name": "Mount Fay Bench Toll Lock",
     "kind": "lock",
-    "locations": [],
-    "mapper_kind": "lock"
+    "mapper_kind": "lock",
+    "locations": []
   },
   "event:mapper/f5340693-d3db-4c9d-925f-90bbf31a75d2": {
     "name": "Whiteward - Switch Entrance Left",
@@ -8668,16 +8660,16 @@
     "mapper_kind": "boss"
   },
   "event:mapper/fa140236-ea8c-43a1-9ce9-9ccb6ac6da26": {
-    "name": "Blasted Steps Toll Bench Bottom - Bench",
+    "name": "Blasted Steps Toll Bench",
     "kind": "bench",
-    "locations": [],
-    "mapper_kind": "bench"
+    "mapper_kind": "bench",
+    "locations": []
   },
   "event:mapper/5f4786ca-0c33-4ec4-a26f-8a8ec1ad6000": {
-    "name": "Blasted Steps Toll Bench Bottom - Bench Rosary Lock",
+    "name": "Blasted Steps Toll Bench Lock",
     "kind": "lock",
-    "locations": [],
-    "mapper_kind": "lock"
+    "mapper_kind": "lock",
+    "locations": []
   },
   "event:mapper/f26ac1cf-070c-4e05-84ee-df3df6c94277": {
     "name": "Blasted Steps - Garmond Act 3 Encounter",
@@ -10033,6 +10025,106 @@
   },
   "event:mapper/61b78e7b-d1ec-450c-abb7-2d0a4aaef040": {
     "name": "Slab - Window Breakable floor 2",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/e5c09a73-e34f-4e1d-a64a-0c2951ac8a86": {
+    "name": "Brightvein - Mask Shard",
+    "kind": "collectible",
+    "locations": [
+      "Brightvein - Mask Shard"
+    ],
+    "mapper_kind": "collectible"
+  },
+  "event:mapper/a0886912-fe10-45d2-beb0-d73902a4bd5f": {
+    "name": "Library Sliding Plat",
+    "kind": "logic-point",
+    "mapper_kind": "logic-point",
+    "locations": []
+  },
+  "event:mapper/09a003ea-0067-4d2a-8a75-e88146785f3c": {
+    "name": "Library Sliding Plat rosaries",
+    "kind": "logic-point",
+    "mapper_kind": "logic-point",
+    "locations": []
+  },
+  "event:mapper/04425572-7498-44d7-8290-7ead4e58955a": {
+    "name": "Whispering Vaults - funny box",
+    "kind": "logic-point",
+    "mapper_kind": "logic-point",
+    "locations": []
+  },
+  "event:mapper/03bbfb5d-dbc2-46da-96ca-186e23a96da0": {
+    "name": "Right Vertical Shaft Shortcut  Box",
+    "kind": "logic-point",
+    "mapper_kind": "logic-point",
+    "locations": []
+  },
+  "event:mapper/20c51729-55a4-4be2-8b25-81d16a28828e": {
+    "name": "Upper Area Shortcut And Movement Box",
+    "kind": "logic-point",
+    "mapper_kind": "logic-point",
+    "locations": []
+  },
+  "event:mapper/2f27f9aa-c237-4ded-acd2-249aa39babaf": {
+    "name": "Whispering Vaults - Palace open switch",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/cf005846-b24a-48a3-ad07-392da5a105b8": {
+    "name": "Bilewater Bellway Lock",
+    "kind": "lock",
+    "mapper_kind": "lock",
+    "locations": []
+  },
+  "event:mapper/444fb296-af63-4935-8f84-89ee07e3fb06": {
+    "name": "Bilewater Bellway Bench Lock",
+    "kind": "lock",
+    "mapper_kind": "lock",
+    "locations": []
+  },
+  "event:mapper/5a22c45d-2d90-4fd3-8393-f74206d7ba58": {
+    "name": "Glass wall",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/19680d74-a805-433b-a0a7-e2b81bfc8127": {
+    "name": "Vinewall 1",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/b2bb6bfa-5d81-4731-a7a9-43831736a81b": {
+    "name": "Vinewall 2",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/4a91c87e-b90a-418a-b871-47c0c91572df": {
+    "name": "Materium",
+    "kind": "collectible",
+    "mapper_kind": "collectible",
+    "locations": [
+      "Materium"
+    ]
+  },
+  "event:mapper/7594beea-9004-40b4-9f39-249d2283428d": {
+    "name": "Memory Crystal Wall",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/d5d3c3ee-1df0-4d1b-b214-5022a7f5d9b6": {
+    "name": "Mount Fay Bench Toll",
+    "kind": "bench",
+    "mapper_kind": "bench",
+    "locations": []
+  },
+  "event:mapper/f28d7503-1bb2-4a7a-a665-36723cfdd43d": {
+    "name": "Mount Fay West Mask Shard Wall",
     "kind": "blockade",
     "mapper_kind": "blockade",
     "locations": []

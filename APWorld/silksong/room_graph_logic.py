@@ -1533,6 +1533,11 @@ def _atom_alternatives(atom: str) -> tuple[CompiledRoomClause, ...]:
         base = 'heal-stall' if crest == 'none' else crest + '-crest-heal-stall'
         return tuple(_merge(rule, _part('Usable Reserve Bind', f'Technique: Smart Tool Usage {tier}'))
                      for rule in _atom_alternatives('mapper:' + base + ':' + difficulty))
+    if atom == 'capability:bind':
+        return (_part('Capability: Bind'),)
+    if atom == 'mapper:rosary-cannon-pogo:cbt':
+        return (_part('Crest: Wanderer', 'Usable Rosary Cannon', 'Usable Longclaw',
+                      'Technique: Crest Pogo 4', 'Technique: Smart Tool Usage 4'),)
     if atom.startswith("mapper:"):
         _, kind, difficulty = atom.split(":")
         if kind.endswith("-direction") and difficulty in {"up", "down", "left", "right", "any", "both"}:

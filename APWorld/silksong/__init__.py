@@ -1450,9 +1450,10 @@ class SilksongWorld(CachedRuleBuilderWorld):
                 continue
 
             raise OptionError(
-                f"{placement_category or 'Anywhere'} needs {shortage} more "
-                "filler or trap items for checks with incomplete logic. "
-                "Use more anywhere categories or disable the affected checks."
+                f"The enabled settings need {shortage} more filler "
+                f"item{'s' if shortage != 1 else ''} in the pool for checks with incomplete logic. "
+                "Enable more categories with filler items, such as boss journal entries, "
+                "or disable settings that add items to the pool."
             )
 
         if len(pool_entries) != original_pool_size:
@@ -1493,7 +1494,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
                             for item in self.multiworld.precollected_items[self.player])):
             raise OptionError(
                 "The selected Act 2 settings need room for Silk Soar. "
-                "Enable a category with filler items in Anywhere mode or start with Silk Soar."
+                "Enable a category with filler items, such as boss journal entries, or start with Silk Soar."
             )
 
         self.multiworld.itempool.extend(

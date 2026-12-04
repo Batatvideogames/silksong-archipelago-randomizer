@@ -2835,24 +2835,24 @@
   "scene": "Library_11",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.952555
+  "y": 0.940092
  },
  "underworks/vaults-bellay-cauldron-entrance@lr": {
   "scene": "Library_11",
   "gate": "right2",
   "x": 1.0,
-  "y": 0.255474
+  "y": 0.059908
  },
  "underworks/vaults-bellay-cauldron-entrance@ur": {
   "scene": "Library_11",
   "gate": "right1",
   "x": 1.0,
-  "y": 0.576642
+  "y": 0.465438
  },
  "underworks/underworks-below-vaultkeeper@t": {
   "scene": "Library_12b",
   "gate": "top1",
-  "x": 0.782178,
+  "x": 0.505618,
   "y": 1.0
  },
  "underworks/underworks-clawline-entrance@bl": {
@@ -3111,31 +3111,31 @@
   "scene": "Under_05",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.87234
+  "y": 0.868613
  },
  "underworks/underworks-central-shaft@r": {
   "scene": "Under_05",
   "gate": "right2",
   "x": 1.0,
-  "y": 0.659574
+  "y": 0.649635
  },
  "underworks/underworks-central-shaft@br": {
   "scene": "Under_05",
   "gate": "right3",
   "x": 1.0,
-  "y": 0.411348
+  "y": 0.394161
  },
  "underworks/underworks-central-shaft@wt": {
   "scene": "Under_05",
   "gate": "left3",
   "x": 0.0,
-  "y": 0.22695
+  "y": 0.20438
  },
  "underworks/underworks-central-shaft@tr": {
   "scene": "Under_05",
   "gate": "right1",
   "x": 1.0,
-  "y": 0.87234
+  "y": 0.868613
  },
  "underworks/underworks-crushing-path@l": {
   "scene": "Under_04",
@@ -4286,13 +4286,13 @@
  "memorium/memorium-voltnest@l": {
   "scene": "Arborium_07",
   "gate": "left1",
-  "x": 0.006061,
+  "x": 0.006135,
   "y": 0.333333
  },
  "memorium/memorium-voltnest@t": {
   "scene": "Arborium_07",
   "gate": "top1",
-  "x": 0.454545,
+  "x": 0.460123,
   "y": 0.97619
  },
  "memorium/memorium-water-room@r": {
@@ -4335,7 +4335,7 @@
   "scene": "Arborium_11",
   "gate": "left1",
   "x": 0.0,
-  "y": 0.213115
+  "y": 0.111111
  },
  "the-slab/slab-bridge@l": {
   "scene": "Slab_01",

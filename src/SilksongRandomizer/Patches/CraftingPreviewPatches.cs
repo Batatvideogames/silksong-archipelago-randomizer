@@ -9,21 +9,28 @@ namespace SilksongRandomizer.Patches
     internal static class CraftingPreviewPatches
     {
         [HarmonyPatch(typeof(DialogueYesNoItemV3), "DoOpen")]
-        private static class PimpilloPreview
+        private static class BenchPreview
         {
             private static void Postfix(DialogueYesNoItemV3 __instance)
             {
                 var state = SaveState.Instance;
-                if (__instance.Fsm.GameObject.scene.name != "Wisp_06" || __instance.Fsm.GameObject.name != "Craft Pickup" ||
-                    state?.IsRoomBound != true || !state.IsRandomized(ItemType.Tool) ||
-                    !state.IsLocationEnabled("Pimpillo") || !state.IsLocationInSeed("Pimpillo")) return;
+                var owner = __instance.Fsm.GameObject;
+                string location = owner.scene.name switch
+                {
+                    "Wisp_06" when owner.name == "Craft Pickup" => "Pimpillo",
+                    "Hang_09" when owner.name == "Craft Pickup" => "Cogfly",
+                    "Peak_12" when owner.name == "Webshot Scene" => "Silkshot (Original)",
+                    _ => null
+                };
+                if (location == null || state?.IsRoomBound != true || !state.IsRandomized(ItemType.Tool) ||
+                    !state.IsLocationEnabled(location) || !state.IsLocationInSeed(location)) return;
                 var box = (DialogueYesNoBox)AccessTools.Field(typeof(DialogueYesNoBox), "_instance").GetValue(null);
                 if (box == null) return;
                 var displays = (List<SavedItemDisplay>)AccessTools.Field(typeof(DialogueYesNoBox), "instantiatedItems").GetValue(box);
                 if (displays.Count == 0) return;
                 var display = displays[0];
                 var preview = display.GetComponent<CraftRewardPreview>() ?? display.gameObject.AddComponent<CraftRewardPreview>();
-                preview.Bind();
+                preview.Bind(location);
             }
         }
 
@@ -44,10 +51,12 @@ namespace SilksongRandomizer.Patches
             private Vector3 originalTextPosition;
             private float nextUpdate;
             private bool bound;
+            private string locationName;
 
-            internal void Bind()
+            internal void Bind(string location)
             {
                 Restore();
+                locationName = location;
                 var display = GetComponent<SavedItemDisplay>();
                 icon = (SpriteRenderer)AccessTools.Field(typeof(SavedItemDisplay), "icon").GetValue(display);
                 amountText = (TMP_Text)AccessTools.Field(typeof(SavedItemDisplay), "amountText").GetValue(display);
@@ -90,7 +99,7 @@ namespace SilksongRandomizer.Patches
             {
                 if (!bound || Time.unscaledTime < nextUpdate) return;
                 nextUpdate = Time.unscaledTime + .25f;
-                var preview = ItemPreview.Get("Pimpillo", true, true);
+                var preview = ItemPreview.Get(locationName, true, true);
                 reward.sprite = preview?.Icon ?? RandomizerPlugin.Instance?.ArchipelagoIcon;
                 reward.transform.localScale = originalScale * (preview?.Scale ?? 1f);
             }

@@ -412,7 +412,7 @@
     "room": "memorium/memorium-rhino-room",
     "act": 2,
     "nodes": [
-      "memorium/memorium-rhino-room#room"
+      "memorium/memorium-rhino-room#everything-but-that-one-guy"
     ],
     "exits": [
       "memorium/memorium-rhino-room@r",
@@ -424,7 +424,7 @@
     "room": "memorium/memorium-rhino-room",
     "act": 2,
     "nodes": [
-      "memorium/memorium-rhino-room#room"
+      "memorium/memorium-rhino-room#everything-but-that-one-guy"
     ],
     "exits": [
       "memorium/memorium-rhino-room@r",

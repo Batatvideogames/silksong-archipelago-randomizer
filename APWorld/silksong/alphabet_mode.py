@@ -78,8 +78,8 @@ def replace_filler_with_alphabet_items(
         raise OptionError(
             "alphabet_mode needs 26 filler rewards in the configured "
             f"random pool but only {len(eligible_indices)} are available. "
-            "Enable more filler-bearing checks such as Boss Sanity, Wish "
-            "Sanity, Lore Tablets, Rosary Caches or Shell Shard Caches."
+            "Enable Journal Randomization with Journal Scope set to Bosses or Both. "
+            "Rosary Cache Randomization and Shell Shard Cache Randomization also add filler."
         )
     unrestricted_indices = [
         index
@@ -134,8 +134,8 @@ def replace_filler_with_alphabet_items(
                 "rewards "
                 "after reserving non-progression rewards for restricted "
                 f"locations, but only {safe_capacity} are available. "
-                "Enable more filler-bearing checks or use fewer restrictive "
-                "shuffle settings."
+                "Add journal checks, Rosary Caches or Shell Shard Caches to the random pool. "
+                "You can also reduce excluded checks and placement restrictions."
             )
 
         advancement_indices = []

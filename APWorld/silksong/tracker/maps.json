@@ -1640,8 +1640,8 @@
  {
   "name": "Vaults & Bellway Cauldron Entrance",
   "img": "01-geometry/0851a174-cea4-44bb-8608-4a491042e6d6.webp",
-  "location_size": 14,
-  "location_border_thickness": 2
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Chapel of the Architect",
@@ -1652,8 +1652,8 @@
  {
   "name": "Underworks Below Vaultkeeper",
   "img": "01-geometry/85be8340-46a4-4758-b6bd-8a75249311dc.webp",
-  "location_size": 16,
-  "location_border_thickness": 2
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Underworks Clawline Entrance",
@@ -1688,7 +1688,7 @@
  {
   "name": "Underworks Exhaust Organ Transit",
   "img": "01-geometry/7655e543-ac2b-4b37-b391-b1e0b5d2efbb.webp",
-  "location_size": 18,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
@@ -1706,14 +1706,14 @@
  {
   "name": "Underworks Lever Spike Corridor",
   "img": "01-geometry/184bb958-69b3-4bff-bf73-dcc7af6ece7b.webp",
-  "location_size": 20,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
   "name": "Underworks Rosary Room",
   "img": "01-geometry/2ac6d1c9-0886-4c21-8eab-f071926902ce.webp",
-  "location_size": 29,
-  "location_border_thickness": 4
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Underworks Silk Spool",
@@ -2108,7 +2108,7 @@
  {
   "name": "Whispering Vaults Below Bench",
   "img": "01-geometry/323505ec-a7dc-436f-89a1-3368d82c6cd9.webp",
-  "location_size": 18,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
@@ -2126,7 +2126,7 @@
  {
   "name": "Whispering Vaults Flea Shaft",
   "img": "01-geometry/0f5966b9-bdc1-4f7b-8036-90c914ec387f.webp",
-  "location_size": 20,
+  "location_size": 19,
   "location_border_thickness": 3
  },
  {
@@ -2144,8 +2144,8 @@
  {
   "name": "Whispering Vaults Totally Not White Palace",
   "img": "01-geometry/0e287a4b-75c3-450d-b1a3-9394616b9046.webp",
-  "location_size": 15,
-  "location_border_thickness": 2
+  "location_size": 19,
+  "location_border_thickness": 3
  },
  {
   "name": "Whispering Vaults Silkeater",
@@ -2594,8 +2594,8 @@
  {
   "name": "Shopkeeper Hides",
   "img": "01-geometry/2aac6be4-84d6-4b96-a011-232f7f73ed18.webp",
-  "location_size": 17,
-  "location_border_thickness": 2
+  "location_size": 24,
+  "location_border_thickness": 4
  },
  {
   "name": "Slab Bridge",
