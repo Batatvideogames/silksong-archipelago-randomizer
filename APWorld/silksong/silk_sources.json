@@ -436,14 +436,7 @@
     "room": "memorium/memorium-start-shaft",
     "act": 2,
     "nodes": [
-      "memorium/memorium-start-shaft#base",
-      "memorium/memorium-start-shaft#almost-bottom",
-      "memorium/memorium-start-shaft#almost-middle",
-      "memorium/memorium-start-shaft#lore-platform",
-      "memorium/memorium-start-shaft#above-evil-wall",
-      "memorium/memorium-start-shaft#ventrica-ledge",
-      "memorium/memorium-start-shaft#volt-ledge",
-      "memorium/memorium-start-shaft#tippidy-top"
+      "memorium/memorium-start-shaft#above-evil-wall"
     ],
     "exits": [
       "memorium/memorium-start-shaft@bl",
@@ -462,8 +455,7 @@
     "room": "memorium/memorium-water-room",
     "act": 2,
     "nodes": [
-      "memorium/memorium-water-room#center",
-      "memorium/memorium-water-room#right-side"
+      "memorium/memorium-water-room#center"
     ],
     "exits": [
       "memorium/memorium-water-room@t",

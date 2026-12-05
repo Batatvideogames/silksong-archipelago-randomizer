@@ -1385,15 +1385,13 @@ class VogAreaHints(Range):
     default = 0
 
 
-class BellwayAccess(Choice):
+class BellwaysRequireBellBeast(Toggle):
     """
-    Choose whether Bell Beast must be defeated before using Bellways.
+    Require Bell Beast to be defeated before using Bellways.
+    When disabled, unlocked Bellways can be used before the fight.
     """
 
-    display_name = "Bellway Access"
-    option_bell_beast_required = 0
-    option_randomized_stations = 1
-    default = option_randomized_stations
+    display_name = "Bellways Require Bell Beast"
 
 
 class EnemyRosaryMultiplier(Choice):
@@ -1814,7 +1812,7 @@ class SilksongOptions(PerGameCommonOptions):
     randomized_bell_markers: RandomizedBellMarkers
     randomized_melody_markers: RandomizedMelodyMarkers
     vog_area_hints: VogAreaHints
-    bellway_access: BellwayAccess
+    bellways_require_bell_beast: BellwaysRequireBellBeast
     enemy_rosary_multiplier: EnemyRosaryMultiplier
     enemy_shard_multiplier: EnemyShardMultiplier
     tool_refill_cost: ToolRefillCost
@@ -1919,7 +1917,7 @@ silksong_option_groups = [
         GameMode,
         Goal,
         SpellingBeePhrase,
-        BellwayAccess,
+        BellwaysRequireBellBeast,
         FleaHuntCount,
         SilkAndSoulPoints,
         TrailsEndRequirement,

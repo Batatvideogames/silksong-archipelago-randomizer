@@ -191,19 +191,19 @@
   ],
   "geometry_objects": {
    "bench": 67,
-   "blockade": 188,
+   "blockade": 191,
    "boss": 10,
    "collectible": 84,
-   "enemy": 2702,
+   "enemy": 2700,
    "event": 177,
    "gauntlet": 29,
    "lock": 40,
-   "logic-point": 34,
+   "logic-point": 33,
    "lore": 18,
    "miniboss": 13,
    "resource": 14,
    "spawn": 9,
-   "switch": 185,
+   "switch": 187,
    "travel": 4
   },
   "aliases_resolved_elsewhere": [

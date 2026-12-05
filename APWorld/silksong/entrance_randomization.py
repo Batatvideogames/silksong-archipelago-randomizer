@@ -457,9 +457,19 @@ def _randomize_group(world, exits):
                                   'Generate with a different seed.') from error
 
 
-def _has_reachable_exits(world, exits):
-    state = world.multiworld.get_all_state(perform_sweep=False)
+def _entrance_all_state(world):
+    state = CollectionState(world.multiworld)
+    for item in world.multiworld.itempool:
+        if item.player == world.player:
+            world.collect(state, item)
+    for item in world.get_pre_fill_items():
+        world.collect(state, item)
     state.sweep_for_advancements(world.get_locations())
+    return state
+
+
+def _has_reachable_exits(world, exits):
+    state = _entrance_all_state(world)
     return all(entrance.can_reach(state) for entrance in exits.values())
 
 
@@ -684,7 +694,7 @@ def connect_exits(world):
     else:
         from .category_fill import _placement_category
 
-        all_state = world.multiworld.get_all_state()
+        all_state = _entrance_all_state(world)
         blocked = sorted(location.name for location in world.get_locations()
                          if _placement_category(location) and not location.can_reach(all_state))
         if blocked:
@@ -704,7 +714,7 @@ def connect_exits(world):
 
             def goal_is_possible():
                 nonlocal candidate_state
-                candidate_state = world.multiworld.get_all_state()
+                candidate_state = _entrance_all_state(world)
                 return world.multiworld.has_beaten_game(candidate_state, world.player)
 
             if not _with_entrance_candidates(world, exits, goal_is_possible):

@@ -896,7 +896,7 @@ class TestShellwoodMovementBoundary(TestCase):
             ),
             options={
                 "goal": "act_3",
-                "bellway_access": "randomized_stations",
+                "bellways_require_bell_beast": False,
                 "bellway_randomization": bellway_randomization,
                 "platforming_capability": int(proficient_movement),
                 "boss_sanity": "anywhere",
@@ -941,7 +941,7 @@ class TestShellwoodMovementBoundary(TestCase):
             options={
                 "goal": "act_3",
                 "starting_crest": "hunter",
-                "bellway_access": "randomized_stations",
+                "bellways_require_bell_beast": False,
                 "bellway_randomization": "anywhere",
                 "boss_sanity": "anywhere",
                 "split_dash_and_sprint": True,

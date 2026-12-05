@@ -26674,6 +26674,30 @@
     ]
    },
    {
+    "name": "Journal: Pharlid",
+    "sections": [
+     {
+      "name": "Journal: Pharlid"
+     },
+     {
+      "name": "Journal Completion: Pharlid"
+     },
+     {
+      "name": "Journal: Pharlid Diver"
+     },
+     {
+      "name": "Journal Completion: Pharlid Diver"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Underworks Exhaust Organ Transit",
+      "x": 432,
+      "y": 368
+     }
+    ]
+   },
+   {
     "name": "Underworks Exhaust Organ Transit - left1",
     "sections": [
      {
@@ -36347,8 +36371,8 @@
     "map_locations": [
      {
       "map": "Bilewater East Bench",
-      "x": 243,
-      "y": 295
+      "x": 222,
+      "y": 297
      }
     ]
    },
@@ -38682,6 +38706,21 @@
   "name": "Memorium Karak",
   "children": [
    {
+    "name": "Memorium - Shell Shard Cache #2",
+    "sections": [
+     {
+      "name": "Memorium - Shell Shard Cache #2"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Memorium Karak",
+      "x": 451,
+      "y": 33
+     }
+    ]
+   },
+   {
     "name": "Memorium - Shell Shard Cache #1",
     "sections": [
      {
@@ -38693,21 +38732,6 @@
       "map": "Memorium Karak",
       "x": 36,
       "y": 67
-     }
-    ]
-   },
-   {
-    "name": "Memorium - Shell Shard Cache #2",
-    "sections": [
-     {
-      "name": "Memorium - Shell Shard Cache #2"
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "Memorium Karak",
-      "x": 449,
-      "y": 25
      }
     ]
    },
@@ -39342,6 +39366,12 @@
      },
      {
       "name": "Journal Completion: Pond Skipper"
+     },
+     {
+      "name": "Journal: Shellwood Gnat"
+     },
+     {
+      "name": "Journal Completion: Shellwood Gnat"
      }
     ],
     "map_locations": [
@@ -39569,6 +39599,30 @@
       "map": "Shopkeeper Hides",
       "x": 1038,
       "y": 390
+     }
+    ]
+   },
+   {
+    "name": "Journal: Drapefly",
+    "sections": [
+     {
+      "name": "Journal: Drapefly"
+     },
+     {
+      "name": "Journal Completion: Drapefly"
+     },
+     {
+      "name": "Journal: Drapelord"
+     },
+     {
+      "name": "Journal Completion: Drapelord"
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "Shopkeeper Hides",
+      "x": 888,
+      "y": 216
      }
     ]
    },

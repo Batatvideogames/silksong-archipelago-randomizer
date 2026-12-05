@@ -1,5 +1,5 @@
 {
-  "mapper_source": "aa82647e657841ad630d035a4f6109fab2ce2909858a4f24b67cc149cec58732",
+  "mapper_source": "d249d24faad63345f759bb5985e02de3217b074cb3379712e26464f96d8a8dc4",
   "scenes": {
     "moss-grotto/moss-grotto-center": "tut_01",
     "moss-grotto/moss-grotto-west": "tut_02",
@@ -10106,49 +10106,49 @@
     },
     "6f31daa7-e7b1-47fb-91d9-12d2702386b7": {
       "name": "Splinterbark 1",
-      "node": "shellwood/sister-splinter#arena-side",
+      "node": "shellwood/sister-splinter#arena",
       "drops": "unknown",
       "reset": "unverified"
     },
     "6f8697e0-f3a3-49f2-bc5f-684449cff332": {
       "name": "Splinterbark 2",
-      "node": "shellwood/sister-splinter#arena-side",
+      "node": "shellwood/sister-splinter#arena",
       "drops": "unknown",
       "reset": "unverified"
     },
     "54fd4208-5fd6-4ad1-8c7c-aecf6225ad9c": {
       "name": "Splinter Queen Spike 1",
-      "node": "shellwood/sister-splinter#arena-side",
+      "node": "shellwood/sister-splinter#arena",
       "drops": "unknown",
       "reset": "unverified"
     },
     "be5b49d1-92f7-45b8-8531-45ebf13b5d98": {
       "name": "Splinter Queen Spike (1) 1",
-      "node": "shellwood/sister-splinter#arena-side",
+      "node": "shellwood/sister-splinter#arena",
       "drops": "unknown",
       "reset": "unverified"
     },
     "a7eff947-7597-4148-875d-1bd7a4be7a97": {
       "name": "Splinter Queen Spike (2) 1",
-      "node": "shellwood/sister-splinter#arena-side",
+      "node": "shellwood/sister-splinter#arena",
       "drops": "unknown",
       "reset": "unverified"
     },
     "e4fa78af-8e84-4334-950c-8634e8954d3e": {
       "name": "Splinter Queen Spike (3) 1",
-      "node": "shellwood/sister-splinter#arena-side",
+      "node": "shellwood/sister-splinter#arena",
       "drops": "unknown",
       "reset": "unverified"
     },
     "2b8cfea7-7bba-4d37-a3b1-ea5a6e5a801e": {
       "name": "Splinter Queen Spike (4) 1",
-      "node": "shellwood/sister-splinter#arena-side",
+      "node": "shellwood/sister-splinter#arena",
       "drops": "unknown",
       "reset": "unverified"
     },
     "097d4a94-fdc7-4feb-8d76-79e12aaf1a76": {
       "name": "Splinter Queen Spike (5) 1",
-      "node": "shellwood/sister-splinter#arena-side",
+      "node": "shellwood/sister-splinter#arena",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -18855,7 +18855,7 @@
     },
     "d5bcde21-d85c-47ad-8414-57f8499124fc": {
       "name": "Miremite 3",
-      "node": "bilewater/bilewater-lower-bloatroach-tower#first-plat-up",
+      "node": "bilewater/bilewater-lower-bloatroach-tower#second-plat-up",
       "drops": "shell_shards",
       "reset": "scene",
       "species": "Miremite",
@@ -20575,7 +20575,7 @@
     },
     "6327f33c-aea4-47b2-af27-834e7895c746": {
       "name": "Crustcrag 1",
-      "node": "memorium/memorium-karak#unassigned",
+      "node": "memorium/memorium-karak#right-side",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -20593,13 +20593,13 @@
     },
     "568f294e-43e0-4293-9695-ea0bee27d2ae": {
       "name": "Crustcrag 2",
-      "node": "memorium/memorium-karak#unassigned",
+      "node": "memorium/memorium-karak#right-side",
       "drops": "unknown",
       "reset": "unverified"
     },
     "213b52e5-25bf-49b0-9545-18f35c2ddf3b": {
       "name": "Crustcrag 3",
-      "node": "memorium/memorium-karak#unassigned",
+      "node": "memorium/memorium-karak#plat",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -20618,18 +20618,6 @@
     "df6b9d7b-e3b8-45cf-bd0f-2ff0dda55f3f": {
       "name": "Massive Mossgrub 2",
       "node": "memorium/memorium-mossy#bottom",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
-    "19e0bb69-c189-457d-b6b3-a13709b096a4": {
-      "name": "Nuphar 1",
-      "node": "memorium/memorium-mossy#unassigned",
-      "drops": "unknown",
-      "reset": "unverified"
-    },
-    "ae243c98-b35e-4abf-90f9-d0df41d5a2fb": {
-      "name": "Nuphar 2",
-      "node": "memorium/memorium-mossy#unassigned",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -20701,31 +20689,31 @@
     },
     "d85c640f-50f0-4cac-892a-8793c801b8bc": {
       "name": "Mossgrub 1",
-      "node": "memorium/memorium-start-shaft#unassigned",
+      "node": "memorium/memorium-start-shaft#above-evil-wall",
       "drops": "unknown",
       "reset": "unverified"
     },
     "aae381ab-03db-48b1-90e0-97c2bd611a30": {
       "name": "Mossgrub 2",
-      "node": "memorium/memorium-start-shaft#unassigned",
+      "node": "memorium/memorium-start-shaft#lore-platform",
       "drops": "unknown",
       "reset": "unverified"
     },
     "ca86291f-1a96-4842-8e5a-273a1f974795": {
       "name": "Mossmir 1",
-      "node": "memorium/memorium-start-shaft#unassigned",
+      "node": "memorium/memorium-start-shaft#above-evil-wall",
       "drops": "unknown",
       "reset": "unverified"
     },
     "75eb925d-02c7-4d71-9899-0616d1cf8b37": {
       "name": "Mossmir 2",
-      "node": "memorium/memorium-start-shaft#unassigned",
+      "node": "memorium/memorium-start-shaft#above-evil-wall",
       "drops": "unknown",
       "reset": "unverified"
     },
     "6c19f6ad-dcba-40e8-a4e6-c7a31f401979": {
       "name": "Memoria 1",
-      "node": "memorium/memorium-start-shaft#unassigned",
+      "node": "memorium/memorium-start-shaft#angry-volt-ledge",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -20743,73 +20731,73 @@
     },
     "1288f03c-e4cc-4785-aec8-d4267337feb0": {
       "name": "Shellwood Goomba Flyer 1",
-      "node": "memorium/memorium-water-room#unassigned",
+      "node": "memorium/memorium-water-room#right-side",
       "drops": "unknown",
       "reset": "unverified"
     },
     "180787b0-dec5-4c79-aa97-135122f720e6": {
       "name": "Gahlia 1",
-      "node": "memorium/memorium-water-room#unassigned",
+      "node": "memorium/memorium-water-room#center",
       "drops": "unknown",
       "reset": "unverified"
     },
     "803bbc6c-830e-4b58-9738-6b349fcd7f3e": {
       "name": "Gahlia 2",
-      "node": "memorium/memorium-water-room#unassigned",
+      "node": "memorium/memorium-water-room#center",
       "drops": "unknown",
       "reset": "unverified"
     },
     "7448654b-201b-4712-834e-bd39d87a1b71": {
       "name": "Gahlia 3",
-      "node": "memorium/memorium-water-room#unassigned",
+      "node": "memorium/memorium-water-room#center",
       "drops": "unknown",
       "reset": "unverified"
     },
     "9d353306-bef7-44e1-a4d7-73453d0eaf00": {
       "name": "Pollenica 1",
-      "node": "memorium/memorium-water-room#unassigned",
+      "node": "memorium/memorium-water-room#center",
       "drops": "unknown",
       "reset": "unverified"
     },
     "0606297d-a0e0-40d0-8cd8-36ab4ef28a86": {
       "name": "Shellwood Goomba 1",
-      "node": "memorium/memorium-water-room#unassigned",
+      "node": "memorium/memorium-water-room#right-side",
       "drops": "unknown",
       "reset": "unverified"
     },
     "650d2e93-8cb1-4631-a3c4-08745268b55a": {
       "name": "Pond Skipper 1",
-      "node": "memorium/memorium-water-room#unassigned",
+      "node": "memorium/memorium-water-room#right-side",
       "drops": "unknown",
       "reset": "unverified"
     },
     "f1e27a21-1494-4e61-bf1a-3ab1c24dcc16": {
       "name": "Pond Skipper 2",
-      "node": "memorium/memorium-water-room#unassigned",
+      "node": "memorium/memorium-water-room#right-side",
       "drops": "unknown",
       "reset": "unverified"
     },
     "faad5f14-35cc-450f-969b-2880eb923f0c": {
       "name": "Shellwood Gnat 1",
-      "node": "memorium/memorium-water-room#unassigned",
+      "node": "memorium/memorium-water-room#center",
       "drops": "unknown",
       "reset": "unverified"
     },
     "7e225a9a-6fc7-48a0-833c-03c88705f39d": {
       "name": "Shellwood Gnat 2",
-      "node": "memorium/memorium-water-room#unassigned",
+      "node": "memorium/memorium-water-room#center",
       "drops": "unknown",
       "reset": "unverified"
     },
     "f177afad-2ad9-42e6-922e-733aa27ffa10": {
       "name": "Shellwood Gnat 3",
-      "node": "memorium/memorium-water-room#unassigned",
+      "node": "memorium/memorium-water-room#center",
       "drops": "unknown",
       "reset": "unverified"
     },
     "78f60b89-1a0b-4e51-863b-40740e829ee1": {
       "name": "Shellwood Gnat 4",
-      "node": "memorium/memorium-water-room#unassigned",
+      "node": "memorium/memorium-water-room#center",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -29758,7 +29746,7 @@
     },
     "cf41423c-8880-4db4-84ae-2e803cbdec95": {
       "name": "Wraith 5",
-      "node": "the-mist/m2#room",
+      "node": "the-mist/m2#right",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -29814,7 +29802,7 @@
     },
     "f1e8726a-25c9-43ed-aa15-b7f74a89f208": {
       "name": "Wraith 3",
-      "node": "the-mist/m2#room",
+      "node": "the-mist/m2#unassigned",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -30187,7 +30175,7 @@
     },
     "4d91fe1f-c2f6-4502-9fbf-f0421802a51e": {
       "name": "Wraith 6",
-      "node": "the-mist/m2#room",
+      "node": "the-mist/m2#unassigned",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -30326,7 +30314,7 @@
     },
     "6fe987b6-8991-4c33-a8b7-b3bae0cb4d0b": {
       "name": "Wraith 1",
-      "node": "the-mist/m2#room",
+      "node": "the-mist/m2#unassigned",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -30508,7 +30496,7 @@
     },
     "7e8d8952-da03-4486-8840-d3117d252d26": {
       "name": "Wraith 4",
-      "node": "the-mist/m2#room",
+      "node": "the-mist/m2#unassigned",
       "drops": "unknown",
       "reset": "unverified"
     },
@@ -30837,7 +30825,7 @@
     },
     "07d7772b-29ee-42af-b529-04200852695c": {
       "name": "Wraith 2",
-      "node": "the-mist/m2#room",
+      "node": "the-mist/m2#moth-2-platform",
       "drops": "unknown",
       "reset": "unverified"
     },

@@ -1500,11 +1500,11 @@ namespace SilksongRandomizer
                     StringComparison.Ordinal
                 ))
             {
-                return "This randomizer save uses bellway_access '" +
-                       bellwayAccess +
-                       "', but the current slot uses '" +
-                       archipelago.BellwayAccess +
-                       "'. Start or load the save created for this slot's settings.";
+                return GetBooleanSettingMismatchMessage(
+                    "bellways_require_bell_beast",
+                    !AllowsBellwaysBeforeBellBeast,
+                    archipelago.BellwayAccess == Archipelago.BellwayAccessBellBeastRequired
+                );
             }
 
             if (roomIdentityMatches &&

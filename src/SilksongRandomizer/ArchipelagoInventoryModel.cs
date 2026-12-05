@@ -483,9 +483,9 @@ namespace SilksongRandomizer
         private static List<ArchipelagoInventoryRow> Melodies(SaveState state)
         {
             var pd = PlayerData.instance;
-            string[] names = { MelodyLocationManifest.ArchitectsMelody, MelodyLocationManifest.ConductorsMelody,
+            string[] names = { MelodyLocationManifest.ConductorsMelody, MelodyLocationManifest.ArchitectsMelody,
                 MelodyLocationManifest.VaultkeepersMelody, MelodyLocationManifest.ElegyOfTheDeep, MelodyLocationManifest.BeastlingCall };
-            bool[] native = { pd?.HasMelodyArchitect == true, pd?.HasMelodyConductor == true,
+            bool[] native = { pd?.HasMelodyConductor == true, pd?.HasMelodyArchitect == true,
                 pd?.HasMelodyLibrarian == true, pd?.hasNeedolinMemoryPowerup == true, pd?.UnlockedFastTravelTeleport == true };
             var result = new List<ArchipelagoInventoryRow>();
             for (int i = 0; i < names.Length; i++)

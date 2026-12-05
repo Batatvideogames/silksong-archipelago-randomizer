@@ -2839,17 +2839,9 @@ namespace SilksongRandomizer
             LoginSuccessful login
         )
         {
-            const string key = "bellway_access";
-            string value = GetRequiredStringSlotData(login, key);
-            if (IsSupportedBellwayAccess(value))
-            {
-                return value;
-            }
-
-            throw new FormatException(
-                "APWorld setting '" + key + "' has invalid value '" +
-                value + "'."
-            );
+            return GetBooleanSlotData(login, "bellways_require_bell_beast")
+                ? BellwayAccessBellBeastRequired
+                : BellwayAccessRandomizedStations;
         }
 
         private static string GetTrailsEndRequirement(

@@ -901,15 +901,8 @@ class SilksongWorld(CachedRuleBuilderWorld):
         return bool(self.options.automatic_compass.value)
 
     def get_bellway_access_key(self) -> str:
-        key = self.options.bellway_access.current_key
-        if key not in {
-            "bell_beast_required",
-            "randomized_stations",
-        }:
-            raise OptionError(
-                f"Unknown Bellway access mode: {key!r}"
-            )
-        return key
+        return ("bell_beast_required" if self.options.bellways_require_bell_beast.value
+                else "randomized_stations")
 
     def allows_bellways_before_bell_beast(self) -> bool:
         return self.get_bellway_access_key() == "randomized_stations"
@@ -2431,7 +2424,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
             "randomized_item_marker_locations":
                 self.get_randomized_item_marker_locations(),
             "vog_hints": self.get_vog_hint_plan(),
-            "bellway_access": self.get_bellway_access_key(),
+            "bellways_require_bell_beast": bool(self.options.bellways_require_bell_beast.value),
             "trails_end_requirement":
                 self.get_trails_end_requirement_key(),
             "enemy_rosary_multiplier":

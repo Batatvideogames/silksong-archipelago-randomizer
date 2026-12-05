@@ -559,7 +559,7 @@ class TestAlphabetMode(unittest.TestCase):
             "start_with_maps": True,
             "start_fully_mapped": True,
             "automatic_compass": True,
-            "bellway_access": "randomized_stations",
+            "bellways_require_bell_beast": False,
             "skill_randomization": "anywhere",
             "tool_randomization": "vanilla",
             "silk_skill_randomization": "vanilla",

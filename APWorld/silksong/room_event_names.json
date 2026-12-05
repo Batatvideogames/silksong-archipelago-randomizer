@@ -452,16 +452,16 @@
     "mapper_kind": "collectible"
   },
   "event:mapper/e5299e8f-a6da-40fe-a48b-beccdd59d096": {
-    "name": "Mosshome Druid - Berry picking wish start",
+    "name": "berry picking wish promised",
     "kind": "event",
-    "locations": [],
-    "mapper_kind": "event"
+    "mapper_kind": "event",
+    "locations": []
   },
   "event:mapper/82399cd2-c16b-42ad-b615-e698dae6245d": {
-    "name": "Mosshome Druid - Berry picking wish goal",
+    "name": "berry picking wish granted",
     "kind": "event",
-    "locations": [],
-    "mapper_kind": "event"
+    "mapper_kind": "event",
+    "locations": []
   },
   "event:mapper/527f1cd6-dbbc-48e8-86d5-bc4f0766d7c1": {
     "name": "Druid's Eye",
@@ -1476,10 +1476,10 @@
     "mapper_kind": "event"
   },
   "event:mapper/4740dd59-a0b4-42f6-b3a9-6bc20e21dcfc": {
-    "name": "Deep Docks - Spool East lever",
+    "name": "Deep Docks - Spool East lever - AKA the one that makes the carefully crafted logic worthless",
     "kind": "switch",
-    "locations": [],
-    "mapper_kind": "switch"
+    "mapper_kind": "switch",
+    "locations": []
   },
   "event:mapper/261237fc-4847-4bca-8f96-35e78fa62d8a": {
     "name": "Deep Docks - Church gate switch",
@@ -5374,12 +5374,6 @@
     "locations": [],
     "mapper_kind": "switch"
   },
-  "event:mapper/reviewed:underworks-transit-ceiling-opened": {
-    "name": "Underworks Exhaust Organ Transit - Underworks Transit Ceiling Opened",
-    "kind": "event",
-    "locations": [],
-    "mapper_kind": "event"
-  },
   "event:mapper/5ea22d98-87de-4f0d-ba2c-a9963f90dc49": {
     "name": "Underworks Lever Spike Corridor - Underworks: Flip Switch #4",
     "kind": "switch",
@@ -8034,10 +8028,10 @@
     "mapper_kind": "collectible"
   },
   "event:mapper/0d7c90f3-fa64-44ce-8409-fa94268ccc56": {
-    "name": "Bilewater West Secret Rooms - lowerable hatch",
+    "name": "Bilewater - Lowerable hatch near Twisted Bud",
     "kind": "blockade",
-    "locations": [],
-    "mapper_kind": "blockade"
+    "mapper_kind": "blockade",
+    "locations": []
   },
   "event:mapper/f1101975-ce71-4224-842b-a613932508bd": {
     "name": "Bilewater West Secret Rooms - breakable wall to bud",
@@ -9036,10 +9030,10 @@
     "mapper_kind": "blockade"
   },
   "event:mapper/afc6baab-9c9c-45c4-81c7-f9c53c7f9407": {
-    "name": "Sinner's Road North Hall - Secret Wall Logic",
-    "kind": "logic-point",
-    "locations": [],
-    "mapper_kind": "logic-point"
+    "name": "Secret Wall to the Mists",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
   },
   "event:mapper/55e83ab7-dcc7-4c8b-bb6f-3e56ef380942": {
     "name": "Lever That Gets You A Shortcut To The Bullshit Bench Door",
@@ -10125,6 +10119,30 @@
   },
   "event:mapper/f28d7503-1bb2-4a7a-a665-36723cfdd43d": {
     "name": "Mount Fay West Mask Shard Wall",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/063096f9-6e95-480f-8d6c-599cfe6c577c": {
+    "name": "Bellway Elevator Lever",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/7ddef5f3-823c-4355-a888-82d94e932340": {
+    "name": "Elevator Call Button",
+    "kind": "switch",
+    "mapper_kind": "switch",
+    "locations": []
+  },
+  "event:mapper/525d6d5a-cc70-4e12-8fdd-bfa64270356d": {
+    "name": "Bilewater Mist Entrance Wall",
+    "kind": "blockade",
+    "mapper_kind": "blockade",
+    "locations": []
+  },
+  "event:mapper/d75d87a3-3051-4d26-95ed-f9e246aaee10": {
+    "name": "Vine Floor",
     "kind": "blockade",
     "mapper_kind": "blockade",
     "locations": []
