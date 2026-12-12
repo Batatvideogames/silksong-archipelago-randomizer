@@ -1,5 +1,10 @@
 # Silksong Archipelago Randomizer
 
+> [!WARNING]
+> The mod is currently not working with the Sea of Sorrow patch, it is being worked on but there are several changes that have affected how things work, please give us some time.
+>
+> In the meantime, you can refer to here to downpatch to the previous version of the game [1.0.30000](#downpatching).
+
 An Archipelago randomizer for *Hollow Knight: Silksong*.
 
 It randomizes Silksong checks and items into an Archipelago multiworld, allowing several players to share item progression across supported games. The randomizer includes progression items, useful items, filler, and traps, with in-game map and item feedback to help track the run.
@@ -16,6 +21,7 @@ You can look at more features of the randomizer on the [features page](APWorld/s
   - [Installation with Cogfly](#using-cogfly-125)
   - [Installation with R2Modman / Thunderstore Manager](#using-r2modman-3218--thunderstore-manager-11231)
   - [Manual Installation](#manually)
+  - [Downpatching](#downpatching)
 - [Archipelago Setup](#archipelago-setup)
 - [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
 - [Support and Additional Information](#support-and-additional-information)
@@ -32,7 +38,7 @@ The exact checks and options available can change as the randomizer develops. Us
 
 ## Requirements and Installation
 
-- *Hollow Knight: Silksong* on PC
+- *Hollow Knight: Silksong* on PC on version 1.0.3000 at the latest.
 - BepInEx configured for Silksong
 - Archipelago (v0.6.8+)
 - The Archipelago client included with the release or your Archipelago installation
@@ -99,6 +105,34 @@ The resulting folder structure should look something like:
 ```
 
  **OPTIONAL**: If you want any of the other additional mods mentioned, you can find them on Thunderstore, download them, and place them into the 'plugins' folder found in the 'BepInEx' folder in your Silksong game installation folder.
+
+### Downpatching
+
+As of *December 11th, 2026*, Sea of Sorrow released and it has changed several things. 
+
+If you would like to downpatch to play the randomizer while Sea of Sorrow isn't supported, simply follow the steps below for your game client.
+
+#### Steam
+
+1.) For Steam, you can simply right click on Hollow Knight: Silksong in your library then press properties.
+
+2.) Click on Game Version & Betas.
+
+3.) Select 1.0.30000 (Previous Version) from Mar 24, 2026.
+
+4.) An update will run on your game to change the versioning, afterwards you should be able to set things up with the installation instructions for the mod.
+
+![](APWorld/silksong/docs/videos/steam-downpatch.mp4)
+
+#### GOG
+
+1.) For GOG, you can click on the installation settings button on Hollow Knight: Silksong in your library.
+
+2.) Press Manage Installation > Configure
+
+3.) Uncheck the button that says 'automatically update to newest version'.
+
+4.) Finally, select your version, the version previous to Sea of Sorrow is 1.0.30000.
 
 ## Archipelago Setup
 
