@@ -122,7 +122,7 @@ If you would like to downpatch to play the randomizer while Sea of Sorrow isn't 
 
 4.) An update will run on your game to change the versioning, afterwards you should be able to set things up with the installation instructions for the mod.
 
-![](APWorld/silksong/docs/videos/steam-downpatch.mp4)
+![](APWorld/silksong/docs/images/steam-downpatch.gif)
 
 #### GOG
 
