@@ -533,7 +533,7 @@ namespace SilksongRandomizer.Patches
         }
     }
 
-    [HarmonyPatch(typeof(StartGameEventTrigger), nameof(StartGameEventTrigger.OnSubmit))]
+    [HarmonyPatch(typeof(StartGameEventTrigger), nameof(StartGameEventTrigger.StartNewGame))]
     internal static class SelectGameModePatch
     {
         private static bool Prefix(StartGameEventTrigger __instance)

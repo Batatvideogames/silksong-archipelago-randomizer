@@ -148,7 +148,7 @@ namespace SilksongRandomizer.Patches
             out string locationName)
         {
             locationName = null;
-            if (state == null || tool == null)
+            if (state == null || tool == null || SeaOfSorrowContent.IsGranting)
             {
                 return false;
             }
@@ -648,6 +648,9 @@ namespace SilksongRandomizer.Patches
                 {
                     return false;
                 }
+
+                if (SeaOfSorrowContent.IsSeafarer(crest.name) && !crest.IsBaseVersion)
+                    return crest.SaveData.IsUnlocked && SeaOfSorrowContent.IsSeafarer(PlayerData.instance?.CurrentCrestID);
 
                 if (CrestNames.IsHunterInternalName(crest.name) &&
                     !crest.IsBaseVersion)

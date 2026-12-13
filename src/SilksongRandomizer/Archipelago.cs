@@ -326,6 +326,7 @@ namespace SilksongRandomizer
         public RandomizationMode ToolPouchRandomization { get; private set; } = RandomizationMode.Vanilla;
         public RandomizationMode BossSanity { get; private set; } = RandomizationMode.Anywhere;
         public RandomizationMode JournalRandomization { get; private set; } = RandomizationMode.Vanilla;
+        public bool FishSanity { get; private set; }
         public RandomizationMode BellShrineSanity { get; private set; } = RandomizationMode.Anywhere;
         public RandomizationMode QuestSanity { get; private set; } = RandomizationMode.Anywhere;
         public string LastError { get; private set; } = string.Empty;
@@ -849,6 +850,7 @@ namespace SilksongRandomizer
                 BossSanity = GetRandomizationModeSlotData(
                     successful, "boss_sanity");
                 JournalRandomization = GetRandomizationModeSlotData(successful, "journal_randomization");
+                FishSanity = successful.SlotData.ContainsKey("fish_sanity") && GetBooleanSlotData(successful, "fish_sanity");
                 BellShrineSanity = GetRandomizationModeSlotData(
                     successful, "bell_shrine_sanity");
                 QuestSanity = GetRandomizationModeSlotData(
@@ -3370,6 +3372,7 @@ namespace SilksongRandomizer
             ToolPouchRandomization = RandomizationMode.Vanilla;
             BossSanity = RandomizationMode.Anywhere;
             JournalRandomization = RandomizationMode.Vanilla;
+            FishSanity = false;
             BellShrineSanity = RandomizationMode.Anywhere;
             QuestSanity = RandomizationMode.Anywhere;
             goalStatusPending = false;

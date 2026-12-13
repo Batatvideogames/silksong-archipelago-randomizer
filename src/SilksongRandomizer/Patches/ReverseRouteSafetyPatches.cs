@@ -985,7 +985,7 @@ namespace SilksongRandomizer.Patches
                 GameManager.instance?.cameraCtrl;
             return cameraController != null &&
                    Math.Abs(
-                       cameraLock.cameraXMax - cameraController.xLimit
+                       cameraLock.cameraXMax - cameraController.xLimit.End
                    ) <= 0.01f;
         }
 

@@ -156,6 +156,8 @@ namespace SilksongRandomizer.Patches
         {
             if (startingCrest == "naked" && SaveState.Instance != null)
             {
+                if (SaveState.Instance.receivedItems.Contains(SeaOfSorrowContent.SeafarerItem))
+                    return SaveState.Instance.GetReceivedItemCount(SeaOfSorrowContent.SeafarerItem) >= 2 ? "Seafarer_v2" : "Seafarer";
                 foreach (string item in SaveState.Instance.receivedItems)
                 {
                     if (!item.StartsWith(CrestNames.CrestItemPrefix, StringComparison.Ordinal)) continue;

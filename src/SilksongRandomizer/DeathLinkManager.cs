@@ -655,8 +655,7 @@ namespace SilksongRandomizer
 
         [HarmonyPatch(
             typeof(HeroController),
-            "Die",
-            new Type[] { typeof(bool), typeof(bool) })]
+            "Die")]
         private static class HeroControllerDiePatch
         {
             [HarmonyPostfix]

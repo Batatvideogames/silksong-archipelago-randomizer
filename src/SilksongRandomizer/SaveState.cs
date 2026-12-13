@@ -404,6 +404,7 @@ namespace SilksongRandomizer
         public RandomizationMode toolPouchRandomization = RandomizationMode.Vanilla;
         public RandomizationMode bossSanity = RandomizationMode.Anywhere;
         public RandomizationMode journalRandomization = RandomizationMode.Vanilla;
+        public bool fishSanity;
         public RandomizationMode bellShrineSanity = RandomizationMode.Anywhere;
         public RandomizationMode questSanityMode = RandomizationMode.Anywhere;
         public bool goalCompleted;
@@ -1028,6 +1029,7 @@ namespace SilksongRandomizer
             toolPouchRandomization = archipelago.ToolPouchRandomization;
             bossSanity = archipelago.BossSanity;
             journalRandomization = archipelago.JournalRandomization;
+            fishSanity = archipelago.FishSanity;
             bellShrineSanity = archipelago.BellShrineSanity;
             questSanityMode = archipelago.QuestSanity;
             SetRoomLocationNames(archipelago.GetRoomLocationNames());
@@ -1580,6 +1582,8 @@ namespace SilksongRandomizer
                 return "This save uses different Boss Souls settings.";
             if (roomIdentityMatches && divingBellKeyRandomization != archipelago.DivingBellKeyRandomization)
                 return GetBooleanSettingMismatchMessage("diving_bell_key_randomization", divingBellKeyRandomization, archipelago.DivingBellKeyRandomization);
+            if (roomIdentityMatches && fishSanity != archipelago.FishSanity)
+                return GetBooleanSettingMismatchMessage("fish_sanity", fishSanity, archipelago.FishSanity);
             if (roomIdentityMatches && trapDisguises != archipelago.TrapDisguises)
             {
                 return GetBooleanSettingMismatchMessage("trap_disguises", trapDisguises, archipelago.TrapDisguises);
@@ -1799,6 +1803,8 @@ namespace SilksongRandomizer
                     return bossSanity;
                 case ItemType.Journal:
                     return journalRandomization;
+                case ItemType.Fish:
+                    return fishSanity ? RandomizationMode.Anywhere : RandomizationMode.Vanilla;
                 case ItemType.BellShrine:
                     return bellShrineSanity;
                 case ItemType.Quest:

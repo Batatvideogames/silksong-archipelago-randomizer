@@ -121,6 +121,11 @@ namespace SilksongRandomizer
                 new System.Collections.Generic.Dictionary<string, string>(
                     System.StringComparer.OrdinalIgnoreCase)
                 {
+                    { "Tool: Treasure Tracker", "Trextant" },
+                    { "Tool: Dustpilo", "Saltpillo" },
+                    { "Seafarer Slot: Red 0 -2", "Crest Slot: Seafarer (Red 1)" },
+                    { "Seafarer Slot: Blue -1 -1", "Crest Slot: Seafarer (Blue 1)" },
+                    { "Seafarer Slot: Yellow 1 0", "Crest Slot: Seafarer (Yellow 1)" },
                     { "Voltstone", "Voltridian" },
                     { "Skill: Double Jump", "Ability: Faydown Cloak" },
                     { "Skill: Charge Slash", "Ability: Needle Strike" },
@@ -525,7 +530,7 @@ namespace SilksongRandomizer
             return canonicalName;
         }
 
-        public Item[] items = JournalRandomization.Items().Concat(BossSoulItems()).Concat(NpcSoulItems()).Concat(EnemySoulItems()).Concat(BossCreditItems()).Concat(AlphabetModeItems.Append(
+        public Item[] items = SeaOfSorrowContent.Items().Concat(JournalRandomization.Items()).Concat(BossSoulItems()).Concat(NpcSoulItems()).Concat(EnemySoulItems()).Concat(BossCreditItems()).Concat(AlphabetModeItems.Append(
             LoreTabletManifest.AppendItems(new Item[]
         {
             // Skills

@@ -115,6 +115,8 @@ namespace SilksongRandomizer.Patches
             AccessTools.Field(typeof(GameMap), "mapManager");
         private static readonly FieldInfo MapCameraField =
             AccessTools.Field(typeof(InventoryMapManager), "mapCamera");
+        private static readonly PropertyInfo SceneMapTargetScaleProperty =
+            AccessTools.Property(typeof(InventoryMapManager), "SceneMapTargetScale");
         private static readonly FieldInfo InputHandlerField =
             AccessTools.Field(typeof(GameMap), "inputHandler");
         private static readonly FieldInfo MarkerScrollAreaField =
@@ -1417,7 +1419,7 @@ namespace SilksongRandomizer.Patches
             if (map == null || map != currentMap ||
                 MapMarkerBoundsField == null ||
                 GameMapMarkerScrollAreaField == null ||
-                ZoomedBoundsField == null)
+                ZoomedBoundsField == null || SceneMapTargetScaleProperty == null)
             {
                 return;
             }
@@ -1445,8 +1447,11 @@ namespace SilksongRandomizer.Patches
                 Vector3 cameraCentre = map.transform.parent.InverseTransformPoint(
                     camera.ViewportToWorldPoint(new Vector3(0.5f, 0.5f,
                         camera.WorldToViewportPoint(map.transform.position).z)));
-                Vector3 zoomScale = InventoryMapManager.SceneMapEndScale;
-                Vector3 markerScale = InventoryMapManager.SceneMapMarkerZoomScale;
+                InventoryMapManager mapManager =
+                    MapManagerField?.GetValue(map) as InventoryMapManager;
+                if (mapManager == null) return;
+                Vector3 zoomScale = (Vector3)SceneMapTargetScaleProperty.GetValue(mapManager);
+                Vector3 markerScale = mapManager.SceneMapMarkerTargetScale;
                 Bounds focusBounds = (Bounds)ZoomedBoundsField.GetValue(map);
 
                 foreach (MarkerRecord marker in GetDisplayedMarkers())

@@ -1334,6 +1334,6 @@ namespace SilksongRandomizer
             new Location("Beastling Call", ItemType.Melody, null),
             new Location("hornet statuette", ItemType.Resource, null),
         })))))))))))
-            .Concat(JournalRandomization.Locations()).ToArray();
+            .Concat(JournalRandomization.Locations()).Concat(SeaOfSorrowContent.FishLocations()).ToArray();
     }
 }

@@ -64,6 +64,7 @@ namespace SilksongRandomizer
         Bellhome = 51,
         Cogheart,
         QuestCollectible,
+        Fish,
     }
 
     public class Item

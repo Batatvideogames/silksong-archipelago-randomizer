@@ -1,0 +1,1316 @@
+{
+  "items": [
+    {
+      "name": "Progressive Seafarer Crest",
+      "item_id": 843000,
+      "category": "Crest",
+      "kind": "crest",
+      "asset": "Seafarer",
+      "repeatable": true,
+      "classification": "progression"
+    },
+    {
+      "name": "Linecaster",
+      "item_id": 843001,
+      "category": "Tool",
+      "kind": "tool",
+      "asset": "Linecaster",
+      "classification": "progression"
+    },
+    {
+      "name": "Trextant",
+      "item_id": 843002,
+      "category": "Tool",
+      "kind": "tool",
+      "asset": "Treasure Tracker",
+      "classification": "useful"
+    },
+    {
+      "name": "Salt Satchel",
+      "item_id": 843003,
+      "category": "Tool",
+      "kind": "tool",
+      "asset": "Salt Satchel",
+      "classification": "useful"
+    },
+    {
+      "name": "Deep Pearl",
+      "item_id": 843004,
+      "category": "Tool",
+      "kind": "tool",
+      "asset": "Deep Pearl",
+      "classification": "useful"
+    },
+    {
+      "name": "Saltpillo",
+      "item_id": 843005,
+      "category": "Tool",
+      "kind": "tool",
+      "asset": "Dustpilo",
+      "classification": "useful"
+    },
+    {
+      "name": "Lava Lure",
+      "item_id": 843006,
+      "category": "Fish",
+      "kind": "flag",
+      "asset": "Lava Lure",
+      "flag": "hasLavaLure",
+      "classification": "progression"
+    },
+    {
+      "name": "Lifeblood Lure",
+      "item_id": 843007,
+      "category": "Fish",
+      "kind": "flag",
+      "asset": "Mansion Locket",
+      "flag": "HasLocketLure",
+      "classification": "progression"
+    },
+    {
+      "name": "Squib Jig",
+      "item_id": 843008,
+      "category": "QuestCollectible",
+      "kind": "collectable",
+      "asset": "Fishing Hook",
+      "repeatable": false,
+      "classification": "progression"
+    },
+    {
+      "name": "Groll Egg",
+      "item_id": 843009,
+      "category": "QuestCollectible",
+      "kind": "collectable",
+      "asset": "Bay Gull Egg",
+      "repeatable": true,
+      "classification": "progression"
+    },
+    {
+      "name": "Researcher's Key",
+      "item_id": 843010,
+      "category": "MajorKey",
+      "kind": "collectable",
+      "asset": "Bay Island Lab Key",
+      "repeatable": false,
+      "classification": "progression"
+    },
+    {
+      "name": "Groll Plume",
+      "item_id": 843011,
+      "category": "QuestCollectible",
+      "kind": "collectable",
+      "asset": "Giant Gull Remains",
+      "source_flag": "collectedGiantGullRemains",
+      "repeatable": false,
+      "classification": "progression"
+    },
+    {
+      "name": "Brig Key",
+      "item_id": 843012,
+      "category": "MajorKey",
+      "kind": "collectable",
+      "asset": "Fort Cell Key",
+      "source_flag": "collectedFortCellKey",
+      "repeatable": false,
+      "classification": "progression"
+    },
+    {
+      "name": "Lodestone",
+      "item_id": 843013,
+      "category": "QuestCollectible",
+      "kind": "collectable",
+      "asset": "Bay Wayfinder Stone",
+      "source_flag": "collectedPirateLodestone",
+      "repeatable": false,
+      "classification": "progression"
+    },
+    {
+      "name": "Lightning Bulb",
+      "item_id": 843014,
+      "category": "QuestCollectible",
+      "kind": "collectable",
+      "asset": "Bay Lightning Shield",
+      "repeatable": false,
+      "classification": "progression"
+    },
+    {
+      "name": "Bedchamber Key",
+      "item_id": 843015,
+      "category": "MajorKey",
+      "kind": "collectable",
+      "asset": "Mansion Bedroom Key",
+      "repeatable": false,
+      "classification": "progression"
+    },
+    {
+      "name": "Scourer's Flag",
+      "item_id": 843016,
+      "category": "Bellhome",
+      "kind": "collectable",
+      "asset": "Hornet House Flag",
+      "repeatable": false,
+      "classification": "filler"
+    },
+    {
+      "name": "Bright Shells",
+      "item_id": 843017,
+      "category": "Memento",
+      "kind": "collectable",
+      "asset": "Sub Hanging Shells",
+      "repeatable": false,
+      "classification": "filler"
+    },
+    {
+      "name": "Reeler's Memento",
+      "item_id": 843018,
+      "category": "Memento",
+      "kind": "collectable",
+      "asset": "Reelbug Memento",
+      "repeatable": false,
+      "classification": "filler"
+    },
+    {
+      "name": "Pearl Cluster",
+      "item_id": 843019,
+      "category": "Resource",
+      "kind": "collectable",
+      "asset": "Rosary_Set_Huge_Pearl",
+      "repeatable": true,
+      "classification": "filler"
+    },
+    {
+      "name": "Map: Pharloom Bay",
+      "item_id": 843020,
+      "category": "Map",
+      "kind": "flag",
+      "flag": "HasBayTownMap",
+      "classification": "useful"
+    },
+    {
+      "name": "Map: Islands",
+      "item_id": 843021,
+      "category": "Map",
+      "kind": "flag",
+      "flag": "HasBaySeaMap",
+      "classification": "useful"
+    },
+    {
+      "name": "Map: Scourer's Fort",
+      "item_id": 843022,
+      "category": "Map",
+      "kind": "flag",
+      "flag": "HasBayFortMap",
+      "classification": "useful"
+    },
+    {
+      "name": "Map: Gamorga",
+      "item_id": 843023,
+      "category": "Map",
+      "kind": "flag",
+      "flag": "HasBlueIslandMap",
+      "classification": "useful"
+    },
+    {
+      "name": "Map: Dauntilus",
+      "item_id": 843024,
+      "category": "Map",
+      "kind": "flag",
+      "flag": "HasBayGalleonMap",
+      "classification": "useful"
+    },
+    {
+      "name": "Map: Drowned Depths",
+      "item_id": 843025,
+      "category": "Map",
+      "kind": "flag",
+      "flag": "HasBayKelpForestMap",
+      "classification": "useful"
+    },
+    {
+      "name": "Crest Slot: Seafarer (Red 1)",
+      "item_id": 843026,
+      "category": "CrestSlot",
+      "kind": "slot",
+      "asset": "Seafarer",
+      "slot": 2,
+      "classification": "useful"
+    },
+    {
+      "name": "Crest Slot: Seafarer (Blue 1)",
+      "item_id": 843027,
+      "category": "CrestSlot",
+      "kind": "slot",
+      "asset": "Seafarer",
+      "slot": 3,
+      "classification": "useful"
+    },
+    {
+      "name": "Crest Slot: Seafarer (Yellow 1)",
+      "item_id": 843028,
+      "category": "CrestSlot",
+      "kind": "slot",
+      "asset": "Seafarer",
+      "slot": 4,
+      "classification": "useful"
+    }
+  ],
+  "fish": [
+    {
+      "name": "Borne",
+      "asset": "Reelbug Bone Worm",
+      "location": "Fish: Borne",
+      "location_id": 844000,
+      "region": "Marrow",
+      "reward_tier": 1,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Lava",
+        "Lava Dock High",
+        "Lava Marrow Left",
+        "Lava Marrow Low",
+        "Lava Marrow Right",
+        "Lava Marrow Weave"
+      ]
+    },
+    {
+      "name": "Chask",
+      "asset": "Reelbug Bone Worm Tiny",
+      "location": "Fish: Chask",
+      "location_id": 844001,
+      "region": "Marrow",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Bonegrave",
+        "Lava",
+        "Lava Fields Left",
+        "Lava Marrow Left",
+        "Lava Marrow Low",
+        "Lava Marrow Right",
+        "Lava Marrow Weave",
+        "Moss",
+        "Moss Crawl",
+        "Moss Weave"
+      ]
+    },
+    {
+      "name": "Chuttle",
+      "asset": "Reelbug Rock",
+      "location": "Fish: Chuttle",
+      "location_id": 844002,
+      "region": "Marrow",
+      "reward_tier": 1,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Lava",
+        "Lava Dock High",
+        "Lava Dock Low",
+        "Lava Dock Mid",
+        "Lava Fields Left",
+        "Lava Fields Right",
+        "Lava Fields_Mid",
+        "Lava Marrow Left",
+        "Lava Marrow Low",
+        "Lava Marrow Right",
+        "Lava Marrow Weave"
+      ]
+    },
+    {
+      "name": "Cone Hermit",
+      "asset": "Reelbug Hermit Point",
+      "location": "Fish: Cone Hermit",
+      "location_id": 844003,
+      "region": "Undersea",
+      "reward_tier": 1,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Bay Generic",
+        "Bay Reef Left",
+        "Bay Reef Mid",
+        "Bay Reef Right"
+      ]
+    },
+    {
+      "name": "Crust Urchin",
+      "asset": "Reelbug Coralnut",
+      "location": "Fish: Crust Urchin",
+      "location_id": 844004,
+      "region": "Slab",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Slab"
+      ]
+    },
+    {
+      "name": "Cuegong",
+      "asset": "Reelbug Cucumber",
+      "location": "Fish: Cuegong",
+      "location_id": 844005,
+      "region": "Undersea",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Bay Mansion",
+        "Bay Pillars"
+      ]
+    },
+    {
+      "name": "Engel",
+      "asset": "Reelbug Angel",
+      "location": "Fish: Engel",
+      "location_id": 844006,
+      "region": "Citadel",
+      "reward_tier": 2,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Citadel Towers High",
+        "Citadel Towers Low"
+      ]
+    },
+    {
+      "name": "Fleur",
+      "asset": "Reelbug White Flit",
+      "location": "Fish: Fleur",
+      "location_id": 844007,
+      "region": "White Lake",
+      "reward_tier": 1,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "White Lake",
+        "White Lake Descent"
+      ]
+    },
+    {
+      "name": "Flinnlin",
+      "asset": "Reelbug Flit",
+      "location": "Fish: Flinnlin",
+      "location_id": 844008,
+      "region": "Undersea",
+      "reward_tier": 2,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Bay Fort",
+        "Bay Generic",
+        "Bay Mansion",
+        "Bay Open Sea",
+        "Bay Raft",
+        "Bay Treasure Island"
+      ]
+    },
+    {
+      "name": "Floonid",
+      "asset": "Reelbug Long Kite",
+      "location": "Fish: Floonid",
+      "location_id": 844009,
+      "region": "White Lake",
+      "reward_tier": 2,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Shakra Master Cave",
+        "Shakra Master Cave Outer",
+        "White Lake",
+        "White Lake Descent"
+      ]
+    },
+    {
+      "name": "Gem Chuttle",
+      "asset": "Reelbug Rock Glow",
+      "location": "Fish: Gem Chuttle",
+      "location_id": 844010,
+      "region": "Docks",
+      "reward_tier": 2,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Lava",
+        "Lava Dock Low",
+        "Lava Dock Mid",
+        "Lava Marrow Low",
+        "Lava Marrow Weave"
+      ]
+    },
+    {
+      "name": "Gildspindle",
+      "asset": "Reelbug Gold Spindle",
+      "location": "Fish: Gildspindle",
+      "location_id": 844011,
+      "region": "Citadel",
+      "reward_tier": 1,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Citadel Towers High",
+        "Citadel Towers Low"
+      ]
+    },
+    {
+      "name": "Golsac",
+      "asset": "Reelbug Goldsack",
+      "location": "Fish: Golsac",
+      "location_id": 844012,
+      "region": "Swamp",
+      "reward_tier": 2,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Swamp",
+        "Swamp Aqueduct High",
+        "Swamp Aqueduct Low",
+        "Swamp Bilewater High",
+        "Swamp Bilewater Low"
+      ]
+    },
+    {
+      "name": "Gorrag",
+      "asset": "Reelbug Gourd",
+      "location": "Fish: Gorrag",
+      "location_id": 844013,
+      "region": "Aqueduct",
+      "reward_tier": 1,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Swamp",
+        "Swamp Aqueduct High",
+        "Swamp Aqueduct Low"
+      ]
+    },
+    {
+      "name": "Grand Sea Gel",
+      "asset": "Reelbug Grand Jelly",
+      "location": "Fish: Grand Sea Gel",
+      "location_id": 844014,
+      "region": "Deep Cave",
+      "reward_tier": 2,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Bay Generic",
+        "Bay Kelp Deep"
+      ]
+    },
+    {
+      "name": "Greenleaf",
+      "asset": "Reelbug Cloverleaf",
+      "location": "Fish: Greenleaf",
+      "location_id": 844015,
+      "region": "Verdania",
+      "reward_tier": 1,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Memorium Verdania",
+        "Verdania"
+      ]
+    },
+    {
+      "name": "Greyleaf",
+      "asset": "Reelbug Redleaf",
+      "location": "Fish: Greyleaf",
+      "location_id": 844016,
+      "region": "Greymoor",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Greymoor",
+        "Greymoor Craw",
+        "Greymoor High",
+        "Greymoor Low",
+        "Greymoor Wisp",
+        "Shellwood"
+      ]
+    },
+    {
+      "name": "Lady's Veil",
+      "asset": "Reelbug Deep Fly",
+      "location": "Fish: Lady's Veil",
+      "location_id": 844017,
+      "region": "Deep Cave",
+      "reward_tier": 2,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Bay Kelp Deep"
+      ]
+    },
+    {
+      "name": "Laoma",
+      "asset": "Reelbug Kelp Jelly",
+      "location": "Fish: Laoma",
+      "location_id": 844018,
+      "region": "Kelp Caves",
+      "reward_tier": 1,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Bay Kelp East",
+        "Bay Kelp Entrance",
+        "Bay Kelp Lower",
+        "Bay Kelp Upper",
+        "Bay Kelp West"
+      ]
+    },
+    {
+      "name": "Lavaslig",
+      "asset": "Reelbug Tar Slug",
+      "location": "Fish: Lavaslig",
+      "location_id": 844019,
+      "region": "Docks",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Lava",
+        "Lava Dock High",
+        "Lava Dock Low",
+        "Lava Dock Mid",
+        "Lava Fields Left"
+      ]
+    },
+    {
+      "name": "Lydra",
+      "asset": "Reelbug Worm",
+      "location": "Fish: Lydra",
+      "location_id": 844020,
+      "region": "Kelp Caves",
+      "reward_tier": 1,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Bay Generic",
+        "Bay Kelp East",
+        "Bay Kelp Entrance",
+        "Bay Kelp Lower",
+        "Bay Kelp Upper",
+        "Bay Kelp West"
+      ]
+    },
+    {
+      "name": "Mandara",
+      "asset": "Reelbug Kite",
+      "location": "Fish: Mandara",
+      "location_id": 844021,
+      "region": "Shellwood",
+      "reward_tier": 1,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Greymoor",
+        "Shellwood",
+        "Shellwood High",
+        "Shellwood Low"
+      ]
+    },
+    {
+      "name": "Marrowmunda",
+      "asset": "Reelbug Bone Basic",
+      "location": "Fish: Marrowmunda",
+      "location_id": 844022,
+      "region": "Marrow",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Lava",
+        "Lava Dock High",
+        "Lava Marrow Left",
+        "Lava Marrow Right"
+      ]
+    },
+    {
+      "name": "Mneminite",
+      "asset": "Reelbug Iceflake",
+      "location": "Fish: Mneminite",
+      "location_id": 844023,
+      "region": "Peak",
+      "reward_tier": 1,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Peak",
+        "Peak Core",
+        "Peak High",
+        "Peak Low",
+        "Peak Mid"
+      ]
+    },
+    {
+      "name": "Mnemonodite",
+      "asset": "Reelbug Grand Iceflake",
+      "location": "Fish: Mnemonodite",
+      "location_id": 844024,
+      "region": "Peak",
+      "reward_tier": 2,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Peak",
+        "Peak Core",
+        "Peak High"
+      ]
+    },
+    {
+      "name": "Morg",
+      "asset": "Reelbug Swamp Worm",
+      "location": "Fish: Morg",
+      "location_id": 844025,
+      "region": "Swamp",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Swamp",
+        "Swamp Aqueduct High",
+        "Swamp Aqueduct Low",
+        "Swamp Bilewater High",
+        "Swamp Bilewater Low",
+        "Swamp Bilewater Pens Outer",
+        "Swamp Bilewater Weavehome",
+        "Swamp Sinners High",
+        "Swamp Sinners Low",
+        "Swamp Sinners Mid"
+      ]
+    },
+    {
+      "name": "Mosspuggle",
+      "asset": "Reelbug Moss",
+      "location": "Fish: Mosspuggle",
+      "location_id": 844026,
+      "region": "Moss",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Bonegrave",
+        "Moss",
+        "Moss Crawl",
+        "Moss Weave"
+      ]
+    },
+    {
+      "name": "Mucklip",
+      "asset": "Reelbug Mucklip",
+      "location": "Fish: Mucklip",
+      "location_id": 844027,
+      "region": "Sinners Road",
+      "reward_tier": 1,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Swamp",
+        "Swamp Bilewater Low",
+        "Swamp Sinners High",
+        "Swamp Sinners Low",
+        "Swamp Sinners Mid"
+      ]
+    },
+    {
+      "name": "Okara-kara",
+      "asset": "Reelbug Iceshard",
+      "location": "Fish: Okara-kara",
+      "location_id": 844028,
+      "region": "Peak",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Peak",
+        "Peak Core",
+        "Peak High",
+        "Peak Low",
+        "Peak Mid"
+      ]
+    },
+    {
+      "name": "Ooglig",
+      "asset": "Reelbug Wispcroak",
+      "location": "Fish: Ooglig",
+      "location_id": 844029,
+      "region": "Wisp",
+      "reward_tier": 2,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Greymoor",
+        "Greymoor Wisp"
+      ]
+    },
+    {
+      "name": "Pendralin",
+      "asset": "Reelbug Dragonfly",
+      "location": "Fish: Pendralin",
+      "location_id": 844030,
+      "region": "Moss",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Bonegrave",
+        "Memorium Verdania",
+        "Moss",
+        "Moss Crawl",
+        "Moss Weave",
+        "Moss Weave Low",
+        "Verdania"
+      ]
+    },
+    {
+      "name": "Plasmamor",
+      "asset": "Reelbug Deep Worm",
+      "location": "Fish: Plasmamor",
+      "location_id": 844031,
+      "region": "Kelp Caves Plasmified",
+      "reward_tier": 1,
+      "lures": [
+        2
+      ],
+      "groups": [
+        "Bay Kelp Deep",
+        "Bay Kelp East",
+        "Bay Kelp Entrance",
+        "Bay Kelp Lower",
+        "Bay Kelp Upper",
+        "Bay Kelp West"
+      ]
+    },
+    {
+      "name": "Plasmella",
+      "asset": "Reelbug Deep Jelly",
+      "location": "Fish: Plasmella",
+      "location_id": 844032,
+      "region": "Gamorga",
+      "reward_tier": 2,
+      "lures": [
+        2
+      ],
+      "groups": [
+        "Bay Blue Island",
+        "Bay Blue Island Basement",
+        "Bay Blue Island Left",
+        "Bay Blue Island Right"
+      ]
+    },
+    {
+      "name": "Plasmified Gel",
+      "asset": "Reelbug Blue Jelly",
+      "location": "Fish: Plasmified Gel",
+      "location_id": 844033,
+      "region": "Kelp Caves Plasmified",
+      "reward_tier": 2,
+      "lures": [
+        2
+      ],
+      "groups": [
+        "Bay Kelp East",
+        "Bay Kelp Entrance",
+        "Bay Kelp Lower",
+        "Bay Kelp Upper",
+        "Bay Kelp West"
+      ]
+    },
+    {
+      "name": "Plasmified Squibble",
+      "asset": "Reelbug Blue Prawn",
+      "location": "Fish: Plasmified Squibble",
+      "location_id": 844034,
+      "region": "Gamorga",
+      "reward_tier": 1,
+      "lures": [
+        2
+      ],
+      "groups": [
+        "Bay Blue Island",
+        "Bay Blue Island Basement",
+        "Bay Blue Island Left",
+        "Bay Blue Island Right",
+        "Bay Mansion",
+        "Bay Mansion Basement",
+        "Bay Raft",
+        "Bay Treasure Island"
+      ]
+    },
+    {
+      "name": "Pod Hermit",
+      "asset": "Reelbug Hermit Pod",
+      "location": "Fish: Pod Hermit",
+      "location_id": 844035,
+      "region": "Undersea",
+      "reward_tier": 1,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Bay Generic",
+        "Bay Reef Left",
+        "Bay Reef Mid",
+        "Bay Reef Right"
+      ]
+    },
+    {
+      "name": "Pondpollo",
+      "asset": "Reelbug Pondskater",
+      "location": "Fish: Pondpollo",
+      "location_id": 844036,
+      "region": "Shellwood",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Memorium Shellwood",
+        "Shellwood",
+        "Shellwood Low",
+        "Shellwood Under"
+      ]
+    },
+    {
+      "name": "Raggle",
+      "asset": "Reelbug Greyrag",
+      "location": "Fish: Raggle",
+      "location_id": 844037,
+      "region": "Greymoor",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Greymoor",
+        "Greymoor Craw",
+        "Greymoor Craw Room",
+        "Greymoor High",
+        "Greymoor Low"
+      ]
+    },
+    {
+      "name": "Red Grendis",
+      "asset": "Reelbug Red Crab",
+      "location": "Fish: Red Grendis",
+      "location_id": 844038,
+      "region": "Undersea",
+      "reward_tier": 1,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Bay Clam",
+        "Bay Pillars",
+        "Bay Treasure Island"
+      ]
+    },
+    {
+      "name": "Salornia",
+      "asset": "Reelbug Sail",
+      "location": "Fish: Salornia",
+      "location_id": 844039,
+      "region": "Sprintmaster Cave",
+      "reward_tier": 2,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Sprintmaster Cave"
+      ]
+    },
+    {
+      "name": "Salt Urchin",
+      "asset": "Reelbug Urchin",
+      "location": "Fish: Salt Urchin",
+      "location_id": 844040,
+      "region": "Undersea",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Bay Clam",
+        "Bay Generic",
+        "Bay Tavern"
+      ]
+    },
+    {
+      "name": "Scradlug",
+      "asset": "Reelbug Muckbaby",
+      "location": "Fish: Scradlug",
+      "location_id": 844041,
+      "region": "Swamp",
+      "reward_tier": 1,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Swamp",
+        "Swamp Bilewater Pens",
+        "Swamp Bilewater Pens Outer"
+      ]
+    },
+    {
+      "name": "Scutter",
+      "asset": "Reelbug Scuttler",
+      "location": "Fish: Scutter",
+      "location_id": 844042,
+      "region": "Sinners Road",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Greymoor",
+        "Greymoor High",
+        "Greymoor Low",
+        "Greymoor Wisp",
+        "Memorium Shellwood",
+        "Moss Weave",
+        "Pharloom Generic",
+        "Shellwood",
+        "Shellwood High",
+        "Shellwood Low",
+        "Shellwood Under",
+        "Slab",
+        "Swamp",
+        "Swamp Sinners High",
+        "Swamp Sinners Low",
+        "Swamp Sinners Mid"
+      ]
+    },
+    {
+      "name": "Sea Criggle",
+      "asset": "Reelbug Sea Crab",
+      "location": "Fish: Sea Criggle",
+      "location_id": 844043,
+      "region": "Undersea",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Bay Clam",
+        "Bay Town"
+      ]
+    },
+    {
+      "name": "Sea Gel",
+      "asset": "Reelbug Jelly",
+      "location": "Fish: Sea Gel",
+      "location_id": 844044,
+      "region": "Kelp Caves",
+      "reward_tier": 1,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Bay Generic",
+        "Bay Kelp East",
+        "Bay Kelp Lower",
+        "Bay Kelp Upper",
+        "Bay Kelp West"
+      ]
+    },
+    {
+      "name": "Servitor Lis",
+      "asset": "Reelbug Servitor",
+      "location": "Fish: Servitor Lis",
+      "location_id": 844045,
+      "region": "Weave",
+      "reward_tier": 2,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Moss Weave Low",
+        "Swamp Bilewater Weavehome",
+        "Swamp Bilewater Weavehome Salt"
+      ]
+    },
+    {
+      "name": "Shardfin",
+      "asset": "Reelbug Shardswimmer",
+      "location": "Fish: Shardfin",
+      "location_id": 844046,
+      "region": "Understore",
+      "reward_tier": 1,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Lava Cauldron",
+        "Lava Cauldron Core",
+        "Lava Fields Right",
+        "Lava Fields_Mid"
+      ]
+    },
+    {
+      "name": "Shell Hermit",
+      "asset": "Reelbug Hermit Basic",
+      "location": "Fish: Shell Hermit",
+      "location_id": 844047,
+      "region": "Undersea",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Bay Generic",
+        "Bay Reef Left",
+        "Bay Reef Mid",
+        "Bay Reef Right"
+      ]
+    },
+    {
+      "name": "Skurklin",
+      "asset": "Reelbug Bone Urchin",
+      "location": "Fish: Skurklin",
+      "location_id": 844048,
+      "region": "Far Fields",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Lava",
+        "Lava Fields Left",
+        "Lava Fields Right",
+        "Lava Fields_Mid"
+      ]
+    },
+    {
+      "name": "Slig",
+      "asset": "Reelbug Sea Slug",
+      "location": "Fish: Slig",
+      "location_id": 844049,
+      "region": "Undersea",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Bay Fort",
+        "Bay Fort Inside",
+        "Bay Generic",
+        "Bay Kelp Entrance",
+        "Bay Left",
+        "Bay Tavern",
+        "Bay Town",
+        "Bay Twins",
+        "Swamp Bilewater Weavehome Salt"
+      ]
+    },
+    {
+      "name": "Smelg",
+      "asset": "Reelbug Cauldron Bug",
+      "location": "Fish: Smelg",
+      "location_id": 844050,
+      "region": "Understore",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Lava Cauldron",
+        "Lava Cauldron Core"
+      ]
+    },
+    {
+      "name": "Sorsha",
+      "asset": "Reelbug Seahorse",
+      "location": "Fish: Sorsha",
+      "location_id": 844051,
+      "region": "Kelp Caves",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Bay Generic",
+        "Bay Kelp East",
+        "Bay Kelp Entrance",
+        "Bay Kelp Lower",
+        "Bay Kelp Upper",
+        "Bay Kelp West"
+      ]
+    },
+    {
+      "name": "Spindlefin",
+      "asset": "Reelbug Spindle",
+      "location": "Fish: Spindlefin",
+      "location_id": 844052,
+      "region": "Undersea",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Bay Pillars",
+        "Bay Tavern",
+        "Bay Twins"
+      ]
+    },
+    {
+      "name": "Spit Squittle",
+      "asset": "Reelbug Mosquito Spit Larva",
+      "location": "Fish: Spit Squittle",
+      "location_id": 844053,
+      "region": "Aqueduct",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Swamp",
+        "Swamp Aqueduct High",
+        "Swamp Aqueduct Low"
+      ]
+    },
+    {
+      "name": "Splinterswim",
+      "asset": "Reelbug Stick Insect",
+      "location": "Fish: Splinterswim",
+      "location_id": 844054,
+      "region": "Shellwood",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Memorium Shellwood",
+        "Shellwood",
+        "Shellwood High",
+        "Shellwood Low",
+        "Shellwood Under"
+      ]
+    },
+    {
+      "name": "Squarb",
+      "asset": "Reelbug Chunky",
+      "location": "Fish: Squarb",
+      "location_id": 844055,
+      "region": "Greymoor",
+      "reward_tier": 1,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Greymoor",
+        "Greymoor Craw",
+        "Greymoor Craw Room",
+        "Greymoor Low"
+      ]
+    },
+    {
+      "name": "Squibble",
+      "asset": "Reelbug Prawn Baby",
+      "location": "Fish: Squibble",
+      "location_id": 844056,
+      "region": "Undersea",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Bay Fort",
+        "Bay Fort Inside",
+        "Bay Generic",
+        "Bay Left",
+        "Bay Mansion",
+        "Bay Town",
+        "Bay Twins",
+        "Swamp Bilewater Weavehome Salt"
+      ]
+    },
+    {
+      "name": "Squittle",
+      "asset": "Reelbug Mosquito Larva",
+      "location": "Fish: Squittle",
+      "location_id": 844057,
+      "region": "Swamp",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Swamp",
+        "Swamp Bilewater High",
+        "Swamp Bilewater Low",
+        "Swamp Bilewater Pens Outer",
+        "Swamp Bilewater Weavehome"
+      ]
+    },
+    {
+      "name": "Watertokk",
+      "asset": "Reelbug Blue Tock",
+      "location": "Fish: Watertokk",
+      "location_id": 844058,
+      "region": "Gamorga",
+      "reward_tier": 2,
+      "lures": [
+        2
+      ],
+      "groups": [
+        "Bay Blue Island",
+        "Bay Blue Island Basement",
+        "Bay Blue Island Left",
+        "Bay Blue Island Right"
+      ]
+    },
+    {
+      "name": "Whitewing",
+      "asset": "Reelbug Redwing",
+      "location": "Fish: Whitewing",
+      "location_id": 844059,
+      "region": "White Lake",
+      "reward_tier": 0,
+      "lures": [
+        -1
+      ],
+      "groups": [
+        "Shakra Master Cave",
+        "Shakra Master Cave Outer",
+        "Sprintmaster Cave",
+        "White Lake",
+        "White Lake Descent"
+      ]
+    }
+  ]
+}

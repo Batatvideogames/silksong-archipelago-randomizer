@@ -25,10 +25,11 @@ namespace SilksongRandomizer.Patches
                 "raceEndCompleteEvent"
             );
 
-        private static readonly FieldInfo InstantiatedCorpsesField =
-            AccessTools.Field(
+        private static readonly MethodInfo GetInstantiatedCorpseMethod =
+            AccessTools.Method(
                 typeof(EnemyDeathEffects),
-                "instantiatedCorpses"
+                "GetInstantiatedCorpse",
+                new[] { typeof(AttackTypes) }
             );
 
         private static readonly FieldInfo ItemDropGroupsField =
@@ -573,6 +574,7 @@ namespace SilksongRandomizer.Patches
             [HarmonyPriority(Priority.First)]
             private static void Prefix(
                 EnemyDeathEffects __instance,
+                AttackTypes attackType,
                 out bool __state)
             {
                 __state = BeastShardSourceManifest.TryGetCorpseLocation(
@@ -582,7 +584,8 @@ namespace SilksongRandomizer.Patches
                     corpseEmissionDepth++;
                     TryReplaceRewardCorpsePickup(
                         FindPreinstantiatedRewardCorpsePickup(
-                            __instance
+                            __instance,
+                            attackType
                         )
                     );
                 }
@@ -656,24 +659,16 @@ namespace SilksongRandomizer.Patches
 
         private static CollectableItemPickup
             FindPreinstantiatedRewardCorpsePickup(
-                EnemyDeathEffects deathEffects)
+                EnemyDeathEffects deathEffects,
+                AttackTypes attackType)
         {
-            if (deathEffects == null ||
-                InstantiatedCorpsesField == null)
-            {
-                return null;
-            }
-
-            GameObject[] corpses =
-                InstantiatedCorpsesField.GetValue(deathEffects)
-                as GameObject[];
-            if (corpses == null || corpses.Length == 0)
+            if (deathEffects == null || deathEffects.IsCorpseRecyclable)
             {
                 return null;
             }
 
             return BeastShardSourceManifest.FindRewardCorpsePickup(
-                corpses[0]
+                GetInstantiatedCorpseMethod.Invoke(deathEffects, new object[] { attackType }) as GameObject
             );
         }
 

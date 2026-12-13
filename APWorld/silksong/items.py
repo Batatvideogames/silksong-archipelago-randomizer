@@ -827,6 +827,15 @@ item_data_table.update({row["item"]: SilksongItemData(row["item_id"], "BossSoul"
 
 item_data_table[SETH_SOUL] = SilksongItemData(item_table[SETH_SOUL], "BossSoul", ItemClassification.progression)
 
+from .sea_of_sorrow import ITEMS as SEA_OF_SORROW_ITEMS
+
+for _name, _row in SEA_OF_SORROW_ITEMS.items():
+    item_table[_name] = _row['item_id']
+    ITEM_CATEGORY_BY_NAME[_name] = _row['category']
+    item_data_table[_name] = SilksongItemData(_row['item_id'], _row['category'],
+                                           getattr(ItemClassification, _row['classification']))
+item_name_groups['Sea of Sorrow'] = set(SEA_OF_SORROW_ITEMS)
+
 # Archipelago permits several copies to share one item ID/name. The client
 # applies these by received-item index, so progressive upgrades and currency
 # remain repeatable without inventing numbered aliases.

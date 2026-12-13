@@ -1083,7 +1083,7 @@ namespace SilksongRandomizer.Patches
                     payoutActionCount++;
                 }
             }
-            if (payoutActionCount != 3)
+            if (payoutActionCount != 3 && payoutActionCount != 5)
             {
                 LogCurrencyChestFailure(
                     entry.LocationName,
