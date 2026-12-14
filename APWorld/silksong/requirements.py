@@ -2458,44 +2458,11 @@ def get_trails_end_map_requirements(mode: str = TRAILS_END_REQUIREMENT_SHAKRA_ST
 def get_trails_end_requirements(
     mode: str = TRAILS_END_REQUIREMENT_SHAKRA_STOCK,
 ) -> tuple[LocationRequirement, ...]:
-    """Return Trail's End routes for the selected map requirement."""
-
-    mode = normalize_trails_end_requirement(mode)
-    common_items = (
-        'Event: Act 2 Started',
-        'Path: Bilewater - Bilehaven',
-        'Path: Mount Fay - Workbench',
-        'Ability: Faydown Cloak',
-        'Room Event: event:mapper/12bb5519-6e56-48c3-b0e1-5e937bcbd48a',
-    )
-    required_maps = (
-        SHAKRA_MAP_ITEMS
-        if mode == TRAILS_END_REQUIREMENT_OWNED_MAPS
-        else ()
-    )
-    required_map_locations = (
-        ()
-        if mode == TRAILS_END_REQUIREMENT_OWNED_MAPS
-        else SHAKRA_MAP_LOCATIONS
-    )
+    normalize_trails_end_requirement(mode)
     return (
         req(
-            *common_items,
-            *required_maps,
+            'Room Event: event:mapper/12bb5519-6e56-48c3-b0e1-5e937bcbd48a',
             crest=False,
-            required_locations=(
-                *required_map_locations,
-                'Boss Completion: DefeatedSwampShaman',
-            ),
-        ),
-        req(
-            *common_items,
-            *required_maps,
-            crest=False,
-            required_locations=required_map_locations,
-            item_counts=(
-                item_count(2, *THREEFOLD_MELODY_ITEMS),
-            ),
         ),
     )
 
@@ -8299,7 +8266,7 @@ def get_logic_item_references() -> frozenset[str]:
         for requirement_groups
         in RANDOMIZED_INNATE_CAPABILITY_REQUIREMENTS.values()
         for requirement in requirement_groups
-    ) + get_trails_end_requirements(
+    ) + get_trails_end_map_requirements(
         TRAILS_END_REQUIREMENT_OWNED_MAPS
     )
     references = {
@@ -8349,7 +8316,7 @@ def _requirements_validation_signature(
         tuple(sorted(get_logic_item_dependencies(True, silk_heart_logic=True).items())),
         CREST_ITEMS,
         OPTION_DEPENDENT_PROGRESSION_ITEM_NAMES,
-        get_trails_end_requirements(TRAILS_END_REQUIREMENT_OWNED_MAPS),
+        get_trails_end_map_requirements(TRAILS_END_REQUIREMENT_OWNED_MAPS),
         FINAL_GOAL_EVENT,
         tuple(sorted(
             (location_name, _get_vanilla_reward_name(location_name))

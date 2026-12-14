@@ -898,6 +898,7 @@ namespace SilksongRandomizer
                     "Progressive Silkheart",
                     state.silkHeartLevel
                 );
+                SetMinimumCount(counts, "Evolved Hunter Crest", state.hunterEvolutionCount);
                 SetMinimumCount(counts, BossSoulState.SethSoul, Math.Min(2, state.GetReceivedItemCount(BossSoulState.SethSoul)));
                 SetMinimumCount(counts, "Flea", Math.Min(27, state.GetReceivedItemCount("Flea")));
                 SetMinimumCount(counts, "Mask Shard", Math.Min(20, state.GetReceivedItemCount("Mask Shard")));
@@ -908,6 +909,12 @@ namespace SilksongRandomizer
                     : gameManager.playerData;
                 if (playerData != null)
                 {
+                    if (!state.IsRandomized(ItemType.Eva))
+                    {
+                        SetIfTrue(counts, "Yellow Vesticrest", playerData.UnlockedExtraYellowSlot);
+                        SetIfTrue(counts, "Blue Vesticrest", playerData.UnlockedExtraBlueSlot);
+                        SetIfTrue(counts, "Sylphsong", playerData.HasBoundCrestUpgrader);
+                    }
                     if (
                         state.GetRandomizationMode(ItemType.NeedleUpgrade) ==
                         RandomizationMode.Vanilla

@@ -161332,63 +161332,7 @@
         "alternatives": [
           {
             "all_of": [
-              "Event: Act 2 Started",
-              "Path: Bilewater - Bilehaven",
-              "Path: Mount Fay - Workbench",
-              "Faydown Cloak",
               "Room Event: event:mapper/12bb5519-6e56-48c3-b0e1-5e937bcbd48a"
-            ],
-            "required_locations": [
-              "Mosslands - Map Purchase",
-              "The Marrow - Map Purchase",
-              "Deep Docks - Map Purchase",
-              "Far Fields - Map Purchase",
-              "Wormways - Map Purchase",
-              "Hunter's March - Map Purchase",
-              "Greymoor - Map Purchase",
-              "Bellhart - Map Purchase",
-              "Shellwood - Map Purchase",
-              "Blasted Steps - Map Purchase",
-              "Sinner's Road - Map Purchase",
-              "Mount Fay - Map Purchase",
-              "Sands of Karak - Map Purchase",
-              "Bilewater - Map Purchase",
-              "Boss: Groal the Great"
-            ]
-          },
-          {
-            "all_of": [
-              "Event: Act 2 Started",
-              "Path: Bilewater - Bilehaven",
-              "Path: Mount Fay - Workbench",
-              "Faydown Cloak",
-              "Room Event: event:mapper/12bb5519-6e56-48c3-b0e1-5e937bcbd48a"
-            ],
-            "item_counts": [
-              {
-                "items": [
-                  "Architect's Melody",
-                  "Conductor's Melody",
-                  "Vaultkeeper's Melody"
-                ],
-                "minimum": 2
-              }
-            ],
-            "required_locations": [
-              "Mosslands - Map Purchase",
-              "The Marrow - Map Purchase",
-              "Deep Docks - Map Purchase",
-              "Far Fields - Map Purchase",
-              "Wormways - Map Purchase",
-              "Hunter's March - Map Purchase",
-              "Greymoor - Map Purchase",
-              "Bellhart - Map Purchase",
-              "Shellwood - Map Purchase",
-              "Blasted Steps - Map Purchase",
-              "Sinner's Road - Map Purchase",
-              "Mount Fay - Map Purchase",
-              "Sands of Karak - Map Purchase",
-              "Bilewater - Map Purchase"
             ]
           }
         ]
