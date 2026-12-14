@@ -62,7 +62,7 @@ namespace SilksongRandomizer.Patches
             return false;
         }
 
-        [HarmonyPatch(typeof(GameMap), "PositionCompassAndCorpse")]
+        [HarmonyPatch(typeof(GameMap), "PositionCompassAndCorpseNoUpdate")]
         private static class QuickMapCompassReadPatch
         {
             [HarmonyPrefix]

@@ -1593,9 +1593,7 @@ namespace SilksongRandomizer
             };
             death.RecoveryRequested = true;
 
-            // Native CocoonBroken clears this field and feeds it through
-            // AddGeo. Zero it first so only the confirmed shared debit below
-            // can be credited, exactly once.
+            // Stop the game from paying this out twice
             playerData.HeroCorpseMoneyPool = 0;
         }
 
@@ -2020,9 +2018,8 @@ namespace SilksongRandomizer
 
         [HarmonyPatch(
             typeof(HeroController),
-            nameof(HeroController.CocoonBroken),
-            new Type[] { typeof(bool), typeof(bool) })]
-        internal static class HeroController_CocoonBroken_RosaryLink_Patch
+            nameof(HeroController.PrepareCocoonBreak))]
+        internal static class HeroController_PrepareCocoonBreak_RosaryLink_Patch
         {
             [HarmonyPrefix]
             private static void Prefix(

@@ -3051,10 +3051,24 @@ namespace SilksongRandomizer
                        ". Ask the host which version was used to generate this seed." + VersionHelpSuffix;
             }
 
+            string installInstruction = "Install Silksong Randomizer version " + worldVersion;
+            if (Version.TryParse(worldVersion, out Version requiredVersion) &&
+                Version.TryParse(RandomizerPlugin.PluginVersion, out Version installedVersion))
+            {
+                if (requiredVersion > installedVersion)
+                {
+                    installInstruction = "Upgrade your mod to version " + worldVersion;
+                }
+                else if (requiredVersion < installedVersion)
+                {
+                    installInstruction = "Downgrade your mod to version " + worldVersion;
+                }
+            }
+
             return "This seed was generated with APWorld " + worldVersion +
                    ", but you have Silksong Randomizer " + RandomizerPlugin.PluginVersion +
-                   " installed. This run can only be continued on Silksong Randomizer version " +
-                   worldVersion + ". Either downgrade your mod or update your APWorld and generate a new seed." + VersionHelpSuffix;
+                   " installed. " + installInstruction + " to play this seed, or generate a new seed " +
+                   "with the APWorld that matches your installed mod." + VersionHelpSuffix;
         }
 
         private static bool IsDeterministicLoginFailure(
