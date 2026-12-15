@@ -7,7 +7,18 @@ from Options import OptionError
 CATALOGUE = json.loads(files(__package__).joinpath('sea_of_sorrow.json').read_text(encoding='utf-8'))
 ITEMS = {row['name']: row for row in CATALOGUE['items']}
 FISH = {row['location']: row for row in CATALOGUE['fish']}
+FISHING_GROUPS = frozenset(CATALOGUE['fishing_groups'])
 CONTENT_MAPPED = False
+
+
+def fish_for_group(group, lure):
+    if group not in FISHING_GROUPS:
+        raise KeyError('Unknown fishing group: ' + group)
+    if lure not in (0, 1, 2):
+        raise ValueError('Unknown linecaster lure: ' + str(lure))
+    return frozenset(name for name, fish in FISH.items()
+                     if any(catch['group'] == group and catch['weight'] > 0
+                            and catch['lure'] in (-1, lure) for catch in fish['catches']))
 
 
 def validate_item(name):

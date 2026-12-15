@@ -102,7 +102,8 @@ namespace SilksongRandomizer.Patches
                 throw new ArgumentNullException(nameof(relic));
             }
 
-            if (!CoreLocationManifest.TryGetRelicLocation(relic.name, out _))
+            if (!CoreLocationManifest.TryGetRelicLocation(relic.name, out _) &&
+                !SeaOfSorrowContent.IsPreparedRelic(relic.name))
             {
                 throw new ArgumentException(
                     "The CollectableRelic is not a registered relic asset: " + relic.name,

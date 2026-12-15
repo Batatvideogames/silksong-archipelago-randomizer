@@ -7,7 +7,8 @@
       "kind": "crest",
       "asset": "Seafarer",
       "repeatable": true,
-      "classification": "progression"
+      "classification": "progression",
+      "progressive_stages": 2
     },
     {
       "name": "Linecaster",
@@ -15,7 +16,8 @@
       "category": "Tool",
       "kind": "tool",
       "asset": "Linecaster",
-      "classification": "progression"
+      "classification": "progression",
+      "native_tool_type": 0
     },
     {
       "name": "Trextant",
@@ -23,7 +25,8 @@
       "category": "Tool",
       "kind": "tool",
       "asset": "Treasure Tracker",
-      "classification": "useful"
+      "classification": "useful",
+      "native_tool_type": 2
     },
     {
       "name": "Salt Satchel",
@@ -31,7 +34,8 @@
       "category": "Tool",
       "kind": "tool",
       "asset": "Salt Satchel",
-      "classification": "useful"
+      "classification": "useful",
+      "native_tool_type": 1
     },
     {
       "name": "Deep Pearl",
@@ -39,7 +43,8 @@
       "category": "Tool",
       "kind": "tool",
       "asset": "Deep Pearl",
-      "classification": "useful"
+      "classification": "useful",
+      "native_tool_type": 1
     },
     {
       "name": "Saltpillo",
@@ -47,7 +52,8 @@
       "category": "Tool",
       "kind": "tool",
       "asset": "Dustpilo",
-      "classification": "useful"
+      "classification": "useful",
+      "native_tool_type": 0
     },
     {
       "name": "Lava Lure",
@@ -176,7 +182,9 @@
       "kind": "collectable",
       "asset": "Rosary_Set_Huge_Pearl",
       "repeatable": true,
-      "classification": "filler"
+      "classification": "filler",
+      "currency": "rosaries",
+      "value": 480
     },
     {
       "name": "Map: Pharloom Bay",
@@ -252,6 +260,30 @@
       "asset": "Seafarer",
       "slot": 4,
       "classification": "useful"
+    },
+    {
+      "name": "Relic: Choral Commandment (Mansion Basement)",
+      "item_id": 843029,
+      "category": "Relic",
+      "kind": "relic",
+      "asset": "Seal Chit Bay Mansion Basement",
+      "classification": "useful"
+    },
+    {
+      "name": "Relic: Bone Scroll (Scourer's Fort)",
+      "item_id": 843030,
+      "category": "Relic",
+      "kind": "relic",
+      "asset": "Bone Record Bay Fort",
+      "classification": "useful"
+    },
+    {
+      "name": "Relic: Psalm Cylinder (Drowned Depths)",
+      "item_id": 843031,
+      "category": "Relic",
+      "kind": "relic",
+      "asset": "Psalm Cylinder Bay Kelp Caves",
+      "classification": "useful"
     }
   ],
   "fish": [
@@ -272,6 +304,50 @@
         "Lava Marrow Low",
         "Lava Marrow Right",
         "Lava Marrow Weave"
+      ],
+      "catches": [
+        {
+          "group": "Lava",
+          "native_asset": "Bone Worm",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        },
+        {
+          "group": "Lava Dock High",
+          "native_asset": "Bone Worm",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 3
+        },
+        {
+          "group": "Lava Marrow Left",
+          "native_asset": "Bone Worm",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 3
+        },
+        {
+          "group": "Lava Marrow Low",
+          "native_asset": "Bone Worm",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 3
+        },
+        {
+          "group": "Lava Marrow Right",
+          "native_asset": "Bone Worm",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 3
+        },
+        {
+          "group": "Lava Marrow Weave",
+          "native_asset": "Bone Worm",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 3
+        }
       ]
     },
     {
@@ -295,6 +371,78 @@
         "Moss",
         "Moss Crawl",
         "Moss Weave"
+      ],
+      "catches": [
+        {
+          "group": "Bonegrave",
+          "native_asset": "Bone Worm Tiny",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 1
+        },
+        {
+          "group": "Lava",
+          "native_asset": "Bone Worm Tiny",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Lava Fields Left",
+          "native_asset": "Bone Worm Tiny",
+          "lure": -1,
+          "weight": 0.4000000059604645,
+          "difficulty": 1
+        },
+        {
+          "group": "Lava Marrow Left",
+          "native_asset": "Bone Worm Tiny",
+          "lure": -1,
+          "weight": 0.4000000059604645,
+          "difficulty": 1
+        },
+        {
+          "group": "Lava Marrow Low",
+          "native_asset": "Bone Worm Tiny",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 1
+        },
+        {
+          "group": "Lava Marrow Right",
+          "native_asset": "Bone Worm Tiny",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 1
+        },
+        {
+          "group": "Lava Marrow Weave",
+          "native_asset": "Bone Worm Tiny",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 1
+        },
+        {
+          "group": "Moss",
+          "native_asset": "Bone Worm Tiny",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 1
+        },
+        {
+          "group": "Moss Crawl",
+          "native_asset": "Bone Worm Tiny",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 1
+        },
+        {
+          "group": "Moss Weave",
+          "native_asset": "Bone Worm Tiny",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 1
+        }
       ]
     },
     {
@@ -319,6 +467,85 @@
         "Lava Marrow Low",
         "Lava Marrow Right",
         "Lava Marrow Weave"
+      ],
+      "catches": [
+        {
+          "group": "Lava",
+          "native_asset": "Rock",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Lava Dock High",
+          "native_asset": "Rock",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Lava Dock Low",
+          "native_asset": "Rock",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Lava Dock Mid",
+          "native_asset": "Rock",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 2
+        },
+        {
+          "group": "Lava Fields Left",
+          "native_asset": "Rock",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Lava Fields Right",
+          "native_asset": "Rock",
+          "lure": -1,
+          "weight": 0.20000000298023224,
+          "difficulty": 2
+        },
+        {
+          "group": "Lava Fields_Mid",
+          "native_asset": "Rock",
+          "lure": -1,
+          "weight": 0.20000000298023224,
+          "difficulty": 2
+        },
+        {
+          "group": "Lava Marrow Left",
+          "native_asset": "Rock",
+          "lure": -1,
+          "weight": 0.10000000149011612,
+          "difficulty": 2
+        },
+        {
+          "group": "Lava Marrow Low",
+          "native_asset": "Rock",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Lava Marrow Right",
+          "native_asset": "Rock",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 2
+        },
+        {
+          "group": "Lava Marrow Weave",
+          "native_asset": "Rock",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -336,6 +563,36 @@
         "Bay Reef Left",
         "Bay Reef Mid",
         "Bay Reef Right"
+      ],
+      "catches": [
+        {
+          "group": "Bay Generic",
+          "native_asset": "Hermit Point",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        },
+        {
+          "group": "Bay Reef Left",
+          "native_asset": "Hermit Point",
+          "lure": -1,
+          "weight": 0.4000000059604645,
+          "difficulty": 3
+        },
+        {
+          "group": "Bay Reef Mid",
+          "native_asset": "Hermit Point",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 3
+        },
+        {
+          "group": "Bay Reef Right",
+          "native_asset": "Hermit Point",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        }
       ]
     },
     {
@@ -350,6 +607,15 @@
       ],
       "groups": [
         "Slab"
+      ],
+      "catches": [
+        {
+          "group": "Slab",
+          "native_asset": "Coral Nut",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        }
       ]
     },
     {
@@ -365,6 +631,22 @@
       "groups": [
         "Bay Mansion",
         "Bay Pillars"
+      ],
+      "catches": [
+        {
+          "group": "Bay Mansion",
+          "native_asset": "Cucumber",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Pillars",
+          "native_asset": "Cucumber",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -380,6 +662,22 @@
       "groups": [
         "Citadel Towers High",
         "Citadel Towers Low"
+      ],
+      "catches": [
+        {
+          "group": "Citadel Towers High",
+          "native_asset": "Angel",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 3
+        },
+        {
+          "group": "Citadel Towers Low",
+          "native_asset": "Angel",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 3
+        }
       ]
     },
     {
@@ -395,6 +693,22 @@
       "groups": [
         "White Lake",
         "White Lake Descent"
+      ],
+      "catches": [
+        {
+          "group": "White Lake",
+          "native_asset": "White Flit",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        },
+        {
+          "group": "White Lake Descent",
+          "native_asset": "White Flit",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 3
+        }
       ]
     },
     {
@@ -414,6 +728,50 @@
         "Bay Open Sea",
         "Bay Raft",
         "Bay Treasure Island"
+      ],
+      "catches": [
+        {
+          "group": "Bay Fort",
+          "native_asset": "Flit",
+          "lure": -1,
+          "weight": 0.6000000238418579,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Generic",
+          "native_asset": "Flit",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Mansion",
+          "native_asset": "Flit",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Open Sea",
+          "native_asset": "Flit",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Raft",
+          "native_asset": "Flit",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Treasure Island",
+          "native_asset": "Flit",
+          "lure": -1,
+          "weight": 0.10000000149011612,
+          "difficulty": 1
+        }
       ]
     },
     {
@@ -431,6 +789,36 @@
         "Shakra Master Cave Outer",
         "White Lake",
         "White Lake Descent"
+      ],
+      "catches": [
+        {
+          "group": "Shakra Master Cave",
+          "native_asset": "Long Kite",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 3
+        },
+        {
+          "group": "Shakra Master Cave Outer",
+          "native_asset": "Long Kite",
+          "lure": -1,
+          "weight": 0.6000000238418579,
+          "difficulty": 3
+        },
+        {
+          "group": "White Lake",
+          "native_asset": "Long Kite",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 3
+        },
+        {
+          "group": "White Lake Descent",
+          "native_asset": "Long Kite",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 3
+        }
       ]
     },
     {
@@ -449,6 +837,43 @@
         "Lava Dock Mid",
         "Lava Marrow Low",
         "Lava Marrow Weave"
+      ],
+      "catches": [
+        {
+          "group": "Lava",
+          "native_asset": "Rock Glow",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        },
+        {
+          "group": "Lava Dock Low",
+          "native_asset": "Rock Glow",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        },
+        {
+          "group": "Lava Dock Mid",
+          "native_asset": "Rock Glow",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 3
+        },
+        {
+          "group": "Lava Marrow Low",
+          "native_asset": "Rock Glow",
+          "lure": -1,
+          "weight": 0.10000000149011612,
+          "difficulty": 3
+        },
+        {
+          "group": "Lava Marrow Weave",
+          "native_asset": "Rock Glow",
+          "lure": -1,
+          "weight": 0.10000000149011612,
+          "difficulty": 3
+        }
       ]
     },
     {
@@ -464,6 +889,22 @@
       "groups": [
         "Citadel Towers High",
         "Citadel Towers Low"
+      ],
+      "catches": [
+        {
+          "group": "Citadel Towers High",
+          "native_asset": "Spindle Gold",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        },
+        {
+          "group": "Citadel Towers Low",
+          "native_asset": "Spindle Gold",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        }
       ]
     },
     {
@@ -482,6 +923,43 @@
         "Swamp Aqueduct Low",
         "Swamp Bilewater High",
         "Swamp Bilewater Low"
+      ],
+      "catches": [
+        {
+          "group": "Swamp",
+          "native_asset": "Goldsack",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        },
+        {
+          "group": "Swamp Aqueduct High",
+          "native_asset": "Goldsack",
+          "lure": -1,
+          "weight": 0.10000000149011612,
+          "difficulty": 3
+        },
+        {
+          "group": "Swamp Aqueduct Low",
+          "native_asset": "Goldsack",
+          "lure": -1,
+          "weight": 0.20000000298023224,
+          "difficulty": 3
+        },
+        {
+          "group": "Swamp Bilewater High",
+          "native_asset": "Goldsack",
+          "lure": -1,
+          "weight": 0.4000000059604645,
+          "difficulty": 3
+        },
+        {
+          "group": "Swamp Bilewater Low",
+          "native_asset": "Goldsack",
+          "lure": -1,
+          "weight": 0.05000000074505806,
+          "difficulty": 3
+        }
       ]
     },
     {
@@ -498,6 +976,29 @@
         "Swamp",
         "Swamp Aqueduct High",
         "Swamp Aqueduct Low"
+      ],
+      "catches": [
+        {
+          "group": "Swamp",
+          "native_asset": "Gourd",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        },
+        {
+          "group": "Swamp Aqueduct High",
+          "native_asset": "Gourd",
+          "lure": -1,
+          "weight": 0.6000000238418579,
+          "difficulty": 3
+        },
+        {
+          "group": "Swamp Aqueduct Low",
+          "native_asset": "Gourd",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 3
+        }
       ]
     },
     {
@@ -513,6 +1014,22 @@
       "groups": [
         "Bay Generic",
         "Bay Kelp Deep"
+      ],
+      "catches": [
+        {
+          "group": "Bay Generic",
+          "native_asset": "Grand Jelly",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Kelp Deep",
+          "native_asset": "Grand Jelly",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -528,6 +1045,22 @@
       "groups": [
         "Memorium Verdania",
         "Verdania"
+      ],
+      "catches": [
+        {
+          "group": "Memorium Verdania",
+          "native_asset": "Cloverleaf",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Verdania",
+          "native_asset": "Cloverleaf",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -547,6 +1080,50 @@
         "Greymoor Low",
         "Greymoor Wisp",
         "Shellwood"
+      ],
+      "catches": [
+        {
+          "group": "Greymoor",
+          "native_asset": "Redleaf",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Greymoor Craw",
+          "native_asset": "Redleaf",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 1
+        },
+        {
+          "group": "Greymoor High",
+          "native_asset": "Redleaf",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Greymoor Low",
+          "native_asset": "Redleaf",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 1
+        },
+        {
+          "group": "Greymoor Wisp",
+          "native_asset": "Redleaf",
+          "lure": -1,
+          "weight": 0.20000000298023224,
+          "difficulty": 1
+        },
+        {
+          "group": "Shellwood",
+          "native_asset": "Redleaf",
+          "lure": -1,
+          "weight": 0.20000000298023224,
+          "difficulty": 1
+        }
       ]
     },
     {
@@ -561,6 +1138,15 @@
       ],
       "groups": [
         "Bay Kelp Deep"
+      ],
+      "catches": [
+        {
+          "group": "Bay Kelp Deep",
+          "native_asset": "Deep Fly",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 3
+        }
       ]
     },
     {
@@ -579,6 +1165,43 @@
         "Bay Kelp Lower",
         "Bay Kelp Upper",
         "Bay Kelp West"
+      ],
+      "catches": [
+        {
+          "group": "Bay Kelp East",
+          "native_asset": "Kelp Jelly",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        },
+        {
+          "group": "Bay Kelp Entrance",
+          "native_asset": "Kelp Jelly",
+          "lure": -1,
+          "weight": 0.20000000298023224,
+          "difficulty": 3
+        },
+        {
+          "group": "Bay Kelp Lower",
+          "native_asset": "Kelp Jelly",
+          "lure": -1,
+          "weight": 0.4000000059604645,
+          "difficulty": 3
+        },
+        {
+          "group": "Bay Kelp Upper",
+          "native_asset": "Kelp Jelly",
+          "lure": -1,
+          "weight": 0.4000000059604645,
+          "difficulty": 3
+        },
+        {
+          "group": "Bay Kelp West",
+          "native_asset": "Kelp Jelly",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        }
       ]
     },
     {
@@ -597,6 +1220,43 @@
         "Lava Dock Low",
         "Lava Dock Mid",
         "Lava Fields Left"
+      ],
+      "catches": [
+        {
+          "group": "Lava",
+          "native_asset": "Tarslug",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Lava Dock High",
+          "native_asset": "Tarslug",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 1
+        },
+        {
+          "group": "Lava Dock Low",
+          "native_asset": "Tarslug",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Lava Dock Mid",
+          "native_asset": "Tarslug",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Lava Fields Left",
+          "native_asset": "Tarslug",
+          "lure": -1,
+          "weight": 0.20000000298023224,
+          "difficulty": 1
+        }
       ]
     },
     {
@@ -616,6 +1276,50 @@
         "Bay Kelp Lower",
         "Bay Kelp Upper",
         "Bay Kelp West"
+      ],
+      "catches": [
+        {
+          "group": "Bay Generic",
+          "native_asset": "Worm",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Kelp East",
+          "native_asset": "Worm",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Kelp Entrance",
+          "native_asset": "Worm",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Kelp Lower",
+          "native_asset": "Worm",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Kelp Upper",
+          "native_asset": "Worm",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Kelp West",
+          "native_asset": "Worm",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 1
+        }
       ]
     },
     {
@@ -633,6 +1337,36 @@
         "Shellwood",
         "Shellwood High",
         "Shellwood Low"
+      ],
+      "catches": [
+        {
+          "group": "Greymoor",
+          "native_asset": "Kite",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Shellwood",
+          "native_asset": "Kite",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Shellwood High",
+          "native_asset": "Kite",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Shellwood Low",
+          "native_asset": "Kite",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -650,6 +1384,36 @@
         "Lava Dock High",
         "Lava Marrow Left",
         "Lava Marrow Right"
+      ],
+      "catches": [
+        {
+          "group": "Lava",
+          "native_asset": "Bone Basic",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Lava Dock High",
+          "native_asset": "Bone Basic",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 1
+        },
+        {
+          "group": "Lava Marrow Left",
+          "native_asset": "Bone Basic",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 1
+        },
+        {
+          "group": "Lava Marrow Right",
+          "native_asset": "Bone Basic",
+          "lure": -1,
+          "weight": 0.4000000059604645,
+          "difficulty": 1
+        }
       ]
     },
     {
@@ -668,6 +1432,43 @@
         "Peak High",
         "Peak Low",
         "Peak Mid"
+      ],
+      "catches": [
+        {
+          "group": "Peak",
+          "native_asset": "Iceflake",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Peak Core",
+          "native_asset": "Iceflake",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 1
+        },
+        {
+          "group": "Peak High",
+          "native_asset": "Iceflake",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Peak Low",
+          "native_asset": "Iceflake",
+          "lure": -1,
+          "weight": 0.20000000298023224,
+          "difficulty": 1
+        },
+        {
+          "group": "Peak Mid",
+          "native_asset": "Iceflake",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 1
+        }
       ]
     },
     {
@@ -684,6 +1485,29 @@
         "Peak",
         "Peak Core",
         "Peak High"
+      ],
+      "catches": [
+        {
+          "group": "Peak",
+          "native_asset": "Grand Iceflake",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Peak Core",
+          "native_asset": "Grand Iceflake",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Peak High",
+          "native_asset": "Grand Iceflake",
+          "lure": -1,
+          "weight": 0.25,
+          "difficulty": 1
+        }
       ]
     },
     {
@@ -707,6 +1531,78 @@
         "Swamp Sinners High",
         "Swamp Sinners Low",
         "Swamp Sinners Mid"
+      ],
+      "catches": [
+        {
+          "group": "Swamp",
+          "native_asset": "Swamp Worm",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Swamp Aqueduct High",
+          "native_asset": "Swamp Worm",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 2
+        },
+        {
+          "group": "Swamp Aqueduct Low",
+          "native_asset": "Swamp Worm",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 2
+        },
+        {
+          "group": "Swamp Bilewater High",
+          "native_asset": "Swamp Worm",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Swamp Bilewater Low",
+          "native_asset": "Swamp Worm",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Swamp Bilewater Pens Outer",
+          "native_asset": "Swamp Worm",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Swamp Bilewater Weavehome",
+          "native_asset": "Swamp Worm",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Swamp Sinners High",
+          "native_asset": "Swamp Worm",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Swamp Sinners Low",
+          "native_asset": "Swamp Worm",
+          "lure": -1,
+          "weight": 0.6000000238418579,
+          "difficulty": 2
+        },
+        {
+          "group": "Swamp Sinners Mid",
+          "native_asset": "Swamp Worm",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -724,6 +1620,36 @@
         "Moss",
         "Moss Crawl",
         "Moss Weave"
+      ],
+      "catches": [
+        {
+          "group": "Bonegrave",
+          "native_asset": "Moss",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 1
+        },
+        {
+          "group": "Moss",
+          "native_asset": "Moss",
+          "lure": -1,
+          "weight": 0.6000000238418579,
+          "difficulty": 1
+        },
+        {
+          "group": "Moss Crawl",
+          "native_asset": "Moss",
+          "lure": -1,
+          "weight": 0.6000000238418579,
+          "difficulty": 1
+        },
+        {
+          "group": "Moss Weave",
+          "native_asset": "Moss",
+          "lure": -1,
+          "weight": 0.6000000238418579,
+          "difficulty": 1
+        }
       ]
     },
     {
@@ -742,6 +1668,43 @@
         "Swamp Sinners High",
         "Swamp Sinners Low",
         "Swamp Sinners Mid"
+      ],
+      "catches": [
+        {
+          "group": "Swamp",
+          "native_asset": "Mucklip",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        },
+        {
+          "group": "Swamp Bilewater Low",
+          "native_asset": "Mucklip",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 3
+        },
+        {
+          "group": "Swamp Sinners High",
+          "native_asset": "Mucklip",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 3
+        },
+        {
+          "group": "Swamp Sinners Low",
+          "native_asset": "Mucklip",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        },
+        {
+          "group": "Swamp Sinners Mid",
+          "native_asset": "Mucklip",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 3
+        }
       ]
     },
     {
@@ -760,6 +1723,43 @@
         "Peak High",
         "Peak Low",
         "Peak Mid"
+      ],
+      "catches": [
+        {
+          "group": "Peak",
+          "native_asset": "Iceshard",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Peak Core",
+          "native_asset": "Iceshard",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Peak High",
+          "native_asset": "Iceshard",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 2
+        },
+        {
+          "group": "Peak Low",
+          "native_asset": "Iceshard",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Peak Mid",
+          "native_asset": "Iceshard",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -775,6 +1775,22 @@
       "groups": [
         "Greymoor",
         "Greymoor Wisp"
+      ],
+      "catches": [
+        {
+          "group": "Greymoor",
+          "native_asset": "Wispcroak",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        },
+        {
+          "group": "Greymoor Wisp",
+          "native_asset": "Wispcroak",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        }
       ]
     },
     {
@@ -795,6 +1811,57 @@
         "Moss Weave",
         "Moss Weave Low",
         "Verdania"
+      ],
+      "catches": [
+        {
+          "group": "Bonegrave",
+          "native_asset": "Dragonfly",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Memorium Verdania",
+          "native_asset": "Dragonfly",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Moss",
+          "native_asset": "Dragonfly",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Moss Crawl",
+          "native_asset": "Dragonfly",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 2
+        },
+        {
+          "group": "Moss Weave",
+          "native_asset": "Dragonfly",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Moss Weave Low",
+          "native_asset": "Dragonfly",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 2
+        },
+        {
+          "group": "Verdania",
+          "native_asset": "Dragonfly",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -814,6 +1881,50 @@
         "Bay Kelp Lower",
         "Bay Kelp Upper",
         "Bay Kelp West"
+      ],
+      "catches": [
+        {
+          "group": "Bay Kelp Deep",
+          "native_asset": "Deep Worm",
+          "lure": 2,
+          "weight": 0.30000001192092896,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Kelp East",
+          "native_asset": "Deep Worm",
+          "lure": 2,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Kelp Entrance",
+          "native_asset": "Deep Worm",
+          "lure": 2,
+          "weight": 0.30000001192092896,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Kelp Lower",
+          "native_asset": "Deep Worm",
+          "lure": 2,
+          "weight": 0.800000011920929,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Kelp Upper",
+          "native_asset": "Deep Worm",
+          "lure": 2,
+          "weight": 0.30000001192092896,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Kelp West",
+          "native_asset": "Deep Worm",
+          "lure": 2,
+          "weight": 0.5,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -831,6 +1942,36 @@
         "Bay Blue Island Basement",
         "Bay Blue Island Left",
         "Bay Blue Island Right"
+      ],
+      "catches": [
+        {
+          "group": "Bay Blue Island",
+          "native_asset": "Deep Jelly",
+          "lure": 2,
+          "weight": 0.30000001192092896,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Blue Island Basement",
+          "native_asset": "Deep Jelly",
+          "lure": 2,
+          "weight": 0.15000000596046448,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Blue Island Left",
+          "native_asset": "Deep Jelly",
+          "lure": 2,
+          "weight": 0.4000000059604645,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Blue Island Right",
+          "native_asset": "Deep Jelly",
+          "lure": 2,
+          "weight": 0.699999988079071,
+          "difficulty": 1
+        }
       ]
     },
     {
@@ -849,6 +1990,43 @@
         "Bay Kelp Lower",
         "Bay Kelp Upper",
         "Bay Kelp West"
+      ],
+      "catches": [
+        {
+          "group": "Bay Kelp East",
+          "native_asset": "Blue Jelly",
+          "lure": 2,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Kelp Entrance",
+          "native_asset": "Blue Jelly",
+          "lure": 2,
+          "weight": 0.5,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Kelp Lower",
+          "native_asset": "Blue Jelly",
+          "lure": 2,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Kelp Upper",
+          "native_asset": "Blue Jelly",
+          "lure": 2,
+          "weight": 0.5,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Kelp West",
+          "native_asset": "Blue Jelly",
+          "lure": 2,
+          "weight": 1.0,
+          "difficulty": 1
+        }
       ]
     },
     {
@@ -870,6 +2048,64 @@
         "Bay Mansion Basement",
         "Bay Raft",
         "Bay Treasure Island"
+      ],
+      "catches": [
+        {
+          "group": "Bay Blue Island",
+          "native_asset": "Blue Prawn",
+          "lure": 2,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Blue Island Basement",
+          "native_asset": "Blue Prawn",
+          "lure": 2,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Blue Island Left",
+          "native_asset": "Blue Prawn",
+          "lure": 2,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Blue Island Right",
+          "native_asset": "Blue Prawn",
+          "lure": 2,
+          "weight": 0.800000011920929,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Mansion",
+          "native_asset": "Blue Prawn",
+          "lure": 2,
+          "weight": 0.15000000596046448,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Mansion Basement",
+          "native_asset": "Blue Prawn",
+          "lure": 2,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Raft",
+          "native_asset": "Blue Prawn",
+          "lure": 2,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Treasure Island",
+          "native_asset": "Blue Prawn",
+          "lure": 2,
+          "weight": 0.5,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -887,6 +2123,36 @@
         "Bay Reef Left",
         "Bay Reef Mid",
         "Bay Reef Right"
+      ],
+      "catches": [
+        {
+          "group": "Bay Generic",
+          "native_asset": "Hermit Pod",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Reef Left",
+          "native_asset": "Hermit Pod",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Reef Mid",
+          "native_asset": "Hermit Pod",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Reef Right",
+          "native_asset": "Hermit Pod",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -904,6 +2170,36 @@
         "Shellwood",
         "Shellwood Low",
         "Shellwood Under"
+      ],
+      "catches": [
+        {
+          "group": "Memorium Shellwood",
+          "native_asset": "Pondskater",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 2
+        },
+        {
+          "group": "Shellwood",
+          "native_asset": "Pondskater",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Shellwood Low",
+          "native_asset": "Pondskater",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Shellwood Under",
+          "native_asset": "Pondskater",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -922,6 +2218,43 @@
         "Greymoor Craw Room",
         "Greymoor High",
         "Greymoor Low"
+      ],
+      "catches": [
+        {
+          "group": "Greymoor",
+          "native_asset": "Greyrag",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Greymoor Craw",
+          "native_asset": "Greyrag",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Greymoor Craw Room",
+          "native_asset": "Greyrag",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Greymoor High",
+          "native_asset": "Greyrag",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Greymoor Low",
+          "native_asset": "Greyrag",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -938,6 +2271,29 @@
         "Bay Clam",
         "Bay Pillars",
         "Bay Treasure Island"
+      ],
+      "catches": [
+        {
+          "group": "Bay Clam",
+          "native_asset": "Red Crab",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Pillars",
+          "native_asset": "Red Crab",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Treasure Island",
+          "native_asset": "Red Crab",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -952,6 +2308,15 @@
       ],
       "groups": [
         "Sprintmaster Cave"
+      ],
+      "catches": [
+        {
+          "group": "Sprintmaster Cave",
+          "native_asset": "Sail",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        }
       ]
     },
     {
@@ -968,6 +2333,29 @@
         "Bay Clam",
         "Bay Generic",
         "Bay Tavern"
+      ],
+      "catches": [
+        {
+          "group": "Bay Clam",
+          "native_asset": "Urchin",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Generic",
+          "native_asset": "Urchin",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Tavern",
+          "native_asset": "Urchin",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        }
       ]
     },
     {
@@ -984,6 +2372,29 @@
         "Swamp",
         "Swamp Bilewater Pens",
         "Swamp Bilewater Pens Outer"
+      ],
+      "catches": [
+        {
+          "group": "Swamp",
+          "native_asset": "Muckbaby",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Swamp Bilewater Pens",
+          "native_asset": "Muckbaby",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Swamp Bilewater Pens Outer",
+          "native_asset": "Muckbaby",
+          "lure": -1,
+          "weight": 0.6000000238418579,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -1013,6 +2424,120 @@
         "Swamp Sinners High",
         "Swamp Sinners Low",
         "Swamp Sinners Mid"
+      ],
+      "catches": [
+        {
+          "group": "Greymoor",
+          "native_asset": "Scuttler",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Greymoor High",
+          "native_asset": "Scuttler",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 1
+        },
+        {
+          "group": "Greymoor Low",
+          "native_asset": "Scuttler",
+          "lure": -1,
+          "weight": 0.20000000298023224,
+          "difficulty": 1
+        },
+        {
+          "group": "Greymoor Wisp",
+          "native_asset": "Scuttler",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 1
+        },
+        {
+          "group": "Memorium Shellwood",
+          "native_asset": "Scuttler",
+          "lure": -1,
+          "weight": 0.4000000059604645,
+          "difficulty": 1
+        },
+        {
+          "group": "Moss Weave",
+          "native_asset": "Scuttler",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 1
+        },
+        {
+          "group": "Pharloom Generic",
+          "native_asset": "Scuttler",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Shellwood",
+          "native_asset": "Scuttler",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 1
+        },
+        {
+          "group": "Shellwood High",
+          "native_asset": "Scuttler",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 1
+        },
+        {
+          "group": "Shellwood Low",
+          "native_asset": "Scuttler",
+          "lure": -1,
+          "weight": 0.20000000298023224,
+          "difficulty": 1
+        },
+        {
+          "group": "Shellwood Under",
+          "native_asset": "Scuttler",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 1
+        },
+        {
+          "group": "Slab",
+          "native_asset": "Scuttler",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 1
+        },
+        {
+          "group": "Swamp",
+          "native_asset": "Scuttler",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Swamp Sinners High",
+          "native_asset": "Scuttler",
+          "lure": -1,
+          "weight": 0.10000000149011612,
+          "difficulty": 1
+        },
+        {
+          "group": "Swamp Sinners Low",
+          "native_asset": "Scuttler",
+          "lure": -1,
+          "weight": 0.20000000298023224,
+          "difficulty": 1
+        },
+        {
+          "group": "Swamp Sinners Mid",
+          "native_asset": "Scuttler",
+          "lure": -1,
+          "weight": 0.10000000149011612,
+          "difficulty": 1
+        }
       ]
     },
     {
@@ -1028,6 +2553,22 @@
       "groups": [
         "Bay Clam",
         "Bay Town"
+      ],
+      "catches": [
+        {
+          "group": "Bay Clam",
+          "native_asset": "Sea Crab",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Town",
+          "native_asset": "Sea Crab",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 1
+        }
       ]
     },
     {
@@ -1046,6 +2587,43 @@
         "Bay Kelp Lower",
         "Bay Kelp Upper",
         "Bay Kelp West"
+      ],
+      "catches": [
+        {
+          "group": "Bay Generic",
+          "native_asset": "Jelly",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Kelp East",
+          "native_asset": "Jelly",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Kelp Lower",
+          "native_asset": "Jelly",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Kelp Upper",
+          "native_asset": "Jelly",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Kelp West",
+          "native_asset": "Jelly",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 1
+        }
       ]
     },
     {
@@ -1062,6 +2640,29 @@
         "Moss Weave Low",
         "Swamp Bilewater Weavehome",
         "Swamp Bilewater Weavehome Salt"
+      ],
+      "catches": [
+        {
+          "group": "Moss Weave Low",
+          "native_asset": "Servitor",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Swamp Bilewater Weavehome",
+          "native_asset": "Servitor",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Swamp Bilewater Weavehome Salt",
+          "native_asset": "Servitor",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -1079,6 +2680,36 @@
         "Lava Cauldron Core",
         "Lava Fields Right",
         "Lava Fields_Mid"
+      ],
+      "catches": [
+        {
+          "group": "Lava Cauldron",
+          "native_asset": "Shardswimmer",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Lava Cauldron Core",
+          "native_asset": "Shardswimmer",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Lava Fields Right",
+          "native_asset": "Shardswimmer",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Lava Fields_Mid",
+          "native_asset": "Shardswimmer",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -1096,6 +2727,36 @@
         "Bay Reef Left",
         "Bay Reef Mid",
         "Bay Reef Right"
+      ],
+      "catches": [
+        {
+          "group": "Bay Generic",
+          "native_asset": "Hermit Basic",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Reef Left",
+          "native_asset": "Hermit Basic",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Reef Mid",
+          "native_asset": "Hermit Basic",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Reef Right",
+          "native_asset": "Hermit Basic",
+          "lure": -1,
+          "weight": 0.4000000059604645,
+          "difficulty": 1
+        }
       ]
     },
     {
@@ -1113,6 +2774,36 @@
         "Lava Fields Left",
         "Lava Fields Right",
         "Lava Fields_Mid"
+      ],
+      "catches": [
+        {
+          "group": "Lava",
+          "native_asset": "Bone Urchin",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Lava Fields Left",
+          "native_asset": "Bone Urchin",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 1
+        },
+        {
+          "group": "Lava Fields Right",
+          "native_asset": "Bone Urchin",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Lava Fields_Mid",
+          "native_asset": "Bone Urchin",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        }
       ]
     },
     {
@@ -1135,6 +2826,71 @@
         "Bay Town",
         "Bay Twins",
         "Swamp Bilewater Weavehome Salt"
+      ],
+      "catches": [
+        {
+          "group": "Bay Fort",
+          "native_asset": "Sea Slug",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Fort Inside",
+          "native_asset": "Sea Slug",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Generic",
+          "native_asset": "Sea Slug",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Kelp Entrance",
+          "native_asset": "Sea Slug",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Left",
+          "native_asset": "Sea Slug",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Tavern",
+          "native_asset": "Sea Slug",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Town",
+          "native_asset": "Sea Slug",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 1
+        },
+        {
+          "group": "Bay Twins",
+          "native_asset": "Sea Slug",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 1
+        },
+        {
+          "group": "Swamp Bilewater Weavehome Salt",
+          "native_asset": "Sea Slug",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 1
+        }
       ]
     },
     {
@@ -1150,6 +2906,22 @@
       "groups": [
         "Lava Cauldron",
         "Lava Cauldron Core"
+      ],
+      "catches": [
+        {
+          "group": "Lava Cauldron",
+          "native_asset": "Cauldron Bug",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Lava Cauldron Core",
+          "native_asset": "Cauldron Bug",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -1169,6 +2941,50 @@
         "Bay Kelp Lower",
         "Bay Kelp Upper",
         "Bay Kelp West"
+      ],
+      "catches": [
+        {
+          "group": "Bay Generic",
+          "native_asset": "Seahorse",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Kelp East",
+          "native_asset": "Seahorse",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Kelp Entrance",
+          "native_asset": "Seahorse",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Kelp Lower",
+          "native_asset": "Seahorse",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Kelp Upper",
+          "native_asset": "Seahorse",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Kelp West",
+          "native_asset": "Seahorse",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -1185,6 +3001,29 @@
         "Bay Pillars",
         "Bay Tavern",
         "Bay Twins"
+      ],
+      "catches": [
+        {
+          "group": "Bay Pillars",
+          "native_asset": "Spindle",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Tavern",
+          "native_asset": "Spindle",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Twins",
+          "native_asset": "Spindle",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -1201,6 +3040,29 @@
         "Swamp",
         "Swamp Aqueduct High",
         "Swamp Aqueduct Low"
+      ],
+      "catches": [
+        {
+          "group": "Swamp",
+          "native_asset": "Mosquito Larva Spit",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        },
+        {
+          "group": "Swamp Aqueduct High",
+          "native_asset": "Mosquito Larva Spit",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        },
+        {
+          "group": "Swamp Aqueduct Low",
+          "native_asset": "Mosquito Larva Spit",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 3
+        }
       ]
     },
     {
@@ -1219,6 +3081,43 @@
         "Shellwood High",
         "Shellwood Low",
         "Shellwood Under"
+      ],
+      "catches": [
+        {
+          "group": "Memorium Shellwood",
+          "native_asset": "Stick",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "Shellwood",
+          "native_asset": "Stick",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Shellwood High",
+          "native_asset": "Stick",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Shellwood Low",
+          "native_asset": "Stick",
+          "lure": -1,
+          "weight": 0.20000000298023224,
+          "difficulty": 2
+        },
+        {
+          "group": "Shellwood Under",
+          "native_asset": "Stick",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -1236,6 +3135,36 @@
         "Greymoor Craw",
         "Greymoor Craw Room",
         "Greymoor Low"
+      ],
+      "catches": [
+        {
+          "group": "Greymoor",
+          "native_asset": "Chunky",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        },
+        {
+          "group": "Greymoor Craw",
+          "native_asset": "Chunky",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        },
+        {
+          "group": "Greymoor Craw Room",
+          "native_asset": "Chunky",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 3
+        },
+        {
+          "group": "Greymoor Low",
+          "native_asset": "Chunky",
+          "lure": -1,
+          "weight": 0.10000000149011612,
+          "difficulty": 3
+        }
       ]
     },
     {
@@ -1257,6 +3186,64 @@
         "Bay Town",
         "Bay Twins",
         "Swamp Bilewater Weavehome Salt"
+      ],
+      "catches": [
+        {
+          "group": "Bay Fort",
+          "native_asset": "Prawn Baby",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Fort Inside",
+          "native_asset": "Prawn Baby",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Generic",
+          "native_asset": "Prawn Baby",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Left",
+          "native_asset": "Prawn Baby",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Mansion",
+          "native_asset": "Prawn Baby",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Town",
+          "native_asset": "Prawn Baby",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Twins",
+          "native_asset": "Prawn Baby",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 2
+        },
+        {
+          "group": "Swamp Bilewater Weavehome Salt",
+          "native_asset": "Prawn Baby",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -1275,6 +3262,43 @@
         "Swamp Bilewater Low",
         "Swamp Bilewater Pens Outer",
         "Swamp Bilewater Weavehome"
+      ],
+      "catches": [
+        {
+          "group": "Swamp",
+          "native_asset": "Mosquito Larva",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Swamp Bilewater High",
+          "native_asset": "Mosquito Larva",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Swamp Bilewater Low",
+          "native_asset": "Mosquito Larva",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Swamp Bilewater Pens Outer",
+          "native_asset": "Mosquito Larva",
+          "lure": -1,
+          "weight": 0.30000001192092896,
+          "difficulty": 2
+        },
+        {
+          "group": "Swamp Bilewater Weavehome",
+          "native_asset": "Mosquito Larva",
+          "lure": -1,
+          "weight": 0.800000011920929,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -1292,6 +3316,36 @@
         "Bay Blue Island Basement",
         "Bay Blue Island Left",
         "Bay Blue Island Right"
+      ],
+      "catches": [
+        {
+          "group": "Bay Blue Island",
+          "native_asset": "Blue Tock",
+          "lure": 2,
+          "weight": 1.0,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Blue Island Basement",
+          "native_asset": "Blue Tock",
+          "lure": 2,
+          "weight": 0.25,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Blue Island Left",
+          "native_asset": "Blue Tock",
+          "lure": 2,
+          "weight": 0.6000000238418579,
+          "difficulty": 2
+        },
+        {
+          "group": "Bay Blue Island Right",
+          "native_asset": "Blue Tock",
+          "lure": 2,
+          "weight": 0.4000000059604645,
+          "difficulty": 2
+        }
       ]
     },
     {
@@ -1310,7 +3364,146 @@
         "Sprintmaster Cave",
         "White Lake",
         "White Lake Descent"
+      ],
+      "catches": [
+        {
+          "group": "Shakra Master Cave",
+          "native_asset": "Redwing",
+          "lure": -1,
+          "weight": 0.20000000298023224,
+          "difficulty": 2
+        },
+        {
+          "group": "Shakra Master Cave Outer",
+          "native_asset": "Redwing",
+          "lure": -1,
+          "weight": 0.6000000238418579,
+          "difficulty": 2
+        },
+        {
+          "group": "Sprintmaster Cave",
+          "native_asset": "Redwing",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "White Lake",
+          "native_asset": "Redwing",
+          "lure": -1,
+          "weight": 0.5,
+          "difficulty": 2
+        },
+        {
+          "group": "White Lake Descent",
+          "native_asset": "Redwing",
+          "lure": -1,
+          "weight": 1.0,
+          "difficulty": 2
+        }
       ]
     }
+  ],
+  "fishing_groups": [
+    "Bay Blue Island",
+    "Bay Blue Island Basement",
+    "Bay Blue Island Left",
+    "Bay Blue Island Right",
+    "Bay Clam",
+    "Bay Fort",
+    "Bay Fort Inside",
+    "Bay Generic",
+    "Bay Kelp Deep",
+    "Bay Kelp Deep Boss",
+    "Bay Kelp East",
+    "Bay Kelp Entrance",
+    "Bay Kelp Lower",
+    "Bay Kelp Psalm Cylinder",
+    "Bay Kelp Upper",
+    "Bay Kelp West",
+    "Bay Left",
+    "Bay Mansion",
+    "Bay Mansion Basement",
+    "Bay Open Sea",
+    "Bay Pillars",
+    "Bay Raft",
+    "Bay Reef Left",
+    "Bay Reef Mid",
+    "Bay Reef Right",
+    "Bay Tavern",
+    "Bay Town",
+    "Bay Treasure Island",
+    "Bay Twins",
+    "Bonegrave",
+    "Citadel",
+    "Citadel Fountain",
+    "Citadel Junk Only",
+    "Citadel Spa",
+    "Citadel Towers High",
+    "Citadel Towers Low",
+    "Flea Spa",
+    "Greymoor",
+    "Greymoor Craw",
+    "Greymoor Craw Room",
+    "Greymoor High",
+    "Greymoor Low",
+    "Greymoor Wisp",
+    "Item Beast Shard",
+    "Item Pristine Core",
+    "Item Rosary String Frayed",
+    "Item Rosary String Huge",
+    "Item Rosary String Large",
+    "Item Rosary String Medium",
+    "Item Shard Pouch",
+    "Lava",
+    "Lava Cauldron",
+    "Lava Cauldron Core",
+    "Lava Dock High",
+    "Lava Dock Low",
+    "Lava Dock Mid",
+    "Lava Fields Left",
+    "Lava Fields Right",
+    "Lava Fields_Mid",
+    "Lava Marrow Left",
+    "Lava Marrow Low",
+    "Lava Marrow Right",
+    "Lava Marrow Weave",
+    "Memorium Shellwood",
+    "Memorium Verdania",
+    "Moss",
+    "Moss Crawl",
+    "Moss Weave",
+    "Moss Weave Low",
+    "No Reelbugs",
+    "Peak",
+    "Peak Core",
+    "Peak High",
+    "Peak Low",
+    "Peak Mid",
+    "Pharloom Generic",
+    "Shakra Master Cave",
+    "Shakra Master Cave Outer",
+    "Shellwood",
+    "Shellwood High",
+    "Shellwood Low",
+    "Shellwood Under",
+    "Slab",
+    "Sprintmaster Cave",
+    "Swamp",
+    "Swamp Aqueduct High",
+    "Swamp Aqueduct Low",
+    "Swamp Bilewater High",
+    "Swamp Bilewater Junk Only",
+    "Swamp Bilewater Low",
+    "Swamp Bilewater Pens",
+    "Swamp Bilewater Pens Outer",
+    "Swamp Bilewater Weavehome",
+    "Swamp Bilewater Weavehome Salt",
+    "Swamp Sinners High",
+    "Swamp Sinners Low",
+    "Swamp Sinners Mid",
+    "Verdania",
+    "White Lake",
+    "White Lake Descent"
   ]
 }

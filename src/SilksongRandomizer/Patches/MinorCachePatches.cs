@@ -1289,18 +1289,26 @@ namespace SilksongRandomizer.Patches
         {
             private static void Prefix(Breakable __instance,
                 ref MinMaxInt ___smallGeoDrops,
-                out Tuple<SaveState, string, MinMaxInt> __state)
+                ref MinMaxInt ___mediumGeoDrops,
+                ref MinMaxInt ___largeGeoDrops,
+                ref MinMaxInt ___largeSmoothGeoDrops,
+                ref MinMaxInt ___shellShardDrops,
+                out Tuple<SaveState, string, MinMaxInt[]> __state)
             {
                 __state = null;
                 if (__instance.IsBroken || !TryGetSeededEntry(__instance,
                     MinorCacheManifest.SourceKind.Breakable, out SaveState state,
                     out MinorCacheManifest.Entry entry)) return;
-                __state = Tuple.Create(state, entry.LocationName, ___smallGeoDrops);
-                ___smallGeoDrops = new MinMaxInt(0, 0);
+                __state = Tuple.Create(state, entry.LocationName, new[] {
+                    ___smallGeoDrops, ___mediumGeoDrops, ___largeGeoDrops,
+                    ___largeSmoothGeoDrops, ___shellShardDrops
+                });
+                ___smallGeoDrops = ___mediumGeoDrops = ___largeGeoDrops =
+                    ___largeSmoothGeoDrops = ___shellShardDrops = new MinMaxInt(0, 0);
             }
 
             private static void Postfix(Breakable __instance,
-                Tuple<SaveState, string, MinMaxInt> __state)
+                Tuple<SaveState, string, MinMaxInt[]> __state)
             {
                 if (__state != null && __instance.IsBroken &&
                     !__state.Item1.IsLocationChecked(__state.Item2))
@@ -1312,9 +1320,20 @@ namespace SilksongRandomizer.Patches
 
             private static Exception Finalizer(Exception __exception,
                 ref MinMaxInt ___smallGeoDrops,
-                Tuple<SaveState, string, MinMaxInt> __state)
+                ref MinMaxInt ___mediumGeoDrops,
+                ref MinMaxInt ___largeGeoDrops,
+                ref MinMaxInt ___largeSmoothGeoDrops,
+                ref MinMaxInt ___shellShardDrops,
+                Tuple<SaveState, string, MinMaxInt[]> __state)
             {
-                if (__state != null) ___smallGeoDrops = __state.Item3;
+                if (__state != null)
+                {
+                    ___smallGeoDrops = __state.Item3[0];
+                    ___mediumGeoDrops = __state.Item3[1];
+                    ___largeGeoDrops = __state.Item3[2];
+                    ___largeSmoothGeoDrops = __state.Item3[3];
+                    ___shellShardDrops = __state.Item3[4];
+                }
                 return __exception;
             }
         }

@@ -17,6 +17,10 @@ namespace SilksongRandomizer
             Catalogue["items"].Children<JObject>().ToDictionary(row => (string)row["name"]);
         internal static readonly Dictionary<string, JObject> FishByAsset =
             Catalogue["fish"].Children<JObject>().ToDictionary(row => (string)row["asset"]);
+        private static readonly Dictionary<string, string> FishIconAssets =
+            FishByAsset.Values.SelectMany(row => new[] { "name", "location", "asset" }
+                .Select(key => new KeyValuePair<string, string>((string)row[key], (string)row["asset"])))
+                .ToDictionary(pair => pair.Key, pair => pair.Value, StringComparer.OrdinalIgnoreCase);
         [ThreadStatic] private static int grantDepth;
         internal static bool IsGranting => grantDepth > 0;
 
@@ -45,6 +49,7 @@ namespace SilksongRandomizer
                     case "crest": GrantSeafarer(); break;
                     case "tool": ItemGrants.GrantTool(asset); break;
                     case "collectable": GrantCollectable(row); break;
+                    case "relic": ItemGrants.GrantRelic(asset); break;
                     case "flag":
                         PlayerData.instance.SetBool((string)row["flag"], true);
                         CollectableItemManager.IncrementVersion();
@@ -99,6 +104,9 @@ namespace SilksongRandomizer
 
         internal static bool IsSeafarer(string name) => name == "Seafarer" || name == "Seafarer_v2";
 
+        internal static bool IsPreparedRelic(string asset) => ItemsByName.Values.Any(
+            row => (string)row["kind"] == "relic" && (string)row["asset"] == asset);
+
         private static void SynchronizeSeafarerSlots(string incoming)
         {
             foreach (string name in new[] { "Seafarer", "Seafarer_v2" })
@@ -123,6 +131,8 @@ namespace SilksongRandomizer
 
         internal static Sprite GetIcon(string name)
         {
+            if (FishIconAssets.TryGetValue(name, out string fishAsset))
+                return CollectableItemManager.GetItemByName(fishAsset)?.GetIcon(CollectableItem.ReadSource.GetPopup);
             if (!ItemsByName.TryGetValue(name, out JObject row)) return null;
             string asset = (string)row["asset"];
             switch ((string)row["kind"])
@@ -130,6 +140,7 @@ namespace SilksongRandomizer
                 case "crest": return ToolItemManager.GetCrestByName("Seafarer")?.CrestSprite;
                 case "tool": return ToolItemManager.GetToolByName(asset)?.InventorySpriteBase;
                 case "collectable": return CollectableItemManager.GetItemByName(asset)?.GetIcon(CollectableItem.ReadSource.GetPopup);
+                case "relic": return CollectableRelicManager.GetRelic(asset)?.GetPopupIcon();
                 case "flag": return string.IsNullOrEmpty(asset) ? null : Utils.FindToolScriptableObject<PlayerDataCollectable>(asset)?.GetPopupIcon();
                 default: return null;
             }

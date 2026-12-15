@@ -151543,8 +151543,11 @@
     "Room Node: far-fields/far-fields-entrance-west#upper-left-platforms": "Far Fields Entrance West / upper left platforms",
     "Room Node: far-fields/far-fields-entrance-west#upper-right-platforms": "Far Fields Entrance West / upper right platforms",
     "Room Node: far-fields/far-fields-fort-flea-rescue#camp": "Far Fields Fort Flea Rescue / camp",
+    "Room Node: far-fields/far-fields-fort-flea-rescue#camp-hangoff": "Far Fields Fort Flea Rescue / camp hangoff",
     "Room Node: far-fields/far-fields-fort-flea-rescue#ceiling-exit-area": "Far Fields Fort Flea Rescue / ceiling exit area",
     "Room Node: far-fields/far-fields-fort-flea-rescue#flea-rescue-area": "Far Fields Fort Flea Rescue / flea rescue area",
+    "Room Node: far-fields/far-fields-fort-flea-rescue#fort-attic": "Far Fields Fort Flea Rescue / fort attic",
+    "Room Node: far-fields/far-fields-fort-flea-rescue#fort-column": "Far Fields Fort Flea Rescue / fort column",
     "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area": "Far Fields Fort Flea Rescue / left exit area",
     "Room Node: far-fields/far-fields-fort-lower-passage#rosary-threads": "Far Fields Fort Lower Passage / rosary threads",
     "Room Node: far-fields/far-fields-fort-lower-passage#the-highest-highs": "Far Fields Fort Lower Passage / the highest highs",
@@ -394292,211 +394295,33 @@
         "alternatives": [
           {
             "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Faydown Cloak"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Silk Soar"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Crest: Shaman",
-              "Technique: Crest Pogo 1",
-              "Technique: Enemy Pogo 1"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Crest: Shaman",
-              "Technique: Crest Pogo 1",
-              "Capability: Sprint"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Crest: Shaman",
-              "Technique: Crest Pogo 1",
-              "Directional: Clawline Right"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Crest: Shaman",
-              "Technique: Crest Pogo 1",
-              "Usable Sharpdart",
-              "Loadout: Crest: Shaman + Usable Sharpdart"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Usable Scuttlebrace",
-              "Swift Step",
-              "Technique: Scuttlebrace 1",
-              "Usable Flea Brew",
-              "Technique: Flea Brew Stall 1",
-              "Loadout: Usable Flea Brew + Usable Scuttlebrace"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Usable Scuttlebrace",
-              "Swift Step",
-              "Technique: Scuttlebrace 1",
-              "Usable Skill: Cross Stitch",
-              "Technique: Silk Skill Stall 1",
-              "Loadout: Usable Scuttlebrace + Usable Skill: Cross Stitch"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Usable Scuttlebrace",
-              "Swift Step",
-              "Technique: Scuttlebrace 1",
-              "Usable Skill: Rune Rage",
-              "Technique: Silk Skill Stall 1",
-              "Loadout: Usable Scuttlebrace + Usable Skill: Rune Rage"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Usable Scuttlebrace",
-              "Swift Step",
-              "Technique: Scuttlebrace 1",
-              "Usable Skill: Thread Storm",
-              "Technique: Silk Skill Stall 1",
-              "Loadout: Usable Scuttlebrace + Usable Skill: Thread Storm"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Directional: Cling Grip Left",
-              "Directional: Cling Grip Right"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Directional: Cling Grip Left",
-              "Capability: Sprint"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Directional: Cling Grip Left",
-              "Crest: Beast",
-              "Technique: Crest Pogo 1"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Directional: Cling Grip Left",
-              "Usable Sharpdart"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Directional: Cling Grip Left",
-              "Directional: Clawline Right"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Directional: Cling Grip Left",
-              "Crest: Beast",
-              "Needle Strike",
-              "Technique: Needle Strike 1"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Directional: Cling Grip Left",
-              "Crest: Architect",
-              "Needle Strike",
-              "Technique: Needle Strike 1"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Directional: Cling Grip Right",
-              "Directional: Dash Left"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Directional: Cling Grip Right",
-              "Crest: Beast",
-              "Technique: Crest Pogo 1"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Directional: Cling Grip Right",
-              "Usable Sharpdart"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Directional: Cling Grip Right",
-              "Directional: Clawline Left"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Directional: Cling Grip Right",
-              "Crest: Beast",
-              "Needle Strike",
-              "Technique: Needle Strike 1"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Directional: Cling Grip Right",
-              "Crest: Architect",
-              "Needle Strike",
-              "Technique: Needle Strike 1"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Directional: Cling Grip Right",
-              "Drifter's Cloak"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Directional: Cling Grip Right",
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp-hangoff",
               "Directional: Ledge Grab Left"
             ]
           },
           {
             "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#ceiling-exit-area"
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp-hangoff",
+              "Directional: Cling Grip Left"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp-hangoff",
+              "Faydown Cloak"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp-hangoff",
+              "Usable Scuttlebrace",
+              "Swift Step",
+              "Technique: Scuttlebrace 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-attic"
             ]
           },
           {
@@ -394557,56 +394382,141 @@
           }
         ]
       },
-      "Room Node: far-fields/far-fields-fort-flea-rescue#ceiling-exit-area": {
+      "Room Node: far-fields/far-fields-fort-flea-rescue#camp-hangoff": {
         "alternatives": [
           {
             "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#flea-rescue-area",
-              "Directional: Ledge Grab Left",
-              "Directional: Ledge Grab Right"
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp"
             ]
           },
           {
             "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#flea-rescue-area",
-              "Faydown Cloak"
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-column",
+              "Directional: Ledge Grab Left"
             ]
           },
           {
             "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#flea-rescue-area",
-              "Silk Soar"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#flea-rescue-area",
-              "Directional: Clawline Left"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#flea-rescue-area",
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-column",
               "Directional: Cling Grip Left"
             ]
           },
           {
             "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#flea-rescue-area",
-              "Directional: Cling Grip Right"
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-column",
+              "Faydown Cloak"
             ]
           },
           {
             "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#camp",
-              "Technique: Enemy Pogo 1",
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-column",
+              "Silk Soar"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-column",
+              "Crest: Shaman",
+              "Technique: Crest Pogo 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-column",
+              "Crest: Beast",
+              "Needle Strike",
+              "Technique: Needle Strike 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-column",
+              "Directional: Cling Grip Right",
+              "Directional: Dash Left"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-column",
+              "Directional: Cling Grip Right",
+              "Directional: Clawline Left"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-column",
+              "Directional: Cling Grip Right",
+              "Crest: Beast",
+              "Technique: Crest Pogo 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-column",
+              "Directional: Cling Grip Right",
+              "Usable Sharpdart"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-column",
+              "Directional: Cling Grip Right",
+              "Crest: Architect",
+              "Needle Strike",
+              "Technique: Needle Strike 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-column",
+              "Usable Scuttlebrace",
+              "Swift Step",
+              "Technique: Scuttlebrace 1",
+              "Option: Proficient Movement",
               "Directional: Ledge Grab Right"
             ]
           },
           {
             "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#camp",
-              "Technique: Enemy Pogo 1",
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-column",
+              "Usable Scuttlebrace",
+              "Swift Step",
+              "Technique: Scuttlebrace 1",
+              "Option: Proficient Movement",
+              "Option: Elite Ball Knowledge",
+              "Directional: Dash Left"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#flea-rescue-area"
+            ]
+          }
+        ]
+      },
+      "Room Node: far-fields/far-fields-fort-flea-rescue#ceiling-exit-area": {
+        "alternatives": [
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-attic",
+              "Directional: Ledge Grab Right"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-attic",
+              "Directional: Cling Grip Left"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-attic",
+              "Directional: Cling Grip Right"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-attic",
               "Usable Scuttlebrace",
               "Swift Step",
               "Technique: Scuttlebrace 1"
@@ -394614,38 +394524,90 @@
           },
           {
             "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#camp",
-              "Faydown Cloak"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#camp",
-              "Silk Soar"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#camp",
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-attic",
               "Directional: Clawline Right"
             ]
           },
           {
             "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#camp",
-              "Directional: Cling Grip Left"
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-attic",
+              "Usable Sharpdart"
             ]
           },
           {
             "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#camp",
-              "Directional: Cling Grip Right"
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-attic",
+              "Faydown Cloak"
             ]
           },
           {
             "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#camp",
-              "Capability: Sprint"
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-attic",
+              "Silk Soar"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-attic",
+              "Usable Flea Brew",
+              "Option: Flea Brew Jump Logic"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-attic",
+              "Crest: Beast",
+              "Technique: Crest Pogo 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-attic",
+              "Crest: Shaman",
+              "Technique: Crest Pogo 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-attic",
+              "Crest: Beast",
+              "Needle Strike",
+              "Technique: Needle Strike 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-attic",
+              "Crest: Wanderer",
+              "Needle Strike",
+              "Technique: Needle Strike 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-attic",
+              "Usable Voltvessels",
+              "Technique: Voltvessels Stall 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-attic",
+              "Usable Plasmium Phial",
+              "Technique: Plasmium Phial Stall 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-attic",
+              "Usable Flintslate",
+              "Technique: Flintslate Stall 2"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-attic",
+              "Crest: Architect"
             ]
           },
           {
@@ -394659,45 +394621,13 @@
         "alternatives": [
           {
             "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Directional: Ledge Grab Left",
-              "Directional: Ledge Grab Right"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Faydown Cloak"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Silk Soar"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Directional: Clawline Right"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
-              "Directional: Cling Grip Left",
-              "Directional: Cling Grip Right"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#ceiling-exit-area"
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-attic"
             ]
           },
           {
             "all_of": [
               "Room Node: far-fields/far-fields-fort-flea-rescue#camp",
-              "Directional: Ledge Grab Left"
+              "Directional: Ledge Grab Right"
             ]
           },
           {
@@ -394789,6 +394719,255 @@
               "Room Node: far-fields/far-fields-fort-flea-rescue#camp",
               "Crest: Architect"
             ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp-hangoff",
+              "Capability: Sprint"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp-hangoff",
+              "Directional: Clawline Right"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp-hangoff",
+              "Usable Sharpdart"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp-hangoff",
+              "Faydown Cloak"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp-hangoff",
+              "Silk Soar"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp-hangoff",
+              "Usable Flea Brew",
+              "Option: Flea Brew Jump Logic"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp-hangoff",
+              "Crest: Beast",
+              "Technique: Crest Pogo 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp-hangoff",
+              "Crest: Shaman",
+              "Technique: Crest Pogo 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp-hangoff",
+              "Crest: Beast",
+              "Needle Strike",
+              "Technique: Needle Strike 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp-hangoff",
+              "Crest: Architect",
+              "Needle Strike",
+              "Technique: Needle Strike 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp-hangoff",
+              "Crest: Wanderer",
+              "Needle Strike",
+              "Technique: Needle Strike 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp-hangoff",
+              "Option: Proficient Movement",
+              "Crest: Architect"
+            ]
+          }
+        ]
+      },
+      "Room Node: far-fields/far-fields-fort-flea-rescue#fort-attic": {
+        "alternatives": [
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#flea-rescue-area",
+              "Directional: Ledge Grab Left"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#flea-rescue-area",
+              "Directional: Cling Grip Left"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#flea-rescue-area",
+              "Option: Proficient Movement",
+              "Directional: Cling Grip Right"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#flea-rescue-area",
+              "Faydown Cloak"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#flea-rescue-area",
+              "Silk Soar"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp",
+              "Technique: Enemy Pogo 1",
+              "Directional: Ledge Grab Right"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp",
+              "Technique: Enemy Pogo 1",
+              "Usable Scuttlebrace",
+              "Swift Step",
+              "Technique: Scuttlebrace 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp",
+              "Faydown Cloak"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp",
+              "Silk Soar"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp",
+              "Directional: Cling Grip Left"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp",
+              "Directional: Clawline Right"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp",
+              "Usable Sharpdart"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp",
+              "Capability: Sprint"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#ceiling-exit-area"
+            ]
+          }
+        ]
+      },
+      "Room Node: far-fields/far-fields-fort-flea-rescue#fort-column": {
+        "alternatives": [
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
+              "Directional: Ledge Grab Right"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
+              "Faydown Cloak"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
+              "Silk Soar"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
+              "Directional: Clawline Right"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
+              "Directional: Cling Grip Right"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
+              "Usable Sharpdart"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
+              "Capability: Sprint",
+              "Directional: Dash Right"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
+              "Capability: Sprint",
+              "Crest: Beast",
+              "Technique: Crest Pogo 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
+              "Capability: Sprint",
+              "Crest: Architect",
+              "Needle Strike",
+              "Technique: Needle Strike 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#left-exit-area",
+              "Technique: Enemy Pogo 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-flea-rescue#camp-hangoff"
+            ]
           }
         ]
       },
@@ -394801,12 +394980,7 @@
           },
           {
             "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#flea-rescue-area"
-            ]
-          },
-          {
-            "all_of": [
-              "Room Node: far-fields/far-fields-fort-flea-rescue#camp"
+              "Room Node: far-fields/far-fields-fort-flea-rescue#fort-column"
             ]
           }
         ]
@@ -395296,6 +395470,7 @@
               "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
               "Option: Elite Ball Knowledge",
               "Faydown Cloak",
+              "Directional: Sprint Right",
               "Crest: Hunter"
             ]
           },
@@ -395304,6 +395479,7 @@
               "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
               "Option: Elite Ball Knowledge",
               "Faydown Cloak",
+              "Directional: Sprint Right",
               "Crest: Reaper"
             ]
           },
@@ -395312,6 +395488,7 @@
               "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
               "Option: Elite Ball Knowledge",
               "Faydown Cloak",
+              "Directional: Sprint Right",
               "Crest: Beast"
             ]
           },
@@ -395320,6 +395497,7 @@
               "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
               "Option: Elite Ball Knowledge",
               "Faydown Cloak",
+              "Directional: Sprint Right",
               "Crest: Witch"
             ]
           },
@@ -395328,6 +395506,7 @@
               "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
               "Option: Elite Ball Knowledge",
               "Faydown Cloak",
+              "Directional: Sprint Right",
               "Crest: Architect"
             ]
           },
@@ -395336,6 +395515,7 @@
               "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
               "Option: Elite Ball Knowledge",
               "Faydown Cloak",
+              "Directional: Sprint Right",
               "Crest: Shaman"
             ]
           },
@@ -395344,7 +395524,171 @@
               "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
               "Option: Elite Ball Knowledge",
               "Faydown Cloak",
+              "Directional: Sprint Right",
               "Crest: Wanderer"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
+              "Option: Elite Ball Knowledge",
+              "Faydown Cloak",
+              "Directional: Clawline Right",
+              "Crest: Hunter"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
+              "Option: Elite Ball Knowledge",
+              "Faydown Cloak",
+              "Directional: Clawline Right",
+              "Crest: Reaper"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
+              "Option: Elite Ball Knowledge",
+              "Faydown Cloak",
+              "Directional: Clawline Right",
+              "Crest: Beast"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
+              "Option: Elite Ball Knowledge",
+              "Faydown Cloak",
+              "Directional: Clawline Right",
+              "Crest: Witch"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
+              "Option: Elite Ball Knowledge",
+              "Faydown Cloak",
+              "Directional: Clawline Right",
+              "Crest: Architect"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
+              "Option: Elite Ball Knowledge",
+              "Faydown Cloak",
+              "Directional: Clawline Right",
+              "Crest: Shaman"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
+              "Option: Elite Ball Knowledge",
+              "Faydown Cloak",
+              "Directional: Clawline Right",
+              "Crest: Wanderer"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
+              "Option: Elite Ball Knowledge",
+              "Faydown Cloak",
+              "Usable Sharpdart",
+              "Crest: Hunter",
+              "Loadout: Crest: Hunter + Usable Sharpdart"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
+              "Option: Elite Ball Knowledge",
+              "Faydown Cloak",
+              "Usable Sharpdart",
+              "Crest: Reaper",
+              "Loadout: Crest: Reaper + Usable Sharpdart"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
+              "Option: Elite Ball Knowledge",
+              "Faydown Cloak",
+              "Usable Sharpdart",
+              "Crest: Beast",
+              "Loadout: Crest: Beast + Usable Sharpdart"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
+              "Option: Elite Ball Knowledge",
+              "Faydown Cloak",
+              "Usable Sharpdart",
+              "Crest: Witch",
+              "Loadout: Crest: Witch + Usable Sharpdart"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
+              "Option: Elite Ball Knowledge",
+              "Faydown Cloak",
+              "Usable Sharpdart",
+              "Crest: Architect",
+              "Loadout: Crest: Architect + Usable Sharpdart"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
+              "Option: Elite Ball Knowledge",
+              "Faydown Cloak",
+              "Usable Sharpdart",
+              "Crest: Shaman",
+              "Loadout: Crest: Shaman + Usable Sharpdart"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
+              "Option: Elite Ball Knowledge",
+              "Faydown Cloak",
+              "Usable Sharpdart",
+              "Crest: Wanderer",
+              "Loadout: Crest: Wanderer + Usable Sharpdart"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
+              "Option: Elite Ball Knowledge",
+              "Faydown Cloak",
+              "Crest: Shaman",
+              "Needle Strike",
+              "Technique: Needle Strike 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
+              "Option: Elite Ball Knowledge",
+              "Faydown Cloak",
+              "Crest: Beast",
+              "Needle Strike",
+              "Technique: Needle Strike 1"
+            ]
+          },
+          {
+            "all_of": [
+              "Room Node: far-fields/far-fields-fort-upper-passage#check-niche",
+              "Option: Elite Ball Knowledge",
+              "Faydown Cloak",
+              "Crest: Reaper",
+              "Needle Strike",
+              "Technique: Needle Strike 1"
             ]
           },
           {
@@ -593746,8 +594090,8 @@
         "nodes": [
           {
             "annotation_enabled": true,
-            "annotation_height": 11.352999999999998,
-            "annotation_width": 40.50711111450195,
+            "annotation_height": 9.923159912109373,
+            "annotation_width": 33.43315939331055,
             "annotation_x": 4.701,
             "annotation_y": 8.352,
             "id": "far-fields/far-fields-fort-flea-rescue#left-exit-area",
@@ -593765,20 +594109,47 @@
           {
             "annotation_enabled": true,
             "annotation_height": 6.876183624267576,
-            "annotation_width": 43.48191830444336,
-            "annotation_x": 40.2073801574707,
+            "annotation_width": 39.21023556518555,
+            "annotation_x": 44.479062896728514,
             "annotation_y": 26.628,
             "id": "far-fields/far-fields-fort-flea-rescue#flea-rescue-area",
             "name": "flea rescue area"
           },
           {
             "annotation_enabled": true,
-            "annotation_height": 12.139775939941405,
+            "annotation_height": 8.734491058349608,
             "annotation_width": 37.4453801574707,
             "annotation_x": 2.762,
             "annotation_y": 29.12,
             "id": "far-fields/far-fields-fort-flea-rescue#camp",
             "name": "camp"
+          },
+          {
+            "annotation_enabled": true,
+            "annotation_height": 10.836690902709961,
+            "annotation_width": 11.247366058349606,
+            "annotation_x": 40.2073801574707,
+            "annotation_y": 10.129941940307617,
+            "id": "far-fields/far-fields-fort-flea-rescue#fort-column",
+            "name": "fort column"
+          },
+          {
+            "annotation_enabled": true,
+            "annotation_height": 7.074846267700195,
+            "annotation_width": 6.007053375244141,
+            "annotation_x": 33.14409637451172,
+            "annotation_y": 20.966632843017578,
+            "id": "far-fields/far-fields-fort-flea-rescue#camp-hangoff",
+            "name": "camp hangoff"
+          },
+          {
+            "annotation_enabled": true,
+            "annotation_height": 6.8588952331543,
+            "annotation_width": 23.062365531921387,
+            "annotation_x": 16.088784217834473,
+            "annotation_y": 37.85449105834961,
+            "id": "far-fields/far-fields-fort-flea-rescue#fort-attic",
+            "name": "fort attic"
           }
         ],
         "room_group_name": "Far Fields"
