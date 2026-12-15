@@ -1,9 +1,9 @@
 # Silksong Archipelago Randomizer
 
-> [!WARNING]
-> The mod is currently not working with the Sea of Sorrow patch, it is being worked on but there are several changes that have affected how things work, please give us some time.
->
-> In the meantime, you can refer to here to downpatch to the previous version of the game [1.0.30000](#downpatching).
+> [!NOTE]
+> The mod now supports the Sea of Sorrow patch but Sea of Sorrow randomization has not been completed yet.
+> 
+> Team Cherry changed a few locations around the map and a few other things as well with the game so we'll put out a thorough release including these things when they've all been properly identified and mapped.
 
 An Archipelago randomizer for *Hollow Knight: Silksong*.
 
@@ -61,7 +61,7 @@ The profile code contains the Archipelago Randomizer Mod, Custom Music Randomize
 
 **NOTE: Please make sure to press "Update Mods" when installing or when new versions release and it'll automatically update you to the latest version of the mod.**
 
-**Cogfly Import Code:** `01a248ad-fb3c-855e-c44f-23ecc10c2e02` (Same as R2Modman)
+**Cogfly Import Code:** `01a2789a-eddf-6609-63fc-1a1e0c8338bb` (Same as R2Modman)
 
 ### Using R2Modman (3.2.18+) / Thunderstore Manager (1.123.1+)
 1.) First start off by installing [R2Modman](https://r2modman.com/download-latest/) to the latest version for your preferred operating system.
@@ -74,7 +74,7 @@ The profile code contains the Archipelago Randomizer Mod, Custom Music Randomize
 
 **NOTE: Please make sure to press "Update Mods" when installing or when new versions release and it'll automatically update you to the latest version of the mod.**
 
-**R2Modman Import Code:** `01a248ad-fb3c-855e-c44f-23ecc10c2e02` (Same as Cogfly)
+**R2Modman Import Code:** `01a2789a-eddf-6609-63fc-1a1e0c8338bb` (Same as Cogfly)
 
 ### Manually
 1.) Find your Hollow Knight: Silksong installation folder based on your Silksong storefront.
@@ -108,21 +108,17 @@ The resulting folder structure should look something like:
 
 ### Downpatching
 
-As of *December 11th, 2026*, Sea of Sorrow released and it has changed several things. 
-
-If you would like to downpatch to play the randomizer while Sea of Sorrow isn't supported, simply follow the steps below for your game client.
-
 #### Steam
 
 1.) For Steam, you can simply right click on Hollow Knight: Silksong in your library then press properties.
 
 2.) Click on Game Version & Betas.
 
-3.) Select 1.0.30000 (Previous Version) from Mar 24, 2026.
+3.) Select your desired version.
 
 4.) An update will run on your game to change the versioning, afterwards you should be able to set things up with the installation instructions for the mod.
 
-![](APWorld/silksong/docs/images/steam-downpatch.gif)
+![](/images/archipelago-menu.gif)
 
 #### GOG
 
@@ -132,7 +128,7 @@ If you would like to downpatch to play the randomizer while Sea of Sorrow isn't 
 
 3.) Uncheck the button that says 'automatically update to newest version'.
 
-4.) Finally, select your version, the version previous to Sea of Sorrow is 1.0.30000.
+4.) Finally, select your desired version.
 
 ## Archipelago Setup
 
@@ -202,6 +198,8 @@ Alternatively, you can always replace Cogfly with a different mod manager that a
 
 #### Old Import Codes
 
+[**v0.6.1**](https://github.com/Batatvideogames/silksong-archipelago-randomizer/releases/tag/v0.6.1) Import Code: `01a2789a-eddf-6609-63fc-1a1e0c8338bb`
+
 [**v0.6.0**](https://github.com/Batatvideogames/silksong-archipelago-randomizer/releases/tag/v0.6.0) Import Code: `01a248ad-fb3c-855e-c44f-23ecc10c2e02`
 
 [**v0.5.5**](https://github.com/Batatvideogames/silksong-archipelago-randomizer/releases/tag/v0.5.5) Import Code: `01a1bd74-2ab1-af6c-d1e3-7d4c97d62492`
@@ -211,8 +209,6 @@ Alternatively, you can always replace Cogfly with a different mod manager that a
 [**v0.5.3**](https://github.com/Batatvideogames/silksong-archipelago-randomizer/releases/tag/v0.5.3) Import Code: `01a18ae7-61f6-2d35-4c42-ed7578c6fc75`
 
 [**v0.5.2**](https://github.com/Batatvideogames/silksong-archipelago-randomizer/releases/tag/v0.5.2) Import Code: `01a15150-4496-f47c-5102-41aae48899c7`
-
-[**v0.5.1**](https://github.com/Batatvideogames/silksong-archipelago-randomizer/releases/tag/v0.5.1) Import Code: `01a12cf3-f4cb-5402-d6a8-0f266b3e7aa8`
 
 ### My Mod Manager Boots The Game In Vanilla
 For **Cogfly**, press 'Copy Launch Arguments' at the top. Go to Hollow Knight: Silksong on Steam, right-click and press "Properties...". In Launch Options, paste the the arguments Cogfly copied for you and start your game.
