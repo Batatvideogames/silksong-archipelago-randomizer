@@ -118,7 +118,7 @@ The resulting folder structure should look something like:
 
 4.) An update will run on your game to change the versioning, afterwards you should be able to set things up with the installation instructions for the mod.
 
-![](/images/archipelago-menu.gif)
+![](/images/steam-downpatch.gif)
 
 #### GOG
 
