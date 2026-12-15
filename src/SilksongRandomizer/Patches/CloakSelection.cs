@@ -113,7 +113,7 @@ namespace SilksongRandomizer.Patches
             {
                 if (__instance.IsActionsBlocked || !(__instance.CurrentSelected is InventoryItemCollectable selected) ||
                     selected.Item == null || selected.Item.name != "Dresses" || !TryCycle()) return true;
-                AccessTools.Method(typeof(InventoryItemUpdateable), "UpdateDisplay").Invoke(selected, null);
+                AccessTools.Method(typeof(InventoryItemCollectable), "UpdateItemDisplay").Invoke(selected, null);
                 __instance.SetDisplay(selected);
                 ___isSubmitHeld = true;
                 __result = true;
