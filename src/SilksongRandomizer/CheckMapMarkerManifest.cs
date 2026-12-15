@@ -858,6 +858,9 @@ namespace SilksongRandomizer
             foreach (MapCheckPosition position in JournalRandomization.MapPositions(StaticPositions))
                 yield return position;
 
+            foreach (MapCheckPosition position in GetSharedShakraPositions())
+                yield return position;
+
             foreach (MapCheckPosition position in StaticPositions)
             {
                 yield return position;
@@ -1080,6 +1083,38 @@ namespace SilksongRandomizer
                     lore.SceneHeight,
                     MapMarkerPositionConfidence.ExactUpstream
                 );
+            }
+        }
+
+        private static IEnumerable<MapCheckPosition> GetSharedShakraPositions()
+        {
+            var maps = new HashSet<string>(StringComparer.Ordinal)
+            {
+                "Map Purchase: The Marrow",
+                "Map Purchase: Deep Docks", "Map Purchase: Far Fields",
+                "Map Purchase: Wormways", "Map Purchase: Hunter's March",
+                "Map Purchase: Greymoor", "Map Purchase: Bellhart",
+                "Map Purchase: Shellwood", "Map Purchase: Blasted Steps",
+                "Map Purchase: Sinner's Road", "Map Purchase: Mount Fay",
+                "Map Purchase: Sands of Karak", "Map Purchase: Bilewater"
+            };
+            string[] stock =
+            {
+                "Item: Quill", "Compass", "Pin Purchase: Bench Pins",
+                "Pin Purchase: Bellway Pins", "Pin Purchase: Vendor Pins",
+                "Pin Purchase: Ventrica Pins"
+            };
+            foreach (MapCheckPosition shop in StaticPositions)
+            {
+                if (!maps.Contains(shop.LocationName)) continue;
+                foreach (string location in stock)
+                {
+                    if (Array.Exists(StaticPositions, p => p.LocationName == location
+                        && p.SceneName == shop.SceneName && p.PositionInScene == shop.PositionInScene)) continue;
+                    yield return new MapCheckPosition(location, shop.SceneName,
+                        shop.PositionInScene.x, shop.PositionInScene.y,
+                        shop.SceneSize.x, shop.SceneSize.y, shop.Confidence);
+                }
             }
         }
 

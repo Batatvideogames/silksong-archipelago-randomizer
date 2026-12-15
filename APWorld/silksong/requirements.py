@@ -2993,7 +2993,7 @@ def eva_point_requirements(randomized_slots: bool):
 
 EVENT_REQUIREMENTS.update({
     'Event: Hunt Combat Ready': (
-        req(PROFICIENT_COMBAT_REQUIREMENT),
+        req(PROFICIENT_COMBAT_REQUIREMENT, crest=False),
         req('Ancestral Art: Swift Step', 'Ability: Faydown Cloak', item_counts=(item_count(3, 'Progressive Needle Upgrade'),)),
     ),
     'Event: Volatile Flintbeetles Completed': (
@@ -5775,7 +5775,7 @@ _ROOM_GRAPH_PRESERVED_LOCAL_GATES: Mapping[
         req('Event: Widow Defeated', crest=False),
     ),
     'Boss: Skarrsinger Karmelita': (
-        req(),
+        req(crest=False),
     ),
     'Far Fields (Skull Cave) - Mask Shard': (
         req('Act: 2', crest=False, act='Act 2'),
