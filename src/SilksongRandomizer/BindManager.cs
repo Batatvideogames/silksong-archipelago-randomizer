@@ -8,7 +8,7 @@ namespace SilksongRandomizer
     {
         internal static bool Enabled(SaveState save) => save?.IsRoomBound == true && save.bindRandomization != "vanilla";
 
-        internal static readonly string[] Crests = { "Hunter", "Wanderer", "Reaper", "Beast", "Architect", "Witch", "Shaman" };
+        internal static readonly string[] Crests = { "Hunter", "Wanderer", "Reaper", "Beast", "Architect", "Witch", "Shaman", "Seafarer" };
 
         private static bool Owns(SaveState save, string crest) => Crests.Contains(crest) &&
             save.receivedItems.Contains(save.bindRandomization == "shared" ? "Bind" : crest + " Bind");

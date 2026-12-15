@@ -108,7 +108,8 @@ class SilkSoarBegone(Toggle):
 
 class CrestRandomization(GlobalRandomization):
     """
-    Randomizes the 7 Crests in the game.
+    Randomizes the eight Crests, including Seafarer.
+    Seafarer replaces one filler item, or two if it is your starting Crest so its upgrade is also included.
 
     false: leaves them where they normally are
     true: mixes them into the global item pool
@@ -932,7 +933,8 @@ class StartingCrest(Choice):
     """
     Choose Hornet's starting Crest when Crests are randomized.
 
-    random selects one of the seven Crests.
+    random selects one of the eight Crests, including Seafarer.
+    Starting with Seafarer also adds its upgrade to the item pool.
     """
 
     display_name = "Starting Crest"
@@ -943,6 +945,7 @@ class StartingCrest(Choice):
     option_architect = 4
     option_witch = 5
     option_shaman = 6
+    option_seafarer = 7
     default = "random"
 
 

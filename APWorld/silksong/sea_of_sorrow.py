@@ -9,6 +9,7 @@ ITEMS = {row['name']: row for row in CATALOGUE['items']}
 FISH = {row['location']: row for row in CATALOGUE['fish']}
 FISHING_GROUPS = frozenset(CATALOGUE['fishing_groups'])
 CONTENT_MAPPED = False
+SEAFARER_ITEM = 'Progressive Seafarer Crest'
 
 
 def fish_for_group(group, lure):
@@ -22,7 +23,7 @@ def fish_for_group(group, lure):
 
 
 def validate_item(name):
-    if not CONTENT_MAPPED and name in ITEMS:
+    if not CONTENT_MAPPED and name in ITEMS and name != SEAFARER_ITEM:
         raise OptionError('Sea of Sorrow items are not available in seeds yet. Their routes are still being mapped.')
 
 
@@ -34,6 +35,6 @@ def validate_options(options):
     if options.fish_sanity:
         raise OptionError('Fish-sanity is not available yet. Fishing routes are still being mapped.')
     requested = set(options.start_inventory.value) | set(options.start_inventory_from_pool.value)
-    if requested & ITEMS.keys():
+    if requested & (ITEMS.keys() - {SEAFARER_ITEM}):
         raise OptionError('Sea of Sorrow items are not available in seeds yet. Their routes are still being mapped.')
 

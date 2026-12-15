@@ -154,6 +154,8 @@ namespace SilksongRandomizer.Patches
 
         internal static string GetRepairCrest(string startingCrest)
         {
+            if (startingCrest == "seafarer" && SaveState.Instance?.GetReceivedItemCount(SeaOfSorrowContent.SeafarerItem) >= 2)
+                return "Seafarer_v2";
             if (startingCrest == "naked" && SaveState.Instance != null)
             {
                 if (SaveState.Instance.receivedItems.Contains(SeaOfSorrowContent.SeafarerItem))

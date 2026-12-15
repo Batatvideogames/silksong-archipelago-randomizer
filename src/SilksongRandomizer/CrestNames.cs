@@ -18,6 +18,7 @@ namespace SilksongRandomizer
             "architect",
             "witch",
             "shaman",
+            "seafarer",
             "naked",
         };
 
@@ -46,6 +47,8 @@ namespace SilksongRandomizer
                     return "Witch";
                 case "shaman":
                     return "Spell";
+                case "seafarer":
+                    return "Seafarer";
                 default:
                     return null;
             }

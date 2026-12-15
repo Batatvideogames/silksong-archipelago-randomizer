@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
@@ -104,6 +105,34 @@ namespace SilksongRandomizer
 
         internal static bool IsSeafarer(string name) => name == "Seafarer" || name == "Seafarer_v2";
 
+        private static bool HoldSlot(InventoryToolCrestSlot slot) =>
+            SaveState.Instance?.IsRoomBound == true && SaveState.Instance.IsRandomized(ItemType.CrestSlot) &&
+            slot?.Crest?.CrestData != null && IsSeafarer(slot.Crest.CrestData.name) && slot.SlotInfo.IsLocked;
+
+        [HarmonyPatch(typeof(InventoryItemToolManager), "get_CanUnlockSlot")]
+        private static class ExtraSlotPrompt
+        {
+            [HarmonyPostfix]
+            private static void Postfix(InventoryItemToolManager __instance, ref bool __result)
+            {
+                if (HoldSlot(__instance.CurrentSelected as InventoryToolCrestSlot)) __result = false;
+            }
+        }
+
+        [HarmonyPatch(typeof(InventoryToolCrestSlot), "UnlockHoldRoutine")]
+        private static class ExtraSlotUnlock
+        {
+            [HarmonyPrefix]
+            private static bool Prefix(InventoryToolCrestSlot __instance, ref IEnumerator __result)
+            {
+                if (!HoldSlot(__instance)) return true;
+                __result = NoUnlock();
+                return false;
+            }
+
+            private static IEnumerator NoUnlock() { yield break; }
+        }
+
         internal static bool IsPreparedRelic(string asset) => ItemsByName.Values.Any(
             row => (string)row["kind"] == "relic" && (string)row["asset"] == asset);
 
@@ -131,13 +160,14 @@ namespace SilksongRandomizer
 
         internal static Sprite GetIcon(string name)
         {
+            if (name == "Seafarer Bind") return ToolItemManager.GetCrestByName("Seafarer")?.CrestSilhouette;
             if (FishIconAssets.TryGetValue(name, out string fishAsset))
                 return CollectableItemManager.GetItemByName(fishAsset)?.GetIcon(CollectableItem.ReadSource.GetPopup);
             if (!ItemsByName.TryGetValue(name, out JObject row)) return null;
             string asset = (string)row["asset"];
             switch ((string)row["kind"])
             {
-                case "crest": return ToolItemManager.GetCrestByName("Seafarer")?.CrestSprite;
+                case "crest": return ToolItemManager.GetCrestByName("Seafarer")?.CrestSilhouette;
                 case "tool": return ToolItemManager.GetToolByName(asset)?.InventorySpriteBase;
                 case "collectable": return CollectableItemManager.GetItemByName(asset)?.GetIcon(CollectableItem.ReadSource.GetPopup);
                 case "relic": return CollectableRelicManager.GetRelic(asset)?.GetPopupIcon();

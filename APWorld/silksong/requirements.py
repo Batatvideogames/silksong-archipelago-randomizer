@@ -70,8 +70,9 @@ from .wish_events import (
     WISH_LOGIC_EVENT_ITEM_NAMES,
 )
 
-# Requirements are split between shared paths and individual locations.
-# Each location records its act, nearest path and additional requirements.
+# Each location has an act, a nearby path and any extra requirements
+
+from .sea_of_sorrow import SEAFARER_ITEM
 
 CREST_ITEMS: frozenset[str] = frozenset(
     (
@@ -82,6 +83,7 @@ CREST_ITEMS: frozenset[str] = frozenset(
         'Crest: Wanderer',
         'Crest: Beast',
         'Crest: Witch',
+        SEAFARER_ITEM,
     )
 )
 NON_ARCHITECT_CREST_ITEMS: frozenset[str] = frozenset(
@@ -156,6 +158,11 @@ NATIVE_TOOL_SLOT_COUNTS_BY_CREST: Mapping[
     'Crest: Witch': MappingProxyType({
         RED_TOOL_SLOT: 1,
         BLUE_TOOL_SLOT: 1,
+    }),
+    SEAFARER_ITEM: MappingProxyType({
+        RED_TOOL_SLOT: 1,
+        BLUE_TOOL_SLOT: 1,
+        YELLOW_TOOL_SLOT: 1,
     }),
 })
 NATIVE_TOOL_SLOT_COLORS_BY_CREST: Mapping[str, frozenset[str]] = (

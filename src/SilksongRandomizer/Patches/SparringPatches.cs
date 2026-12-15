@@ -15,6 +15,26 @@ namespace SilksongRandomizer.Patches
                 state.IsLocationInSeed("Journal: Garmond and Zaza");
         }
 
+        private static bool KeepFirstMeeting(UnityEngine.Component component) =>
+            component.gameObject.scene.name == "Greymoor_05" &&
+            Utils.GetHierarchyPath(component.transform) == "Garmond Scene" &&
+            GarmondFightPending() && !PlayerData.instance.metGarmond;
+
+        [HarmonyPatch(typeof(DeactivateIfPlayerdataTrue), "ForceEvaluate")]
+        private static class FirstMeetingDeparturePatch
+        {
+            [HarmonyPrefix]
+            private static bool Prefix(DeactivateIfPlayerdataTrue __instance) =>
+                __instance.boolName != "garmondMoorwingConvoReady" || !KeepFirstMeeting(__instance);
+        }
+
+        [HarmonyPatch(typeof(PlayerDataTestResponse), "Evaluate")]
+        private static class FirstMeetingProgressionPatch
+        {
+            [HarmonyPrefix]
+            private static bool Prefix(PlayerDataTestResponse __instance) => !KeepFirstMeeting(__instance);
+        }
+
         [HarmonyPatch(typeof(GameManager), nameof(GameManager.TimePasses))]
         private static class TimePassesPatch
         {

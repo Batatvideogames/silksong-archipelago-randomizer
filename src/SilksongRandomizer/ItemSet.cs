@@ -584,9 +584,9 @@ namespace SilksongRandomizer
             new Item("Architect Bind", ItemType.InnateAbility, null),
             new Item("Witch Bind", ItemType.InnateAbility, null),
             new Item("Shaman Bind", ItemType.InnateAbility, null),
+            new Item("Seafarer Bind", ItemType.InnateAbility, null),
 
-            // Optional repeatable traps. The APWorld replaces an equal number
-            // of currency fillers, so enabling these never changes pool size.
+            // Each trap takes a filler slot
             new Item("Stagger Trap", ItemType.Trap, TrapManager.TriggerStagger, true),
             new Item("Rosary Spill Trap", ItemType.Trap, TrapManager.TriggerRosarySpill, true),
             new Item("Darkness Trap", ItemType.Trap, TrapManager.TriggerDarkness, true),

@@ -318,6 +318,7 @@ namespace SilksongRandomizer
             "Crest: Architect",
             "Crest: Witch",
             "Crest: Shaman",
+            SeaOfSorrowContent.SeafarerItem,
         };
 
         private static readonly string[] NonArchitectCrestItemNames =
