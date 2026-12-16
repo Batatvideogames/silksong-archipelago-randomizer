@@ -133,13 +133,21 @@ namespace SilksongRandomizer
             string itemName = disguise?.Name ?? (disguise == null ? hint.item : Language.Get("INV_NAME_" + disguise.Key, "UI"));
             string description = disguise?.Key == null ? null : Language.Get("INV_DESC_" + disguise.Key, "UI");
             if (trap && typo && disguise.Name == null) itemName = MakeTypo(itemName, StableSeed(location, "typo"));
-            string displayName = string.IsNullOrWhiteSpace(hint.user) ? itemName : hint.user + "'s " + itemName;
+            bool own = hint.receivingPlayer > 0 && hint.receivingPlayer == SaveState.Instance?.slot;
+            string displayName = string.IsNullOrWhiteSpace(hint.user) || native && own ? itemName : hint.user + "'s " + itemName;
+            ItemPresentation.Entry nativeItem = native && !trap ? ItemPresentation.Get(hint.item) : null;
+            if (nativeItem != null && !string.IsNullOrWhiteSpace(nativeItem.Description)) description = nativeItem.Description;
             var plugin = RandomizerPlugin.Instance;
             Sprite fallback = plugin?.GetItemClassificationIcon(trap ? ItemFlags.Advancement : hint.flags);
             float scale = 1f;
             Sprite icon = native || trap
                 ? ItemIcons.GetSprite(disguise?.Item ?? hint.item, fallback, out scale)
                 : ItemIcons.GetSpriteForGame(hint.game, hint.item, fallback, out scale);
+            if ((icon == null || icon == fallback) && nativeItem?.Icon != null)
+            {
+                icon = nativeItem.Icon;
+                scale = nativeItem.Scale;
+            }
             if (trap && icon != null && icon != fallback)
             {
                 icon = FlipIcon(icon);

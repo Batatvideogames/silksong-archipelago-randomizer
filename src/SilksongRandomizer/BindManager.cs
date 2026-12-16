@@ -13,9 +13,15 @@ namespace SilksongRandomizer
         private static bool Owns(SaveState save, string crest) => Crests.Contains(crest) &&
             save.receivedItems.Contains(save.bindRandomization == "shared" ? "Bind" : crest + " Bind");
 
-        internal static bool CanBind(SaveState save) => !Enabled(save) ||
-            (PlayerData.instance?.IsAnyCursed == true ? HasUsableBind(save) :
-                Owns(save, CrestNames.GetPublicCrestName(PlayerData.instance?.CurrentCrestID)));
+        internal static bool CanBind(SaveState save)
+        {
+            if (!Enabled(save)) return true;
+            if (save.bindRandomization == "shared") return save.receivedItems.Contains("Bind");
+            PlayerData data = PlayerData.instance;
+            return data?.IsAnyCursed == true || data?.CurrentCrestID == "Cloakless"
+                ? HasUsableBind(save)
+                : Owns(save, CrestNames.GetPublicCrestName(data?.CurrentCrestID));
+        }
 
         internal static bool HasUsableBind(SaveState save) => !Enabled(save) ||
             ToolItemManager.GetAllCrests().Any(crest => crest != null && crest.IsUnlocked &&

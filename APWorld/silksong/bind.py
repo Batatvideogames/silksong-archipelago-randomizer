@@ -7,6 +7,10 @@ from .sea_of_sorrow import SEAFARER_ITEM
 
 
 CAPABILITY = 'Capability: Bind'
+NAKED_CAPABILITY = 'Capability: Naked Bind'
+CLOTHED_CAPABILITY = 'Capability: Clothed Air Bind'
+CLOAK_ABILITIES = frozenset(prefix + cloak for prefix in ('', 'Ability: ', 'Ancestral Art: ')
+                          for cloak in ("Drifter's Cloak", 'Faydown Cloak'))
 BOSSES = ('Boss: Widow', 'Boss: First Sinner', 'Boss: Grand Mother Silk')
 LOCATIONS = frozenset(canonicalize_location_name(name) for name in (
     *BOSSES,
@@ -57,7 +61,8 @@ def stall_terms(terms):
     crests = CREST_ITEMS.intersection(terms)
     if crests == {'Crest: Shaman'}:
         return None
-    return tuple(dict.fromkeys((*terms, *(crest_bind_item(crest)
+    return tuple(dict.fromkeys((*terms, *((CLOTHED_CAPABILITY,) if CLOAK_ABILITIES.intersection(terms) else ()),
+                               *(crest_bind_item(crest)
                                          for crest in sorted(crests & NON_SHAMAN_CREST_ITEMS)))))
 
 
@@ -81,14 +86,19 @@ def gate_graph(world, graph):
     result[CAPABILITY] = tuple(req(crest, crest_bind_item(crest), crest=False)
                                for crest in sorted(CREST_ITEMS)) if per_crest else (
                                    req('Bind', any_of=tuple(sorted(CREST_ITEMS)), crest=False),)
+    if per_crest:
+        result[NAKED_CAPABILITY] = (req(CAPABILITY, crest=False),)
+        result[CLOTHED_CAPABILITY] = tuple(req(crest, crest_bind_item(crest), crest=False)
+                                           for crest in sorted(NON_SHAMAN_CREST_ITEMS))
     for name, rules in graph.items():
         if name.startswith('Technique: Heal Stall ') and rules:
-            result[name] = tuple(req(crest, crest_bind_item(crest), crest=False)
-                                 for crest in sorted(NON_SHAMAN_CREST_ITEMS)) if per_crest else gate(rules)
+            result[name] = (req(NAKED_CAPABILITY, crest=False),) if per_crest else gate(rules)
         elif name == 'Usable Air Bind' or (name.startswith('Loadout: ') and 'Usable Air Bind' in name):
             result[name] = tuple(replace(rule, all_of=tuple(dict.fromkeys((*rule.all_of,
                 *(crest_bind_item(crest) for crest in CREST_ITEMS.intersection(rule.all_of))))))
                 for rule in rules) if per_crest else gate(rules)
+            if per_crest and name == 'Usable Air Bind':
+                result[name] += (req(NAKED_CAPABILITY, crest=False),)
     return result
 
 
@@ -113,7 +123,7 @@ def export_world(world, slot_data):
         return
     from .requirements import _export_requirement_group
     for name, rules in world._silksong_native_abstract_requirements.items():
-        if (name == CAPABILITY or name in EVENTS or name.startswith('Technique: Heal Stall ')
+        if (name in (CAPABILITY, NAKED_CAPABILITY, CLOTHED_CAPABILITY) or name in EVENTS or name.startswith('Technique: Heal Stall ')
                 or name == 'Usable Air Bind' or (name.startswith('Loadout: ') and 'Usable Air Bind' in name)):
             slot_data['abstract_requirements'][name] = _export_requirement_group(rules)
     for name, rules in world._progression_location_rules.items():

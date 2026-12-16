@@ -12,6 +12,7 @@ namespace SilksongRandomizer
         public static readonly Dictionary<string, string> Mappings = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
         {
             { "Hunter's Journal", "QI_Journal" },
+            { "Item: Quill", "I_quill" },
             { "Journal Entry", "Hornet_Inv_pane_icons_0003_journal_killed" },
             { "Journal Completion", "Hornet_Inv_pane_icons_0003_journal_killed" },
             { "Diving Bell Key", "dock_key" },

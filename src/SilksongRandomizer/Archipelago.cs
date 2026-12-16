@@ -3780,6 +3780,7 @@ namespace SilksongRandomizer
             {
                 locationName = locationName,
                 user = userName,
+                receivingPlayer = info.Player?.Slot ?? 0,
                 item = itemName,
                 game = info.Player?.Game,
                 flags = info.Flags
@@ -3938,6 +3939,7 @@ namespace SilksongRandomizer
             {
                 locationName = locationName,
                 user = userName,
+                receivingPlayer = hint.ReceivingPlayer,
                 item = itemName,
                 game = receivingGame,
                 flags = hint.ItemFlags,
