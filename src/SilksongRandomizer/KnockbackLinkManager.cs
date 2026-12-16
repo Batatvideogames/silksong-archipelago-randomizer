@@ -40,15 +40,18 @@ namespace SilksongRandomizer
 
         internal static void Configure(ArchipelagoSession connectedSession, string player, bool enabled)
         {
-            Reset();
-            if (!enabled || connectedSession == null)
-            {
-                Diagnostic("setup", "disabled for this connection.");
-                return;
-            }
-
             lock (Sync)
             {
+                if (enabled && ReferenceEquals(session, connectedSession) && source == player && handler != null)
+                    return;
+
+                Reset();
+                if (!enabled || connectedSession == null)
+                {
+                    Diagnostic("setup", "disabled for this connection.");
+                    return;
+                }
+
                 session = connectedSession;
                 source = player;
                 uuid = Guid.NewGuid().ToString();

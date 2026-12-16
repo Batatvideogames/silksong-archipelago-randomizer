@@ -134,6 +134,8 @@
   </Target>
 
   <ItemGroup>
+    <None Update="Assets/ArchipelagoIcon.png" CopyToOutputDirectory="PreserveNewest" TargetPath="ArchipelagoIcon.png" />
+    <None Update="Assets/CheckIcons/*.png" CopyToOutputDirectory="PreserveNewest" TargetPath="CheckIcons/%(Filename)%(Extension)" />
     <EmbeddedResource Include="Assets/MapPins/*.png" LogicalName="SilksongRandomizer.MapPins.%(Filename)%(Extension)" />
     <EmbeddedResource Include="Assets/MultiworldIcons.zip" LogicalName="SilksongRandomizer.MultiworldIcons.zip" />
     <None Update="Assets/MultiworldIcons.LICENSE.txt" CopyToOutputDirectory="PreserveNewest" TargetPath="MultiworldIcons.LICENSE.txt" />
