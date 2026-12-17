@@ -8,8 +8,15 @@ namespace SilksongRandomizer
     {
         internal static Color32[] Create(Color32[] atlas, int atlasWidth, int atlasHeight,
             Vector2[] vertices, Vector2[] uv, int[] triangles, bool premultiplied)
+            => Create(atlas, atlasWidth, atlasHeight, vertices, uv, triangles, premultiplied,
+                new RectInt(0, 0, atlasWidth, atlasHeight));
+
+        internal static Color32[] Create(Color32[] atlas, int atlasWidth, int atlasHeight,
+            Vector2[] vertices, Vector2[] uv, int[] triangles, bool premultiplied, RectInt region)
         {
-            if (atlasWidth <= 0 || atlasHeight <= 0 || atlas.Length != checked(atlasWidth * atlasHeight) ||
+            if (atlasWidth <= 0 || atlasHeight <= 0 || region.width <= 0 || region.height <= 0 ||
+                region.x < 0 || region.y < 0 || region.xMax > atlasWidth || region.yMax > atlasHeight ||
+                atlas.Length != checked(region.width * region.height) ||
                 vertices.Length < 3 || vertices.Length != uv.Length || triangles.Length == 0 || triangles.Length % 3 != 0 ||
                 triangles.Any(i => i < 0 || i >= vertices.Length))
                 throw new ArgumentException("Invalid portrait geometry.");
@@ -43,7 +50,9 @@ namespace SilksongRandomizer
                     double v = wa * uv[ai].y + wb * uv[bi].y + wc * uv[ci].y;
                     int tx = Math.Min(atlasWidth - 1, Math.Max(0, (int)Math.Floor(u * atlasWidth)));
                     int ty = Math.Min(atlasHeight - 1, Math.Max(0, (int)Math.Floor(v * atlasHeight)));
-                    Color32 color = atlas[ty * atlasWidth + tx];
+                    if (tx < region.x || tx >= region.xMax || ty < region.y || ty >= region.yMax)
+                        throw new ArgumentException("Portrait crop does not contain its frame.");
+                    Color32 color = atlas[(ty - region.y) * region.width + tx - region.x];
                     if (premultiplied && color.a != 0)
                     {
                         color.r = (byte)Math.Min(255, (color.r * 255 + color.a / 2) / color.a);

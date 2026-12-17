@@ -18,10 +18,15 @@ namespace SilksongRandomizer
                 GL.sRGBWrite = QualitySettings.activeColorSpace == ColorSpace.Linear;
                 Graphics.Blit(atlas, target);
                 RenderTexture.active = target;
-                readable = new Texture2D(atlas.width, atlas.height, TextureFormat.RGBA32, false);
-                readable.ReadPixels(new Rect(0, 0, atlas.width, atlas.height), 0, 0, false);
+                int left = Mathf.Clamp(Mathf.FloorToInt(uv.Min(v => v.x) * atlas.width) - 1, 0, atlas.width - 1);
+                int bottom = Mathf.Clamp(Mathf.FloorToInt(uv.Min(v => v.y) * atlas.height) - 1, 0, atlas.height - 1);
+                int right = Mathf.Clamp(Mathf.CeilToInt(uv.Max(v => v.x) * atlas.width) + 1, left + 1, atlas.width);
+                int top = Mathf.Clamp(Mathf.CeilToInt(uv.Max(v => v.y) * atlas.height) + 1, bottom + 1, atlas.height);
+                var region = new RectInt(left, bottom, right - left, top - bottom);
+                readable = new Texture2D(region.width, region.height, TextureFormat.RGBA32, false);
+                readable.ReadPixels(new Rect(region.x, region.y, region.width, region.height), 0, 0, false);
                 readable.Apply(false, false);
-                var pixels = NpcPortraitPixels.Create(readable.GetPixels32(), atlas.width, atlas.height, vertices, uv, triangles, premultiplied);
+                var pixels = NpcPortraitPixels.Create(readable.GetPixels32(), atlas.width, atlas.height, vertices, uv, triangles, premultiplied, region);
                 texture = new Texture2D(256, 256, TextureFormat.RGBA32, false)
                 {
                     name = NpcSoulState.ItemName(name),

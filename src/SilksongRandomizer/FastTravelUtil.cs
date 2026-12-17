@@ -198,6 +198,23 @@ namespace SilksongRandomizer
             return GetDestinationName(ResolveDestination());
         }
 
+        internal static Dictionary<string, string> GetAvailableDestinations()
+        {
+            var destinations = new Dictionary<string, string>();
+            if (SaveState.Instance == null || TryResolveStoryDestination(out _)) return destinations;
+            foreach (string key in GetAvailableMainHubKeys(PlayerData.instance))
+                destinations[key] = GetDestinationName(DestinationForHub(key));
+            return destinations;
+        }
+
+        internal static bool TrySelectPreferredHub(string key)
+        {
+            if (!GetAvailableDestinations().ContainsKey(key)) return false;
+            SaveState.Instance.preferredF4Hub = key;
+            GameManager.SilentInstance?.QueueSaveGame();
+            return true;
+        }
+
         internal static bool CanCyclePreferredHub()
         {
             if (SaveState.Instance == null ||
@@ -453,6 +470,11 @@ namespace SilksongRandomizer
                 state == null ? BoneBottomHubKey : state.preferredF4Hub,
                 available
             );
+            return DestinationForHub(selectedHub);
+        }
+
+        private static WarpDestination DestinationForHub(string selectedHub)
+        {
             switch (selectedHub)
             {
                 case EntranceHubKey:

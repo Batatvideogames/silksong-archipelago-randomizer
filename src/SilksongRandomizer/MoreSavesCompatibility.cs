@@ -26,6 +26,7 @@ namespace SilksongRandomizer
         [HarmonyPatch]
         internal static class LastSlot
         {
+            private static bool Prepare() => BepInEx.Bootstrap.Chainloader.PluginInfos.ContainsKey(PluginId);
             private static IEnumerable<MethodBase> TargetMethods()
             {
                 var type = AccessTools.TypeByName("MoreSaves.SavePageState");
@@ -39,6 +40,7 @@ namespace SilksongRandomizer
         [HarmonyPatch]
         private static class Copy
         {
+            private static bool Prepare() => Clipboard != null;
             private static IEnumerable<MethodBase> TargetMethods() => Method("CopySave");
 
             private static bool Prefix(int slot, AutoSaveName autoSaveName)
@@ -56,6 +58,7 @@ namespace SilksongRandomizer
         [HarmonyPatch]
         private static class Cancel
         {
+            private static bool Prepare() => Clipboard != null;
             private static IEnumerable<MethodBase> TargetMethods() => Method("CancelCopy");
             private static void Postfix() => copiedState = null;
         }
@@ -63,6 +66,7 @@ namespace SilksongRandomizer
         [HarmonyPatch]
         private static class Paste
         {
+            private static bool Prepare() => Clipboard != null;
             private static IEnumerable<MethodBase> TargetMethods() => Method("PasteSaveCoro");
             private static void Postfix(ref IEnumerator __result) => __result = WithCopiedState(__result, copiedState);
 

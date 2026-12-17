@@ -286,17 +286,21 @@ namespace SilksongRandomizer
             {
                 "_monoscripts.bundle", "shaders_assets_all.bundle", "_unitybuiltinassets.bundle"
             };
+            var suffixes = wanted.Select(bundle => new {
+                Name = bundle, Suffix = bundle[0] == '_' ? bundle : "/" + bundle
+            }).ToArray();
             foreach (var locator in Addressables.ResourceLocators)
             foreach (object key in locator.Keys)
             {
+                if (!(key is string bundleKey) || !bundleKey.EndsWith(".bundle", StringComparison.OrdinalIgnoreCase)) continue;
                 if (!locator.Locate(key, typeof(IAssetBundleResource), out var locations)) continue;
                 foreach (var location in locations)
                 {
                     string path = location.InternalId.Replace('\\', '/');
-                    foreach (string bundle in wanted)
+                    foreach (var suffix in suffixes)
                     {
-                        string suffix = bundle[0] == '_' ? bundle : "/" + bundle;
-                        if (!path.EndsWith(suffix, StringComparison.OrdinalIgnoreCase)) continue;
+                        if (!path.EndsWith(suffix.Suffix, StringComparison.OrdinalIgnoreCase)) continue;
+                        string bundle = suffix.Name;
                         if (Bundles.TryGetValue(bundle, out var previous) && previous.InternalId != location.InternalId)
                             throw new InvalidOperationException("Ambiguous native bundle " + bundle);
                         Bundles[bundle] = location;
