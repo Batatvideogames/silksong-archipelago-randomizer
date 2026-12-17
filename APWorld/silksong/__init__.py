@@ -2542,6 +2542,8 @@ class SilksongWorld(CachedRuleBuilderWorld):
         export_npc_souls(self, slot_data)
         from .enemy_souls import export_world as export_enemy_souls
         export_enemy_souls(self, slot_data)
+        from .journal_randomization import export_world as export_journal
+        export_journal(self, slot_data)
         from .silk_economy import export_world as export_silk_economy
         export_silk_economy(self, slot_data)
         from .rosary_economy import export_world as export_rosary_economy

@@ -904,7 +904,7 @@ class TestShellwoodMovementBoundary(TestCase):
             },
         )
 
-    def test_blasted_steps_bellway_reaches_sister_entrance_with_innate_movement(
+    def test_blasted_steps_bellway_alone_does_not_reach_sister_arena(
         self,
     ) -> None:
         for bellway_randomization in ("vanilla", "anywhere"):
@@ -923,13 +923,14 @@ class TestShellwoodMovementBoundary(TestCase):
 
                     self.assertFalse(location.parent_region.can_reach(state))
                     state.collect(world.create_item("Bellway: Blasted Steps"))
-                    self.assertTrue(location.parent_region.can_reach(state))
+                    self.assertFalse(location.parent_region.can_reach(state))
+                    self.assertTrue(world.get_location('Mask Shard: Shellwood').can_reach(state))
                     self.assertFalse(location.can_reach(state))
                     state.collect(world.create_item("Cling Grip"))
                     self.assertTrue(location.parent_region.can_reach(state))
                     self.assertFalse(location.can_reach(state))
 
-    def test_sprint_with_innate_ledge_grab_reaches_mask_and_sister_entrance(self) -> None:
+    def test_sprint_reaches_shellwood_mask_before_sister_arena(self) -> None:
         multiworld = setup_multiworld(
             SilksongWorld,
             steps=(
@@ -952,7 +953,7 @@ class TestShellwoodMovementBoundary(TestCase):
         state.collect(world.create_item("Bellway: Blasted Steps"))
         state.collect(world.create_item("Progressive Swift Step"))
 
-        self.assertTrue(
+        self.assertFalse(
             multiworld.get_location("Boss: Sister Splinter", 1).parent_region.can_reach(state)
         )
         self.assertFalse(multiworld.get_location("Boss: Sister Splinter", 1).can_reach(state))

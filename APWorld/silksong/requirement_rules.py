@@ -126,6 +126,21 @@ class GuideRule(Rule, game=GAME_NAME):
     child: Rule
     guides: tuple[tuple[str, str], ...]
 
+    def __post_init__(self):
+        super().__post_init__()
+        self.guides = tuple(tuple(guide) for guide in self.guides)
+
+    def to_dict(self):
+        result = super().to_dict()
+        result['args']['child'] = self.child.to_dict()
+        return result
+
+    @classmethod
+    def from_dict(cls, data, world_cls):
+        args = dict(data['args'])
+        args['child'] = world_cls.rule_from_dict(args['child'])
+        return super().from_dict(dict(data, args=args), world_cls)
+
     def _instantiate(self, world):
         child = self.child.resolve(world)
         if child.always_false:

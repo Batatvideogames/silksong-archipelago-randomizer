@@ -193,3 +193,10 @@ def prepare_world(world, graph):
     result['Event: Bugs of Pharloom Completed'] = tuple(replace(rule, all_of=(*rule.all_of, ENTRY_COUNT))
                                                        for rule in book)
     return result
+
+
+def export_world(world, slot_data):
+    from .requirements import _export_requirement_group
+    for name, rules in world._silksong_native_abstract_requirements.items():
+        if name.startswith('Journal ') or name == 'Event: Bugs of Pharloom Completed':
+            slot_data['abstract_requirements'][name] = _export_requirement_group(rules)
