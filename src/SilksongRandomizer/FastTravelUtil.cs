@@ -558,8 +558,7 @@ namespace SilksongRandomizer
             if (state?.IsRoomBound == true && state.entranceLayoutJson != "{}" &&
                 playerData?.scenesVisited?.Contains(UnderworksReturnSceneName) != true)
                 return false;
-            return playerData != null && playerData.understoreLiftBroke &&
-                !MapLogicEvaluator.CanReachUnderworksWithoutCrash(state);
+            return playerData != null && playerData.understoreLiftBroke;
         }
 
         private static bool IsBellhartHubAvailable(PlayerData playerData)

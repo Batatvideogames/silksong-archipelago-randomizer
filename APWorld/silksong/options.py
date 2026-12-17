@@ -3,7 +3,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 
 from Options import (
-    ItemsAccessibility as SilksongAccessibility,
+    ItemsAccessibility,
     Choice,
     FreeText,
     OptionGroup,
@@ -1790,7 +1790,7 @@ class EntranceRandomizationScope(Choice):
 
 @dataclass
 class SilksongOptions(PerGameCommonOptions):
-    accessibility: SilksongAccessibility
+    accessibility: ItemsAccessibility
     game_mode: GameMode
     goal: Goal
     spelling_bee_phrase: SpellingBeePhrase
@@ -1941,7 +1941,7 @@ class SilksongOptions(PerGameCommonOptions):
 silksong_option_groups = [
     OptionGroup("General/Goal Options", [
         ProgressionBalancing,
-        SilksongAccessibility,
+        ItemsAccessibility,
         GameMode,
         Goal,
         SpellingBeePhrase,
