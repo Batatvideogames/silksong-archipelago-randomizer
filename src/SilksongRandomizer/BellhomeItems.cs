@@ -62,6 +62,7 @@ namespace SilksongRandomizer
             {
                 foreach (object key in locator.Keys)
                 {
+                    if (!(key is string bundleKey) || !bundleKey.EndsWith(".bundle", StringComparison.OrdinalIgnoreCase)) continue;
                     if (!locator.Locate(key, typeof(IAssetBundleResource), out var locations)) continue;
                     bundle = locations.FirstOrDefault(location => location.InternalId.Replace('\\', '/')
                         .EndsWith("/inventory_furniture_items.spriteatlas.bundle", StringComparison.OrdinalIgnoreCase));

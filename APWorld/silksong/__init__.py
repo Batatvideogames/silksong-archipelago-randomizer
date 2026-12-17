@@ -310,28 +310,26 @@ class SilksongWorld(CachedRuleBuilderWorld):
     @staticmethod
     def _tracker_silk_and_soul_points(slot_data):
         from .options import SilkAndSoulPoints
-        from worlds.tracker import TrackerException
         points = slot_data.get("silk_and_soul_points", SilkAndSoulPoints.default)
         if type(points) is not int or not SilkAndSoulPoints.range_start <= points <= SilkAndSoulPoints.range_end:
-            raise TrackerException(message="Invalid Silk and Soul point total in slot data.")
+            raise ValueError("Invalid Silk and Soul point total in slot data.")
         return points
 
     @staticmethod
     def _tracker_native_sources(slot_data):
         if "native_source_mask" not in slot_data:
             return None
-        from worlds.tracker import TrackerException
         encoded = slot_data["native_source_mask"]
         offset = min(location_table.values())
         width = max(location_table.values()) - offset + 1
         if (not isinstance(encoded, str) or not encoded or len(encoded) > (width + 3) // 4
                 or any(char not in "0123456789abcdef" for char in encoded)):
-            raise TrackerException(message="Invalid fixed item sources in slot data.")
+            raise ValueError("Invalid fixed item sources in slot data.")
         mask = int(encoded, 16)
         sources = frozenset(name for name, code in location_table.items()
                             if mask & (1 << (code - offset)))
         if mask.bit_count() != len(sources):
-            raise TrackerException(message="Unknown fixed item source in slot data.")
+            raise ValueError("Unknown fixed item source in slot data.")
         return sources
 
     def _native_source_mask(self):
@@ -386,8 +384,11 @@ class SilksongWorld(CachedRuleBuilderWorld):
         if not boss_ids.issubset(SUPPORTED_BOSS_IDS) or (boss_ids and boss_mode.value == boss_mode.option_false):
             raise TrackerException(message="Boss Sanity setting does not match its assignments.")
         Assignments.from_slot_data(assignment_data, wish_ids, boss_ids)
-        SilksongWorld._tracker_native_sources(slot_data)
-        SilksongWorld._tracker_silk_and_soul_points(slot_data)
+        try:
+            SilksongWorld._tracker_native_sources(slot_data)
+            SilksongWorld._tracker_silk_and_soul_points(slot_data)
+        except ValueError as error:
+            raise TrackerException(message=str(error)) from error
         goal = slot_data["goal"]
         if goal in {FLEA_HUNT_GOAL_KEY, SPELLING_BEE_GOAL_KEY}:
             count = (

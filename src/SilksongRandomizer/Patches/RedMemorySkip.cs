@@ -3,10 +3,11 @@ using System.Collections.Generic;
 using SetPlayerDataBoolAction = HutongGames.PlayMaker.Actions.SetPlayerDataBool;
 using System.Linq;
 using System.Reflection;
-using System.Reflection.Emit;
 using HarmonyLib;
 using HutongGames.PlayMaker;
 using HutongGames.PlayMaker.Actions;
+using Mono.Cecil.Cil;
+using MonoMod.Cil;
 
 namespace SilksongRandomizer.Patches
 {
@@ -202,19 +203,17 @@ namespace SilksongRandomizer.Patches
                 yield return AccessTools.Method(typeof(SilkChunk), nameof(SilkChunk.PlayIdle));
             }
 
-            [HarmonyTranspiler]
-            private static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions)
+            [HarmonyILManipulator]
+            private static void ReplaceProtectionRead(ILContext il)
             {
                 var getter = AccessTools.PropertyGetter(typeof(PlayerData), nameof(PlayerData.HasWhiteFlower));
                 var replacement = AccessTools.Method(typeof(RedMemorySkip), nameof(HasEverbloomProtection));
-                foreach (CodeInstruction instruction in instructions)
+                var cursor = new ILCursor(il);
+                while (cursor.TryGotoNext(instruction => instruction.MatchCallOrCallvirt(getter)))
                 {
-                    if (instruction.Calls(getter))
-                    {
-                        instruction.opcode = OpCodes.Call;
-                        instruction.operand = replacement;
-                    }
-                    yield return instruction;
+                    cursor.Next.OpCode = OpCodes.Call;
+                    cursor.Next.Operand = il.Import(replacement);
+                    cursor.Index++;
                 }
             }
         }
