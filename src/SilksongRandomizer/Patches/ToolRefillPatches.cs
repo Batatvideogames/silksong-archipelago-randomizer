@@ -59,5 +59,18 @@ namespace SilksongRandomizer.Patches
                 if (IsFree(__instance)) __result = true;
             }
         }
+
+        [HarmonyPatch(typeof(ToolItemStatesLiquid), nameof(ToolItemStatesLiquid.LiquidSavedData), MethodType.Getter)]
+        private static class FleaBrewBenchRefill
+        {
+            private static void Postfix(ToolItemStatesLiquid __instance, ref ToolItemLiquidsData.Data __result)
+            {
+                var state = SaveState.Instance;
+                if (benchRefill && __instance.name == ConsumableToolPatches.FleaBrewItemName &&
+                    state?.IsRandomized(ItemType.Tool) == true &&
+                    state.receivedItems.Contains(ConsumableToolPatches.FleaBrewItemName))
+                    __result.RefillsLeft = Math.Max(__result.RefillsLeft, __instance.RefillsMax);
+            }
+        }
     }
 }

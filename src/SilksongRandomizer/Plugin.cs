@@ -23,6 +23,7 @@ namespace SilksongRandomizer
     [BepInDependency(OptionalModCompatibility.FreeCompassId, BepInDependency.DependencyFlags.SoftDependency)]
     [BepInDependency(OptionalModCompatibility.BenchwarpId, BepInDependency.DependencyFlags.SoftDependency)]
     [BepInDependency(ModMenuOptions.PluginId, BepInDependency.DependencyFlags.SoftDependency)]
+    [BepInDependency(MoreSavesCompatibility.PluginId, BepInDependency.DependencyFlags.SoftDependency)]
     public class RandomizerPlugin : BaseUnityPlugin
     {
         public static RandomizerPlugin Instance { get; private set; }

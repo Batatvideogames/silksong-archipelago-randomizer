@@ -202,7 +202,8 @@ namespace SilksongRandomizer.Patches
 
         internal static bool HasOfflineLoadableSave()
         {
-            for (int slot = 1; slot <= 4; slot++)
+            if (!SaveFolderManager.CanAccessSaves(out _)) return false;
+            foreach (int slot in SaveFolderManager.ExistingSlots())
             {
                 if (CanLoad(slot, out _))
                 {
@@ -358,7 +359,7 @@ namespace SilksongRandomizer.Patches
             TryDelete(GetDataPath(slot) + DataPendingExtension);
         }
 
-        private static bool TryLoadState(int slot, out SaveState state, out string error)
+        internal static bool TryLoadState(int slot, out SaveState state, out string error)
         {
             state = null;
             if (!SaveFolderManager.CanAccessSaves(out error)) return false;
@@ -515,6 +516,7 @@ namespace SilksongRandomizer.Patches
 
         internal static bool CanStartNewGame()
         {
+            if (MoreSavesCompatibility.CopyInProgress) return true;
             if (!SaveFolderManager.CanAccessSaves(out string error))
             {
                 RandomizerPlugin.Instance.ReportBlockingError(error);
@@ -767,7 +769,8 @@ namespace SilksongRandomizer.Patches
         private static bool Prefix(int slotIndex, byte[] bytes, ref Action<bool> callback,
             out SavePatches.PendingWrite __state)
         {
-            if (!SavePatches.TryPrepareSave(slotIndex, bytes, SaveState.Instance, out __state, out string error))
+            SaveState state = MoreSavesCompatibility.IsPasting ? MoreSavesCompatibility.PasteState : SaveState.Instance;
+            if (!SavePatches.TryPrepareSave(slotIndex, bytes, state, out __state, out string error))
             {
                 RandomizerPlugin.Instance.ReportBlockingError(error);
                 callback?.Invoke(false);

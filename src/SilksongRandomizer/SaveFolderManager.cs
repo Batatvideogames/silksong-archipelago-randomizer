@@ -1,6 +1,7 @@
 using BepInEx.Configuration;
 using HarmonyLib;
 using System;
+using System.Collections.Generic;
 using System.IO;
 using System.Reflection;
 using UnityEngine;
@@ -38,7 +39,8 @@ namespace SilksongRandomizer
 
         internal static string GetDataPath(int slot)
         {
-            if (slot < 1 || slot > 4) throw new ArgumentOutOfRangeException(nameof(slot));
+            if (slot < 1 || !Platform.IsSaveSlotIndexValid(slot))
+                throw new ArgumentOutOfRangeException(nameof(slot));
             if (!(Platform.Current is DesktopPlatform platform) || NativePathMethod == null)
                 throw new InvalidOperationException("The game save folder is unavailable.");
             Type usage = NativePathMethod.GetParameters()[1].ParameterType;
@@ -47,6 +49,24 @@ namespace SilksongRandomizer
             if (Path.GetFileName(savePath) != "user" + slot + ".randomizersave")
                 throw new InvalidOperationException("The game is not using randomizer save filenames.");
             return Path.ChangeExtension(savePath, ".randomizerdata");
+        }
+
+        internal static IEnumerable<int> ExistingSlots()
+        {
+            string directory = Path.GetDirectoryName(GetDataPath(1));
+            if (!Directory.Exists(directory)) yield break;
+            var found = new HashSet<int>();
+            foreach (string path in Directory.EnumerateFiles(directory, "user*"))
+            {
+                string name = Path.GetFileName(path);
+                int dot = name.IndexOf('.');
+                if (dot <= 4 || !int.TryParse(name.Substring(4, dot - 4), out int slot) ||
+                    slot < 1 || !Platform.IsSaveSlotIndexValid(slot)) continue;
+                string extension = name.Substring(dot);
+                if ((extension == ".randomizersave" || extension == ".randomizerdata" ||
+                    extension == ".randomizerdata.pending" || extension == ".randomizerdata.bak") && found.Add(slot))
+                    yield return slot;
+            }
         }
 
         private static void CheckFolder()
