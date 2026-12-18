@@ -69,6 +69,14 @@ namespace SilksongRandomizer
             );
         }
 
+        internal static bool TryPlayMenuFlea(AudioSource source)
+        {
+            if (source == null || !TryResolveClip()) return false;
+            source.spatialBlend = 0f;
+            source.PlayOneShot(fleaHowlClip, NativeFleaRescueVolume);
+            return true;
+        }
+
         internal static void Update()
         {
             if (pendingPlays <= 0 || !HasStableGameplayContext() ||

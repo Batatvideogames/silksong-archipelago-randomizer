@@ -155,7 +155,11 @@ namespace SilksongRandomizer.Patches
         {
             private static void Postfix(ref bool __result)
             {
-                if (IsSelectedNaked) __result = false;
+                PlayerData data = PlayerData.instance;
+                if (SaveState.Instance?.IsRoomBound == true && data != null &&
+                    data.CurrentCrestID == "Cloakless" && !data.IsCurrentCrestTemp &&
+                    !data.HasStoredMemoryState)
+                    __result = false;
             }
         }
 

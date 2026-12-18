@@ -117,7 +117,7 @@ def build_requirements(req, item_count, crests, bind_threshold=1):
         masks = (item_count(mask_count, *MASK_SHARD_ITEMS),) if mask_count else ()
         bind = ('Capability: Bind',) if needle >= bind_threshold else ()
         result[name] = (
-            req('Option: Proficient Combat', crest=False),
+            *((req('Option: Proficient Combat', crest=False),) if key != 'enemy:grom' else ()),
             *(req(name + ' Damage', *movement, *bind, crest=False, item_counts=masks)
               for movement in alternatives),
         )
