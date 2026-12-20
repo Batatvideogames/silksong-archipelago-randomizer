@@ -7794,11 +7794,30 @@ def make_goal_rule(
     )
 
 
+def _group_crest_alternatives(requirements: tuple[LocationRequirement, ...]) -> tuple[LocationRequirement, ...]:
+    groups = {}
+    for index, requirement in enumerate(requirements):
+        crests = tuple(name for name in requirement.all_of if name in CREST_ITEMS)
+        if len(crests) != 1 or requirement.any_of or requirement.minimum_any_of != 1:
+            continue
+        shared = replace(requirement, all_of=tuple(name for name in requirement.all_of if name != crests[0]))
+        groups.setdefault(shared, []).append((index, crests[0]))
+    replacements, removed = {}, set()
+    for shared, rows in groups.items():
+        crests = tuple(dict.fromkeys(crest for _, crest in rows))
+        if len(crests) < 2:
+            continue
+        replacements[rows[0][0]] = replace(shared, any_of=crests)
+        removed.update(index for index, _ in rows[1:])
+    return tuple(replacements.get(index, requirement) for index, requirement in enumerate(requirements)
+                 if index not in removed)
+
+
 def _export_requirement_group(requirements: tuple[LocationRequirement, ...]) -> dict[str, object]:
     return {
         'alternatives': [
             requirement.as_slot_data()
-            for requirement in requirements
+            for requirement in _group_crest_alternatives(requirements)
         ],
     }
 

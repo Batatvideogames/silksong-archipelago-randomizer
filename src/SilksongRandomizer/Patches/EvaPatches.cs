@@ -179,6 +179,7 @@ namespace SilksongRandomizer.Patches
             {
                 if (!IsEva(__instance)) return true;
                 string source = EvolutionSource(__instance.Crest?.Value as ToolCrest);
+                if (source == SecondEvolution && __instance.State?.Name == "Check Combo 1") source = FirstEvolution;
                 if (!TracksEvolution(source)) return true;
                 __result = EvolutionCollected(source);
                 return false;
