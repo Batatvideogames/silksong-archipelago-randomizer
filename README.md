@@ -38,7 +38,7 @@ The exact checks and options available can change as the randomizer develops. Us
 
 ## Requirements and Installation
 
-- *Hollow Knight: Silksong* on PC on version 1.0.3000 at the latest.
+- *Hollow Knight: Silksong* on PC on version 1.1.33404 for versions v0.6.1+.
 - BepInEx configured for Silksong
 - Archipelago (v0.6.8+)
 - The Archipelago client included with the release or your Archipelago installation
@@ -107,6 +107,9 @@ The resulting folder structure should look something like:
  **OPTIONAL**: If you want any of the other additional mods mentioned, you can find them on Thunderstore, download them, and place them into the 'plugins' folder found in the 'BepInEx' folder in your Silksong game installation folder.
 
 ### Downpatching
+
+> [!NOTE]
+> This is not required anymore unless you specifically want to play on a previous version.
 
 #### Steam
 

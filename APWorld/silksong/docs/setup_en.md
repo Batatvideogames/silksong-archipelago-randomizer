@@ -38,7 +38,7 @@ The exact checks and options available can change as the randomizer develops. Us
 
 ## Requirements and Installation
 
-- *Hollow Knight: Silksong* on PC on version 1.0.3000 at the latest.
+- *Hollow Knight: Silksong* on PC on version 1.1.33404 for versions v0.6.1+.
 - BepInEx configured for Silksong
 - Archipelago (v0.6.8+)
 - The Archipelago client included with the release or your Archipelago installation
@@ -108,6 +108,9 @@ The resulting folder structure should look something like:
 
 ### Downpatching
 
+> [!NOTE]
+> This is not required anymore unless you specifically want to play on a previous version.
+
 #### Steam
 
 1.) For Steam, you can simply right click on Hollow Knight: Silksong in your library then press properties.
@@ -118,7 +121,7 @@ The resulting folder structure should look something like:
 
 4.) An update will run on your game to change the versioning, afterwards you should be able to set things up with the installation instructions for the mod.
 
-![](/images/archipelago-menu.gif)
+![](/images/steam-downpatch.gif)
 
 #### GOG
 
