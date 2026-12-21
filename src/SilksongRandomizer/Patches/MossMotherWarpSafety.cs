@@ -1,6 +1,7 @@
 using HarmonyLib;
 using HutongGames.PlayMaker;
 using System;
+using System.Collections;
 using System.Linq;
 using Newtonsoft.Json.Linq;
 using TeamCherry.NestedFadeGroup;
@@ -299,6 +300,8 @@ namespace SilksongRandomizer.Patches
         private const string MaskRendererName = "GameObject";
         private const string MaskSpriteName = "msk_generic";
         private const string MaskSortingLayerName = "Over";
+        private static HeroController watchingHero;
+        private static Coroutine leftApproach;
 
         private static readonly string[] MaskPaths =
         {
@@ -315,30 +318,60 @@ namespace SilksongRandomizer.Patches
         [HarmonyPostfix]
         private static void Postfix(HeroController __instance)
         {
-            if (!IsExactBypassEntry(__instance))
+            if (watchingHero != null && leftApproach != null)
+                watchingHero.StopCoroutine(leftApproach);
+            watchingHero = null;
+            leftApproach = null;
+
+            if (!IsArenaEntry(__instance))
             {
                 return;
             }
 
-            TryHideSkippedVineMasks();
+            if (__instance.sceneEntryGate != null &&
+                (__instance.sceneEntryGate.name == "top1" || __instance.sceneEntryGate.name == "door1"))
+            {
+                TryHideSkippedVineMasks();
+                return;
+            }
+
+            watchingHero = __instance;
+            leftApproach = __instance.StartCoroutine(WatchLeftApproach(__instance));
         }
 
-        private static bool IsExactBypassEntry(HeroController hero)
+        private static IEnumerator WatchLeftApproach(HeroController hero)
+        {
+            yield return null;
+            NestedFadeGroup[] groups = Resources.FindObjectsOfTypeAll<NestedFadeGroup>();
+            if (!TryResolveExactMask(groups, MaskPaths[0], out NestedFadeGroup mask)) yield break;
+            Transform wall = mask.transform.parent;
+            int sceneHandle = wall.gameObject.scene.handle;
+            var delay = new WaitForSeconds(0.1f);
+            while (IsArenaEntry(hero) && wall != null && wall.gameObject.scene.handle == sceneHandle)
+            {
+                if (hero.transform.position.x < wall.position.x)
+                {
+                    TryHideSkippedVineMasks();
+                    yield break;
+                }
+                yield return delay;
+            }
+        }
+
+        private static bool IsArenaEntry(HeroController hero)
         {
             SaveState state = SaveState.Instance;
             GameManager gameManager = GameManager.instance;
             return hero != null &&
                    hero.gameObject != null &&
-                   hero.sceneEntryGate != null &&
                    state != null &&
                    gameManager != null &&
-                    state.IsRoomBound &&
+                   state.IsRoomBound &&
                    string.Equals(
                        gameManager.GetSceneNameString(),
                        SceneName,
                        StringComparison.Ordinal
-                   ) &&
-                    (hero.sceneEntryGate.name == "top1" || hero.sceneEntryGate.name == "door1");
+                   );
         }
 
         private static void TryHideSkippedVineMasks()
