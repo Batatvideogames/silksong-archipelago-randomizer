@@ -247,52 +247,77 @@ namespace SilksongRandomizer
             return true;
         }
 
-        internal static void TriggerRosarySpill()
+        /// <summary>
+        /// Spills rosaries. Duh.
+        /// </summary>
+        /// <param name="rosaryPrefab">Which rosary type to spill.</param>
+        /// <param name="prefabName">Used for logging.</param>
+        /// <returns>The *value* of the rosaries spilled.</returns>
+        private static int SpillRosaries(
+            GameObject rosaryPrefab,
+            string prefabName,
+            int maxAmount)
         {
             try
             {
-                PlayerData playerData = PlayerData.instance;
                 HeroController hero = HeroController.instance;
-                if (playerData == null || hero == null)
+
+                if (hero == null)
                 {
-                    return;
+                    return 0;
                 }
 
-                int amount = Math.Min(
-                    RosarySpillAmount,
-                    Math.Max(0, playerData.geo)
-                );
-                if (amount <= 0)
-                {
-                    return;
-                }
+                var geocontrol =
+                    rosaryPrefab?.GetComponent<GeoControl>();
+                int rosaryValue = Traverse.Create(geocontrol)
+                    .Field("valueReference")
+                    .Property("Value")
+                    .GetValue<int>();
 
-                GameObject smallRosaryPrefab =
-                    GlobalSettings.Gameplay.SmallGeoPrefab;
-                if (smallRosaryPrefab == null)
+                if (rosaryPrefab == null || rosaryValue == 0)
                 {
                     Warn(
                         "Rosary Spill Trap skipped because the native Rosary " +
-                        "pickup prefab is not ready"
+                        "pickup prefab '" + prefabName + "' is not ready or" +
+                        "its value could not be determined."
                     );
-                    return;
+                    return 0;
                 }
 
-                // This is the game's own player-spill setup from the Thief
-                // Charm damage path. SmallGeoPrefab is the one-Rosary pickup,
-                // so each spawned object can be recovered normally.
+                // By default, assume small rosaries and fling them all
+                int flingAmount = maxAmount;
+
+                if (rosaryValue > 1)
+                {
+                    // Larger rosaries should have some variation:
+                    // 60 = 2 * (15) + 3 * (5) + 15 * (1) or
+                    // 60 = 3 * (15) + 1 * (5) + 10 * (1)
+                    int maxFlingAmount = maxAmount / rosaryValue;
+                    flingAmount = UnityEngine.Random.Range(
+                        Math.Max(0, maxFlingAmount - 3),
+                        maxFlingAmount
+                    );
+                }
+
+                if (flingAmount == 0)
+                {
+                    return 0;
+                }
+
+                // This is the game's own player-spill setup from the
+                // Thief Charm damage path.
                 FlingUtils.Config config = new FlingUtils.Config
                 {
-                    Prefab = smallRosaryPrefab,
-                    AmountMin = amount,
-                    AmountMax = amount,
+                    Prefab = rosaryPrefab,
+                    AmountMin = flingAmount,
+                    AmountMax = flingAmount,
                     SpeedMin = 10f,
                     SpeedMax = 40f,
                     AngleMin = 65f,
                     AngleMax = 115f
                 };
                 List<GameObject> spilledRosaries =
-                    new List<GameObject>(amount);
+                    new List<GameObject>();
                 FlingUtils.SpawnAndFling(
                     config,
                     hero.transform,
@@ -301,17 +326,65 @@ namespace SilksongRandomizer
                     -1f
                 );
 
-                // FlingUtils normally spawns the requested amount exactly.
-                // Count the actual pooled objects anyway so a failed/limited
-                // spawn can never remove more Rosaries than it produced.
-                int spawnedAmount = Math.Min(
-                    amount,
-                    spilledRosaries.Count
-                );
-                if (spawnedAmount > 0)
+                // [note: maximum rosary spilled]
+                // FlingUtils normally spawns the requested amount
+                // exactly. However, something (TM) behind the
+                // currency logic prevents from more than X instances
+                // to exist:
+                //
+                // - Rosary (15) (combined) <= 11
+                // - Rosary  (5)            <= 22
+                // - Rosary  (1)            <= 60
+                //
+                // SpawnAndFlings output parameter lies happily to use
+                // and gives a list with more entries, which contain
+                // *duplicate* pointers.
+                //
+                // We therefore ensure that we only count Distinct
+                // ones, so if TC decides to change the logic we don't
+                // need to touch this code.
+                int spawned = spilledRosaries.Distinct().Count();
+                int spillValue = spawned * rosaryValue;
+
+                // and now steal only what actualy got spilled
+                if (spillValue > 0)
                 {
-                    hero.TakeGeo(spawnedAmount);
+                    hero.TakeGeo(spillValue);
                 }
+                return spillValue;
+            }
+            catch (Exception ex)
+            {
+                Warn("Rosary Spill Effect could not be applied", ex);
+                return 0;
+            }
+        }
+
+        internal static void TriggerRosarySpill()
+        {
+            try
+            {
+                PlayerData playerData = PlayerData.instance;
+                if (playerData == null)
+                {
+                    return;
+                }
+
+                int amount = Math.Min(
+                    RosarySpillAmount,
+                    Math.Max(0, playerData.geo)
+                );
+
+                if (amount <= 0)
+                {
+                    return;
+                }
+
+                SpillRosaries(
+                    GlobalSettings.Gameplay.SmallGeoPrefab,
+                    "SmallGeoPrefab",
+                    amount
+                );
             }
             catch (Exception ex)
             {
