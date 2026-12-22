@@ -19,7 +19,10 @@ namespace SilksongRandomizer
     /// </summary>
     internal static class TrapManager
     {
-        internal const int RosarySpillAmount = 60;
+        // see [note: maximum rosary spilled] below
+        internal const int RosarySpillMinAmount = 60;
+        internal const int RosarySpillMaxAmount = 300;
+
         internal const float DarknessDurationSeconds = 20f;
         internal const float CursedCrestDurationSeconds = 90f;
         internal const float ShaderTrapDurationSeconds = 120f;
@@ -370,9 +373,14 @@ namespace SilksongRandomizer
                     return;
                 }
 
-                int amount = Math.Min(
-                    RosarySpillAmount,
-                    Math.Max(0, playerData.geo)
+                int amount = UnityEngine.Random.Range(
+                    Math.Min(
+                        RosarySpillMinAmount,
+                        Math.Max(0, playerData.geo)
+                    ), Math.Min(
+                        RosarySpillMaxAmount,
+                        Math.Max(0, playerData.geo)
+                    )
                 );
 
                 if (amount <= 0)
