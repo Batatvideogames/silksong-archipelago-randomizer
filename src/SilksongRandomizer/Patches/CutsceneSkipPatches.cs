@@ -150,9 +150,12 @@ namespace SilksongRandomizer.Patches
         )
         {
             // Keep the opening coroutine running so scene loading and camera cleanup finish.
-            while (nativeRoutine.MoveNext())
+            while (true)
             {
+                chainSequence.CurrentSequence?.AllowSkip();
+                if (!nativeRoutine.MoveNext()) yield break;
                 if (chainSequence.IsPlaying &&
+                    !chainSequence.IsCurrentSkipped &&
                     chainSequence.CanSkipCurrent &&
                     GameManager.SilentInstance?.inputHandler?.SkipMode == SkipPromptMode.SKIP_PROMPT)
                 {

@@ -52,6 +52,9 @@ def gate(world, rules, boss=BOSS):
 
 
 def gate_location(world, name, rules):
+    override = getattr(world, '_boss_location_rules', {}).get(name)
+    if override is not None:
+        return override
     boss = next((boss for boss in BOSS_EVENTS if canonicalize_location_name(boss) == name), None)
     return gate(world, rules, boss) if boss is not None else rules
 
@@ -94,8 +97,9 @@ def prepare_start(world):
     if not early.get(dash_name):
         return
     required = []
-    if 'Boss: Moss Mother' in enabled_bosses(world):
-        required.append(item_name('Boss: Moss Mother'))
+    opening = world.get_opening_boss() if hasattr(world, 'get_opening_boss') else 'Boss: Moss Mother'
+    if opening in enabled_bosses(world):
+        required.append(pool_item_name(world, opening))
     if not required:
         return
     state = CollectionState(world.multiworld)

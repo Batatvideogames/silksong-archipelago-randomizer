@@ -49,7 +49,7 @@ class CompiledRoomGraph:
     event_requirements: Mapping[str, tuple[CompiledRoomClause, ...]]
     check_requirements: Mapping[str, tuple[CompiledRoomClause, ...]]
     check_source_ids: Mapping[str, tuple[str, ...]]
-    authoritative_check_names: frozenset[str]
+    compiled_check_names: frozenset[str]
     quarantined_check_names: frozenset[str]
     structurally_reachable_nodes: frozenset[str]
     semantically_reachable_nodes: frozenset[str]
@@ -2332,7 +2332,7 @@ def compile_room_graph(graph=None, *, node_seeds=None, legacy_rules=None, transi
         check_source_ids=MappingProxyType(
             {name: tuple(ids) for name, ids in check_source_ids.items()}
         ),
-        authoritative_check_names=frozenset(check_requirements),
+        compiled_check_names=frozenset(check_requirements),
         quarantined_check_names=frozenset(
             (present_authoritative_checks | frozenset(graph.assumptions.get("expected_checks", ()))) - set(check_requirements)
         ),

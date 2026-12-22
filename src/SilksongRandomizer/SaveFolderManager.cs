@@ -140,6 +140,7 @@ namespace SilksongRandomizer
             {
                 try
                 {
+                    CheckFolder();
                     RememberFolder();
                     needsConfirmation = false;
                 }

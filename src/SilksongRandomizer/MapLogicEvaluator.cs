@@ -343,6 +343,31 @@ namespace SilksongRandomizer
         private static bool[] cachedAbstractCompleted;
         private static bool loggedPayloadFailure;
 
+        private static SaveState cacheOwner;
+
+        internal static void UpdateLifecycle()
+        {
+            var state = GameManager.SilentInstance?.IsMenuScene() == false ? SaveState.Instance : null;
+            if (ReferenceEquals(state, cacheOwner)) return;
+            if (cacheOwner != null) Reset();
+            cacheOwner = state;
+        }
+
+        internal static void Reset()
+        {
+            cachedJson = cachedAbstractCheckedSources = cachedHoverCheckedSources = string.Empty;
+            cachedPayload = cachedAbstractPayload = cachedExplainPayload = null;
+            cachedAbstractInventory = cachedResolvedInventory = cachedHoverInventory = null;
+            cachedAbstractValues = null;
+            cachedAbstractCompleted = null;
+            cachedHoverContext = null;
+            cachedAbstractGoalCompleted = cachedHoverGoalCompleted = loggedPayloadFailure = false;
+            underworksSourcePayload = underworksReturnPayload = null;
+            underworksReturnInventory = null;
+            underworksReturnCheckedSources = null;
+            underworksReachableWithoutCrash = false;
+        }
+
         private const string UnderworksCrashNode = "Room Node: grand-gate/grand-elevator#crash-site";
         private const string UnderworksLiftTopNode = "Room Node: grand-gate/grand-elevator#top";
         private const string UnderworksReturnNode = "Room Node: underworks/broken-elevator#room";
@@ -731,6 +756,7 @@ namespace SilksongRandomizer
             string json = state?.mapLogicPayloadJson ?? string.Empty;
             if (string.IsNullOrWhiteSpace(json))
             {
+                Reset();
                 return null;
             }
             if (string.Equals(json, cachedJson, StringComparison.Ordinal))
@@ -739,8 +765,8 @@ namespace SilksongRandomizer
                 return cachedPayload;
             }
 
+            Reset();
             cachedJson = json;
-            cachedPayload = null;
             try
             {
                 LogicPayload payload =

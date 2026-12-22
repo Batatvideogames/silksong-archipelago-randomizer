@@ -835,6 +835,7 @@ namespace SilksongRandomizer
 
         void Update()
         {
+            MapLogicEvaluator.UpdateLifecycle();
             UpdateConnectionInput();
             RouteLocationOverlay.Update();
             Archipelago.Instance?.ProcessPendingLinkReset();
@@ -1723,6 +1724,7 @@ namespace SilksongRandomizer
                     connectionScrollPosition = GUILayout.BeginScrollView(connectionScrollPosition);
                     DrawConnectionTab();
                     GUILayout.EndScrollView();
+                    DrawVersionHelp();
                 }
 
                 GUILayout.EndVertical();
@@ -1763,6 +1765,27 @@ namespace SilksongRandomizer
 
             GUI.enabled = wasEnabled;
             GUILayout.EndHorizontal();
+        }
+
+        private void DrawVersionHelp()
+        {
+            if (connectionStatus?.EndsWith(Archipelago.VersionHelpSuffix, StringComparison.Ordinal) != true) return;
+            if (faqLinkStyle == null)
+            {
+                faqLinkStyle = new GUIStyle(GUI.skin.label);
+                faqLinkStyle.normal.textColor = new Color(0.45f, 0.75f, 1f);
+                faqLinkStyle.hover.textColor = new Color(0.75f, 0.9f, 1f);
+                faqLinkStyle.active.textColor = Color.white;
+                faqLinkStyle.focused.textColor = Color.white;
+            }
+            if (GUILayout.Button(
+                    AlphabetModeManager.FilterDirectText("More help can be found in the FAQ"),
+                    faqLinkStyle,
+                    GUILayout.ExpandWidth(false)
+                ))
+            {
+                Application.OpenURL(Archipelago.VersionHelpUrl);
+            }
         }
 
         private void DrawConnectionTab()
@@ -1846,25 +1869,7 @@ namespace SilksongRandomizer
                 GUILayout.Label(
                     AlphabetModeManager.FilterDirectText(statusText)
                 );
-                if (showFaq)
-                {
-                    if (faqLinkStyle == null)
-                    {
-                        faqLinkStyle = new GUIStyle(GUI.skin.label);
-                        faqLinkStyle.normal.textColor = new Color(0.45f, 0.75f, 1f);
-                        faqLinkStyle.hover.textColor = new Color(0.75f, 0.9f, 1f);
-                        faqLinkStyle.active.textColor = Color.white;
-                        faqLinkStyle.focused.textColor = Color.white;
-                    }
-                    if (GUILayout.Button(
-                            AlphabetModeManager.FilterDirectText("More help can be found in the FAQ"),
-                            faqLinkStyle,
-                            GUILayout.ExpandWidth(false)
-                        ))
-                    {
-                        Application.OpenURL(Archipelago.VersionHelpUrl);
-                    }
-                }
+
             }
 
             GUILayout.FlexibleSpace();

@@ -178,6 +178,9 @@ def _intern_abstract_names(names):
 def create_native_logic_region_map(world) -> Mapping[str, Region]:
     from .progression_shuffle import prepare_world
     requirements = prepare_world(world, get_native_abstract_requirements(world))
+    prepare = getattr(world, "prepare_native_requirements", None)
+    if prepare is not None:
+        requirements = prepare(requirements)
     abstract_names = _intern_abstract_names(frozenset(requirements))
     world._silksong_native_abstract_names = abstract_names
     world._silksong_native_abstract_requirements = requirements

@@ -51,11 +51,11 @@ from .locations import (
     location_data_table,
 )
 from .room_graph import load_room_graph
+from .room_graph_cache import load_compiled_room_graph
 from .room_graph_logic import (
     CompiledRoomClause,
     CompiledRoomGraph,
     SPOOL_FRAGMENT_COUNT_ITEM,
-    compile_room_graph,
     room_event_name,
     room_node_name,
 )
@@ -377,7 +377,7 @@ def _canonicalize_compiled_checks(
 
 
 MAPPER_GRAPH_ENABLED = load_room_graph().assumptions.get("mapper_schema") in (3, 4)
-_SOURCE_COMPILED_ROOM_GRAPH = compile_room_graph()
+_SOURCE_COMPILED_ROOM_GRAPH = load_compiled_room_graph()
 (
     _CANONICAL_ROOM_GRAPH_CHECK_REQUIREMENTS,
     _CANONICAL_ROOM_GRAPH_CHECK_SOURCE_IDS,
@@ -386,9 +386,9 @@ COMPILED_ROOM_GRAPH = replace(
     _SOURCE_COMPILED_ROOM_GRAPH,
     check_requirements=_CANONICAL_ROOM_GRAPH_CHECK_REQUIREMENTS,
     check_source_ids=_CANONICAL_ROOM_GRAPH_CHECK_SOURCE_IDS,
-    authoritative_check_names=frozenset(
+    compiled_check_names=frozenset(
         canonicalize_location_name(name)
-        for name in _SOURCE_COMPILED_ROOM_GRAPH.authoritative_check_names
+        for name in _SOURCE_COMPILED_ROOM_GRAPH.compiled_check_names
     ),
     quarantined_check_names=frozenset(
         canonicalize_location_name(name)
@@ -406,7 +406,7 @@ COMPILED_ROOM_GRAPH = replace(
     COMPILED_ROOM_GRAPH,
     check_requirements=MappingProxyType({**COMPILED_ROOM_GRAPH.check_requirements, **_eva_clauses}),
     check_source_ids=MappingProxyType({**COMPILED_ROOM_GRAPH.check_source_ids, **{name: (EVA_NODE,) for name in EVA_REWARDS}}),
-    authoritative_check_names=COMPILED_ROOM_GRAPH.authoritative_check_names | EVA_REWARDS.keys(),
+    compiled_check_names=COMPILED_ROOM_GRAPH.compiled_check_names | EVA_REWARDS.keys(),
     quarantined_check_names=COMPILED_ROOM_GRAPH.quarantined_check_names - EVA_REWARDS.keys(),
 )
 
@@ -445,7 +445,7 @@ COMPILED_ROOM_GRAPH = replace(
     check_source_ids=MappingProxyType({**COMPILED_ROOM_GRAPH.check_source_ids, **{
         name: (node,) for name, node in _quest_item_nodes.items()
     }}),
-    authoritative_check_names=COMPILED_ROOM_GRAPH.authoritative_check_names | _quest_item_clauses.keys(),
+    compiled_check_names=COMPILED_ROOM_GRAPH.compiled_check_names | _quest_item_clauses.keys(),
     quarantined_check_names=COMPILED_ROOM_GRAPH.quarantined_check_names - _quest_item_clauses.keys(),
 )
 
@@ -453,7 +453,7 @@ COMPILED_ROOM_GRAPH = replace(
 # are tracked separately below and cannot hold progression.
 ROOM_GRAPH_CANONICAL_CHECK_NAMES: frozenset[str] = frozenset(
     canonicalize_location_name(name)
-    for name in COMPILED_ROOM_GRAPH.authoritative_check_names
+    for name in COMPILED_ROOM_GRAPH.compiled_check_names
     if canonicalize_location_name(name) not in RETIRED_LOCATION_NAMES
 )
 ROOM_GRAPH_QUARANTINED_CHECK_NAMES: frozenset[str] = frozenset(
