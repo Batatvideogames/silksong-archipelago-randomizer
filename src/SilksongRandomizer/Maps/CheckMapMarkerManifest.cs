@@ -91,9 +91,8 @@ namespace SilksongRandomizer
             new MapCheckPosition("Skill Unlock: Drifter's Cloak", "Bone_East_Umbrella", 27.63f, 8.37f, 55f, 26f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Skill Unlock: Dash", "Bone_East_05", 100.030000f, 13.270000f, 190f, 47f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Skill Unlock: Harpoon", "Under_18", 26.3499985f, 13.23f, 160f, 50f, MapMarkerPositionConfidence.ExactUpstream),
-            // The Needolin reward root is at y=52.0096, outside this 95x38
-            // room's projection bounds. The marker uses the in-bounds Bellhart
-            // shrine anchor from the same physical source building.
+            // The Needolin root is outside the room's map bounds
+            // Use the shrine in the same building for its marker
             new MapCheckPosition("Skill Unlock: Needolin", "Belltown_Shrine", 54.09f, 21.1f, 95f, 38f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Spell Unlock: Silk Spear", "Mosstown_02", 86.94f, 52.31f, 160f, 65f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Spell Unlock: Thread Sphere", "Greymoor_22", 39.82f, 36.49f, 110f, 50f, MapMarkerPositionConfidence.ExactUpstream),
@@ -127,10 +126,7 @@ namespace SilksongRandomizer
             new MapCheckPosition("Tool Unlock: Dazzle Bind", "Library_13", 73.61f, 13.23f, 124f, 56f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Dark Mirror", "Library_13", 73.76f, 13.23f, 124f, 56f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Tool Unlock: Silk Snare", "Weave_14", 66.53f, 6.716298f, 76f, 19f, MapMarkerPositionConfidence.ExactUpstream),
-            // The Moss Creep lives in the Mosstown_02c interior, but the
-            // vanilla map anchors Hornet and that interior's entrance at the
-            // right-hand Mosstown_02 transition. That visible map anchor keeps
-            // so the check marker agrees with the in-game Hornet-head marker.
+            // Use Mosstown_02's entrance marker for Mosstown_02c
             new MapCheckPosition("Druid's Eye", "Mosstown_02", 157.5f, 34f, 160f, 65f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Druid's Eyes", "Mosstown_02", 157.5f, 34f, 160f, 65f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Tool Unlock: Curve Claws", "Ant_Merchant", 20.9f, 15.19f, 152f, 30f, MapMarkerPositionConfidence.ExactUpstream),
@@ -163,9 +159,8 @@ namespace SilksongRandomizer
             new MapCheckPosition("Relic Pickup: Ancient Egg Abyss Middle", "Abyss_04", 98.2433548f, 50.34f, 115f, 81f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Relic Pickup: Weaver Record Conductor", "Hang_12", 15.21f, 4.91f, 64f, 19f, MapMarkerPositionConfidence.ExactUpstream),
 
-            // Belltown_Room_Relic has no GameMapScene of its own. Anchor all
-            // of Scrounge's turn-ins at the exterior door4 transition.
-            // Identical coordinates produce one grouped marker.
+            // Scrounge's room has no map scene
+            // Group his turn-ins at the exterior door4 entrance
             new MapCheckPosition("Relic Turn-in: Weaver Effigy (Keelal, Shellwood)", "Belltown", 63.138689f, 24.92f, 109f, 75f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Relic Turn-in: Bone Scroll (Wisp Thicket)", "Belltown", 63.138689f, 24.92f, 109f, 75f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Relic Turn-in: Weaver Effigy (Camora, Moss Grotto)", "Belltown", 63.138689f, 24.92f, 109f, 75f, MapMarkerPositionConfidence.ExactUpstream),
@@ -194,9 +189,7 @@ namespace SilksongRandomizer
             new MapCheckPosition("Bell Shrine Completion: bellShrineShellwood", "Bellshrine_03", 20.5f, 17.29f, 43f, 25f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Bell Shrine Completion: bellShrineBellhart", "Belltown_Shrine", 54.09f, 21.1f, 95f, 38f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Pale Oil: Whispering Vaults", "Library_03", 8.18f, 41.53f, 117f, 64f, MapMarkerPositionConfidence.ExactUpstream),
-            // Fleatopia is an event-scene variant of Aqueduct_05. Its pickup
-            // coordinates project safely against the base room's
-            // dimensions, while avoiding a festival-only GameMapScene miss.
+            // Fleatopia uses Aqueduct_05's coordinates and map scene
             new MapCheckPosition("Pale Oil: Ecstasy of the End", "Aqueduct_05", 153.113f, 15.3196f, 332f, 100f, MapMarkerPositionConfidence.ExactUpstream),
 
             new MapCheckPosition("Sharpdart", "Crawl_05", 22.850002f, 16.25f, 225f, 35f, MapMarkerPositionConfidence.ExactUpstream),
@@ -206,9 +199,8 @@ namespace SilksongRandomizer
             new MapCheckPosition("Pimpillo", "Wisp_06", 20.02f, 4.46f, 35f, 19f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Cogfly", "Hang_09", 71.100494f, 35.713406f, 114f, 48f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Silkshot (Original)", "Peak_12", 18.079f, 7.2077f, 50f, 22f, MapMarkerPositionConfidence.ExactUpstream),
-            // Roach Guts is offered and turned in at Crull and Benjin before
-            // Act 3. Their corpse pickup for an unfinished Wish is resolved
-            // below so this marker always follows the current physical source.
+            // Roach Guts moves from Crull and Benjin to their corpses in Act 3
+            // The fallback below moves the marker with it
             new MapCheckPosition("Tacks", "Dust_Shack", 22.413942f, 6.931353f, 38f, 30f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Pollip Pouch", "Room_Witch", 16.780001f, 8.36f, 33f, 19f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Needle Phial", "Crawl_08", 52.860001f, 10.161187f, 105f, 22f, MapMarkerPositionConfidence.ExactUpstream),
@@ -244,22 +236,17 @@ namespace SilksongRandomizer
             // Each chapel uses its exterior transition as the marker anchor.
             new MapCheckPosition("Crest: Beast", "Ant_20", 183.736f, 32.79f, 222f, 48f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Crest: Wanderer", "Bonegrave", 197.97f, 6.73f, 315f, 82f, MapMarkerPositionConfidence.ExactUpstream),
-            // The Crest is collected inside Greymoor_20c, whose map scene has
-            // no bounds sprite. Anchor it to the centre of Greymoor_20b: the
-            // visible Reaper chapel at the same far-west Greymoor entrance.
+            // Greymoor_20c has no map bounds
+            // Use the visible Reaper chapel in Greymoor_20b
             new MapCheckPosition("Crest: Reaper", "Greymoor_20b", 25f, 10f, 50f, 20f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Crest: Architect", "Under_17", 26.26f, 34.7f, 164f, 48f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Crest: Shaman", "Tut_03", 10.006f, 16.857f, 126f, 35f, MapMarkerPositionConfidence.ExactUpstream),
 
-            // Simple Key sources. The Bone Bottom check is anchored at Pebb,
-            // its normal source. Grindle's Act 3 stock is a fallback for that
-            // same AP check rather than a fifth independent acquisition.
+            // Pebb and Grindle's Act 3 stock are the same Bone Bottom key check
             new MapCheckPosition("Bone Bottom Shop - Simple Key (Grindle in Act 3)", "Bonetown", 277.102230f, 8.040000f, 315f, 90f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Simple Key: Songclave Shop", "Song_Enclave", 78.989998f, 8.140000f, 120f, 33f, MapMarkerPositionConfidence.ExactUpstream),
 
-            // Fixed collectible and named-key sources. Vendor fallbacks and
-            // the Volatile Flintbeetles Act 3 replacement are resolved below
-            // so each canonical AP check has only one current-world marker.
+            // The fallbacks below move these markers with their current source
             new MapCheckPosition("Memory Locket: Pilgrim's Rest Shop", "Bone_East_10_Room", 44.099998f, 13.850000f, 155f, 50f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Tool Pouch: Pilgrim's Rest", "Bone_East_10_Room", 44.099998f, 13.850000f, 155f, 50f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Memory Locket: Hunter's March", "Ant_20", 147.390000f, 13.790000f, 222f, 48f, MapMarkerPositionConfidence.ExactUpstream),
@@ -280,8 +267,8 @@ namespace SilksongRandomizer
             new MapCheckPosition("Memory Locket: The Slab", "Slab_Cell_Quiet", 42.441864f, 30.400000f, 53f, 60f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Memory Locket: Memorium", "Arborium_05", 3.950000f, 7.270000f, 132f, 29f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Memory Locket: Far Fields (Act 3)", "Bone_East_25", 151.952515f, 6.346909f, 157f, 27f, MapMarkerPositionConfidence.ExactUpstream),
-            // Coral_23 mirrors its pickup root on X. The composed upstream
-            // PositionInScene places it in the upper-left nook below Watcher.
+            // Coral_23 flips its pickup root on X
+            // PositionInScene accounts for this and places the marker below Watcher
             new MapCheckPosition("Memory Locket: Sands of Karak", "Coral_23", 90.7400055f, 50.31117f, 316f, 102f, MapMarkerPositionConfidence.ExactUpstream),
 
             new MapCheckPosition("Bone Bottom Shop - Craftmetal (Grindle in Act 3)", "Bonetown", 277.102230f, 8.040000f, 315f, 90f, MapMarkerPositionConfidence.ExactUpstream),
@@ -327,7 +314,7 @@ namespace SilksongRandomizer
             // the grouped check at its fixed Craw Lake/court doorway instead.
             new MapCheckPosition("Craw Summons", "Room_CrowCourt_02", 19.410000f, 44.277000f, 70f, 92f, MapMarkerPositionConfidence.ExactUpstream),
 
-            // Shakra shop positions; Hunter's March uses her later camp.
+            // Shakra shop positions, using her later camp in Hunter's March
             new MapCheckPosition("Item: Quill", "Bone_04", 56.810001f, 14.640000f, 233f, 31f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Compass", "Bone_04", 56.810001f, 14.640000f, 233f, 31f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Map Purchase: Mosslands", "Bone_04", 56.810001f, 14.640000f, 233f, 31f, MapMarkerPositionConfidence.ExactUpstream),
@@ -345,9 +332,7 @@ namespace SilksongRandomizer
             new MapCheckPosition("Map Purchase: Sands of Karak", "Coral_40", 12.820000f, 9.900000f, 60f, 24f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Map Purchase: Bilewater", "Shadow_23", 35.570000f, 7.870000f, 52f, 19f, MapMarkerPositionConfidence.ExactUpstream),
 
-            // Static map pickups and machines. Choral Chambers and the
-            // Cradle each have two simultaneous sources for one canonical AP
-            // check, so both anchors are listed.
+            // Choral Chambers and the Cradle each have two map sources for one check
             new MapCheckPosition("Map Pickup: Weavenest Atla", "Weave_12", 14.018001f, 11.054f, 55f, 25f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Map Purchase: Grand Gate", "Song_19_entrance", 40.099998f, 7.008f, 75f, 109f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Map Pickup: Underworks", "Under_16", 65.095837f, 35.326239f, 80f, 60f, MapMarkerPositionConfidence.ExactUpstream),
@@ -376,13 +361,11 @@ namespace SilksongRandomizer
             new MapCheckPosition("Songclave Shop - Ascendant's Grip", "Song_Enclave", 78.989998f, 8.140000f, 120f, 33f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Songclave Shop - Spool Extender", "Song_Enclave", 78.989998f, 8.140000f, 120f, 33f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Reserve Bind", "Hang_17b", 30.220001f, 0.090000f, 55f, 21f, MapMarkerPositionConfidence.ExactUpstream),
-            // Greymoor_08_caravan and Aqueduct_05_caravan are event-state
-            // layers authored in their visible base scenes' coordinates.
+            // The caravan scenes use their base scenes' coordinates
             new MapCheckPosition("Flea Brew", "Bone_10", 37.722256f, 16.846193f, 115f, 69f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Flea Brew", "Greymoor_08", 37.950001f, 5.030001f, 161f, 38f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Egg of Flealia", "Aqueduct_05", 123.043003f, 9.847813f, 332f, 100f, MapMarkerPositionConfidence.ExactUpstream),
-            // The Doctor's interior has no GameMapScene. Its authored
-            // entrance in Wisp_03 is the visible map source for this reward.
+            // The Doctor's room has no map scene, so use its entrance in Wisp_03
             new MapCheckPosition("Crest: Witch", "Wisp_03", 50.790268f, 5.916079f, 179f, 47f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Songclave Shop - Choral Commandment", "Song_Enclave", 78.989998f, 8.140000f, 120f, 33f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Relic: Psalm Cylinder (Grindle)", "Coral_42", 24.990000f, 21.430000f, 62f, 32f, MapMarkerPositionConfidence.ExactUpstream),
@@ -418,8 +401,7 @@ namespace SilksongRandomizer
             new MapCheckPosition("Spool Fragment: The Slab", "Peak_01", 84.440002f, 192.710007f, 100f, 300f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Spool Fragment: Weavenest Atla", "Weave_11", 13.300000f, 15.090000f, 130f, 32f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Spool Fragment: Frey (Bellhart)", "Belltown", 55.430000f, 7.880000f, 109f, 75f, MapMarkerPositionConfidence.ExactUpstream),
-            // Greymoor_08_caravan is an event-state version of the visible
-            // Greymoor_08 map scene and uses the same authored coordinates.
+            // Greymoor_08_caravan uses Greymoor_08's map and coordinates
             new MapCheckPosition("Spool Fragment: Flea Caravan", "Greymoor_08", 37.950001f, 5.030001f, 161f, 38f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Spool Fragment: Cogwork Core", "Cog_07", 83.570000f, 16.280001f, 90f, 87f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Spool Fragment: Underworks (East)", "Library_11b", 23.080000f, 7.950000f, 115f, 158f, MapMarkerPositionConfidence.ExactUpstream),
@@ -433,21 +415,15 @@ namespace SilksongRandomizer
             new MapCheckPosition("Spool Fragment: Grindle (Blasted Steps)", "Coral_42", 24.990000f, 21.430000f, 62f, 32f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Songclave Shop - Spool Fragment", "Song_Enclave", 78.989998f, 8.140000f, 120f, 33f, MapMarkerPositionConfidence.ExactUpstream),
 
-            // Moss Mother's own encounter FSM carries defeatedMossMother at
-            // this authored transform in the visible Tut_03 map scene.
+            // Moss Mother's completion flag is on her encounter FSM in Tut_03
             new MapCheckPosition("Boss: Moss Mother", "Tut_03", 54.773903f, 25.76f, 126f, 35f, MapMarkerPositionConfidence.ExactUpstream),
-            // Bone_05_boss is an additive fight scene authored in the visible
-            // Bone_05 world coordinate system. The encounter trigger and the
-            // post-fight Silk Heart therefore project through Bone_05 without
-            // inventing a separate hidden map room.
+            // Bone_05_boss shares Bone_05's coordinates
             new MapCheckPosition("Boss: Bell Beast", "Bone_05", 93.285164f, 7.283544f, 201f, 22f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Silk Heart: Bell Beast", "Bone_05", 85.275162f, 8.813543f, 201f, 22f, MapMarkerPositionConfidence.ExactUpstream),
             // Skull Tyrant spawns here during the invasion.
             new MapCheckPosition("Boss: Skull Tyrant (Bone Bottom)", "Bonetown", 259.100006f, 9.435561f, 315f, 90f, MapMarkerPositionConfidence.ExactUpstream),
-            // Remaining boss checks use the boss root (or an
-            // authored arena centre when the enemy is spawned dynamically).
-            // Additive encounter scenes share the visible host room's world
-            // coordinates, so their points project through that map room.
+            // Use the boss position, or the arena centre for bosses spawned during the fight
+            // Additive scenes use the host room's map
             new MapCheckPosition("Boss: Fourth Chorus", "Bone_East_08", 80.849998f, 7.460000f, 150f, 50f, MapMarkerPositionConfidence.ExactUpstream),
             // Signis and Gron are authored at 22.56/8.91 and 38.36/19.64.
             // Their shared check sits at the midpoint of the pair.
@@ -456,9 +432,8 @@ namespace SilksongRandomizer
             new MapCheckPosition("Boss: Shrine Guardian Seth", "Shellwood_22", 104.800003f, 6.810000f, 182f, 28f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Boss: Disgraced Chef Lugoli", "Dust_Chef", 41.773548f, 49.950001f, 60f, 74f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Boss: Phantom", "Organ_01", 77.440002f, 104.239998f, 160f, 229f, MapMarkerPositionConfidence.ExactUpstream),
-            // Groal is spawned below the room before wave six. The marker uses
-            // the encounter FSM's immutable arena centre instead of that
-            // off-map pre-spawn transform.
+            // Groal waits below the room until wave six
+            // Use the arena centre instead of his spawn position
             new MapCheckPosition("Boss: Groal the Great", "Shadow_18", 60.770000f, 16.100000f, 117f, 45f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Boss: Watcher at the Edge", "Coral_39", 126.110001f, 8.440000f, 192f, 43f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Boss: Lace (Deep Docks)", "Bone_East_12", 97.39f, 7.55f, 180f, 32f, MapMarkerPositionConfidence.ExactUpstream),
@@ -468,11 +443,9 @@ namespace SilksongRandomizer
             new MapCheckPosition("Boss: Lace (Cradle)", "Song_Tower_01", 59.193787f, 100.517998f, 130f, 140f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Silk Heart: The Unravelled", "Ward_02", 50.849998f, 8.280000f, 150f, 90f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Silk Heart: Lace (Cradle)", "Song_Tower_01", 54.610001f, 106.970001f, 130f, 140f, MapMarkerPositionConfidence.ExactUpstream),
-            // Wish checks are anchored where the completion/reward actually
-            // happens, never at an objective enemy or the place a delivery is
-            // accepted. Board wishes use the Turn In Effect Point.
-            // NPC wishes use the actor whose FSM completes/stores the reward.
-            // Bone Bottom Wishwall turn-ins use its bonebottom_quest_board root.
+            // Place Wish markers where the reward is handed over
+            // Boards use Turn In Effect Point, NPCs use their reward actor
+            // Bone Bottom uses bonebottom_quest_board
             new MapCheckPosition("Wish: Bone Bottom Repairs", "Bonetown", 287.3506f, 9.782682f, 315f, 90f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Wish: A Lifesaving Bridge", "Bonetown", 287.3506f, 9.782682f, 315f, 90f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("hornet statuette", "Bonetown", 290.82f, 7.37f, 315f, 90f, MapMarkerPositionConfidence.ExactUpstream),
@@ -486,8 +459,7 @@ namespace SilksongRandomizer
             new MapCheckPosition("Wish: Hero's Call", "Belltown", 50.71f, 8.44f, 109f, 75f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Wish: Silver Bells", "Belltown", 50.71f, 8.44f, 109f, 75f, MapMarkerPositionConfidence.ExactUpstream),
 
-            // Songclave Wishwall turn-ins. Both normal and Act 3 boards have
-            // the same authored Turn In Effect Point.
+            // Both Songclave boards use the same Turn In Effect Point
             new MapCheckPosition("Wish: Fine Pins", "Song_Enclave", 73.51f, 9.11f, 120f, 33f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Wish: The Wailing Mother", "Song_Enclave", 73.51f, 9.11f, 120f, 33f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Wish: Cloaks of the Choir", "Song_Enclave", 73.51f, 9.11f, 120f, 33f, MapMarkerPositionConfidence.ExactUpstream),
@@ -511,8 +483,7 @@ namespace SilksongRandomizer
             new MapCheckPosition("Wish: Bone Bottom Supplies", "Bonetown", 290.819990f, 7.370000f, 315f, 90f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Wish: Queen's Egg", "Dust_11", 104.379997f, 9.720000f, 140f, 40f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Wish: Survivor's Camp Supplies", "Bone_10", 30.779999f, 15.329999f, 115f, 69f, MapMarkerPositionConfidence.ExactUpstream),
-            // Fleatopia is an event variant of Aqueduct_05 and shares the
-            // base room's world-coordinate system.
+            // Fleatopia shares Aqueduct_05's coordinates
             new MapCheckPosition("Wish: Fleatopia Supplies", "Aqueduct_05", 123.043003f, 9.847813f, 332f, 100f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Tool Pouch: Fleatopia", "Aqueduct_05", 123.043003f, 9.847813f, 332f, 100f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Wish: Liquid Lacquer", "Peak_Mask_Maker", 13.680000f, 7.780000f, 33f, 30f, MapMarkerPositionConfidence.ExactUpstream),
@@ -521,8 +492,7 @@ namespace SilksongRandomizer
             // The ordinary-world Caretaker is the first physical recipient.
             new MapCheckPosition("Wish: Songclave Supplies", "Song_Enclave", 59.919998f, 7.640000f, 120f, 33f, MapMarkerPositionConfidence.ExactUpstream),
 
-            // Needle Strike is awarded by Pinstress. Anchor the check to her
-            // authored standing NPC rather than a generic room centre.
+            // Needle Strike's marker belongs at Pinstress
             new MapCheckPosition("Needle Strike", "Room_Pinstress", 28.420000f, 8.804682f, 50f, 26f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Bellway: Deep Docks", "Bellway_02", 83.709999f, 16.146082f, 120f, 50f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Bellway: Far Fields", "Bellway_03", 69.339996f, 8.15f, 150f, 60f, MapMarkerPositionConfidence.ExactUpstream),
@@ -545,9 +515,8 @@ namespace SilksongRandomizer
             new MapCheckPosition("Pinmaster Plinney: Hivesteel Needle", "Belltown_Room_pinsmith", 25.809999f, 8.360000f, 55f, 26f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Pinmaster Plinney: Pale Steel Needle", "Belltown_Room_pinsmith", 25.809999f, 8.360000f, 55f, 26f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Pale Oil: Great Taste of Pharloom", "Song_09b", 113.603394f, 133.169998f, 165f, 146f, MapMarkerPositionConfidence.ExactUpstream),
-            // This reward is created at runtime after the two Cog_07 arena
-            // enemies die. Their immutable authored spawn midpoint is the
-            // stable physical source for the resulting core.
+            // The Cog_07 core spawns after both enemies die
+            // Use the midpoint between their starting positions
             new MapCheckPosition("Cogwork Core - Pristine Core", "Cog_07", 28.230000f, 77.690003f, 90f, 87f, MapMarkerPositionConfidence.ExactUpstream),
 
             new MapCheckPosition("Boss: Crawfather", "Room_CrowCourt_02", 32.389004f, 28.914000f, 70f, 92f, MapMarkerPositionConfidence.ExactUpstream),
@@ -572,16 +541,13 @@ namespace SilksongRandomizer
             new MapCheckPosition("Boss: Raging Conchfly", "Coral_27", 15.940002f, 26.670000f, 202f, 46f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Boss: The Unravelled", "Ward_02", 50.849998f, 8.280000f, 150f, 90f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Boss: Voltvyrm", "Coral_29", 173.176903f, 33.150002f, 302f, 92f, MapMarkerPositionConfidence.ExactUpstream),
-            // Spinner's actor is authored above the visible room bounds.
-            // This in-bounds Boss Scene anchor is the fight controller.
+            // Spinner starts above the map bounds, so use the Boss Scene anchor
             new MapCheckPosition("Boss: Widow", "Belltown_Shrine", 60.820099f, 17.691548f, 95f, 38f, MapMarkerPositionConfidence.ExactUpstream),
             new MapCheckPosition("Boss: Skull Tyrant (The Marrow)", "Bone_15", 99.570000f, 15.640000f, 113f, 29f, MapMarkerPositionConfidence.ExactUpstream),
 
-            // Quest markers describe where the player receives/turns in the
-            // reward, never an objective site. Great Gourmand's servant ends
-            // the quest and gives its reward at this transform. The
-            // adjacent Pale Oil uses its own physical holder above. Other
-            // wishes remain omitted until their reward/check event is located.
+            // Great Gourmand's servant hands over this reward
+            // The nearby Pale Oil has its own holder above
+            // Other Wishes need a known reward position before they get a marker
             new MapCheckPosition("Wish: Great Taste of Pharloom", "Song_09b", 109.64f, 132.79f, 165f, 146f, MapMarkerPositionConfidence.ExactUpstream),
 
             new MapCheckPosition("Save Flea: The Marrow (Tangle)", "Bone_06", 101.336548f, 24.435129f, 112f, 50f, MapMarkerPositionConfidence.ExactUpstream),
@@ -616,10 +582,8 @@ namespace SilksongRandomizer
             new MapCheckPosition("Flea: Memorium - Huge Flea", "Arborium_08", 33.650002f, 34.549999f, 132f, 60f, MapMarkerPositionConfidence.ExactUpstream),
         };
 
-        // Beastling Call is received from the roaming Bell Eater. Its reward
-        // sequence runs in an additive arena that has no visible map scene,
-        // so place the check at the Bell Centipede Loader in whichever
-        // Bellway currently hosts that NPC.
+        // Bell Eater's arena has no map scene
+        // Use the Bell Centipede Loader in whichever Bellway he's visiting
         private static readonly MapCheckPosition[] BeastlingCallStations =
         {
             new MapCheckPosition(MelodyLocationManifest.BeastlingCall, "Bellway_01", 80.653992f, 8.015218f, 100f, 45f, MapMarkerPositionConfidence.ExactUpstream),
@@ -696,10 +660,8 @@ namespace SilksongRandomizer
                 { "wisp_03", new Vector2(179f, 47f) },
             };
 
-        // Nearby caches share an anchor without changing their pickup positions.
-        // The renderer only groups identical projected anchors, so assigning
-        // the shared centroid here avoids a broad proximity rule accidentally
-        // merging unrelated checks elsewhere in the room.
+        // Give these nearby caches one marker without moving their pickups
+        // Grouping by shared anchors keeps unrelated nearby checks separate
         private static readonly string[][] ExplicitMinorCacheMarkerGroups =
         {
             new[] { "The Abyss - Shell Shard Cache #1", "The Abyss - Shell Shard Cache #2", "The Abyss - Shell Shard Cache #3", "The Abyss - Shell Shard Cache #4" },
@@ -835,8 +797,7 @@ namespace SilksongRandomizer
 
                 if (!valid)
                 {
-                    // An invalid future manifest edit leaves the affected
-                    // checks at their source coordinates.
+                    // Keep the source coordinates if the grouping entry is invalid
                     continue;
                 }
 
@@ -918,9 +879,8 @@ namespace SilksongRandomizer
 
             foreach (MinorPickupManifest.Entry minor in MinorPickupManifest.Entries)
             {
-                // A zero coordinate in the source denotes a dynamically
-                // spawned reward without a position. Unknown scene variants
-                // are not assigned guessed dimensions.
+                // Zero means the reward spawns later and has no fixed position
+                // Skip scene variants whose dimensions aren't known
                 if ((minor.X == 0f && minor.Y == 0f) ||
                     !MinorSceneSizes.TryGetValue(
                         minor.SceneName,
@@ -998,9 +958,7 @@ namespace SilksongRandomizer
                     )
                 )
                 {
-                    // These two fragments belong to one tight breakable
-                    // cluster. One shared map anchor keeps the marker
-                    // readable while the tooltip lists both AP checks.
+                    // These two fragments share one marker and tooltip
                     markerX = 144.875f;
                     markerY = 53.025f;
                 }
@@ -1022,8 +980,7 @@ namespace SilksongRandomizer
                     )
                 )
                 {
-                    // The three fragments are another single visible cache
-                    // cluster and share one tooltip marker.
+                    // These three fragments share one marker and tooltip
                     markerX = 14.05f;
                     markerY = 35.263333f;
                 }
@@ -1035,9 +992,7 @@ namespace SilksongRandomizer
                     )
                 )
                 {
-                    // The cache root is its ceiling suspension point. That root
-                    // remains the runtime identity while the map marker sits at
-                    // the centre of its four visible rosary bead groups.
+                    // Match the cache by its ceiling anchor, but centre its marker on the four bead groups
                     markerY = 86.4946f;
                 }
                 if (
@@ -1053,9 +1008,7 @@ namespace SilksongRandomizer
                     )
                 )
                 {
-                    // These two adjacent hanging strings are one visible cluster.
-                    // Their distinct roots remain for runtime matching while both
-                    // checks share one readable map marker.
+                    // These adjacent strings share a marker but keep separate pickup identities
                     markerX = 7.9868115f;
                     markerY = 28.3041935f;
                 }
@@ -1263,9 +1216,7 @@ namespace SilksongRandomizer
                 )
             )
             {
-                // The Pilgrim's Rest Rhinogrund is moved out of the church
-                // during the native Rhino Ruckus state. Its relocated
-                // actor carries the same Beast Shard reward and AP check.
+                // Rhino Ruckus moves Rhinogrund out of the church, along with his reward
                 return new MapCheckPosition(
                     position.LocationName,
                     "Bone_East_10_Room",

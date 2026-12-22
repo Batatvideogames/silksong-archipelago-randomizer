@@ -12,11 +12,7 @@ using DeathLinkData =
 
 namespace SilksongRandomizer
 {
-    /// <summary>
-    /// Owns DeathLink's network subscription and translates it to and from the
-    /// game's native death flow. Archipelago callbacks only enqueue work.
-    /// Every Unity/game object access happens from Update on the main thread.
-    /// </summary>
+    // Queues DeathLink messages and applies them on the main thread
     internal static class DeathLinkManager
     {
         private const float RemoteDeathStartTimeoutSeconds = 5f;
@@ -151,12 +147,8 @@ namespace SilksongRandomizer
             }
         }
 
-        /// <summary>
-        /// True only while the native Die iterator is being entered for a
-        /// received DeathLink. Currency Link uses this narrow window to make
-        /// the received death currency-neutral: the originating local death
-        /// already owns the single debit from a team-shared Rosary pool.
-        /// </summary>
+        // True while starting a received DeathLink
+        // Currency Link uses this to avoid charging the team twice
         internal static bool IsRemoteDeathApplicationInFlight
         {
             get
@@ -208,11 +200,7 @@ namespace SilksongRandomizer
             statusReporter = reporter;
         }
 
-        /// <summary>
-        /// Enables or disables DeathLink for the successfully authenticated
-        /// session. This should only be called after slot/save compatibility
-        /// checks have succeeded.
-        /// </summary>
+        // Changes DeathLink after the session and save checks pass
         internal static bool Configure(
             ArchipelagoSession session,
             string source,
@@ -378,11 +366,8 @@ namespace SilksongRandomizer
 
             try
             {
-                // TakeDamage and TakeHealth are not used here:
-                // tools and temporary invulnerability can prevent them. A
-                // DeathLink must be deterministic once the hero is in a safe
-                // gameplay state, while CheckDeathCatch retains the game's
-                // real corpse, rosary, respawn and permadeath behavior.
+                // CheckDeathCatch keeps normal death and respawn behavior
+                // TakeDamage and TakeHealth could be blocked by invulnerability or tools
                 playerData.health = 0;
                 try
                 {
@@ -400,10 +385,8 @@ namespace SilksongRandomizer
             }
             catch (Exception exception)
             {
-                // An application failure does not suppress the player's next
-                // real death. This death is restored unless a newer received
-                // death is already waiting. Received events are coalesced while
-                // unsafe.
+                // Retry this death unless a newer one is waiting
+                // A failed DeathLink must not hide the player's next real death
                 suppressNextLocalDeath = false;
                 remoteDeathStartedAt = 0f;
 
@@ -506,10 +489,7 @@ namespace SilksongRandomizer
                     return;
                 }
 
-                // Only the newest pending event remains while the game is unsafe.
-                // This avoids a stack of unavoidable deaths after one long
-                // cutscene while retaining the exact source/cause being acted
-                // upon and logging every received event.
+                // Keep only the latest death while a cutscene or other unsafe state blocks it
                 pendingRemoteDeath = deathLink;
                 lastReceivedSource = remoteSource;
                 lastReceivedCause = remoteCause;

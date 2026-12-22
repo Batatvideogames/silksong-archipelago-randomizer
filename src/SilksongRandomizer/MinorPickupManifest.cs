@@ -86,10 +86,7 @@ namespace SilksongRandomizer
             new Entry("Wisp Thicket - Rosary Necklace", "wisp_02", "Rosary_Set_Medium", 111.32f, 37.99f),
             new Entry("Greymoor - Yanarby stash with a Frayed Rosary", "wisp_03", "Rosary_Set_Frayed", 62.89f, 35.37f),
 
-            // The four vanilla Simple Key acquisitions become AP checks. The
-            // reward is replaced at the SavedItem boundary, preserving each
-            // source's native one-time persistence without granting a
-            // fungible key that could be spent on the wrong door.
+            // Replace the four Simple Key rewards while keeping their collection flags
             new Entry(
                 "Simple Key: Roachkeeper",
                 "dust_06",

@@ -1669,9 +1669,8 @@ namespace SilksongRandomizer
             LogMessage message
         )
         {
-            // Hint and !getitem messages derive from ItemSendLogMessage too.
-            // Only the server message for a real item send belongs in
-            // the gameplay notification queue.
+            // Hints and !getitem also use ItemSendLogMessage
+            // Only actual item sends go in the gameplay notifications
             if (!IsCurrentReadySession(sourceSession) || message == null ||
                 message.GetType() != typeof(ItemSendLogMessage))
             {
@@ -3723,8 +3722,7 @@ namespace SilksongRandomizer
             }
             catch
             {
-                // The timed-out request is detached. Observe a
-                // later fault so it cannot become an unobserved task exception.
+                // Observe any later failure from the timed-out request
             }
             finally
             {

@@ -9,11 +9,7 @@ using System.Collections.Generic;
 
 namespace SilksongRandomizer
 {
-    /// <summary>
-    /// Shares only the base nine points of current Silk between enabled
-    /// Silksong slots on the same Archipelago team. Capacity and Silk above
-    /// that base spool remain local to each player.
-    /// </summary>
+    // Shares the first nine Silk points with the AP team
     internal static class SilkLinkManager
     {
         internal const int SharedSilkCapacity = 9;
@@ -116,10 +112,7 @@ namespace SilksongRandomizer
             return true;
         }
 
-        /// <summary>
-        /// Performs all Unity-facing and PlayerData work on the main thread.
-        /// Network callbacks only enqueue values for this method.
-        /// </summary>
+        // Apply queued Silk updates on the main thread
         internal static void Update()
         {
             FlushStatusMessages();
@@ -130,11 +123,8 @@ namespace SilksongRandomizer
                 return;
             }
 
-            // Tool/crest managers are briefly unavailable while Unity swaps
-            // gameplay scenes. CurrentSilkMax consults those managers, so a
-            // link update during that window can throw every frame and starve
-            // the transition. The shared value stays queued until the new
-            // gameplay scene is fully live.
+            // CurrentSilkMax needs the tool and crest managers
+            // Wait until the scene is ready before reading it
             if (!HasLiveGameplayContext())
             {
                 return;
@@ -388,10 +378,7 @@ namespace SilksongRandomizer
             ApplyLinkedSilk(playerData);
         }
 
-        /// <summary>
-        /// Pure bucket transition used by the Harmony hooks and smoke tests.
-        /// The returned values are shared Silk, private Silk, in that order.
-        /// </summary>
+        // Returns shared Silk first, then private Silk
         internal static int[] CalculateLocalReservoirs(
             int shared,
             int personal,
@@ -798,9 +785,7 @@ namespace SilksongRandomizer
             }
             catch
             {
-                // Missing crest/tool managers are a temporary suspension,
-                // never permission to continue into another unsafe capacity
-                // read.
+                // Wait for the crest and tool managers to return
                 return true;
             }
         }

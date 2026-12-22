@@ -2,11 +2,7 @@ using System;
 
 namespace SilksongRandomizer
 {
-    /// <summary>
-    /// Pure accounting rules for native Rosary death/cocoon transitions.
-    /// Keeping these rules independent of Unity and Archipelago makes the
-    /// timing-sensitive integration code directly testable.
-    /// </summary>
+    // Rosary accounting for deaths and cocoon recovery
     internal static class CurrencyLinkAccounting
     {
         internal static int CalculateNativeDeathLoss(
@@ -24,9 +20,8 @@ namespace SilksongRandomizer
                 Math.Max(0, nativeCocoonAmount)
             );
 
-            // HeroController.Die writes HeroCorpseMoneyPool from the exact
-            // amount removed, including the Dead Purses retained portion.
-            // The field delta is the fallback for unusual or no-cocoon deaths.
+            // HeroCorpseMoneyPool records the actual loss, including Dead Purses
+            // Use the balance change if no usable cocoon value exists
             return cocoonLoss > 0 ? cocoonLoss : observedLoss;
         }
 

@@ -9,11 +9,8 @@ using System.Collections.Generic;
 
 namespace SilksongRandomizer
 {
-    /// <summary>
-    /// Shares loose Rosaries and the base Shell Shard pouch between enabled
-    /// Silksong slots on the same Archipelago team. Tool Pouch capacity above
-    /// the vanilla 400-Shard base remains local to each player.
-    /// </summary>
+    // Shares loose Rosaries and the first 400 Shell Shards with the AP team
+    // Extra pouch capacity stays local
     internal static class CurrencyLinkManager
     {
         internal const int RosarySharedCapacity = 9999999;
@@ -212,10 +209,7 @@ namespace SilksongRandomizer
             return true;
         }
 
-        /// <summary>
-        /// Network callbacks only enqueue values. PlayerData and Unity UI are
-        /// touched here on the main thread.
-        /// </summary>
+        // Apply queued network updates on the main thread
         internal static void Update()
         {
             FlushStatusMessages();
@@ -225,9 +219,8 @@ namespace SilksongRandomizer
                 return;
             }
 
-            // QuitToMenu replaces the live save's PlayerData with a fresh,
-            // zeroed singleton while the Archipelago session is still alive.
-            // That teardown object is not interpreted as a real team purchase.
+            // Quitting replaces PlayerData with a fresh empty copy
+            // That isn't a purchase to charge the team for
             if (!HasLiveGameplayContext())
             {
                 return;
@@ -279,12 +272,8 @@ namespace SilksongRandomizer
             boundSaveState = null;
             boundPlayerData = null;
             ignoredLocalMutationDepth = 0;
-            // The v1 DataStorage value is a scalar, not an idempotent ledger.
-            // If a socket disappears after a death write is sent but before
-            // its callback, neither the client nor a reconnect can prove
-            // whether that write committed. Runtime escrow must therefore be
-            // discarded here. Strict crash-safe exactly-once transfer would
-            // require a versioned operation-id protocol.
+            // A disconnect can hide whether the server accepted the death payment
+            // The protocol has no transaction IDs, so discard the pending recovery amount
             RosaryDeaths.Clear();
             nextRosaryDeathSequence = 0;
             activeRosaryCocoonSequence = 0;
@@ -386,13 +375,9 @@ namespace SilksongRandomizer
             return hasGameManager && isGameplayScene && hasHero;
         }
 
-        /// <summary>
-        /// A queued DeathLink waits until Rosary Link has a shared
-        /// baseline and is outside native temporary-currency storage. Memory
-        /// scenes are live: the linked value is mirrored into their restore
-        /// snapshot. Remote deaths remain currency-neutral because the
-        /// originating local death already debits the shared team pool.
-        /// </summary>
+        // Wait for Rosary Link to sync before applying DeathLink
+        // The player who died already paid the team's loss
+        // Memory scenes also update their saved return balance
         internal static bool CanApplyRemoteDeath(PlayerData playerData)
         {
             if (!Rosaries.Enabled)
@@ -699,12 +684,8 @@ namespace SilksongRandomizer
             return true;
         }
 
-        /// <summary>
-        /// True only when the matching PlayerData Harmony prefix/postfix will
-        /// own this exact mutation. AP's synchronous memory-currency helper
-        /// uses this to avoid applying a second snapshot rebase after the
-        /// link has already mirrored the resulting value.
-        /// </summary>
+        // True when Currency Link handles this change
+        // Memory rewards use this to avoid updating the saved balance twice
         internal static bool OwnsLocalMutation(
             PlayerData playerData,
             CurrencyType currencyType)
@@ -792,10 +773,8 @@ namespace SilksongRandomizer
             {
                 if (!SendSharedDelta(state, requestedSharedDelta))
                 {
-                    // A synchronous socket/DataStorage failure must not turn
-                    // a purchase into a refund or erase a locally earned
-                    // pickup. The native result remains and the saved reconnect
-                    // baseline applies this delta once after reconfiguration.
+                    // Keep the local purchase or pickup if sending fails
+                    // The saved balance lets reconnect send the difference
                     state.PrivateAmount = previousPrivateAmount;
                     StorePrivateAmount(state);
                     state.LastObserved = after;
@@ -828,11 +807,8 @@ namespace SilksongRandomizer
             ));
         }
 
-        /// <summary>
-        /// Pure shared/private bucket transition. Shared values may be
-        /// negative: simultaneous stale spends become team debt instead of a
-        /// free purchase and later gains repay that debt first.
-        /// </summary>
+        // Splits the balance between shared and private currency
+        // Overlapping spends can leave team debt, which later gains repay first
         internal static int[] CalculateLocalReservoirs(
             int shared,
             int personal,
@@ -943,9 +919,7 @@ namespace SilksongRandomizer
                 }
             }
 
-            // The native memory exit restores this saved value after the
-            // current scene is unloaded. Mirror even when the live field was
-            // already equal so a remote linked update cannot revert.
+            // Update the memory's return balance even if the live value already matches
             MemorySequenceSync.MirrorCurrency(
                 playerData,
                 state.CurrencyType,
@@ -1076,9 +1050,7 @@ namespace SilksongRandomizer
                 }
                 catch
                 {
-                    // The resulting value is still valid. A death
-                    // acknowledgement without an original value safely
-                    // confirms zero recoverable Rosaries below.
+                    // Without the old balance, confirm the update but make no Rosaries recoverable
                 }
             }
 
@@ -1298,9 +1270,7 @@ namespace SilksongRandomizer
                     activeRosaryCocoonSequence,
                     out RosaryDeathRecord previousDeath))
             {
-                // Native death replaces an unrecovered prior cocoon. Its
-                // already-confirmed debit remains spent, but it is no longer
-                // recoverable.
+                // A new death replaces the old cocoon, so its Rosaries are no longer recoverable
                 if (previousDeath.NativeLoss < 0)
                 {
                     previousDeath.NativeLoss =
@@ -1339,8 +1309,7 @@ namespace SilksongRandomizer
 
             if (ReferenceEquals(playerData, boundPlayerData))
             {
-                // The pre-death observation remains even when DeathLink runs
-                // before this manager's Update in the same Unity frame.
+                // Keep the pre-death balance even if DeathLink runs before this Update
                 Rosaries.LastObserved = death.Before;
             }
         }
@@ -1372,10 +1341,8 @@ namespace SilksongRandomizer
                 );
             if (death.SuppressSharedMutation)
             {
-                // CheckDeathCatch's StartCoroutine runs Die through its first
-                // yield before returning, so the native pool now exists. Zero
-                // a received DeathLink cocoon immediately, even if the socket
-                // closes before Currency Link's next Update.
+                // Die creates the cocoon before its first yield
+                // Empty a DeathLink cocoon now, before a disconnect can interrupt the next update
                 playerData.HeroCorpseMoneyPool = 0;
             }
         }
@@ -1444,9 +1411,7 @@ namespace SilksongRandomizer
             death.RequestedDebit = requestedDebit;
             if (death.SuppressSharedMutation)
             {
-                // The source player's natural death owns the shared debit.
-                // Charging every received DeathLink would debit one shared
-                // team balance once per participant in the cascade.
+                // Only the player's original death charges the team
                 death.DebitSent = true;
                 death.DebitConfirmed = true;
                 death.RecoverableAmount = 0;
@@ -1482,8 +1447,7 @@ namespace SilksongRandomizer
                     StorageMutationPurpose.RosaryDeathDebit,
                     death.Sequence))
             {
-                // The reconnect baseline remains in use when a synchronous
-                // send fails. The native cocoon also remains in that path.
+                // Keep the cocoon and reconnect balance if sending fails
                 death.CocoonAvailable = false;
                 if (activeRosaryCocoonSequence == death.Sequence)
                 {
@@ -1805,10 +1769,8 @@ namespace SilksongRandomizer
             }
 
             state.LastObserved = GetCurrent(state, playerData);
-            // HeroItemsState.Apply has already cleared IsRecorded, but
-            // GameManager clears HasStoredMemoryState immediately after this
-            // postfix. The applied value is an observation rather than a new
-            // local spend or gain on the following frame.
+            // This is the balance restored after a memory, not a new gain or purchase
+            // HasStoredMemoryState is cleared just after this postfix
         }
 
         private static void Unsubscribe(LinkState state)

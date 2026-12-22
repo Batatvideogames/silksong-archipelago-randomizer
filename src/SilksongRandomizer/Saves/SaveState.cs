@@ -133,7 +133,7 @@ namespace SilksongRandomizer
 
         public static SaveState Instance { get; set; }
 
-        // A bound save may only reconnect to this Archipelago room, slot and goal.
+        // This save is tied to one AP room, slot and goal
         [XmlIgnore]
         public int schemaVersion = CurrentSchemaVersion;
         [NonSerialized]
@@ -238,42 +238,34 @@ namespace SilksongRandomizer
         public bool knockbackLink;
         public bool? knockbackLinkEnabled;
         public bool silkLink;
-        // Retains upgraded-capacity Silk across a live network reconnect only.
-        // The game clears current Silk on a full save load, so this runtime
-        // cache is not written into the save file.
+        // Keeps extra Silk through reconnects
+        // Not saved because the game clears current Silk on load
         [NonSerialized]
         [XmlIgnore]
         public int silkLinkPrivateSilk = -1;
-        // Last visible linked Silk is persisted so a live reconnect can
-        // replay only the local delta which survived a failed shared-pool
-        // write. It is ignored after a full load, where the nonserialized
-        // private-Silk marker returns to -1 and vanilla clears
-        // current Silk.
+        // Remembers the last shared balance so reconnect can send any unsent change
+        // Ignored after loading a save, when silkLinkPrivateSilk resets to -1
         public int silkLinkLastSyncedBalance = -1;
         public bool rosaryLink;
         public bool shellShardLink;
-        // Last visible linked balances let reconnect apply only currency that
-        // was genuinely earned or spent while the socket was unavailable.
+        // Used to send money earned or spent while disconnected
         public int rosaryLinkLastSyncedBalance = -1;
         public int shellShardLinkLastSyncedBalance = -1;
-        // Shell Shards above the vanilla 400-capacity pouch remain local.
-        // Unlike current Silk, this currency persists across full save loads.
+        // Shards above the base 400 stay local and are kept on save load
         public int shellShardLinkPrivateShards = -1;
         public bool individualRelicTurnIns;
         public string preferredF4Hub = string.Empty;
         public bool saunaReturnButtonUnlocked;
-        // Set only by the Bone Bottom-to-Greymoor caravan arrival
-        // sequence. Unlike CaravanTroupeLocation, this cannot be advanced by
-        // declining the ride and remains true if the troupe later relocates.
+        // Set after riding from Bone Bottom to Greymoor
+        // Declining the ride doesn't count, and later troupe moves don't clear it
         public bool rodeFleaCaravanToGreymoor;
         public bool rangSongclaveBell;
         public bool bellhomePhaseToggleUnlocked;
-        // F4 may cross the opening story boundary and make vanilla briefly
-        // assert defeatedMossMother. That synthetic state remains quarantined
-        // until Moss Mother's real boss FSM reaches its End state.
+        // F4 can set defeatedMossMother without beating her
+        // Ignore that flag until her fight reaches End
         public bool mossMotherBypassedByBoneBottomWarp;
-        // Minimal APWorld logic graph used only to shade check-map icons.
-        // An empty payload means "unknown", never "unreachable".
+        // APWorld rules for map marker colors
+        // No data means unknown reachability
         [NonSerialized]
         [XmlIgnore]
         public string mapLogicPayloadJson = string.Empty;
@@ -392,9 +384,7 @@ namespace SilksongRandomizer
         public RandomizationMode craftingKitRandomization = RandomizationMode.Anywhere;
         public RandomizationMode minorPickupRandomization = RandomizationMode.Vanilla;
         public RandomizationMode loreTabletRandomization = RandomizationMode.Vanilla;
-        // Vanilla is the default when the sidecar has not yet been
-        // bound to slot data. Current rooms replace it with their configured
-        // destination-key mode during binding.
+        // Starts vanilla until the AP slot's key setting is loaded
         public RandomizationMode simpleKeyRandomization = RandomizationMode.Vanilla;
         public RandomizationMode memoryLocketRandomization = RandomizationMode.Vanilla;
         public RandomizationMode craftmetalRandomization = RandomizationMode.Vanilla;
@@ -425,8 +415,7 @@ namespace SilksongRandomizer
         public bool canUseNeedolin = false;
         public bool canUseQuill = false;
 
-        // Repeatable ordered upgrades cannot be represented by receivedItems,
-        // because that collection stores unique item names.
+        // Count progressive copies separately because receivedItems only holds unique names
         public int swiftStepLevel = 0;
         public int druidsEyeLevel = 0;
         public int clawMirrorLevel = 0;
@@ -440,10 +429,8 @@ namespace SilksongRandomizer
         public int plinneyPaleOilSpent;
         public bool abyssShrineVisited;
 
-        // AP tool ownership is virtual, so the native ToolItem.Unlock path
-        // does not initialize liquid amount/reserve data. These markers make
-        // that native-equivalent initialization a one-time receipt/migration
-        // operation rather than an unintended refill on every save load.
+        // AP grants skip ToolItem.Unlock, which normally fills these tools
+        // Fill them once, not every time the save loads
         public bool fleaBrewInitialFillApplied;
         public bool plasmiumPhialInitialFillApplied;
 
@@ -1831,7 +1818,7 @@ namespace SilksongRandomizer
                 return true;
             }
 
-            // Starting maps leave filler at their checks, even with vanilla map settings.
+            // Starting maps leave filler at their checks, even with vanilla map settings
             if (type == ItemType.Map && startWithMaps)
             {
                 return true;
@@ -1934,8 +1921,7 @@ namespace SilksongRandomizer
                     "Compass",
                     StringComparison.OrdinalIgnoreCase))
             {
-                // The option turns the otherwise-vanilla Compass source into
-                // an AP check even when Tool randomization itself is off.
+                // Automatic Compass makes its source an AP check even with tools left vanilla
                 return true;
             }
 
@@ -2086,9 +2072,8 @@ namespace SilksongRandomizer
                 return roomLocationNames.Contains(canonicalName);
             }
 
-            // A sidecar without its room set can acquire it on connection.
-            // Until then, do not show checks
-            // that the seed may have left vanilla.
+            // Without the saved room checks, ask the connected server
+            // Don't show a check that this seed may have left vanilla
             Archipelago archipelago = Archipelago.Instance;
             return archipelago != null &&
                    archipelago.Connected &&

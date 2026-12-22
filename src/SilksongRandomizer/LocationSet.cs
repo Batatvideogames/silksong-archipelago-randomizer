@@ -1306,9 +1306,7 @@ namespace SilksongRandomizer
             new Location("Goal", ItemType.Event,
                 Patches.GoalState.IsConfiguredGoalComplete),
 
-            // Static map sources are intercepted by StaticMapPatches. They
-            // cannot poll the native ownership flags because an AP-received
-            // map item must not complete its still-unvisited physical source.
+            // Map ownership can come from AP, so it cannot tell us whether the source was collected
             new Location("Map Pickup: Weavenest Atla", ItemType.Map, null),
             new Location("Map Purchase: Grand Gate", ItemType.Map, null),
             new Location("Map Pickup: Underworks", ItemType.Map, null),
@@ -1324,9 +1322,7 @@ namespace SilksongRandomizer
             new Location("Map Pickup: Verdania", ItemType.Map, null),
             new Location("Map Pickup: The Abyss", ItemType.Map, null),
 
-            // Learned-song rewards are source-driven FSM checks. Native
-                // ownership flags are not polled because receiving
-            // an AP item must not auto-complete its physical source.
+            // Song checks follow their source FSMs, not received song ownership
             new Location("Architect's Melody", ItemType.Melody, null),
             new Location("Conductor's Melody", ItemType.Melody, null),
             new Location("Vaultkeeper's Melody", ItemType.Melody, null),

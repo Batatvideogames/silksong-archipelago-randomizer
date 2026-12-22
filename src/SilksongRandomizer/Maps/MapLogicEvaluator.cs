@@ -26,11 +26,7 @@ namespace SilksongRandomizer
         }
     }
 
-    /// <summary>
-    /// Evaluates the exact APWorld graph exported with the room. This is a
-    /// local, spoiler-free calculation: it reads received items and never
-    /// scouts the item placed at a location.
-    /// </summary>
+    // Calculates map reachability from the APWorld rules and received items
     internal static partial class MapLogicEvaluator
     {
         private const int MaxMossberryCount = 7;
@@ -577,7 +573,7 @@ namespace SilksongRandomizer
                 new Dictionary<(string, MapCheckReachability), IReadOnlyList<LogicTooltipLine>>();
         }
 
-        // This calls CollectAccessDelta and returns the lines for the logic tooltip.
+        // Builds the logic tooltip from CollectAccessDelta
         internal static IReadOnlyList<LogicTooltipLine> Explain(
             SaveState state,
             string locationName,
@@ -656,7 +652,7 @@ namespace SilksongRandomizer
             return lines;
         }
 
-        // This caches the context of inventory and the additional requirements for the tooltips.
+        // Caches inventory and missing requirements for the tooltips
         private static HoverLogicContext GetHoverLogicContext(
             SaveState state,
             ParsedPayload payload

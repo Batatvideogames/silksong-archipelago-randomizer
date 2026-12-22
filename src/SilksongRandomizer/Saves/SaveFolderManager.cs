@@ -124,12 +124,7 @@ namespace SilksongRandomizer
 
         internal static void DrawNotice()
         {
-            if (CanAccessSaves(out string error))
-            {
-                if (UsesLocalGamePassSaves)
-                    GUILayout.Label("Game Pass randomizer saves are stored locally and do not sync with Xbox cloud saves.");
-                return;
-            }
+            if (CanAccessSaves(out string error)) return;
             if (!needsConfirmation)
             {
                 GUILayout.Label(error);
