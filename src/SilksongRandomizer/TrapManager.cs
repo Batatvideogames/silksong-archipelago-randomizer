@@ -380,6 +380,24 @@ namespace SilksongRandomizer
                     return;
                 }
 
+                amount = amount - SpillRosaries(
+                    GlobalSettings.Gameplay.LargeGeoPrefab,
+                    "LargeGeoPrefab",
+                    amount / 2
+                );
+
+                amount = amount - SpillRosaries(
+                    GlobalSettings.Gameplay.LargeSmoothGeoPrefab,
+                    "LargeSmoothGeoPrefab",
+                    amount
+                );
+
+                amount = amount - SpillRosaries(
+                    GlobalSettings.Gameplay.MediumGeoPrefab,
+                    "MediumGeoPrefab",
+                    amount
+                );
+
                 SpillRosaries(
                     GlobalSettings.Gameplay.SmallGeoPrefab,
                     "SmallGeoPrefab",
