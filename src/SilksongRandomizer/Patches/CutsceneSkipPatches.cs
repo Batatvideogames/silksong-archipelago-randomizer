@@ -125,17 +125,19 @@ namespace SilksongRandomizer.Patches
         private static void Postfix(
             OpeningSequence __instance,
             ChainSequence ___chainSequence,
+            ref float ___skipChargeDuration,
             ref IEnumerator __result
         )
         {
-            if (!TryConsumeSkipRequest() ||
-                __instance == null ||
+            if (__instance == null ||
                 ___chainSequence == null ||
-                __result == null)
+                __result == null ||
+                !TryConsumeSkipRequest())
             {
                 return;
             }
 
+            ___skipChargeDuration = 0f;
             __result = RunAndSkipOpening(
                 __instance,
                 ___chainSequence,
@@ -157,7 +159,8 @@ namespace SilksongRandomizer.Patches
                 if (chainSequence.IsPlaying &&
                     !chainSequence.IsCurrentSkipped &&
                     chainSequence.CanSkipCurrent &&
-                    GameManager.SilentInstance?.inputHandler?.SkipMode == SkipPromptMode.SKIP_PROMPT)
+                    (GameManager.SilentInstance?.inputHandler?.SkipMode == SkipPromptMode.SKIP_PROMPT ||
+                     GameManager.SilentInstance?.inputHandler?.SkipMode == SkipPromptMode.SKIP_INSTANT))
                 {
                     IEnumerator skipRoutine = openingSequence.Skip();
                     while (skipRoutine.MoveNext())
