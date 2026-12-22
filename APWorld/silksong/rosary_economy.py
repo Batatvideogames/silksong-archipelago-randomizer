@@ -2,9 +2,10 @@ from contextlib import contextmanager
 from dataclasses import replace
 import json
 import pkgutil
+from .catalogue import read as read_catalogue
 
 FARM = 'Renewable Rosaries'
-DATA = json.loads(pkgutil.get_data(__package__, 'enemy_drops.json'))
+DATA = read_catalogue('drops')
 SHOPS = json.loads(pkgutil.get_data(__package__, 'rosary_shops.json'))
 PAYMENTS = json.loads(pkgutil.get_data(__package__, 'rosary_payments.json'))
 

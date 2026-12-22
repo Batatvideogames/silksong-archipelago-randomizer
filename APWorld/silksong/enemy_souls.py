@@ -1,12 +1,11 @@
 from __future__ import annotations
 
-import json
 import logging
-import pkgutil
+from .catalogue import read as read_catalogue
 from dataclasses import replace
 from functools import lru_cache
 
-CATALOGUE = tuple(json.loads(pkgutil.get_data(__package__, 'enemy_souls.json')))
+CATALOGUE = tuple(read_catalogue('enemies'))
 SOUL_CATALOGUE = tuple(row for row in CATALOGUE if not row.get('journal_only'))
 BY_NAME = {row['name']: row for row in CATALOGUE}
 SCOPE_CATEGORIES = frozenset(category for row in CATALOGUE

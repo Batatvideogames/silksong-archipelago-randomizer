@@ -80,9 +80,7 @@ namespace SilksongRandomizer
         private static JArray Load()
         {
             var result = new JArray();
-            using (var reader = new StreamReader(typeof(JournalRandomization).Assembly.GetManifestResourceStream(
-                "SilksongRandomizer.BossJournal.json")))
-                foreach (var row in JArray.Parse(reader.ReadToEnd())) result.Add(row);
+            foreach (var row in (JArray)EncounterCatalogue.Read("boss_journal")) result.Add(row);
             foreach (var enemy in EnemySoulState.Catalogue)
             {
                 var row = (JObject)enemy["journal"].DeepClone();

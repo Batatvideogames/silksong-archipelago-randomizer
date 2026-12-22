@@ -30,11 +30,7 @@ namespace SilksongRandomizer
         private static string cachedJson;
         private static Dictionary<string, string> cachedItems = new Dictionary<string, string>(StringComparer.Ordinal);
 
-        private static JArray Load()
-        {
-            using (Stream stream = typeof(EnemySoulState).Assembly.GetManifestResourceStream("SilksongRandomizer.EnemySouls.json"))
-            using (var reader = new StreamReader(stream)) return JArray.Parse(reader.ReadToEnd());
-        }
+        private static JArray Load() => (JArray)EncounterCatalogue.Read("enemies");
 
         internal static string ItemName(string npc) => "Soul of " + npc;
 

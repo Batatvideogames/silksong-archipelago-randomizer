@@ -144,11 +144,11 @@
   <ItemGroup>
     <None Update="Assets/ArchipelagoIcon.png" CopyToOutputDirectory="PreserveNewest" TargetPath="ArchipelagoIcon.png" />
     <None Update="Assets/CheckIcons/*.png" CopyToOutputDirectory="PreserveNewest" TargetPath="CheckIcons/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../../APWorld/silksong/catalogue/*.json" LogicalName="SilksongRandomizer.Catalogue.%(Filename).json" />
     <EmbeddedResource Include="Assets/MapPins/*.png" LogicalName="SilksongRandomizer.MapPins.%(Filename)%(Extension)" />
     <EmbeddedResource Include="Assets/MultiworldIcons.zip" LogicalName="SilksongRandomizer.MultiworldIcons.zip" />
     <None Update="Assets/MultiworldIcons.LICENSE.txt" CopyToOutputDirectory="PreserveNewest" TargetPath="MultiworldIcons.LICENSE.txt" />
     <EmbeddedResource Include="../../APWorld/silksong/npc_souls.json" LogicalName="SilksongRandomizer.NpcSouls.json" />
-    <EmbeddedResource Include="../../APWorld/silksong/enemy_souls.json" LogicalName="SilksongRandomizer.EnemySouls.json" />
     <EmbeddedResource Include="../../APWorld/silksong/map_logic.json" LogicalName="SilksongRandomizer.MapLogic.json" />
     <EmbeddedResource Include="Assets/LiteracyTrap.txt" LogicalName="SilksongRandomizer.LiteracyTrap.txt" />
     <EmbeddedResource Include="Assets/Shaders/ShaderTrapShaders.Windows" LogicalName="SilksongRandomizer.ShaderTrapShaders.Windows" />
@@ -157,8 +157,6 @@
     <EmbeddedResource Include="../../APWorld/silksong/progression_catalogue.json" LogicalName="SilksongRandomizer.ProgressionCatalogue.json" />
   </ItemGroup>
   <ItemGroup>
-    <EmbeddedResource Include="../../APWorld/silksong/boss_souls.json" LogicalName="SilksongRandomizer.BossSouls.json" />
     <EmbeddedResource Include="../../APWorld/silksong/sea_of_sorrow.json" LogicalName="SilksongRandomizer.SeaOfSorrow.json" />
-    <EmbeddedResource Include="../../APWorld/silksong/boss_journal.json" LogicalName="SilksongRandomizer.BossJournal.json" />
   </ItemGroup>
 </Project>

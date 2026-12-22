@@ -1,7 +1,6 @@
 from __future__ import annotations
 
-import json
-import pkgutil
+from .catalogue import read as read_catalogue
 from dataclasses import replace
 
 from Options import OptionError
@@ -14,7 +13,7 @@ SETH_SOUL = "Soul of Seth (Progressive)"
 SETH_BOSS = "Boss: Shrine Guardian Seth"
 EVENT = "Room Event: event:mapper/c072b5f9-82a5-469b-8bf6-b91bb53e5180"
 
-CATALOGUE = tuple(json.loads(pkgutil.get_data(__package__, "boss_souls.json")))
+CATALOGUE = tuple(read_catalogue('bosses'))
 BY_BOSS = {row["boss"]: row for row in CATALOGUE}
 BOSS_EVENTS = {row["boss"]: row["events"][0] if row["events"] else None for row in CATALOGUE}
 

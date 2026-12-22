@@ -1,9 +1,8 @@
 from __future__ import annotations
 
-import json
-import pkgutil
+from .catalogue import read as read_catalogue
 
-CATALOGUE = tuple(json.loads(pkgutil.get_data(__package__, "boss_journal.json")))
+CATALOGUE = tuple(read_catalogue('boss_journal'))
 JOURNAL = "Hunter's Journal"
 JOURNAL_LOCATION = "Nuu - Hunter's Journal"
 BY_LOCATION = {"Journal: " + row["name"]: row for row in CATALOGUE}

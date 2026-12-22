@@ -36,11 +36,7 @@ namespace SilksongRandomizer
             row => (string)row["boss"], row => (string)row["item"]);
         internal static readonly string[] SupportedBosses = Catalogue.Select(row => (string)row["boss"]).ToArray();
 
-        private static JArray Load()
-        {
-            using (Stream stream = typeof(BossSoulState).Assembly.GetManifestResourceStream("SilksongRandomizer.BossSouls.json"))
-            using (var reader = new StreamReader(stream)) return JArray.Parse(reader.ReadToEnd());
-        }
+        private static JArray Load() => (JArray)EncounterCatalogue.Read("bosses");
 
         internal static string ItemName(string boss) => ItemNames[boss];
 

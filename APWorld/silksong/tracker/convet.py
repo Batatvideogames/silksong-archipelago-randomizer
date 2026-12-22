@@ -73,7 +73,7 @@ def build(geometry_path, image_root, output, world, catalogue_path=None, pack_pa
     pool = load(world / "entrance_pool.json")
     catalogue = set(load(world / "map_logic.json")["logic"]["requirements"])
     expected = {name for name in catalogue if is_spatial(name)}
-    enemy_journals = [dict(name=row['name'], **row['journal']) for row in load(world / 'enemy_souls.json')]
+    enemy_journals = [dict(name=row['name'], **row['journal']) for row in load(world / 'catalogue/enemies.json')]
     positions = LOCATION_POSITIONS
     by_scene = defaultdict(list)
     for position in positions:

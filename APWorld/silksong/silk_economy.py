@@ -1,13 +1,12 @@
 from __future__ import annotations
 
-import json
-import pkgutil
+from .catalogue import read as read_catalogue
 from collections import defaultdict
 from dataclasses import replace
 
 MAX_SILK = 18
 COST_PREFIX = 'Silk Cost: '
-SOURCES = tuple(json.loads(pkgutil.get_data(__package__, 'silk_sources.json')))
+SOURCES = tuple(read_catalogue('silk'))
 
 
 def enabled(world):
