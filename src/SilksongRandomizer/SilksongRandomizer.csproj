@@ -150,7 +150,7 @@
     <None Update="Assets/MultiworldIcons.LICENSE.txt" CopyToOutputDirectory="PreserveNewest" TargetPath="MultiworldIcons.LICENSE.txt" />
     <EmbeddedResource Include="../../APWorld/silksong/npc_souls.json" LogicalName="SilksongRandomizer.NpcSouls.json" />
     <EmbeddedResource Include="../../APWorld/silksong/map_logic.json" LogicalName="SilksongRandomizer.MapLogic.json" />
-    <EmbeddedResource Include="Assets/LiteracyTrap.txt" LogicalName="SilksongRandomizer.LiteracyTrap.txt" />
+    <EmbeddedResource Include="Traps/LiteracyTrap.txt" LogicalName="SilksongRandomizer.LiteracyTrap.txt" />
     <EmbeddedResource Include="Assets/Shaders/ShaderTrapShaders.Windows" LogicalName="SilksongRandomizer.ShaderTrapShaders.Windows" />
     <EmbeddedResource Include="Assets/Shaders/ShaderTrapShaders.Linux" LogicalName="SilksongRandomizer.ShaderTrapShaders.Linux" />
     <EmbeddedResource Include="Assets/Shaders/ShaderTrapShaders.Mac" LogicalName="SilksongRandomizer.ShaderTrapShaders.Mac" />
