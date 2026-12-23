@@ -89,31 +89,25 @@ namespace SilksongRandomizer.Patches
             StringBuilder names = new StringBuilder();
             int ownedCount = 0;
             int totalCount = 0;
-            foreach (Item item in state.items.items)
+            foreach (string itemName in SaveState.StartWithMapsItemNames)
             {
-                if (item == null ||
-                    item.Type != ItemType.Map)
-                {
-                    continue;
-                }
-
                 if (totalCount > 0)
                 {
                     names.Append(", ");
                 }
 
-                bool owned = state.receivedItems.Contains(item.Name);
+                bool owned = state.receivedItems.Contains(itemName);
                 if (owned)
                 {
                     ownedCount++;
                 }
 
-                string displayName = item.Name.StartsWith(
+                string displayName = itemName.StartsWith(
                     MapItemPrefix,
                     StringComparison.Ordinal
                 )
-                    ? item.Name.Substring(MapItemPrefix.Length)
-                    : item.Name;
+                    ? itemName.Substring(MapItemPrefix.Length)
+                    : itemName;
                 names.Append(
                     owned ? "<color=#FFFFFF>" : "<color=#777777>"
                 );
