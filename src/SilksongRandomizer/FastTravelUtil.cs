@@ -142,6 +142,12 @@ namespace SilksongRandomizer
                 return false;
             }
 
+            if (IsSeaOfSorrowsInPointOfNoReturnSequence(gameManager))
+            {
+                reason = "Defeat the armada and escape before warping.";
+                return false;
+            }
+
             if (gameManager.IsInSceneTransition ||
                 TransitionPoint.IsTransitionBlocked)
             {
@@ -713,6 +719,16 @@ namespace SilksongRandomizer
         {
             return playerData != null && playerData.blackThreadWorld &&
                 (!playerData.act3_wokeUp || !playerData.act3_enclaveWakeSceneCompleted);
+        }
+
+        private static bool IsSeaOfSorrowsInPointOfNoReturnSequence(
+            GameManager gameManager
+        )
+        {
+            string scene = gameManager?.GetSceneNameString() ?? "";
+
+            return string.Equals(scene, "Bay_Armada", StringComparison.Ordinal) ||
+                scene.StartsWith("Bay_Ship_", StringComparison.Ordinal);
         }
     }
 
