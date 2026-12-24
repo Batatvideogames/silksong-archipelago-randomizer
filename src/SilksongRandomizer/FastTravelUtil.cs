@@ -594,7 +594,7 @@ namespace SilksongRandomizer
                 case BayHouseHubKey:
                     return playerData?.scenesVisited?.Contains(BayHouseSceneName) == true;
                 case HatcheryRockReturnHubKey:
-                    return playerData?.scenesVisited?.Contains(HatcheryRockReturnScene) == true;
+                    return IsHatcheryRockReturnAvailable(playerData);
                 case GreymoorHubKey:
                     return IsGreymoorHubAvailable(playerData);
                 case BellhartHubKey:
@@ -637,6 +637,12 @@ namespace SilksongRandomizer
         {
             return playerData != null &&
                 (playerData.bellShrineEnclave || SaveState.Instance?.rangSongclaveBell == true);
+        }
+
+        private static bool IsHatcheryRockReturnAvailable(PlayerData playerData)
+        {
+            return playerData?.scenesVisited?.Contains(HatcheryRockReturnScene) == true &&
+                playerData?.upgradedSeafarerCrest == false;
         }
 
         private static string ResolveMainHubKey(
