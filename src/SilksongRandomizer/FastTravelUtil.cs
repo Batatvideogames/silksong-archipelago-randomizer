@@ -22,6 +22,7 @@ namespace SilksongRandomizer
         internal const string UnderworksReturnHubKey = "underworks_return";
         internal const string TerminusHubKey = "terminus";
         internal const string BayHouseHubKey = "bay_house";
+        internal const string HatcheryRockReturnHubKey = "hatchery_rock_return";
         private static readonly string[] MainHubKeys =
         {
             EntranceHubKey,
@@ -39,6 +40,7 @@ namespace SilksongRandomizer
             UnderworksReturnHubKey,
             TerminusHubKey,
             BayHouseHubKey,
+            HatcheryRockReturnHubKey,
         };
 
         private const string BellwayEntryGateName =
@@ -59,6 +61,8 @@ namespace SilksongRandomizer
         private const string GreymoorCaravanEntryGateName = "left2";
         private const string UnderworksReturnSceneName = "Under_01b";
         private const string UnderworksReturnEntryGateName = "left1";
+        private const string HatcheryRockReturnScene = "Bay_Treasure_Island";
+        private const string HatcheryRockReturnSceneEntryGateName = "bot_sub";
 
         private enum WarpDestination
         {
@@ -74,6 +78,7 @@ namespace SilksongRandomizer
             WidowShrine,
             UnderworksReturn,
             BayHouse,
+            HatcheryRockReturn,
         }
 
         internal static bool CanTeleportToPreferredHub(out string reason)
@@ -134,6 +139,12 @@ namespace SilksongRandomizer
                  string.Equals(sceneName, "Mosstown_03", StringComparison.OrdinalIgnoreCase)))
             {
                 reason = "Leave the Chapel of the Witch on foot before warping.";
+                return false;
+            }
+
+            if (IsSeaOfSorrowsInPointOfNoReturnSequence(gameManager))
+            {
+                reason = "Defeat the armada and escape before warping.";
                 return false;
             }
 
@@ -305,6 +316,8 @@ namespace SilksongRandomizer
                     return "Bellhart";
                 case WarpDestination.Greymoor:
                     return "Greymoor";
+                case WarpDestination.HatcheryRockReturn:
+                    return "Hatchery Rock Return";
                 default:
                     return "Bone Bottom";
             }
@@ -372,6 +385,10 @@ namespace SilksongRandomizer
                 case WarpDestination.Greymoor:
                     sceneName = GreymoorCaravanSceneName;
                     entryGateName = GreymoorCaravanEntryGateName;
+                    break;
+                case WarpDestination.HatcheryRockReturn:
+                    sceneName = HatcheryRockReturnScene;
+                    entryGateName = HatcheryRockReturnSceneEntryGateName;
                     break;
                 default:
                     sceneName = FastTravelScenes.GetSceneName(
@@ -501,6 +518,8 @@ namespace SilksongRandomizer
                     return WarpDestination.Bellhart;
                 case GreymoorHubKey:
                     return WarpDestination.Greymoor;
+                case HatcheryRockReturnHubKey:
+                    return WarpDestination.HatcheryRockReturn;
                 default:
                     return WarpDestination.BoneBottom;
             }
@@ -574,6 +593,8 @@ namespace SilksongRandomizer
                         !IsActThreeOpeningInProgress(playerData);
                 case BayHouseHubKey:
                     return playerData?.scenesVisited?.Contains(BayHouseSceneName) == true;
+                case HatcheryRockReturnHubKey:
+                    return IsHatcheryRockReturnAvailable(playerData);
                 case GreymoorHubKey:
                     return IsGreymoorHubAvailable(playerData);
                 case BellhartHubKey:
@@ -616,6 +637,12 @@ namespace SilksongRandomizer
         {
             return playerData != null &&
                 (playerData.bellShrineEnclave || SaveState.Instance?.rangSongclaveBell == true);
+        }
+
+        private static bool IsHatcheryRockReturnAvailable(PlayerData playerData)
+        {
+            return playerData?.scenesVisited?.Contains(HatcheryRockReturnScene) == true &&
+                playerData?.upgradedSeafarerCrest == false;
         }
 
         private static string ResolveMainHubKey(
@@ -698,6 +725,16 @@ namespace SilksongRandomizer
         {
             return playerData != null && playerData.blackThreadWorld &&
                 (!playerData.act3_wokeUp || !playerData.act3_enclaveWakeSceneCompleted);
+        }
+
+        private static bool IsSeaOfSorrowsInPointOfNoReturnSequence(
+            GameManager gameManager
+        )
+        {
+            string scene = gameManager?.GetSceneNameString() ?? "";
+
+            return string.Equals(scene, "Bay_Armada", StringComparison.Ordinal) ||
+                scene.StartsWith("Bay_Ship_", StringComparison.Ordinal);
         }
     }
 
