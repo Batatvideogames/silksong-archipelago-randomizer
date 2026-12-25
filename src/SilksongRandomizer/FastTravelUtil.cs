@@ -13,6 +13,7 @@ namespace SilksongRandomizer
         private static SaveState pendingBenchState;
         private static string pendingBenchScene;
         internal const string EntranceHubKey = "room_entrance";
+        internal const string RespawnPointHubKey = "respawn_point";
         internal const string BoneBottomHubKey = "bone_bottom";
         internal const string GreymoorHubKey = "greymoor";
         internal const string BellhartHubKey = "bellhart";
@@ -26,6 +27,7 @@ namespace SilksongRandomizer
         private static readonly string[] MainHubKeys =
         {
             EntranceHubKey,
+            RespawnPointHubKey,
             BoneBottomHubKey,
             GreymoorHubKey,
             BellhartHubKey,
@@ -67,6 +69,7 @@ namespace SilksongRandomizer
         private enum WarpDestination
         {
             RoomEntrance,
+            RespawnPoint,
             BoneBottom,
             Bellhart,
             Songclave,
@@ -296,6 +299,8 @@ namespace SilksongRandomizer
             {
                 case WarpDestination.RoomEntrance:
                     return "Room Entrance";
+                case WarpDestination.RespawnPoint:
+                    return "Last Save Point";
                 case WarpDestination.UnderworksReturn:
                     return "Underworks Return";
                 case WarpDestination.WidowShrine:
@@ -349,6 +354,10 @@ namespace SilksongRandomizer
                         error = "No entrance return point is available in this room.";
                         return false;
                     }
+                    break;
+                case WarpDestination.RespawnPoint:
+                    sceneName = PlayerData.instance.respawnScene;
+                    entryGateName = PlayerData.instance.respawnMarkerName;
                     break;
                 case WarpDestination.UnderworksReturn:
                     sceneName = UnderworksReturnSceneName;
@@ -428,7 +437,7 @@ namespace SilksongRandomizer
                 {
                     playerData.travelling = false;
                 }
-                if (useStartingCheckpoint)
+                if (useStartingCheckpoint || destination == WarpDestination.RespawnPoint)
                     GameManager.instance.RespawningHero = true;
                 if (wasMaggoted)
                     hero.SetIsMaggoted(false);
@@ -506,6 +515,8 @@ namespace SilksongRandomizer
             {
                 case EntranceHubKey:
                     return WarpDestination.RoomEntrance;
+                case RespawnPointHubKey:
+                    return WarpDestination.RespawnPoint;
                 case UnderworksReturnHubKey:
                     return WarpDestination.UnderworksReturn;
                 case TerminusHubKey:
@@ -594,6 +605,8 @@ namespace SilksongRandomizer
                 case HalfwayHomeHubKey:
                 case SlabHubKey:
                     return false;
+                case RespawnPointHubKey:
+                    return true;
                 case EntranceHubKey:
                     return EntranceRandomization.TryGetReturnPoint(out _, out _);
                 case UnderworksReturnHubKey:
