@@ -409,12 +409,18 @@ namespace SilksongRandomizer
                 return false;
             }
 
+            HeroController hero = HeroController.instance;
+
             bool protectedOpeningBoss =
                 destination == WarpDestination.BoneBottom &&
                 MossMotherWarpSafety.PrepareForBoneBottomWarp();
             PlayerData playerData = PlayerData.instance;
             bool wasTravelling = playerData != null && playerData.travelling;
             bool wasRespawning = GameManager.instance.RespawningHero;
+            bool wasMaggoted = HeroControllerAbilityPatchUtil.CState(
+                hero,
+                "isMaggoted"
+            );
             try
             {
                 DeliveryQuestItem.BreakAll();
@@ -424,6 +430,8 @@ namespace SilksongRandomizer
                 }
                 if (useStartingCheckpoint)
                     GameManager.instance.RespawningHero = true;
+                if (wasMaggoted)
+                    hero.SetIsMaggoted(false);
                 pendingBenchState = SaveState.Instance;
                 pendingBenchScene = useStartingCheckpoint && entryGateName == "RestBench" ? sceneName : null;
                 GameManager.instance.BeginSceneTransition(new SceneLoadInfo
@@ -442,6 +450,8 @@ namespace SilksongRandomizer
                     playerData.travelling = wasTravelling;
                 }
                 GameManager.instance.RespawningHero = wasRespawning;
+                if (wasMaggoted)
+                    hero.SetIsMaggoted(true);
                 if (protectedOpeningBoss)
                 {
                     MossMotherWarpSafety.CancelPreparedWarp();
