@@ -724,6 +724,7 @@ class SilksongWorld(CachedRuleBuilderWorld):
             self._resolved_purchase_prices = dict(passthrough["purchase_prices"])
             self._resolved_trap_counts = dict(passthrough["trap_counts"])
             self._crest_slot_memory_locket_count = passthrough["crest_slot_memory_locket_count"]
+            self._ut_hide_false_clause = False #For explain/GLP rendering
         if self.options.directional_ledge_grab:
             self.options.ledgegrab_ability_rando.value = 1
         if self.get_goal_key() == "act_3":
@@ -1565,6 +1566,11 @@ class SilksongWorld(CachedRuleBuilderWorld):
         if self.options.entrance_randomization and getattr(self, '_silk_supply', None) is not None:
             self.explicit_indirect_conditions = False
 
+    def explain_more(self, argument, state):
+        """Use to toggle the rendering of FALSE clauses in explain and get_logical_path"""
+        self._ut_hide_false_clause = not self._ut_hide_false_clause #We just toggle it and fuck off
+        return [{"type":"text","text":f"Rendering of FALSE clauses set to {str(self._ut_hide_false_clause)}"}]
+
     def explain_path(self, entrance, state):
         from rule_builder.rules import Or
         label = getattr(entrance, "display_name", None)
@@ -1572,11 +1578,12 @@ class SilksongWorld(CachedRuleBuilderWorld):
             j_return: list = [{"type":"color","color":"blue","text": (label if label is not None else entrance.name)}]
             alternatives = [(child, child(state)) for child in entrance.access_rule.children]
             for child, reachable in sorted(alternatives, key=lambda entry: not entry[1]):
-                j_return.append({"type":"text","text":"\n"})
                 if reachable:
-                    j_return.append({"type":"color","text":"TRUE","color":"green"})
+                    j_return.append({"type":"color","text":"\nTRUE","color":"green"})
+                elif self._ut_hide_false_clause:
+                    continue #skip rendering if it's false
                 else:
-                    j_return.append({"type":"color","text":"FALSE","color":"red"})
+                    j_return.append({"type":"color","text":"\nFALSE","color":"red"})
                 j_return.append({"type":"text","text":": "})
                 j_return.extend(child.explain_json(state))
             return j_return
@@ -1595,11 +1602,12 @@ class SilksongWorld(CachedRuleBuilderWorld):
             j_return: list = [{"type":"color","color":"green","text": (label if label is not None else location.name)}]
             alternatives = [(child, child(state)) for child in location.access_rule.children]
             for child, reachable in sorted(alternatives, key=lambda entry: not entry[1]):
-                j_return.append({"type":"text","text":"\n"})
                 if reachable:
-                    j_return.append({"type":"color","text":"TRUE","color":"green"})
+                    j_return.append({"type":"color","text":"\nTRUE","color":"green"})
+                elif self._ut_hide_false_clause:
+                    continue #skip rendering if it's false
                 else:
-                    j_return.append({"type":"color","text":"FALSE","color":"red"})
+                    j_return.append({"type":"color","text":"\nFALSE","color":"red"})
                 j_return.append({"type":"text","text":": "})
                 j_return.extend(child.explain_json(state))
             return j_return
